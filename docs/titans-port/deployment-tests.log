@@ -1,0 +1,13 @@
+✔ preflight is read-only; apply changes exactly two reviewed sources and is idempotent (37.8242ms)
+✔ unreviewed live source rejects the entire transaction before any write (11.586ms)
+✔ missing managed marker, unexpected Docker integration and old stages are rejected (9.202ms)
+✔ package corruption fails before replacing a live file (16.0944ms)
+✔ directory targets are refused (7.998ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.3113

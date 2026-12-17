@@ -1,0 +1,818 @@
+{
+    "formatVersion": 1,
+    "game": "minecraft",
+    "versionId": "1.0.0",
+    "name": "OneClient 26.2 Fabric [Utility]",
+    "enabled": true,
+    "id": "utility-26.2-fabric",
+    "category": "Utility",
+    "polyFormat": "1",
+    "updateUrl": "oneclient/generated/utility-26.2-fabric.mrpack",
+    "files": [
+        {
+            "path": "mods/BetterCommandBlockUI-0.5.3-26.2.jar",
+            "hashes": {
+                "sha1": "6b52f48a312329ef9ef22ccc0caaad8e43bdc081",
+                "sha512": "e68979af0ce51e4310765cd8d4880e428ed0b50b459ea9ff221803f8bc962c82950eb67d6dd649a9ab085e4197522b39f3b1064c23c7e181f1b5b869dc94b6b2"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "8iQcgjQ2",
+            "enabled": false,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/8iQcgjQ2/versions/r9j5QnhO/BetterCommandBlockUI-0.5.3-26.2.jar"
+            ],
+            "fileSize": 170686,
+            "overrides": {}
+        },
+        {
+            "path": "mods/CrashPatch-2.2.3+26.2.jar",
+            "hashes": {
+                "sha1": "2847148c9347fbf790b5e41751d9229b1ba5e5e8",
+                "sha512": "89afb3e218bd42e3e8fb8563d610ca62226c558db35790b1c162bb99bc5bf3f03ba2a6aac97920fce32a60b53aa832c014610e9a034f68fb9680269efe5c0615"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "nZ3E8WQz",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/nZ3E8WQz/versions/Fk0ENelK/CrashPatch-2.2.3%2B26.2.jar"
+            ],
+            "fileSize": 265603,
+            "overrides": {}
+        },
+        {
+            "path": "mods/Gamma-Utils-Fabric-3.1.3+mc26.2.jar",
+            "hashes": {
+                "sha1": "d41592981a4069637ad3b76fda2acd35238df040",
+                "sha512": "7847c6a40a97154aba18854d0706ec6f610aadb3204a437a5c90659476337fd6a3be0fc8ad2648edc5d4184d439254d71fc9112796ad7cf1e773589aa25f5222"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "wdLuzzEP",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/wdLuzzEP/versions/TQcBePZN/Gamma-Utils-Fabric-3.1.3%2Bmc26.2.jar"
+            ],
+            "fileSize": 103072,
+            "overrides": {}
+        },
+        {
+            "path": "mods/Jade-mc26.2-Fabric-26.2.11.jar",
+            "hashes": {
+                "sha1": "101668371882c3413531025373f5d91b63e26dd0",
+                "sha512": "730e07dd5cbbf850ba0e7fd4852b528867d3e2fc2de63b156c89eee9ee6dd92d882b744f97fe724f2aa0afc5b468577486d9558f80d3e46cc5fa133ba241b9c9"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "nvQzSEkH",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/nvQzSEkH/versions/ue8CO97w/Jade-mc26.2-Fabric-26.2.11.jar"
+            ],
+            "fileSize": 1043764,
+            "overrides": {}
+        },
+        {
+            "path": "mods/OneConfig-26.2-fabric-1.6.2.jar",
+            "hashes": {
+                "sha1": "a50d8d3ece29967f714da6893fd042030fc9fc3d",
+                "sha512": "2202f2956f1ed7becb106ba42b809337de7ef5fdf5e88c6cd1c69b3b7d441d46415c9e2965619302be203224d63f6f5941d46fcebbfd5018bec8ce1dd190f88f"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "AibBIVmj",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/AibBIVmj/versions/L59ugSX5/OneConfig-26.2-fabric-1.6.2.jar"
+            ],
+            "fileSize": 13927775,
+            "overrides": {}
+        },
+        {
+            "path": "mods/Resourcify (26.2-fabric)-1.8.7.jar",
+            "hashes": {
+                "sha1": "4690ceefb6e5cee3db5dab7594cf577df97ce3be",
+                "sha512": "1b7d6ca9072b7e9012d4ecf01582ca565675410fb155f7e311ba835ba6177d965dc66a84080a6335030655da8bf2f9855c3e256a6f2d7f48685b90ba87562775"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "RLzHAoZe",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/RLzHAoZe/versions/BMSGqAJ7/Resourcify%20%2826.2-fabric%29-1.8.7.jar"
+            ],
+            "fileSize": 2865705,
+            "overrides": {}
+        },
+        {
+            "path": "mods/ShieldFixes-2.1.0+26.2.jar",
+            "hashes": {
+                "sha1": "dca7c7db02f3262b1c13bf56190a8851a0b6e255",
+                "sha512": "d34c6af78726afb890cb5135a51ff361c5cb8646db9a64967a7b6f49b15a8e561fb26dd83170e57f21c1e4a62cb28597272e37e117147a50cde16de49864fab5"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HfLFMeJe",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/HfLFMeJe/versions/iSy9AEAS/ShieldFixes-2.1.0%2B26.2.jar"
+            ],
+            "fileSize": 20083,
+            "overrides": {}
+        },
+        {
+            "path": "mods/WalksyLib-2.0.5+26.2.jar",
+            "hashes": {
+                "sha1": "5c35419a31a0638f6caa22f2c6597c70d5bbdd04",
+                "sha512": "68b9afac7505843625daffeb1969d563942b79df1ac2846dde3c8e006967e7182977426e16d878078c0eb6906f0e52f579e987887657c39f6e0a976ec83351b5"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "7P86n6Vg",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/7P86n6Vg/versions/7QXyIV4a/WalksyLib-2.0.5%2B26.2.jar"
+            ],
+            "fileSize": 1794839,
+            "overrides": {}
+        },
+        {
+            "path": "mods/architectury-fabric-21.1.12.jar",
+            "hashes": {
+                "sha1": "13358dcb2fcd29890f9ee73109553c179940c9e6",
+                "sha512": "df244fce6ffe38209e70d88696e05570e261b43780f76bd19e7a1813ffc29e128b21de6776816f3e76e50ffa0dcd32141fc3a09e5c33066f46e35d9d364dc173"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "lhGA9TYQ",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/lhGA9TYQ/versions/ohb3PBGZ/architectury-fabric-21.1.12.jar"
+            ],
+            "fileSize": 624143,
+            "overrides": {}
+        },
+        {
+            "path": "mods/behindyouv3-3.5.0+26.2.jar",
+            "hashes": {
+                "sha1": "98b7091a7c9de732fff359c04883cb924d4e131f",
+                "sha512": "92f64190aa8ed38c3170a094d19c2c98c6604ed8bb5fd1465789cd10a84c32f753bf3bd8410e87b65b5bd26f9ec326c94e9ae630efba08c2b6b114ca94b3acc3"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "sAFPANmp",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/sAFPANmp/versions/ewIcX8UE/behindyouv3-3.5.0%2B26.2.jar"
+            ],
+            "fileSize": 51201,
+            "overrides": {}
+        },
+        {
+            "path": "mods/betternarratorerror-1.1.0-dev.jar",
+            "hashes": {
+                "sha1": "1022ab08136b0430593034290db6202998b420b2",
+                "sha512": "2b9a14374902b13aa5926f2b6f38cacced0a3318087fd4a8258b2ed464d6721b8ad3bf27c6d5b002c65cafe81cfac64cea36e2830c8f3dd2599dbec92401f177"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "f63ZlDVt",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/f63ZlDVt/versions/BdcYERLh/betternarratorerror-1.1.0-dev.jar"
+            ],
+            "fileSize": 11304,
+            "overrides": {}
+        },
+        {
+            "path": "mods/betternightvision-1.0.5+26.2-fabric.jar",
+            "hashes": {
+                "sha1": "627dfcf43588e166d623e7117e421d567b3a6b80",
+                "sha512": "71dfeb31691bf853e3022e1726d30743a52f3a7b9b8ef9c1d2562cf9c362f335a0eaf55e9ed388139a4a9bad3573beb38d8ffd5c0502e2570fb1ac9ba69d77e1"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "CaQ3SZNi",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/CaQ3SZNi/versions/99kKznDa/betternightvision-1.0.5%2B26.2-fabric.jar"
+            ],
+            "fileSize": 129427,
+            "overrides": {}
+        },
+        {
+            "path": "mods/betterstats-5.5.6+fn-26.2.jar",
+            "hashes": {
+                "sha1": "fdd65659abdfa9a765221b7ae59b1bb30577acdb",
+                "sha512": "aa57b6f8893ff0f1dda8b79ce08e9cb369d245fad0ba26e65eb5a67f299172b3073f0e23080f8e648b32d27a0d68566516efb83498138754eef7544967f159a1"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "n6PXGAoM",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/n6PXGAoM/versions/ga3HGfK0/betterstats-5.5.6%2Bfn-26.2.jar"
+            ],
+            "fileSize": 405494,
+            "overrides": {}
+        },
+        {
+            "path": "mods/blockhighlight-2.93+26.2.jar",
+            "hashes": {
+                "sha1": "15b17dfb55a9768087a6e6ce723a5a1690c53702",
+                "sha512": "71463631e08e68e6170e5c13b65593511001a6a435ca4b3b2f10e9f277fcd7440dcd807df99d60ab42d9e5f4b5d7b77caa62ff0fc184b1dc98786b83d0716560"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Eps2maQC",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Eps2maQC/versions/GFYOqZfh/blockhighlight-2.93%2B26.2.jar"
+            ],
+            "fileSize": 228056,
+            "overrides": {}
+        },
+        {
+            "path": "mods/bobby-5.2.15+mc26.2.jar",
+            "hashes": {
+                "sha1": "7acb26634632894b95ef09c06503c7cc8f04b90b",
+                "sha512": "25261b02b2db7f969de5c7013b7e223508a9e6005d61f287911af30c0fecd06c40df1e3cb4d6f7b714093f6b8ecffb5dfba25726c370ef3a0a74dcebf7711631"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "M08ruV16",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/M08ruV16/versions/KLiFVFju/bobby-5.2.15%2Bmc26.2.jar"
+            ],
+            "fileSize": 867357,
+            "overrides": {}
+        },
+        {
+            "path": "mods/cloth-config-26.2.155.jar",
+            "hashes": {
+                "sha1": "babcf16dbd15e09d326e21ffe85ab3f7d843ef9e",
+                "sha512": "37b1e402f0df5a383656e21a38ee18cdd15cb4ba3fb62fbeba82ef4b959a4479fc32718ac0d9d154a7d9104c5f7315bfa67dbeced0b8ff240b8039d4848d5df1"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "9s6osm5g",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/9s6osm5g/versions/Nv3xnWXd/cloth-config-26.2.155.jar"
+            ],
+            "fileSize": 1135186,
+            "overrides": {}
+        },
+        {
+            "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+            "hashes": {
+                "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+                "sha512": "6367dcf17f93cd664c95a7d1e9b16e4461726e342a6af8be207aa82ecbacfb213738efb856668d26f8332bcca0367fe08e57a575fc237340469ead9e9d4fc9dd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "eHe8QhtD",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eHe8QhtD/versions/bMhjbdhu/compose-bundle-2.1.0%2Bcompose.1.13.0-alpha02.jar"
+            ],
+            "fileSize": 12066946,
+            "overrides": {}
+        },
+        {
+            "path": "mods/controlify-3.5.3+mc26.2-universal.jar",
+            "hashes": {
+                "sha1": "52a9beb9f9782690f1170f2e72e1764fe3f82199",
+                "sha512": "fa590eeebeb7ce4be828456dd796dd786919b7a8c664a4e509fc1c4a82414a349c598a5c968e4b4974abcdb3db1d32d03a7f38a532d924308a5b382bdf28437a"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "DOUdJVEm",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/DOUdJVEm/versions/VDw4mGkG/controlify-3.5.3%2Bmc26.2-universal.jar"
+            ],
+            "fileSize": 6411915,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-api-0.161.0+26.2.jar",
+            "hashes": {
+                "sha1": "332da34ebb72171e603a0c538de17f4c54ea9e29",
+                "sha512": "2502fa5ade78e9a120b3747bc1a9a2167d6671743bea45bf115d3174c94121aeda87c549446d1a604a9c11fb828de17a551e3514ce42f3e93069dd14bdaee55b"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "P7dR8mSH",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar"
+            ],
+            "fileSize": 2566123,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "hashes": {
+                "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+                "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "Ha28R6CL",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+            ],
+            "fileSize": 8142878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/hypixelautotip-1.5.1+26.2.jar",
+            "hashes": {
+                "sha1": "0b68c34004fa94bf432f8d7ecad794c86c6074a3",
+                "sha512": "f7ad5fafbc9ac4ee4760cfd55147b42fecacf131a3ac23938724a2690e9de3c01e8f3095ff24cd2860f1401142a4b4a44bd5b222ab54105cae288b55e6b98ff2"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "6ekmo61Y",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/6ekmo61Y/versions/tAVc3tQ8/hypixelautotip-1.5.1%2B26.2.jar"
+            ],
+            "fileSize": 26448,
+            "overrides": {}
+        },
+        {
+            "path": "mods/libjf-26.2.2.jar",
+            "hashes": {
+                "sha1": "47858ba5e5b037b125ecae097f5444785052065e",
+                "sha512": "83885e9d73ee54629dcb0e5f0f7ca00bf4616b1625cddb5ad0f9a650085fb7f30ccccc059e5789a9850296cb2ed3a890d1ce5c5361149d1381ada11cf7039c38"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "WKwQAwke",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/WKwQAwke/versions/I5brbhNh/libjf-26.2.2.jar"
+            ],
+            "fileSize": 1507878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/modmenu-20.0.3.jar",
+            "hashes": {
+                "sha1": "9fc381627b471c18d67156e846228f51ff2ea5b4",
+                "sha512": "c8224aa7a460d0c56ccb9978a112e4ad0d3eb17e2796e0c468a2392d220749f4f602838a11b3666145462c26078a879ab8a2fc177aa440f58e189c92a0088d6e"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "mOgUt4GM",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/mOgUt4GM/versions/iRo7AZXf/modmenu-20.0.3.jar"
+            ],
+            "fileSize": 616919,
+            "overrides": {}
+        },
+        {
+            "path": "mods/notenoughcrashes-fabric-4.4.9+26.2.jar",
+            "hashes": {
+                "sha1": "18cdf7a4a325f943113c84a2ae37f743b6db3445",
+                "sha512": "06c9c4046bb935ad0423bf327c6d8cb292295dc19d884a56571d317eb027de31ccf84bff9cb3dd22340f70a2cebd5f4d17a5eb887a16dad4cd84a5273b0a50dc"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "yM94ont6",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/yM94ont6/versions/3oHxOFPT/notenoughcrashes-fabric-4.4.9%2B26.2.jar"
+            ],
+            "fileSize": 605655,
+            "overrides": {}
+        },
+        {
+            "path": "mods/noxesium-fabric-3.2.5.jar",
+            "hashes": {
+                "sha1": "b75e7ed63aca8d5ff1f9c215ed07572fb3a51308",
+                "sha512": "97d5b019a5edede706397a301da6be95b617268ac5e8b14cbf3dbf1fc69f1fec030efbc3910b367d8bb7977943c6ca2021feffd4d7a9b82cb8f6b94df3c1b68f"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Kw7Sm3Xf",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Kw7Sm3Xf/versions/PcrMax4F/noxesium-fabric-3.2.5.jar"
+            ],
+            "fileSize": 1515636,
+            "overrides": {}
+        },
+        {
+            "path": "mods/overflowanimations-5.1.5+26.2-fabric.jar",
+            "hashes": {
+                "sha1": "2c6cddef262fe884e2ade843b5e42779e706c841",
+                "sha512": "42663f5653ac6c9c90fdbb293adf37a8d8dd2fb5de0589f2d149efc9ef8867fc9c774e11c783365dab0885627dccf70f898b04632b25533dc9706975a1e05cb0"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "4Hfmgaef",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/4Hfmgaef/versions/iBEfdeJc/overflowanimations-5.1.5%2B26.2-fabric.jar"
+            ],
+            "fileSize": 1295358,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyhitbox-1.3.9+26.2.jar",
+            "hashes": {
+                "sha1": "2c66733c2dfebcdd52cad095a7fa353bbf6c44a2",
+                "sha512": "ce07f4b8c26f1a189007cb3d9afbd6c9a68872214e08d654689fe417aed7ab2ffa3059062bf0e00b8f8a6a00c3b092562d67d61ab03f68c16de60a6f1a372401"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Mptc0jo6",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Mptc0jo6/versions/ovQcH3NV/polyhitbox-1.3.9%2B26.2.jar"
+            ],
+            "fileSize": 83573,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyplus-1.4.6+26.2.jar",
+            "hashes": {
+                "sha1": "b72d8b6b9cdedb49127e11f1aacce2d872778a90",
+                "sha512": "2602d93f62a1fc65a18a795f5d1ded127c167992494f9d26b0ef4075c72bd48affaa6afa3cbfb9700de7ae558581b2970c646208cadf093f0c65b6aac4807931"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Iw9mZi4a",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Iw9mZi4a/versions/H2QUynlp/polyplus-1.4.6%2B26.2.jar"
+            ],
+            "fileSize": 57148048,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polysprint-1.3.3+26.2.jar",
+            "hashes": {
+                "sha1": "37e6050b7fab72d7cf4d8e6fb83878d135991138",
+                "sha512": "f964ac5f7ea9b56f275e0b911c5e7097a91764ef829f20784c73fd39d9f831e9cdcae671c32b04e89260d875634650c910cdafbd61b438c8913b99f58bdda647"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "i9xRThb3",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/i9xRThb3/versions/EQLye1Hr/polysprint-1.3.3%2B26.2.jar"
+            ],
+            "fileSize": 101030,
+            "overrides": {}
+        },
+        {
+            "path": "mods/remember-my-txt-1.0.6+MC26.1.2.jar",
+            "hashes": {
+                "sha1": "babed96f3984bda824dc6b022f173ead10afb246",
+                "sha512": "5a3a1bd605facba53d60e5e6bfe808e2d9e05fbe9523dcc91990b4e6c66fc6708ff698377d6ba1576a2af7cbc0b95d8c8fd46e9feb64e40efcae692792e3637a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "2GLXmVz9",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/2GLXmVz9/versions/gb8gApcq/remember-my-txt-1.0.6%2BMC26.1.2.jar"
+            ],
+            "fileSize": 9630,
+            "overrides": {}
+        },
+        {
+            "path": "mods/respackopts-26.2.2.jar",
+            "hashes": {
+                "sha1": "dfb14e9cd45e789d4a7f410983015395147867b8",
+                "sha512": "3f85acaa6c9119dd24d58c31f90de848eb6828f2ce4f28339e7ac6a19308ec550d6a97d2ef313a10ed19c7b31c8a89517450afdf5c0e7c91cc24afc98a787640"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "TiF5QWZY",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/TiF5QWZY/versions/ajKcHatH/respackopts-26.2.2.jar"
+            ],
+            "fileSize": 930821,
+            "overrides": {}
+        },
+        {
+            "path": "mods/rsls-1.3.0.jar",
+            "hashes": {
+                "sha1": "eb9108273afe744e06227bcf6505a647bf769f26",
+                "sha512": "f1fff2f30e7ee43148a1907f6e1ebef3d021dbf2641ac43d2b391c3fc49d6b2daa65677d0cb49ad9971eae1fa48bc2cbd6b7e44b4544f25609504ec3540eee24"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "SKW62Pht",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/SKW62Pht/versions/oQbvY2j5/rsls-1.3.0.jar"
+            ],
+            "fileSize": 51302,
+            "overrides": {}
+        },
+        {
+            "path": "mods/shulkerboxtooltip-fabric-5.4.3+26.2.jar",
+            "hashes": {
+                "sha1": "99162a39c96964c8693b48a68dbd81a449411276",
+                "sha512": "7edad332811e467a51d9ef65597a052986cefaf85016417f9415f6c5775ea8b9de4fc033aec5b339adc963d44b3d2379d506acb67b77854b1c1d9fe74fae0b9d"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "2M01OLQq",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/2M01OLQq/versions/woHKruB1/shulkerboxtooltip-fabric-5.4.3%2B26.2.jar"
+            ],
+            "fileSize": 424763,
+            "overrides": {}
+        },
+        {
+            "path": "mods/smartsearch-1.2.1.jar",
+            "hashes": {
+                "sha1": "885697e6481cbe19e49de5ed537baab7ec54863c",
+                "sha512": "8f362df051527206995e247ba6a36f3dcf0d77b1c61cfc8848fb6fe0057bd714cc99f13c925403a8cbed42c02da792cfbcef63a31bcfee6e6755b0a6e7d2652c"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "N5EQhK31",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/N5EQhK31/versions/qN30fhQd/smartsearch-1.2.1.jar"
+            ],
+            "fileSize": 63206844,
+            "overrides": {}
+        },
+        {
+            "path": "mods/soundtweaks-1.0.1+26.2.jar",
+            "hashes": {
+                "sha1": "2f51aaa83182d5d1b117ab29b60ce0927c5725fd",
+                "sha512": "03163ee036d4fd303b39e9898051a596b6b98fe7332a9fedf598a1f1ae431075529d8c5e169ef4e532a0d85d5318c409a8cfc8bf3dbcf2710c1b3a94b25f5c3f"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "7hJZhArg",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/7hJZhArg/versions/GFiLGgsF/soundtweaks-1.0.1%2B26.2.jar"
+            ],
+            "fileSize": 23572,
+            "overrides": {}
+        },
+        {
+            "path": "mods/spark-1.10.187-fabric.jar",
+            "hashes": {
+                "sha1": "0940b4089affdfca37d6b6d0ea5ecae4dbd8fe98",
+                "sha512": "c74bf5d5a16b2445ec6ea717eac756412b272a8015e91f91a7bf5a27e6f2f99c4a11878d434510f941f37b0344b3a7d1ba0dd6c34e80642762c48fb6e9a93894"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "l6YH9Als",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/l6YH9Als/versions/e3hsPc1o/spark-1.10.187-fabric.jar"
+            ],
+            "fileSize": 3838499,
+            "overrides": {}
+        },
+        {
+            "path": "mods/tcdcommons-5.5.6+fn-26.2.jar",
+            "hashes": {
+                "sha1": "30b8d4d76710e602732a340a7888835566ee6d96",
+                "sha512": "0d1dc4b14b42d516a35ddb5b458c708981cfb2bf8c0bf89e4a5ef79d9e3fc8ee0d2787b9b82ad5ce3b5facf826fdf0e716880a4533d192941ef5e8c3e136c5e2"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "Eldc1g37",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Eldc1g37/versions/NM3aWYRR/tcdcommons-5.5.6%2Bfn-26.2.jar"
+            ],
+            "fileSize": 505291,
+            "overrides": {}
+        },
+        {
+            "path": "mods/voicechat-fabric-2.6.27+26.2.jar",
+            "hashes": {
+                "sha1": "42f718b4f2c4b05a7c3b6b4eaa51a49d043d9740",
+                "sha512": "d3c0d7c57138457a16af6dff8e15cd664471647e7697f66a53b62b953b9c778af217170a3284b0b606d1ec4dbfb74936fd95b23469d90fd5afa4c1db82e5b6d7"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "9eGKb6K1",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/9eGKb6K1/versions/ul3tRpKz/voicechat-fabric-2.6.27%2B26.2.jar"
+            ],
+            "fileSize": 5595129,
+            "overrides": {}
+        },
+        {
+            "path": "mods/yet_another_config_lib_v3-3.9.7+26.2-fabric.jar",
+            "hashes": {
+                "sha1": "79c8ee7f8a0e775190dfff59be1e505e2f432998",
+                "sha512": "f36d91a9506ad9addbaaeecaea01d2b0cb5b060f52486b17688746cb597f0f3b23a80f8441f7a73a9cb8cde85af8809fe54825984b56345325359d505a80e7f2"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "1eAoo2KR",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/1eAoo2KR/versions/DoR7RYgi/yet_another_config_lib_v3-3.9.7%2B26.2-fabric.jar"
+            ],
+            "fileSize": 1125271,
+            "overrides": {}
+        },
+        {
+            "path": "mods/zoomify-2.17.0+mc26.2-universal.jar",
+            "hashes": {
+                "sha1": "e357d25ee231b6da05393f96baa2b8d76439565a",
+                "sha512": "0367a44c0cfe0b81e210057cd4464275a34d1dac4653b58facb084c36d5770551fb9f474af69ce05c6f8109be837304ccf6c9dfa83d752de5037bb99fdc54eb3"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "w7ThoJFB",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/w7ThoJFB/versions/D64cvU6G/zoomify-2.17.0%2Bmc26.2-universal.jar"
+            ],
+            "fileSize": 579144,
+            "overrides": {}
+        }
+    ],
+    "dependencies": {
+        "fabric-loader": "0.20.1",
+        "minecraft": "26.2"
+    }
+}
+

@@ -1,0 +1,24 @@
+{
+  "launcherVersion": "2.9.20",
+  "published": true,
+  "installerSignatureVerified": true,
+  "installerBinaryMatchesBuild": true,
+  "builtBinarySha256": "0474a72f8876f2b4b5696ab76a01a7c25e066149b556f533bf37a9cae7317fd7",
+  "installerSha256": "7b4822d8160f6ea96d26a981542fe892d7a2b7e52c7c529a973bcbaef32fbf3f",
+  "installer": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\installers\\badlion_launcher_2.9.20_x64-setup.exe",
+  "binary": "D:\\Badlion-Builds\\launcher-expansion-target\\release\\badlion_launcher.exe",
+  "public": "D:\\Badlion-Builds\\launcher-2.9.20\\public",
+  "manifestSha256": "dca515ca73d9cc7887fafb3580ea8dd6aeb1cbcaa51a81ea2e188a248d23911c",
+  "priorManifestSha256": "696d8a26a706f2678d53d911bddbd80cfc42b16b57b98fc031e21e5dee806cd9",
+  "rollbackLauncherVersion": "2.9.19",
+  "replayStatus": "Momentan noch in Arbeit",
+  "publicHttpsVerified": true,
+  "verifiedAt": "2026-12-08T01:46:36.679802+00:00",
+  "correspondingSources": {
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.56-sources.zip",
+    "sha256": "8fc82a436edbfd914ee0a029649fc62432deccf0649d38da4a6302f027820d06",
+    "httpsVerified": true
+  },
+  "installedBinaryMatchesBuild": null,
+  "realMicrosoftAccountTested": false
+}

@@ -1,0 +1,1277 @@
+{
+    "formatVersion": 1,
+    "game": "minecraft",
+    "versionId": "1.0.0",
+    "name": "OneClient 1.8.9 Ornithe [QoL]",
+    "enabled": true,
+    "id": "qol-1.8.9-ornithe",
+    "category": "QoL",
+    "polyFormat": "1",
+    "updateUrl": "oneclient/generated/qol-1.8.9-ornithe.mrpack",
+    "javaVersionOverride": 25,
+    "files": [
+        {
+            "path": "mods/BetterHurtCam-1.15.3+mc1.8.9-ornithe.jar",
+            "hashes": {
+                "sha1": "54784110a28d29189e03514a8558e628800621b3",
+                "sha512": "9494b13347ac84f829e567154feb2dfef25dd2ab3adf404c47c73d39d3a92907b2d3cfc2b0804af2a10a4e91c0c988d41a32aa832aed20e0ca673976f4771f5d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "betterhurtcam",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/DQKdq5re/versions/LkOyvGps/BetterHurtCam-1.15.3%2Bmc1.8.9-ornithe.jar"
+            ],
+            "fileSize": 31553,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/Polyfrost/betterhurtcam/ornithe-1.8.9/src/main/resources/assets/betterhurtcam/icon.png",
+                "name": "BetterHurtCam",
+                "authors": [
+                    "uku",
+                    "thecount"
+                ],
+                "description": "Removes or reduces the screen shake when you take damage."
+            }
+        },
+        {
+            "path": "mods/ChatBlock-1.7.2-1.8.9_ornithe.jar",
+            "hashes": {
+                "sha1": "bebe2c3c70ea6eeadb4da1be2cb4e142c52963e6",
+                "sha512": "c0b81b16df57a4c33ccad077af0ce28a8b9a2ff18f33c75ce8e56ae9b7715dfbb0c47aef6a35a2dbb65fa0c655987a7c92cb9c03d6cd4ea66c6d60df31ba325e"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "aMcWnMHI",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/aMcWnMHI/versions/f3XoGfqU/ChatBlock-1.7.2-1.8.9_ornithe.jar"
+            ],
+            "fileSize": 72800,
+            "overrides": {}
+        },
+        {
+            "path": "mods/HyBedWars-0.5.1-1.8.9_ornithe.jar",
+            "hashes": {
+                "sha1": "7d06ba47314eb73e653392aaee1689d8d1a883a8",
+                "sha512": "10c064b97ad89c595c67d834d0c31bc23d3c3cf600caf2eee627ff0d72759fa9f770f2be06f2b91dedd8bc776952ba4f978453760b832433ee8eb7ad8e17495a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HyBedWars",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/TomekoYT/HyBedWars/releases/download/v0.5.1/HyBedWars-0.5.1-1.8.9_ornithe.jar"
+            ],
+            "fileSize": 199976,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/TomekoYT/HyBedWars/main/src/main/resources/assets/hybedwars/icon.png",
+                "name": "HyBedWars",
+                "authors": [
+                    "Tomeko"
+                ],
+                "description": "Adds BedWars QoL features on Hypixel like resource display, height limit and more."
+            }
+        },
+        {
+            "path": "mods/HyBridge-0.0.1-1.8.9_ornithe.jar",
+            "hashes": {
+                "sha1": "7807a6aa549ecefc04c4bc2bac34959262b0ffe9",
+                "sha512": "06f3313e72451149a9537a4b33e84d92edb8c98268b9473e1235d29e354e4365a96ab8ba980e88bb35973bf06967679a53635dc3b1e3a0e6d8ab0f91b5612cf0"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HyBridge",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/TomekoYT/HyBridge/releases/download/v0.0.1/HyBridge-0.0.1-1.8.9_ornithe.jar"
+            ],
+            "fileSize": 65227,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/TomekoYT/HyBridge/main/src/main/resources/assets/hybridge/icon.png",
+                "name": "HyBridge",
+                "authors": [
+                    "Tomeko"
+                ],
+                "description": "Adds a height overlay for The Bridge on Hypixel."
+            }
+        },
+        {
+            "path": "mods/HyChatter-0.3.0-1.8.9_ornithe.jar",
+            "hashes": {
+                "sha1": "1de238a57d349adaa4c9d76614294cbad9289812",
+                "sha512": "c974aa1ec25bc7e3cbf36c0d651ccbb7eb52e8c7341fca2f82292bda431f751a5bbfb0320140f8346894f229064e82991097a029c504658f7a54c3e7adf25f86"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HyChatter",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/TomekoYT/HyChatter/releases/download/v0.3.0/HyChatter-0.3.0-1.8.9_ornithe.jar"
+            ],
+            "fileSize": 281506,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/TomekoYT/HyChatter/main/src/main/resources/assets/hychatter/icon.png",
+                "name": "HyChatter",
+                "authors": [
+                    "Tomeko"
+                ],
+                "description": "Adds chat features on Hypixel like AutoGG, chat coordinate waypoints and more."
+            }
+        },
+        {
+            "path": "mods/HyInfo-0.3.2-1.8.9_ornithe.jar",
+            "hashes": {
+                "sha1": "25376325b7db90ea49278df97c5ad1446d36699c",
+                "sha512": "f3b7848b71da306d10e5a829124fc4e3d1cd65dc7ab3decc47df8d8cfdaf05ab7bdcaea73e1eb83890611bac7d68e5d2a2130f843b8b4a4a8a76f3415838a475"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HyInfo",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/TomekoYT/HyInfo/releases/download/v0.3.2/HyInfo-0.3.2-1.8.9_ornithe.jar"
+            ],
+            "fileSize": 87490,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/TomekoYT/HyInfo/main/src/main/resources/assets/hyinfo/icon.png",
+                "name": "HyInfo",
+                "authors": [
+                    "Tomeko"
+                ],
+                "description": "Shows Hypixel network level, BedWars stars, SkyWars stars and Duels division in the tablist and above nametags."
+            }
+        },
+        {
+            "path": "mods/HyLobby-0.2.0-1.8.9_ornithe.jar",
+            "hashes": {
+                "sha1": "42660b9f7cf398507d84a9010620a5c5cbe92e50",
+                "sha512": "6b1dc2bcd0be51c6c49e130c18f81cf9bb73fddef5ab27f91416d3aee74411c2ecaeb633eea73407077363c636364abca901592e053eee555ba63ecc1d46aec2"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HyLobby",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/TomekoYT/HyLobby/releases/download/v0.2.0/HyLobby-0.2.0-1.8.9_ornithe.jar"
+            ],
+            "fileSize": 160491,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/TomekoYT/HyLobby/main/src/main/resources/assets/hylobby/icon.png",
+                "name": "HyLobby",
+                "authors": [
+                    "Tomeko"
+                ],
+                "description": "Adds Hypixel lobby features like middle-click GUI items and a sound silencer."
+            }
+        },
+        {
+            "path": "mods/Keyyyyyyyy-3.2.0+fabric.jar",
+            "hashes": {
+                "sha1": "c4ba44399a9fb1f4e42c9f32bf535230fde5fd45",
+                "sha512": "0559e5276a7cda8090704cadfdd1b41a5828779c2fd7249cf01e161ffc5d727f30de6595190dab11124090c45f8ded01282531f338bc575f2d9f11f3f994781a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "KMtOZMrU",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/KMtOZMrU/versions/LrMQqTQI/Keyyyyyyyy-3.2.0%2Bfabric.jar"
+            ],
+            "fileSize": 9145,
+            "overrides": {}
+        },
+        {
+            "path": "mods/LegacyGuiBlur-6.3.5+mc1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "6f441dd4eb79bccf0f9472b23c73348cc1f51af8",
+                "sha512": "3c43416a64710933dc23bf133f3e3fecaa35935a3a904dd20fda052e0e366775869bab98d862ec0f9be882f5decb255abbb89d1fbcc7970d290082ecd04ceb25"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Blur",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/DAQQfcTq/versions/bHRuBgnb/LegacyGuiBlur-6.3.5%2Bmc1.8.9-fabric.jar"
+            ],
+            "fileSize": 34939,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/Polyfrost/Blur/ornithe-1.8.9/src/main/resources/assets/blur/icon.png",
+                "name": "Legacy GUI Blur",
+                "authors": [
+                    "Motschen",
+                    "amiralimollaei",
+                    "tterrag1098",
+                    "Pyrofab"
+                ],
+                "description": "Configurable blur, gradients, and fade animations behind Minecraft GUIs."
+            }
+        },
+        {
+            "path": "mods/LegacySkinLayers-1.0.1.jar",
+            "hashes": {
+                "sha1": "464768a9db5dda5395434a5bc2a747d428fd27ad",
+                "sha512": "f0d07fedce756f70f0d6a7ab160a7839bb9336f1a1c749e12dad7a71dc0160df8a430fc507a3680ec4040743ac291ee1b8735cdb35177e781de42bed85def78b"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Ni3Wk7yd",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/FtcyuO6E/LegacySkinLayers-1.0.1.jar"
+            ],
+            "fileSize": 81401,
+            "overrides": {}
+        },
+        {
+            "path": "mods/LegacyWaveyCapes-1.0.1.jar",
+            "hashes": {
+                "sha1": "9c731446e86494cf6a12b07da88c79602716c32a",
+                "sha512": "6a0461e2bb59ebdfa91a52f61cafcb4ba6054a93ae83915898a584824afcb68c034a21c7ae748772313f684c4c508a6af31f8debe101a34b5bb8f4822ccbb09b"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Hmd9emlf",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Hmd9emlf/versions/SGUMDDh1/LegacyWaveyCapes-1.0.1.jar"
+            ],
+            "fileSize": 81080,
+            "overrides": {}
+        },
+        {
+            "path": "mods/O-ItemPhysicLite-1.1.1.jar",
+            "hashes": {
+                "sha1": "ecf6924048c380ee3049baf06cdb2507e2250c79",
+                "sha512": "a09e78785a97f0323c4b94691b1a9499f75d0f9e0c4b5e944d3580f47ff9925c74b08f2b9d7617fca3d881dd52cfc4a02bbba7fe1158c00a122b4606ad8b67af"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "hEEywddE",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/hEEywddE/versions/jIZ9eX42/O-ItemPhysicLite-1.1.1.jar"
+            ],
+            "fileSize": 7281,
+            "overrides": {}
+        },
+        {
+            "path": "mods/OneConfig-1.8.9-ornithe-1.6.2.jar",
+            "hashes": {
+                "sha1": "d5afb40fb01aeb90c68920388358eed89e9b4339",
+                "sha512": "8674c3e1948655a6753fb2ca8423c95a6968f8e8eb56f85fc3405be894917dddc6028a174fd89c148c31537dfb838ccb384ae38e81c5c4bc2bb00fb39ab608bd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "AibBIVmj",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/AibBIVmj/versions/zynF6Gxf/OneConfig-1.8.9-ornithe-1.6.2.jar"
+            ],
+            "fileSize": 15292216,
+            "overrides": {}
+        },
+        {
+            "path": "mods/PolyZoom-1.0.3.jar",
+            "hashes": {
+                "sha1": "2bf38bdb417a622fc5ae6ad726295454b0b03782",
+                "sha512": "579d6e0c581bd30a50df0164aaa34d44f4fe45b9d37f1f3b7bc8d16c71da1d7891cab3bcce447b66292ae8bee45d4712e67bcab7eb29d8a0352dba1fee868534"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "KRkUREPv",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/KRkUREPv/versions/K8JEvM6g/PolyZoom-1.0.3.jar"
+            ],
+            "fileSize": 18062,
+            "overrides": {}
+        },
+        {
+            "path": "mods/REDACTION-2.1.1+1.8.9.jar",
+            "hashes": {
+                "sha1": "c863f1114a3a6460224821645290de3e089cbf3c",
+                "sha512": "0c466b653dd383d5c497a2aeae52d22033c940b30d3eb53900af8553ebe2eac735efe4b3ebe8ac17e6b87b857948315b376008acaacbf05f6cfc580e11e311d8"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Gapz72zt",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Gapz72zt/versions/YLxIDPkO/REDACTION-2.1.1%2B1.8.9.jar"
+            ],
+            "fileSize": 52660,
+            "overrides": {}
+        },
+        {
+            "path": "mods/ScreenshotMessageEnhancer-2.5.2-1.8.9_ornithe.jar",
+            "hashes": {
+                "sha1": "380ccf8b67162fa4f0256a085a4c74d2112985af",
+                "sha512": "08f61d3ec70a284113b05d65015281bb4e35f3a6e0ea45beaab1a5d30750449ac1da1bf38689bf56a66dfdcae3e37b6733df4bce8ae75154d9e51de2443f7fdb"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "UpkHNO8R",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/UpkHNO8R/versions/rafpCqxk/ScreenshotMessageEnhancer-2.5.2-1.8.9_ornithe.jar"
+            ],
+            "fileSize": 69286,
+            "overrides": {}
+        },
+        {
+            "path": "mods/Tooltip-Scroll-Ornithe-1.1.0.jar",
+            "hashes": {
+                "sha1": "8b246cbb0f7f0e7e87a812994ae5b2349992178c",
+                "sha512": "3cf0d35af8ebe71fd38d8653c67e914d3aacefd728862138eb6a72b3735cc7c643f9bb8881c9f93d0549aa37579146368c063f93f2ece177c54ce1156cf058dd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "krmfSula",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/krmfSula/versions/hBrad5vH/Tooltip-Scroll-Ornithe-1.1.0.jar"
+            ],
+            "fileSize": 27567,
+            "overrides": {}
+        },
+        {
+            "path": "mods/autotext-0.1.0+1.8.9.jar",
+            "hashes": {
+                "sha1": "e6b76005497276152bd54a851c840b0ab10fd5f7",
+                "sha512": "0c88c9e570141decc00fc8f4e0c37292a6f19c64407c0f2ed880f77ebdd85c7ddc65be173c4919eee6bbcc533e514b32187ac5823b804c1c47e09092913b5999"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "polyfrost-autotext",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/Polyfrost/AutoText/releases/download/0.1.0/autotext-0.1.0%2B1.8.9.jar"
+            ],
+            "fileSize": 196189,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/Polyfrost/AutoText/main/src/main/resources/icon.png",
+                "name": "Auto Text",
+                "authors": [
+                    "Polyfrost",
+                    "anolithme"
+                ],
+                "description": "Send a saved chat message or command with one key press."
+            }
+        },
+        {
+            "path": "mods/betterscreens-2.1.1-hotfix.2+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "25f526b477dbbaa42c5e4112c5afecbcc45cf87c",
+                "sha512": "522d875faa9b7ec1bb317a57b8d022c93a0280491973ff9a0e493a0ca3ea694ad2390c855f20940575c4570b4a63ca40cfee1be71ce09c7f0febf152023e99c0"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "PBbfPJZN",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/PBbfPJZN/versions/XML2ksVj/betterscreens-2.1.1-hotfix.2%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 51866,
+            "overrides": {}
+        },
+        {
+            "path": "mods/chatting-3.2.5+1.8.9.jar",
+            "hashes": {
+                "sha1": "4580c125616856e56aa2f43b696d76c84c4971f6",
+                "sha512": "0baa0ceb6edbca75dc2265bb8b6b754af6bf1a1ffb3c4f3e5a6897fda635242b22dcf80c4b9978970a3274a7fd3f63d78fccb3c93a01c71c1c02077a3dffb84a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "8pJYUDNi",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/8pJYUDNi/versions/Wzza5Ccl/chatting-3.2.5%2B1.8.9.jar"
+            ],
+            "fileSize": 248651,
+            "overrides": {}
+        },
+        {
+            "path": "mods/chattweaks-1.2.3+1.8.9.jar",
+            "hashes": {
+                "sha1": "b5d7601245397d72fed291b5e3044b75cc85bf9f",
+                "sha512": "6c8d423de1e03dba31f3466d06eaca0331218ef6dda22eaad8715fb30b57211dcbbb5eeefd6be4b9b54b49db1cc1162ca88b5db66c9d825827acdf721280ebf8"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "8LNT47ZH",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/8LNT47ZH/versions/jlYAVIEO/chattweaks-1.2.3%2B1.8.9.jar"
+            ],
+            "fileSize": 104724,
+            "overrides": {}
+        },
+        {
+            "path": "mods/colorsaturation-1.3.1+1.8.9.jar",
+            "hashes": {
+                "sha1": "9954aafe4aa2b5bd4472680e7f3a85b86177607c",
+                "sha512": "dcecb1aa61775fcffb16f739a5f3e80b30f3605dd2b3409dce55b9f572c3ec731ecd23f71b090c79a7f7769fdfa0518e663bea9a57c1eb44390e7c51e8ad5978"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "fLNnSWgM",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/fLNnSWgM/versions/wqWzqnwS/colorsaturation-1.3.1%2B1.8.9.jar"
+            ],
+            "fileSize": 77611,
+            "overrides": {}
+        },
+        {
+            "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02-ornithe.jar",
+            "hashes": {
+                "sha1": "f38f49990310d7daf137d8952403c30d83f26530",
+                "sha512": "efee288e23a28034674bdb15297cf316b7fbb288b69a5fdf25f2c2b6f74d6a856979a8be7fa3767c16286d733521e63db055d33504174bdea088cffc8cb22d08"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "eHe8QhtD",
+            "enabled": true,
+            "hidden": true,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eHe8QhtD/versions/UT20wpS8/compose-bundle-2.1.0%2Bcompose.1.13.0-alpha02-ornithe.jar"
+            ],
+            "fileSize": 12066383,
+            "overrides": {}
+        },
+        {
+            "path": "mods/confirmdisconnect-1.1.9+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "e9cd3efebd41a9d43bc642ea0f8350eb4d2b3104",
+                "sha512": "29a1cf72ff2fd412a89d264477e8ed44257ceab58dc25981f4593dada7bb28db9a33944c3d6d835d110d30410655da87a0da714f6206efcae322f105d5cdbb14"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "qyu2y7wG",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/qyu2y7wG/versions/FcHLLU4p/confirmdisconnect-1.1.9%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 29621,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/qyu2y7wG/fff605f9be44ef263f074e88606c260f80159f4c_96.webp",
+                "name": "Confirm Disconnect",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Adds a confirmation dialogue before exiting your world/server"
+            }
+        },
+        {
+            "path": "mods/confirmresetkeys-1.0.1+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "d33de5c9cf4a52e11a3242ab7fde7b2914a1b3f0",
+                "sha512": "bc0e9e871ca0d16f6305efc46398b102f96c5a1ccd967d4f0c92c13e84c4581049ac9082e1ebc2230e1c032f161acabeea204a76899876d0ac879099cb0e52b9"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "y0E9vcbS",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/y0E9vcbS/versions/aKh1E787/confirmresetkeys-1.0.1%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 24607,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/y0E9vcbS/761d98b80cbf22b1e4eebdb651344d19b28d0059_96.webp",
+                "name": "Confirm Reset Keys",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Makes sure you don't accidentally reset your keys!"
+            }
+        },
+        {
+            "path": "mods/countdown-2.1.4+mc1.8.9.jar",
+            "hashes": {
+                "sha1": "b0f126db0f899fcc8fe3723fde8a36f188e9a0c0",
+                "sha512": "2516e54bd78f8d3fbfe9aa72857525b9c751b2f0b91beb8f84ba6cd4fbd935d1d2307052cd0f27db173712849b444f1f661d791f8d1f2a32d70048df8961ef35"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "pQFm0mAJ",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/pQFm0mAJ/versions/hgquOb2a/countdown-2.1.4%2Bmc1.8.9.jar"
+            ],
+            "fileSize": 11426,
+            "overrides": {}
+        },
+        {
+            "path": "mods/damagetint-3.7.2+1.8.9.jar",
+            "hashes": {
+                "sha1": "2b741162c30b1fafd8eb3523ac372c563c6d6e8d",
+                "sha512": "6dffc86e6126e220a2c6d7aaa78ebdecc58687f00100280d7792e8975aec1da614f7a60ba831185ee2161228061b823e936a13532b543f1650287f4c8be68d14"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "6zatK8W5",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/6zatK8W5/versions/2q3F291F/damagetint-3.7.2%2B1.8.9.jar"
+            ],
+            "fileSize": 25272,
+            "overrides": {}
+        },
+        {
+            "path": "mods/droppeditemtweaks-2.0.1-hotfix.1+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "9fdddcbec23467d7649dfe72240951c1d2ee8a9f",
+                "sha512": "0b58a085f7e859e9bda20f6cbf2f80673679434f99e93be5e919916b21e4c6503f73bf3e7a05ef59c0d5e4902a3a6d8de2a60644103cc5e2e83a9412f919e303"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "8sg2XRWF",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/8sg2XRWF/versions/T5e0O3e5/droppeditemtweaks-2.0.1-hotfix.1%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 252967,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/8sg2XRWF/d10f121360c2c77387b8a1f1f50db86d23ddeba6_96.webp",
+                "name": "Dropped Item Tweaks",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Small changes to the way dropped items render (includes UHC Overlay)"
+            }
+        },
+        {
+            "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "hashes": {
+                "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+                "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "Ha28R6CL",
+            "enabled": true,
+            "hidden": true,
+            "type": "",
+            "downloads": [
+                "https://github.com/FabricMC/fabric-language-kotlin/releases/download/1.14.2%2Bkotlin.2.4.21/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+            ],
+            "fileSize": 8142878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/forgecompat-1.0.1+1.8.9.jar",
+            "hashes": {
+                "sha1": "eb6b9c39ddfede8600b7873e54f68a59b4691858",
+                "sha512": "d6cf5a72ffa75c2486ca189531deddaa557482e196ebf2febec4c2fd08d2e50cdcd7d59f6a0afb8071abbcd804ee3589ad6cd8a6fd0bc0d1f4901d585ed1c020"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "polyfrost-forgecompat",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/Polyfrost/ForgeCompat/releases/download/v1.0.1/forgecompat-1.0.1%2B1.8.9.jar"
+            ],
+            "fileSize": 505008,
+            "overrides": {
+                "name": "Forge Compat",
+                "authors": [
+                    "Polyfrost"
+                ],
+                "description": "Run Forge 1.8.9 mods on Fabric."
+            }
+        },
+        {
+            "path": "mods/fovchanger-1.0.6+1.8.9.jar",
+            "hashes": {
+                "sha1": "1d6b1a3e49a8089df905919c6e39fa5bd7d31947",
+                "sha512": "3112a500e803bea499a0c0f85f27683088ec1d63b94b39a9e9aa24314c08f566b6dc330bcc7fcb70a77ba1352499720707f84880675ecaad81e34d6e8729d44a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "JyeqOA7R",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/JyeqOA7R/versions/ZsfT9fj9/fovchanger-1.0.6%2B1.8.9.jar"
+            ],
+            "fileSize": 12989,
+            "overrides": {}
+        },
+        {
+            "path": "mods/freelook-2.3.3+mc1.8.9.jar",
+            "hashes": {
+                "sha1": "283a75c439ee263439401da39f8b358696f188f9",
+                "sha512": "8180058df591008df36265fb665a15f5cfa6b754cec850dc4654fb3e295eb7ad81da1a82939dc5d4dfc48408d713a8e8fb809c4b5e4438a6504232946b351660"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "S1v2ASLQ",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/S1v2ASLQ/versions/sJNZiPAQ/freelook-2.3.3%2Bmc1.8.9.jar"
+            ],
+            "fileSize": 29800,
+            "overrides": {}
+        },
+        {
+            "path": "mods/glintcolorizer-3.0.2+1.8.9.jar",
+            "hashes": {
+                "sha1": "f533d6dc1cf84050e2211ea58659ddf3dc7c564c",
+                "sha512": "2e14abdc7a1264a64cb002eecf3bf2f33dc6c4533547700dfb2d4674d302c20b12e2e31930bd4853673bd50d265c7843977dfdb2523fae6d92b67b266f812e2d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "SevsTfWN",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/SevsTfWN/versions/xR6O9ZuX/glintcolorizer-3.0.2%2B1.8.9.jar"
+            ],
+            "fileSize": 49101,
+            "overrides": {}
+        },
+        {
+            "path": "mods/mountopacity-1.2.3-hotfix.1+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "6aaa8e3cbaa84de4600f0b2f932f46cc14550275",
+                "sha512": "4da479b0f5f7f6e0c3d06dc22051372a7aa6151e855f44f50146067196036f19790add2001252d99c2910bebac0c44cc45c68673322592bd180dc7bba08cc993"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "ranjG9Zq",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/ranjG9Zq/versions/gmHZZe0a/mountopacity-1.2.3-hotfix.1%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 24411,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/ranjG9Zq/eeece904b3a6bf203bd95f2ce8f699092c52d4d9_96.webp",
+                "name": "Mount Opacity",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Allows setting custom opacity (transparency) for entities that you are riding, making it easier to see what's in front or below you!"
+            }
+        },
+        {
+            "path": "mods/numericalenchantments-1.0.2+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "06aca14d17663cd919a25badc8c52cbba0289ef4",
+                "sha512": "999b8a86a54a6e7efc20cb8b631347633288e1c2f7dc5803035b6a2243b12b00cae1be417596f1f8dee0587204ed2caa78ece7a8531a17d174a50f0ed20cd39c"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HeyHGg62",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/HeyHGg62/versions/RsOSfP2Y/numericalenchantments-1.0.2%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 10898,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/HeyHGg62/60a4b88605f1b36c9cdd195c107b64c97a88e719.png",
+                "name": "Numerical Enchantments",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Converts roman numerals to arabic numbers."
+            }
+        },
+        {
+            "path": "mods/ornithe-standard-libraries-0.22.2.jar",
+            "hashes": {
+                "sha1": "a82b050cd50e118fb4f8579f8dc1d37d6f942dd9",
+                "sha512": "fb51948c30a15a4693fb8e511c4cd57007c5233b73652af3e884ff99ad0ba29658aa6d2814a3695d7093bfb4bb905351d20470bd311259640e9f1bdeea865725"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "EHGtwpJv",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/EHGtwpJv/versions/hZiJswqZ/ornithe-standard-libraries-0.22.2.jar"
+            ],
+            "fileSize": 5386281,
+            "overrides": {}
+        },
+        {
+            "path": "mods/overflowanimations-5.1.5+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "47b390fe25f14ebaa983d285fa0b6c27b3458542",
+                "sha512": "8e65896e3b7150dca6dbba791302a9a5862a8097ae91ac29a268db838301fa6b7aa675de46924e097f84fc73e7ea8e21aeda783a0c09f397b7a5f5c9fa32756a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "4Hfmgaef",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/4Hfmgaef/versions/tIKpVd4t/overflowanimations-5.1.5%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 507689,
+            "overrides": {}
+        },
+        {
+            "path": "mods/overflowparticles-1.2.5+1.8.9.jar",
+            "hashes": {
+                "sha1": "e2e026bcd249df9aed08af20ff887b62d1f45654",
+                "sha512": "060b32b42fa45febc421e77892788d080269d68b71ad5fcbc8b6eb25a85a34bf51431a531a327fbe67d7f175e13e0c400358733a6ce93495672e6da314d2d403"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "61g97TVF",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/61g97TVF/versions/duOYvoc4/overflowparticles-1.2.5%2B1.8.9.jar"
+            ],
+            "fileSize": 138643,
+            "overrides": {}
+        },
+        {
+            "path": "mods/overlaytweaks-2.0.1+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "d536b25c1384e6d3bd482594e717b8785beebf4e",
+                "sha512": "a13d86293f3f007238d33eba5237a99dfc38c1e1ac6cedb3f2f96c498d980d92e43fbddc09facf2c550ff067bf260200dada19d5c614a585405e4771e7f9ec8d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "wql2D9Gj",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/wql2D9Gj/versions/Ux9YRGsA/overlaytweaks-2.0.1%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 17127,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/wql2D9Gj/fd4ad564069f870023c9e3e85598532cc60a2d02.png",
+                "name": "Overlay Tweaks",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Small tweaks to Minecraft's overlays"
+            }
+        },
+        {
+            "path": "mods/packed_packs-2.3.2+1.8.9.jar",
+            "hashes": {
+                "sha1": "61ae4d7715e9932a60fe5e9a22c214973ab9d7b8",
+                "sha512": "176a10d7967cc8ef5b903cef12f2223e84cbc26f52411169f77d93f7ef6f8a28a11ecfb80cfceecba77c56d27628215bf73ce78b554df88fde528eb609dd2990"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "packed_packs",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/awruff/packed_packs/releases/download/2.3.2%2B1.8.9/packed_packs-2.3.2%2B1.8.9.jar"
+            ],
+            "fileSize": 122920,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/awruff/packed_packs/mc/1.8.9/mod/common/src/main/resources/icon.png",
+                "name": "Packed Packs",
+                "authors": [
+                    "fishstiz"
+                ],
+                "description": "Pack packs into profiles with multiple selection, drag and drop, and extended mouse and keyboard controls."
+            }
+        },
+        {
+            "path": "mods/polyblur-2.2.8+1.8.9.jar",
+            "hashes": {
+                "sha1": "8cb4d37d1e9c04b1541d22a6feed7d1e6080b292",
+                "sha512": "7fd865530f1c25a6caccd56d5e963f932f7f86cde97da7a7f9a899b99917dfe8ac4db05c7419e4c0616b1262f2a9d1f1af9d2bf1792da8be836564dafbcf67d2"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "xT45UG5o",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/xT45UG5o/versions/ZqdK1BiC/polyblur-2.2.8%2B1.8.9.jar"
+            ],
+            "fileSize": 62033,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polycrosshair-2.0.9+1.8.9.jar",
+            "hashes": {
+                "sha1": "cea5cfecf86534c04ecb35f78ac1b13665a28359",
+                "sha512": "b1517af540bb8b88a4453c135e79034c51fd1a9904f35bfc95571a46c4b0a1a37bf7bf26291e07603238517d68e08635f4405e1132df33067310b55b24008a07"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "obfJASPU",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/obfJASPU/versions/BqOQdcb4/polycrosshair-2.0.9%2B1.8.9.jar"
+            ],
+            "fileSize": 230123,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polynametag-1.2.5+1.8.9.jar",
+            "hashes": {
+                "sha1": "e326dddbb93c515ce05367b63234ce285d95e330",
+                "sha512": "a4be15f8d9ed5b43f324115ef8bb08365c2c28e5249e769dc5501eba6aeec2b7b2c766cf842258d4a20f210107bf4cc7f87ff8ce4184233327989f0b6a58899d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "HK3p7LMj",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/HK3p7LMj/versions/Zpke2Dhl/polynametag-1.2.5%2B1.8.9.jar"
+            ],
+            "fileSize": 91165,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyplus-1.4.6+1.8.9.jar",
+            "hashes": {
+                "sha1": "6db3be27fb703ee6047159bb00a1af80cbf8b9a1",
+                "sha512": "619bf88fbada6ef7c8a3645cd2194e6def0c446594c86a9ed4a29a2f534aefbe5bdc7a78bb9cc216164133a7503e8e97bffdd32abcf92770406b7a1f79656dbd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Iw9mZi4a",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Iw9mZi4a/versions/Vji1BDXP/polyplus-1.4.6%2B1.8.9.jar"
+            ],
+            "fileSize": 57051121,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polytime-1.3.3+1.8.9.jar",
+            "hashes": {
+                "sha1": "90653af9437bc9ae7c478a3aadabe05c9f620b16",
+                "sha512": "233d4dc317db4050040004914a6b01ff047bc2274c55904f5aa416e78b47d5560ade4775110fcfb3decba7bc5e051b754c58a43292a77626b243454a1ccb933a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "m3kNp1iP",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/m3kNp1iP/versions/eEylU17B/polytime-1.3.3%2B1.8.9.jar"
+            ],
+            "fileSize": 139612,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyweather-1.3.1+1.8.9.jar",
+            "hashes": {
+                "sha1": "b61ece3da71c92fe5a1f4a45f3079069a234a85c",
+                "sha512": "5546b0bd964b47fb6065d0d74e129654414e3cc124f96f8c861afc60f71cb81e1c6146d435655c54d7a8b903aeaab74fa6011e053d9bb5a1a0f6285ad08c0ffa"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "r8Cr8YRg",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/r8Cr8YRg/versions/pcpwpp5l/polyweather-1.3.1%2B1.8.9.jar"
+            ],
+            "fileSize": 85612,
+            "overrides": {}
+        },
+        {
+            "path": "mods/pylon-0.2.7.jar",
+            "hashes": {
+                "sha1": "5a695acabc7a42d34fa3db4a779f01e61d781f8e",
+                "sha512": "367840a56e57e85323e613b9c6615a977d763ed9aefa7a7fbb1bbce01727faa0f43d3c6876ae97e4be3550269d436f85bf3e559e1375dd9fabe4bf62438090e3"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "wx17t6U9",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/wx17t6U9/versions/QPGKOis1/pylon-0.2.7.jar"
+            ],
+            "fileSize": 15311929,
+            "overrides": {}
+        },
+        {
+            "path": "mods/rendertweaks-2.2.0+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "5ed543040c86c7ff2aaada40dad18480d326d0d5",
+                "sha512": "2521f8b2a60d3cf7fea4394f51b1a83f6329a9589f36b1586754e10548076b0f0882bafece15f4c657f3a0b8b53fa46c8ef560f955d1da6b911e270e8f532865"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "1je3wJFn",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/1je3wJFn/versions/tbkbS9BD/rendertweaks-2.2.0%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 39571,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/1je3wJFn/1e317638c9ff971d3fc4b04c1b9b184d0764ce1f_96.webp",
+                "name": "Render Tweaks",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Allows modifying the rendering of some in world things"
+            }
+        },
+        {
+            "path": "mods/scrolltweaks-1.0.7+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "4464a247945913fdd5041424a604fb870744fe6b",
+                "sha512": "7344f5995654d3e9ad9c21936b33f8e04fc5d8913176876d058f460b76e4ae8e6a45c29535d802ec1a89f6d904f116f7e0b80213e2832b1785b693be22eac836"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "8MEn1Qsz",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/8MEn1Qsz/versions/oLNeNkt9/scrolltweaks-1.0.7%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 33898,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/8MEn1Qsz/2f09ac8558458d122825a20edc33dcdc9d60abd0_96.webp",
+                "name": "Scroll Tweaks",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Customizable hotbar scrolling"
+            }
+        },
+        {
+            "path": "mods/shaketweaks-1.2.3+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "4910927789b7eadffffff2c3d57637f9772e634f",
+                "sha512": "c5da892f1d0c5ffaf59e9a5029e9822ba439a5aecda4036484ce9894ce88ca1433232bf4f1e7b5d7731fc7c3c49bf76705e1e7d3b4970112aca4cff6a87eb85c"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "plzVz20Z",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/plzVz20Z/versions/8FWaMoL7/shaketweaks-1.2.3%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 11663,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/plzVz20Z/eb805bf9cd46ebf3a7c860120e50c923240a3530.png",
+                "name": "Shake Tweaks",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Small tweaks to the shake effect of the screen and hand!"
+            }
+        },
+        {
+            "path": "mods/smoothscrollingrefurbished-1.10.0+1.8.9.jar",
+            "hashes": {
+                "sha1": "8294da44aebe17939980843b9aa387af493625d3",
+                "sha512": "859143b3e1fcbd7727db7ac94dc0b2c36bec78ab786f830a64a4e3d539796ab8fb41c39dd3a4abfb91b99b54dc5d0cf077b7e3178093fe09255dc1be632eff67"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "smoothscrollingrefurbished",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://github.com/awruff/SmoothScrollingRefurbished/releases/download/1.10.0%2Bmc1.8.9/smoothscrollingrefurbished-1.10.0+1.8.9.jar"
+            ],
+            "fileSize": 12180,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/awruff/SmoothScrollingRefurbished/main/src/main/resources/assets/smoothscrollingrefurbished/icon.png",
+                "name": "Smooth Scrolling Refurbished",
+                "authors": [
+                    "JustAlittleWolf"
+                ],
+                "description": "Changes most scrollbars in the game to scroll smoothly."
+            }
+        },
+        {
+            "path": "mods/smoothskies-2.12.2+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "a29df4413daf5a1ac5819dbe27658f3f9dbb7555",
+                "sha512": "1683685994e12ffa0b62959795c507a5d097f65d6cbede7e57ff38db8680cceaecc36c32cf9dcdeb192c71670f641a605c30dd981b635016bb07f7d50c40b5a5"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "uvlgIwBD",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/uvlgIwBD/versions/3WSoosE4/smoothskies-2.12.2%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 13867,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/uvlgIwBD/ef58264c2e41ce607da6de486a86570eda9c74ab.png",
+                "name": "Smooth Skies",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Smooths out the skybox colors on far render distances and fixes some other skybox visual issues."
+            }
+        },
+        {
+            "path": "mods/tipper-1.0.2+mc1.8.9.jar",
+            "hashes": {
+                "sha1": "cca91651603866d779c1dbc0ce8c248efdac2af7",
+                "sha512": "73590e21be4740b435b29e84a454ec70b8b61bbd4fff3dda1695de6a2e16bb24f4bf3643bbfeadb56fa45a55613c2a5f8b1ee66744ba145a284515e028a7f3cd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Uwb6VzvA",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Uwb6VzvA/versions/8e99E1el/tipper-1.0.2%2Bmc1.8.9.jar"
+            ],
+            "fileSize": 94347,
+            "overrides": {}
+        },
+        {
+            "path": "mods/vignettetweaks-2.1.4+1.8.9.jar",
+            "hashes": {
+                "sha1": "1eea7cbdb7a6a60662ce9e01cad386bd5f8c7761",
+                "sha512": "d47816beed07b46fc9d3d7f1b5883fb4783a6a6e9d6495bd2407c204c21e69d4385df2756daf8882907c8d2052758277f2bbc19ed825cfdd5c8ba4ba3ac09d0f"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "SIRG6coC",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/SIRG6coC/versions/OUiStn7a/vignettetweaks-2.1.4%2B1.8.9.jar"
+            ],
+            "fileSize": 18016,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/NewDefault+mc1.8.9.zip",
+            "hashes": {
+                "sha1": "3c2adaa32cf142aa5fd9d7ea02cfa48685e3d529",
+                "sha512": "396ae18d38ca966b5ef9295898b2fd35ad5cc900d4c74bf29804f34bef249de9df6387244525f1c42f4542a98fbb0a289974d2e46cb2c3bf805d9981205a17a2"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "NewDefault",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/awruff/NewDefault/releases/download/build.1%2Bmc1.8.9/NewDefault%2Bmc1.8.9.zip"
+            ],
+            "fileSize": 2031137,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/awruff/NewDefault/main/pack.png",
+                "name": "NewDefault",
+                "authors": [
+                    "awruff"
+                ],
+                "description": "The eventual look of Minecraft."
+            }
+        }
+    ],
+    "dependencies": {
+        "fabric-loader": "0.20.1",
+        "minecraft": "1.8.9"
+    }
+}
+

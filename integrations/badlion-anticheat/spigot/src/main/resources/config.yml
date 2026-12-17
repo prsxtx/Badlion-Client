@@ -1,0 +1,6 @@
+# Use the same private 64-character backend-key as the Velocity BAC plugin.
+backend-key: ''
+# Optional permission matching the grant sent by Velocity.
+allowed-permission: ''
+# Optional local, transient LuckPerms node for each verified session.
+luckperms-permission: ''

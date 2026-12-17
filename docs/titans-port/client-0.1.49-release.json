@@ -1,0 +1,250 @@
+{
+  "clientVersion": "0.1.49",
+  "revision": 45,
+  "published": true,
+  "verifiedAt": "2026-11-26T19:27:47.505584+00:00",
+  "signatureVerified": true,
+  "catalogSha256": "451e8a338ad5f62055039edbf716e57e8b380fe4bdfdf80b93f3482400618f8b",
+  "assetCount": 38,
+  "packCount": 31,
+  "mutedWorldTestsPassed": 7,
+  "rollbackVersion": "0.1.48",
+  "modules": [
+    "AutoTool",
+    "FastBreak",
+    "Scaffold",
+    "Backtrack",
+    "TickBase",
+    "TpAura",
+    "TriggerBot",
+    "Aimbot",
+    "Chams",
+    "ESP"
+  ],
+  "focusedUnitTests": 135,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.49",
+      "sha256": "ec0dd87a80991ba72178c429b885441a03c399eec4d234eb0c8207ca20cd0b2c",
+      "artifactChecksPassed": true,
+      "allTenModulesNativePassed": true,
+      "adminOwnerGatePassed": true,
+      "bindingsPassed": true,
+      "visualRenderingPassed": true,
+      "visualSceneCount": 18,
+      "skinLayersOffPassed": true,
+      "nativeRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.49-1795720023881",
+      "visualRenderRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.49-1795719778321",
+      "framePacingRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.49-1795720273381",
+      "f5Transition": {
+        "firstPerson": {
+          "p50Millis": 1.5981,
+          "p95Millis": 6.3024,
+          "over20Millis": 4
+        },
+        "thirdPerson": {
+          "p50Millis": 2.1064,
+          "p95Millis": 46.5271,
+          "over20Millis": 22
+        },
+        "firstFrameAfterSwitchMillis": 40.489
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.49",
+      "sha256": "b438dd02b8a45d68a469c3a0c96c5c7cc1ab3616ada9d13e5b21da8025a306ed",
+      "artifactChecksPassed": true,
+      "allTenModulesNativePassed": true,
+      "adminOwnerGatePassed": true,
+      "bindingsPassed": true,
+      "visualRenderingPassed": true,
+      "visualSceneCount": 18,
+      "skinLayersOffPassed": true,
+      "nativeRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.49-1795720056303",
+      "visualRenderRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.49-1795719830120",
+      "framePacingRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.49-1795720310669",
+      "f5Transition": {
+        "firstPerson": {
+          "p50Millis": 4.9728,
+          "p95Millis": 15.1697,
+          "over20Millis": 10
+        },
+        "thirdPerson": {
+          "p50Millis": 4.1488,
+          "p95Millis": 57.9461,
+          "over20Millis": 44
+        },
+        "firstFrameAfterSwitchMillis": 111.5819
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.49",
+      "sha256": "4c2b23aed7dceb267c7e24d36f40d89946a8ce61f1309364a8b772ee964e0d7e",
+      "artifactChecksPassed": true,
+      "allTenModulesNativePassed": true,
+      "adminOwnerGatePassed": true,
+      "bindingsPassed": true,
+      "visualRenderingPassed": true,
+      "visualSceneCount": 18,
+      "skinLayersOffPassed": true,
+      "nativeRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.49-1795719969332",
+      "visualRenderRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.49-1795719687472",
+      "framePacingRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.49-1795720151786",
+      "f5Transition": {
+        "firstPerson": {
+          "p50Millis": 3.9319,
+          "p95Millis": 10.5461,
+          "over20Millis": 6
+        },
+        "thirdPerson": {
+          "p50Millis": 5.7439,
+          "p95Millis": 74.5006,
+          "over20Millis": 62
+        },
+        "firstFrameAfterSwitchMillis": 53.7096
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.49",
+      "sha256": "9d6977bc3dac2f6e8acc255296e2e9b61e20dc8afc8bb41ffb89364dbef4f4ba",
+      "artifactChecksPassed": true,
+      "allTenModulesNativePassed": true,
+      "adminOwnerGatePassed": true,
+      "bindingsPassed": true,
+      "visualRenderingPassed": true,
+      "visualSceneCount": 18,
+      "skinLayersOffPassed": true,
+      "nativeRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.49-1795720011768",
+      "visualRenderRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.49-1795719756177",
+      "framePacingRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.49-1795720232236",
+      "f5Transition": {
+        "firstPerson": {
+          "p50Millis": 16.7053,
+          "p95Millis": 20.1008,
+          "over20Millis": 16
+        },
+        "thirdPerson": {
+          "p50Millis": 11.6437,
+          "p95Millis": 56.7186,
+          "over20Millis": 74
+        },
+        "firstFrameAfterSwitchMillis": 100.2142
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.49",
+      "sha256": "eaabaa042da786e69f645f7a2d8829dfeb25b4e98278fcea2a0925b3557d2aac",
+      "artifactChecksPassed": true,
+      "allTenModulesNativePassed": true,
+      "adminOwnerGatePassed": true,
+      "bindingsPassed": true,
+      "visualRenderingPassed": true,
+      "visualSceneCount": 18,
+      "skinLayersOffPassed": true,
+      "nativeRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.49-1795719969336",
+      "visualRenderRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.49-1795719687676",
+      "framePacingRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.49-1795720196344",
+      "f5Transition": {
+        "firstPerson": {
+          "p50Millis": 6.5741,
+          "p95Millis": 14.8364,
+          "over20Millis": 10
+        },
+        "thirdPerson": {
+          "p50Millis": 7.6683,
+          "p95Millis": 60.4507,
+          "over20Millis": 56
+        },
+        "firstFrameAfterSwitchMillis": 52.0823
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.49",
+      "sha256": "a46860b91644a5de22a5e3a94d1565e1dbdbd18bd5914b59ce94cfd124d3c269",
+      "artifactChecksPassed": true,
+      "allTenModulesNativePassed": true,
+      "adminOwnerGatePassed": true,
+      "bindingsPassed": true,
+      "visualRenderingPassed": true,
+      "visualSceneCount": 18,
+      "skinLayersOffPassed": true,
+      "nativeRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.49-1795720080513",
+      "visualRenderRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.49-1795719861995",
+      "framePacingRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.49-1795720349804",
+      "f5Transition": {
+        "firstPerson": {
+          "p50Millis": 5.0778,
+          "p95Millis": 10.8499,
+          "over20Millis": 8
+        },
+        "thirdPerson": {
+          "p50Millis": 5.4215,
+          "p95Millis": 61.8312,
+          "over20Millis": 45
+        },
+        "firstFrameAfterSwitchMillis": 46.2914
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.49",
+      "sha256": "8ac95256187db331c87aa3d237ba52945523c386f8fe85f0846511339056ebc2",
+      "artifactChecksPassed": true,
+      "allTenModulesNativePassed": true,
+      "adminOwnerGatePassed": true,
+      "bindingsPassed": true,
+      "visualRenderingPassed": true,
+      "visualSceneCount": 18,
+      "skinLayersOffPassed": true,
+      "nativeRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.49-1795720110126",
+      "visualRenderRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.49-1795719903169",
+      "framePacingRun": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.49-1795720383149",
+      "f5Transition": {
+        "firstPerson": {
+          "p50Millis": 3.4499,
+          "p95Millis": 5.9835,
+          "over20Millis": 0
+        },
+        "thirdPerson": {
+          "p50Millis": 4.1156,
+          "p95Millis": 38.1233,
+          "over20Millis": 25
+        },
+        "firstFrameAfterSwitchMillis": 32.2969
+      }
+    }
+  ],
+  "correspondingSources": {
+    "archive": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\admin-visuals\\sources\\Badlion-Client-0.1.49-sources.zip",
+    "size": 110010220,
+    "sha256": "91566ee7f70cd1c14bbee8848542eb20845abdceebdb991c4784aa9f0e6a566f",
+    "fileCount": 3054,
+    "manifestVerified": true,
+    "localSourcesMatch": true,
+    "privacyExclusionsVerified": true,
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.49-sources.zip",
+    "httpsVerified": true,
+    "verifiedAt": "2026-11-26T19:20:55.641748+00:00"
+  },
+  "nativeEvidence": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\docs\\admin-tools\\release-0.1.49-native-validation.json",
+  "publishLogSha256": "0dab566bfb68a6701134314494df334821a6bfcea829ac29288f9397430310d8",
+  "externalMultiplayerTested": false,
+  "limits": [
+    "Disposable offline native game worlds; external authenticated multiplayer acceptance was not tested.",
+    "Frame timing includes JIT/driver/startup effects and does not establish universally perfect FPS.",
+    "Native adapters replace upstream framework APIs; separate upstream modules are not bundled."
+  ]
+}

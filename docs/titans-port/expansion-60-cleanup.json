@@ -1,0 +1,17 @@
+{
+  "archive": "D:\\OneLauncher-Aufbewahrung\\20261208-033346",
+  "deletedTargets": 23001,
+  "diskFreeIncreaseBytes": 33807114240,
+  "sourceFilesVerified": 45630,
+  "buildSourceFilesRetained": 1395,
+  "runtimeDependenciesVerified": 315,
+  "retainedClientVersions": [
+    "0.1.56",
+    "0.1.55"
+  ],
+  "retainedReleaseHashesVerified": true,
+  "errors": [],
+  "completedAt": "2026-12-08T03:38:39.5835914+01:00",
+  "archivedReleaseEvidenceVerified": true,
+  "freedGiB": 31.49
+}

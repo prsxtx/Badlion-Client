@@ -1,0 +1,65 @@
+    Checking oneclient_common v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_common)
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `polyio` (lib) generated 1 warning
+   Compiling oneclient_app v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app)
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-bd928b27b599be63.dll.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-bd928b27b599be63.dll.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_macro` (lib) generated 1 warning
+    Checking oneclient_net v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net)
+    Checking oneclient_discord v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_discord)
+    Checking oneclient_auth v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_auth)
+    Checking oneclient_cluster v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_cluster)
+    Checking oneclient_polyplus v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus)
+    Checking oneclient_java v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_java)
+warning: type `Failure` is more private than the item `service_url`
+  --> packages\oneclient_polyplus\src\titans\client.rs:84:1
+   |
+84 | pub(super) fn service_url(value: &str) -> Result<Url, Failure> {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ function `service_url` is reachable at visibility `pub(in crate::titans)`
+   |
+note: but type `Failure` is only usable at visibility `pub(self)`
+  --> packages\oneclient_polyplus\src\titans\client.rs:32:1
+   |
+32 | enum Failure {
+   | ^^^^^^^^^^^^
+   = note: `#[warn(private_interfaces)]` on by default
+
+warning: `oneclient_polyplus` (lib) generated 1 warning
+    Checking oneclient_mc v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_mc)
+    Checking oneclient_content v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content)
+    Checking oneclient_core v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core)
+error[E0432]: unresolved import `crate::hooks::use_titans_account`
+ --> packages\oneclient_app\src\components\account_rank.rs:5:109
+  |
+5 | ... use_dispatch, use_settings_snapshot, use_titans_account}, i18n::t, theme::{colors, text_size}};
+  |                                          ^^^^^^^^^^^^^^^^^^ no `use_titans_account` in `hooks`
+  |
+help: a similar name exists in the module
+  |
+5 - use crate::{AppAssets, components::Button, hooks::{settled_or_loading, use_dispatch, use_settings_snapshot, use_titans_account}, i18n::t, theme::{colors, text_size}};
+5 + use crate::{AppAssets, components::Button, hooks::{settled_or_loading, use_dispatch, use_settings_snapshot, use_current_account}, i18n::t, theme::{colors, text_size}};
+  |
+
+warning: unused import: `titans::use_titans_account`
+   --> packages\oneclient_app\src\hooks\queries\mod.rs:104:9
+    |
+104 | pub use titans::use_titans_account;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+For more information about this error, try `rustc --explain E0432`.
+warning: `oneclient_app` (lib) generated 1 warning
+error: could not compile `oneclient_app` (lib) due to 1 previous error; 1 warning emitted
+warning: build failed, waiting for other jobs to finish...
+warning: `oneclient_app` (lib test) generated 1 warning (1 duplicate)
+error: could not compile `oneclient_app` (lib test) due to 1 previous error; 1 warning emitted

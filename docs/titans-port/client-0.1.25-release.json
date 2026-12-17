@@ -1,0 +1,99 @@
+{
+  "clientVersion": "0.1.25",
+  "revision": 23,
+  "signatureVerified": true,
+  "catalogSha256": "4a4f5b526e83055b23ade80b941acfc11c8efdb455dbd711811ae4fa9eab2862",
+  "assetCount": 38,
+  "alwaysOnNoJumpDelay": true,
+  "localPlayerOnly": true,
+  "airJumpBlocked": true,
+  "normalRemotePlayerCooldown": true,
+  "forgeBridgeCompatible": true,
+  "mutedWorldTestsPassed": 7,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sha256": "aad2f3e02713321b9368555d91173a34d47c3ce1b693d3b94376e2e8c67b1b7c",
+      "jumpDelay": {
+        "baseline": false,
+        "groundedVelocityY": 0.33319999363422365,
+        "localCooldown": 0,
+        "airborneVelocityY": -0.0784000015258789,
+        "remoteCooldown": 6
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sha256": "2b895cde08fdf4cfb4b2dd962540d2a367b2c583cc71f5187c91e0ea4a3021e4",
+      "jumpDelay": {
+        "baseline": false,
+        "groundedVelocityY": 0.33319999363422365,
+        "localCooldown": 0,
+        "airborneVelocityY": -0.0784000015258789,
+        "remoteCooldown": 6
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sha256": "477ecc43bcd62e85a06d355866bd9bf5b88793f8765fdf5cdf65db7e6e9acce2",
+      "jumpDelay": {
+        "baseline": false,
+        "groundedVelocityY": 0.33319999363422365,
+        "localCooldown": 0,
+        "airborneVelocityY": -0.0784000015258789,
+        "remoteCooldown": 6
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sha256": "d5c6d86eb9001b0eb8e9ca951354dd1f5db73fc55cd076ac454c61e1eb6c2cd3",
+      "jumpDelay": {
+        "baseline": false,
+        "groundedVelocityY": 0.33319999363422365,
+        "localCooldown": 0,
+        "airborneVelocityY": -0.0784000015258789,
+        "remoteCooldown": 6
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sha256": "904d773ddc329e675ea09d695c317010d83000db1db0d2566557fecfd2540819",
+      "jumpDelay": {
+        "baseline": false,
+        "groundedVelocityY": 0.33319999363422365,
+        "localCooldown": 0,
+        "airborneVelocityY": -0.0784000015258789,
+        "remoteCooldown": 6
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sha256": "74a319afc382734303b8a841e2a1852a16ddc1fe272f72beb597068cd4f4bdcb",
+      "jumpDelay": {
+        "baseline": false,
+        "groundedVelocityY": 0.33319999363422365,
+        "localCooldown": 0,
+        "airborneVelocityY": -0.0784000015258789,
+        "remoteCooldown": 6
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sha256": "372031ba01018658b3e7565bb72ccddfe107739eeac1015a99716f78cf6b1ba9",
+      "jumpDelay": {
+        "baseline": false,
+        "groundedVelocityY": 0.33319999363422365,
+        "localCooldown": 0,
+        "airborneVelocityY": -0.0784000015258789,
+        "remoteCooldown": 6
+      }
+    }
+  ]
+}

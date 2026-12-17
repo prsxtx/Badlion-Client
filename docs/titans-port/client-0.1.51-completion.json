@@ -1,0 +1,23 @@
+{
+  "clientVersion": "0.1.51",
+  "revision": 47,
+  "published": true,
+  "catalogSha256": "5f89acd319e482860e66ae6732deea8cc9b08eb5e13f8d831f6cf2927bfac991",
+  "httpsVerifiedFiles": 40,
+  "nativeVersions": 7,
+  "renderScenes": 126,
+  "movementPassed": true,
+  "f5PassedAllVersions": true,
+  "cleanup": {
+    "deletedTargets": 75,
+    "diskFreeIncreaseBytes": 5216743424,
+    "errors": [],
+    "postcheckEmpty": true,
+    "retainedClientHashesVerified": true,
+    "retainedVersions": [
+      "0.1.51",
+      "0.1.48"
+    ]
+  },
+  "externalMultiplayerTested": false
+}

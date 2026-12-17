@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "sarcio",
+  "version": "${version}",
+  "name": "Sarcio",
+  "description": "Targeted memory optimizations and bugfixes for Minecraft 1.8.9",
+  "authors": ["rdh"],
+  "contributors": ["Microcontrollers"],
+  "license": "LGPL-3.0-or-later",
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": ["dev.rdh.sarcio.SarcioPreLaunch"],
+    "main": ["dev.rdh.sarcio.SarcioMod"]
+  },
+  "icon": {
+    "512": "assets/sarcio/textures/gui/512.png",
+    "64": "assets/sarcio/textures/gui/64.png"
+  },
+  "mixins": [
+    "sarcio.opt.mixins.json",
+    "sarcio.mem.mixins.json",
+    "sarcio.bugfix.mixins.json",
+    "sarcio.netty.mixins.json",
+    "sarcio.tweaks.mixins.json"
+  ],
+  "accessWidener": "sarcio.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.19.4",
+    "minecraft": "1.8.9"
+  },
+  "breaks": {
+    "netfix": "*",
+    "zirconium": "*"
+  }
+}

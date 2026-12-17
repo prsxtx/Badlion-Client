@@ -1,0 +1,304 @@
+[
+  {
+    "name": "Clean HUD",
+    "description": "Titans Development template for Minecraft 26.2",
+    "tags": [
+      "official",
+      "hud"
+    ],
+    "visibility": "public",
+    "config": {
+      "format": 1,
+      "version": 2,
+      "minecraft": "26.2",
+      "client": "1.3.0+cosmeticsets",
+      "parts": [
+        "HUD",
+        "COLORS"
+      ],
+      "colors": {
+        "theme": "DARK",
+        "accent": 12115376
+      },
+      "modules": {
+        "notifications": {
+          "enabled": false,
+          "settings": {
+            "color": "Accent",
+            "textColor": [
+              "#B8DDB0",
+              "#B7CCE8"
+            ]
+          }
+        },
+        "arraylist": {
+          "enabled": false,
+          "settings": {
+            "position": {
+              "horizontal": "end",
+              "vertical": "start",
+              "x": 4.0,
+              "y": 4.0
+            },
+            "prefix": true,
+            "scale": 100,
+            "color": "Accent",
+            "textColor": [
+              "#B8DDB0",
+              "#B7CCE8"
+            ]
+          }
+        },
+        "watermark": {
+          "enabled": true,
+          "settings": {
+            "position": {
+              "horizontal": "start",
+              "vertical": "start",
+              "x": 4.0,
+              "y": 4.0
+            },
+            "scale": 100,
+            "showFps": true,
+            "showPing": true,
+            "showPlayer": true,
+            "color": "Accent",
+            "textColor": [
+              "#B8DDB0",
+              "#B7CCE8"
+            ]
+          }
+        },
+        "keybinds": {
+          "enabled": false,
+          "settings": {
+            "position": {
+              "horizontal": "start",
+              "vertical": "start",
+              "x": 0.0,
+              "y": 22.0
+            },
+            "scale": 100
+          }
+        },
+        "richHud": {
+          "enabled": false,
+          "settings": {
+            "elements": [
+              "Potions",
+              "Staff",
+              "Target",
+              "Info"
+            ],
+            "x": 8,
+            "y": 100,
+            "portalCoordinates": true
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Survival HUD",
+    "description": "Titans Development template for Minecraft 26.2",
+    "tags": [
+      "official",
+      "hud"
+    ],
+    "visibility": "public",
+    "config": {
+      "format": 1,
+      "version": 2,
+      "minecraft": "26.2",
+      "client": "1.3.0+cosmeticsets",
+      "parts": [
+        "HUD",
+        "COLORS"
+      ],
+      "colors": {
+        "theme": "DARK",
+        "accent": 12115376
+      },
+      "modules": {
+        "notifications": {
+          "enabled": true,
+          "settings": {
+            "color": "Accent",
+            "textColor": [
+              "#B8DDB0",
+              "#B7CCE8"
+            ]
+          }
+        },
+        "arraylist": {
+          "enabled": false,
+          "settings": {
+            "position": {
+              "horizontal": "end",
+              "vertical": "start",
+              "x": 4.0,
+              "y": 4.0
+            },
+            "prefix": true,
+            "scale": 100,
+            "color": "Accent",
+            "textColor": [
+              "#B8DDB0",
+              "#B7CCE8"
+            ]
+          }
+        },
+        "watermark": {
+          "enabled": true,
+          "settings": {
+            "position": {
+              "horizontal": "start",
+              "vertical": "start",
+              "x": 4.0,
+              "y": 4.0
+            },
+            "scale": 100,
+            "showFps": true,
+            "showPing": true,
+            "showPlayer": true,
+            "color": "Accent",
+            "textColor": [
+              "#B8DDB0",
+              "#B7CCE8"
+            ]
+          }
+        },
+        "keybinds": {
+          "enabled": false,
+          "settings": {
+            "position": {
+              "horizontal": "start",
+              "vertical": "start",
+              "x": 0.0,
+              "y": 22.0
+            },
+            "scale": 100
+          }
+        },
+        "richHud": {
+          "enabled": false,
+          "settings": {
+            "elements": [
+              "Potions",
+              "Staff",
+              "Target",
+              "Info"
+            ],
+            "x": 8,
+            "y": 100,
+            "portalCoordinates": true
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Cosmetic basics",
+    "description": "Titans Development template for Minecraft 26.2",
+    "tags": [
+      "official",
+      "cosmetics"
+    ],
+    "visibility": "public",
+    "config": {
+      "format": 1,
+      "version": 2,
+      "minecraft": "26.2",
+      "client": "1.3.0+cosmeticsets",
+      "parts": [
+        "COSMETICS"
+      ],
+      "modules": {
+        "capes": {
+          "enabled": true,
+          "settings": {
+            "cape": "adin",
+            "cloth": false,
+            "animationFps": 10
+          }
+        },
+        "cosmeticColors": {
+          "enabled": false,
+          "settings": {
+            "hatColor": "#FFFFFF",
+            "wingsColor": "#FFFFFF",
+            "itemColor": "#FFFFFF",
+            "capeColor": "#FFFFFF",
+            "shieldColor": "#FFFFFF",
+            "petColor": "#FFFFFF",
+            "linkedPalette": false,
+            "paletteColor": "#FFFFFF"
+          }
+        },
+        "customItems": {
+          "enabled": false,
+          "settings": {
+            "sword": "Vanilla",
+            "bow": "Vanilla",
+            "inventoryPreview": true
+          }
+        },
+        "emotes": {
+          "enabled": false,
+          "settings": {
+            "autoCamera": true
+          }
+        },
+        "hats": {
+          "enabled": false,
+          "settings": {
+            "design": "Moonlit Tiara 1"
+          }
+        },
+        "rankIcons": {
+          "enabled": false,
+          "settings": {
+            "tabSize": 8,
+            "tabGap": 2,
+            "nametagSize": 8,
+            "nametagGap": 2
+          }
+        },
+        "shields": {
+          "enabled": true,
+          "settings": {
+            "shield": "solar_lion",
+            "animationFps": 10,
+            "size": 100
+          }
+        },
+        "shoulderBuddies": {
+          "enabled": false,
+          "settings": {
+            "design": "Amethyst Dragon",
+            "leftShoulder": true,
+            "size": 100,
+            "offset": 0,
+            "height": 0,
+            "reactions": true
+          }
+        },
+        "sprays": {
+          "enabled": false,
+          "settings": {
+            "design": "Pumpkin Familiar",
+            "showOthers": true
+          }
+        },
+        "wings": {
+          "enabled": false,
+          "settings": {
+            "design": "Obsidian Raven",
+            "size": 100,
+            "animationSpeed": 100
+          }
+        }
+      }
+    }
+  }
+]

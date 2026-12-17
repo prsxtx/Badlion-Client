@@ -1,0 +1,154 @@
+{
+  "clientVersion": "0.1.26",
+  "revision": 24,
+  "signatureVerified": true,
+  "catalogSha256": "ed1af6aee35b093b6d63f38caba67cde2f02cff9c6d997914cbfa2baec941cd6",
+  "assetCount": 38,
+  "noJumpDelayAdminOnly": true,
+  "sneakingNametagsAdminOnly": true,
+  "mouseTweaksForAllAccounts": true,
+  "forgeBridgeCompatible": true,
+  "mutedWorldTestsPassed": 7,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sha256": "09f884eca9568cce495b88ea8fdfe2b3cc966ad5965a4961b8c6648570b35d78",
+      "adminFeatures": {
+        "regularCooldown": 6,
+        "adminCooldown": 0,
+        "regularSneakName": false,
+        "adminSneakName": true,
+        "staleDenied": true,
+        "identityChangeDenied": true,
+        "expiredDenied": true,
+        "privacyDenied": true
+      },
+      "mouseTweaks": {
+        "version": "1.21-2.26-fabric",
+        "sha256": "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.1.jar"
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sha256": "cbc2fdbecd8320261fdcf45070335a13cb04f84b16c66ee06f2ab1ed3a0637f9",
+      "adminFeatures": {
+        "regularCooldown": 6,
+        "adminCooldown": 0,
+        "regularSneakName": false,
+        "adminSneakName": true,
+        "staleDenied": true,
+        "identityChangeDenied": true,
+        "expiredDenied": true,
+        "privacyDenied": true
+      },
+      "mouseTweaks": {
+        "version": "1.21.9-2.29-fabric",
+        "sha256": "96c59186e1678342432ff5515b3034a4fc723982f6aaf5e4554c09de0b7ef626",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.10.jar"
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sha256": "5b1d0b54bec3610b54d43958a9b715345bb3523bfac5be65d2db4cf80b74a63f",
+      "adminFeatures": {
+        "regularCooldown": 6,
+        "adminCooldown": 0,
+        "regularSneakName": false,
+        "adminSneakName": true,
+        "staleDenied": true,
+        "identityChangeDenied": true,
+        "expiredDenied": true,
+        "privacyDenied": true
+      },
+      "mouseTweaks": {
+        "version": "1.21.11-2.30-fabric",
+        "sha256": "e6718c6f35f6435294632b68ef8f251fe680bcd5324ffb4943daa41390c1c3c6",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.11.jar"
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sha256": "a182a5bdee1bebf5b46f50a7adf4a44e45fc1436b187ee7fa91192a658b5e4f1",
+      "adminFeatures": {
+        "regularCooldown": 6,
+        "adminCooldown": 0,
+        "regularSneakName": false,
+        "adminSneakName": true,
+        "staleDenied": true,
+        "identityChangeDenied": true,
+        "expiredDenied": true,
+        "privacyDenied": true
+      },
+      "mouseTweaks": {
+        "version": "1.1.0+badlion.1",
+        "sha256": "ad83117559d35dbb8d53cdb78ebdf9350b64acd82d340c0ac4726fed9438c1ee",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.8.9.jar"
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sha256": "cdeb81cdb2c304fdaf0b36d591540992e66dce0a57e328c71989f86e6a3696b2",
+      "adminFeatures": {
+        "regularCooldown": 6,
+        "adminCooldown": 0,
+        "regularSneakName": false,
+        "adminSneakName": true,
+        "staleDenied": true,
+        "identityChangeDenied": true,
+        "expiredDenied": true,
+        "privacyDenied": true
+      },
+      "mouseTweaks": {
+        "version": "26.1-2.31-fabric",
+        "sha256": "56cabaa265034772de4e52d9a26d933a01bbab0f0a9de2ee47916a2ab9f2b660",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.1.2.jar"
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sha256": "02d9b87c00dc789c5c917ac47bc7f56cab204075150d237f4d5c4e0cf416f8a4",
+      "adminFeatures": {
+        "regularCooldown": 6,
+        "adminCooldown": 0,
+        "regularSneakName": false,
+        "adminSneakName": true,
+        "staleDenied": true,
+        "identityChangeDenied": true,
+        "expiredDenied": true,
+        "privacyDenied": true
+      },
+      "mouseTweaks": {
+        "version": "26.2-2.31-fabric",
+        "sha256": "4592eff38a2e7af3487688e888a637a8cbd4767b46662df94d993a889102effe",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.2.jar"
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sha256": "9a293de88e9edc0cb525dc7dd106db59177d1dbfa6f3faadf8b09d4ff694b41a",
+      "adminFeatures": {
+        "regularCooldown": 6,
+        "adminCooldown": 0,
+        "regularSneakName": false,
+        "adminSneakName": true,
+        "staleDenied": true,
+        "identityChangeDenied": true,
+        "expiredDenied": true,
+        "privacyDenied": true
+      },
+      "mouseTweaks": {
+        "version": "26.3-2.31-fabric",
+        "sha256": "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.3.jar"
+      }
+    }
+  ]
+}

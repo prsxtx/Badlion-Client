@@ -1,0 +1,37 @@
+# Copy the Velocity plugin's 64-character backend-key here.
+backend-key: ''
+# Match the optional Velocity session permission. An empty value grants no permission.
+allowed-permission: ''
+# Optional local, transient LuckPerms node for a verified BAC session.
+luckperms-permission: ''
+replay:
+  enabled: false
+  seconds: 60
+  max-storage-mib: 512
+detection:
+  enabled: false
+  # Zero disables an individual check. These thresholds create observations for local review.
+  melee-distance-blocks: 6.0
+  place-per-five-seconds: 40
+  break-per-five-seconds: 80
+  horizontal-blocks-per-second: 18.0
+  max-ping-ms: 150
+  max-ping-variation-ms: 35.0
+  max-mspt: 45.0
+  min-tps: 19.0
+  stable-target-miss-degrees: 32.0
+  placement-support-distance-blocks: 8.0
+  container-motion-blocks: 2.5
+  # Per-check choices are DISABLED, OBSERVE, ALERT and REVIEW. ENFORCE requires a calibrated build.
+  modes:
+    melee-distance: OBSERVE
+    stable-target-look-angle: OBSERVE
+    landed-attack-rate: OBSERVE
+    rapid-target-switch: OBSERVE
+    horizontal-displacement: OBSERVE
+    unsupported-hover: OBSERVE
+    block-placement-rate: OBSERVE
+    block-break-rate: OBSERVE
+    distinct-placement-faces: OBSERVE
+    placement-support-distance: OBSERVE
+    container-click-with-movement: OBSERVE

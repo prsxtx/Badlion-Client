@@ -1,0 +1,38 @@
+{
+  "clientVersion": "0.1.13",
+  "revision": 11,
+  "signatureVerified": true,
+  "catalogSha256": "81bf3a7d53763c3dd4b8e8b4b3d2a17faf46e2a92337c9e8825900bc40544307",
+  "assetCount": 38,
+  "mutedRpcRuntimeTestsPassed": 7,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "774fee4099464325b1c261382afe781ffe79523e32a0dd2447f6b3835a5cda41"
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "86d0e2a7ab7ffcfee7cc4b71e3f49e06392e582671ad9b10179c8e02b00a6f7b"
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "1472225af33928326bce94f013fa95d332c1a04039984551b916a46560f95bea"
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "be87b28feba1f8f5285e4ae7da4012b1e1b1b525c50b8914092a8a9c1fc1f122"
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "6c3f771a6d95f8b8c3355d4051a0747005c77e11fa966bdf529bc5c6c3a34f2b"
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "8d8f0fe13b8a584fd736b0e7bade0a94c313878703e1c969419fd513c87f339b"
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "656b7963c8eedf8b26d2b7bc783d149506b1fac64080299f2f0cc3404d8383b0"
+    }
+  ]
+}

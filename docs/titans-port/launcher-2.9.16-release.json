@@ -1,0 +1,11 @@
+{
+  "launcherVersion": "2.9.16",
+  "installerSignatureVerified": true,
+  "builtBinarySha256": "870a7cc96ecdc9687120b9b899ca95801c91000812bd775cf064ff3e3687dc25",
+  "installerSha256": "7ba969265662b23720d10815b98f214c8b581139000c0c8666044a61ffbd604c",
+  "manifestSha256": "06a8e6ae4fb8bda9a9263bcf56d0fec16325de68dbfba90d35b4500d0c455650",
+  "publicHttpsVerified": true,
+  "authenticationFlow": "Microsoft system browser, with existing device-code fallback.",
+  "realMicrosoftAccountTested": false,
+  "localModManagement": "Verified administrators only; isolated per Minecraft version and excluded from managed cloud snapshots."
+}

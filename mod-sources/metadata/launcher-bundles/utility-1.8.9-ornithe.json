@@ -1,0 +1,359 @@
+{
+    "formatVersion": 1,
+    "game": "minecraft",
+    "versionId": "1.0.0",
+    "name": "OneClient 1.8.9 Ornithe [Utility]",
+    "enabled": true,
+    "id": "utility-1.8.9-ornithe",
+    "category": "Utility",
+    "polyFormat": "1",
+    "updateUrl": "oneclient/generated/utility-1.8.9-ornithe.mrpack",
+    "javaVersionOverride": 25,
+    "files": [
+        {
+            "path": "mods/CrashPatch-2.2.3+1.8.9.jar",
+            "hashes": {
+                "sha1": "2afd126588ba6bb40ed92eaaa0bf379add0a3a8c",
+                "sha512": "0438c9b0d4f106716832c256152b004050faa24a0047e128854be3a9b19316ff9b6020317d14fe2406eb3f5a01355a14b6a04f59fca7c958645992f3b546a10c"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "nZ3E8WQz",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/nZ3E8WQz/versions/mbtAPeGL/CrashPatch-2.2.3%2B1.8.9.jar"
+            ],
+            "fileSize": 880072,
+            "overrides": {}
+        },
+        {
+            "path": "mods/OneConfig-1.8.9-ornithe-1.6.2.jar",
+            "hashes": {
+                "sha1": "d5afb40fb01aeb90c68920388358eed89e9b4339",
+                "sha512": "8674c3e1948655a6753fb2ca8423c95a6968f8e8eb56f85fc3405be894917dddc6028a174fd89c148c31537dfb838ccb384ae38e81c5c4bc2bb00fb39ab608bd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "AibBIVmj",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/AibBIVmj/versions/zynF6Gxf/OneConfig-1.8.9-ornithe-1.6.2.jar"
+            ],
+            "fileSize": 15292216,
+            "overrides": {}
+        },
+        {
+            "path": "mods/behindyouv3-3.5.0+1.8.9.jar",
+            "hashes": {
+                "sha1": "ae154af3af313c93d4c3dc59d5bdde5bc850de5e",
+                "sha512": "5d1eba76c992bc676640ba479837b7632d5364ef1501f6b02527fdbe090cd9588cc6d7efdcb9a0bdefc449f151a14078ce13eaa4c436e98590a7611bc3b9aa89"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "sAFPANmp",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/sAFPANmp/versions/LA4xblvd/behindyouv3-3.5.0%2B1.8.9.jar"
+            ],
+            "fileSize": 60282,
+            "overrides": {}
+        },
+        {
+            "path": "mods/betternightvision-1.0.5+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "4e585c417e42cc8ed4dd77f1808825e7d076c5d5",
+                "sha512": "d220d91588e23d47e25c26140d0ae884755d3496ea3cfec32e9c561af67b081715dab45a98d15cb2d126565d06c8ad76aae9b42b62c0945b9315c20dce1cad29"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "CaQ3SZNi",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/CaQ3SZNi/versions/o6Zw4Wkl/betternightvision-1.0.5%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 9314,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/CaQ3SZNi/9c1c8a46235aae5ca352a2ec9d945e762dfbb9bc_96.webp",
+                "name": "Better Night Vision",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Allows slight customization of the night vision effect, such as disabling it entirely and changing the warning flashing to be a smooth fade out."
+            }
+        },
+        {
+            "path": "mods/blockhighlight-2.93.1+1.8.9.jar",
+            "hashes": {
+                "sha1": "a70108512290d701185d779ca61a153d1e88ed1a",
+                "sha512": "868788bdc7d6ec979b2d77860329b16407a305eed5edd3e86121b63a39fbb9ecf24392dd4a6240cb70b11dd70dd55b29f41d453555ec450dd0c8f565a4b7852b"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Eps2maQC",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Eps2maQC/versions/NrJfExvs/blockhighlight-2.93.1%2B1.8.9.jar"
+            ],
+            "fileSize": 984652,
+            "overrides": {}
+        },
+        {
+            "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02-ornithe.jar",
+            "hashes": {
+                "sha1": "f38f49990310d7daf137d8952403c30d83f26530",
+                "sha512": "efee288e23a28034674bdb15297cf316b7fbb288b69a5fdf25f2c2b6f74d6a856979a8be7fa3767c16286d733521e63db055d33504174bdea088cffc8cb22d08"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "eHe8QhtD",
+            "enabled": true,
+            "hidden": true,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eHe8QhtD/versions/UT20wpS8/compose-bundle-2.1.0%2Bcompose.1.13.0-alpha02-ornithe.jar"
+            ],
+            "fileSize": 12066383,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "hashes": {
+                "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+                "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "Ha28R6CL",
+            "enabled": true,
+            "hidden": true,
+            "type": "",
+            "downloads": [
+                "https://github.com/FabricMC/fabric-language-kotlin/releases/download/1.14.2%2Bkotlin.2.4.21/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+            ],
+            "fileSize": 8142878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fullbright-1.1.1+1.8.9.jar",
+            "hashes": {
+                "sha1": "7ad20587eedc096642da187110c277f7c2009509",
+                "sha512": "0dbd4d82e2808c68c59d67e251c2a8b114c758d6c4e63042ceed306d5cd7d23c1d14cd7488e3a07e60a299692a5b720bd3c84074fa3bf9e2d4ff56d397bfca9e"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "p6m1u5Bu",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/p6m1u5Bu/versions/vPAWC5W4/fullbright-1.1.1%2B1.8.9.jar"
+            ],
+            "fileSize": 19675,
+            "overrides": {
+                "name": "FullBright",
+                "authors": [
+                    "Polyfrost"
+                ],
+                "description": "Brightens the world without touching the gamma slider, with configurable light levels."
+            }
+        },
+        {
+            "path": "mods/ornithe-standard-libraries-0.22.2.jar",
+            "hashes": {
+                "sha1": "a82b050cd50e118fb4f8579f8dc1d37d6f942dd9",
+                "sha512": "fb51948c30a15a4693fb8e511c4cd57007c5233b73652af3e884ff99ad0ba29658aa6d2814a3695d7093bfb4bb905351d20470bd311259640e9f1bdeea865725"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "EHGtwpJv",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/EHGtwpJv/versions/hZiJswqZ/ornithe-standard-libraries-0.22.2.jar"
+            ],
+            "fileSize": 5386281,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyhitbox-1.3.9+1.8.9.jar",
+            "hashes": {
+                "sha1": "21e9556397ee870141ac11315eff724bd04d4e24",
+                "sha512": "c5ed4736a041423c137495b5f417c73eae8031334d289555141334d492834d4e89e31a7e44dd27ea5ba450442d16f109858d1283e2a53ea62e1e78d506caaceb"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Mptc0jo6",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Mptc0jo6/versions/Lxbr3dUs/polyhitbox-1.3.9%2B1.8.9.jar"
+            ],
+            "fileSize": 91702,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyplus-1.4.6+1.8.9.jar",
+            "hashes": {
+                "sha1": "6db3be27fb703ee6047159bb00a1af80cbf8b9a1",
+                "sha512": "619bf88fbada6ef7c8a3645cd2194e6def0c446594c86a9ed4a29a2f534aefbe5bdc7a78bb9cc216164133a7503e8e97bffdd32abcf92770406b7a1f79656dbd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Iw9mZi4a",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Iw9mZi4a/versions/Vji1BDXP/polyplus-1.4.6%2B1.8.9.jar"
+            ],
+            "fileSize": 57051121,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polysprint-1.3.3+1.8.9.jar",
+            "hashes": {
+                "sha1": "a674e851197251865395b23d322183335b8eedb0",
+                "sha512": "aa0a64ab61a2b953d74dec37df65858924e1e379648c6036e78b531ebe47848ad507b21fbb255c53764ca00e83bbfb331adc92fbf391ec9f07b151b62408dc95"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "i9xRThb3",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/i9xRThb3/versions/n7toRnQS/polysprint-1.3.3%2B1.8.9.jar"
+            ],
+            "fileSize": 98798,
+            "overrides": {}
+        },
+        {
+            "path": "mods/pylon-0.2.7.jar",
+            "hashes": {
+                "sha1": "5a695acabc7a42d34fa3db4a779f01e61d781f8e",
+                "sha512": "367840a56e57e85323e613b9c6615a977d763ed9aefa7a7fbb1bbce01727faa0f43d3c6876ae97e4be3550269d436f85bf3e559e1375dd9fabe4bf62438090e3"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "wx17t6U9",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/wx17t6U9/versions/QPGKOis1/pylon-0.2.7.jar"
+            ],
+            "fileSize": 15311929,
+            "overrides": {}
+        },
+        {
+            "path": "mods/smartsearch-1.2.1-ornithe.jar",
+            "hashes": {
+                "sha1": "7a81af41a06363e9fe451efe24c651627a889a50",
+                "sha512": "601bf5ab090f96243293611ed2258b3974f76fbc5d4a167cdcad0d617bef8edc6691af73d6a710ddbc6d98b632316d5a62f18d7133fa53249414d9f589984877"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "N5EQhK31",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/N5EQhK31/versions/RrrjV1dv/smartsearch-1.2.1-ornithe.jar"
+            ],
+            "fileSize": 63205575,
+            "overrides": {}
+        },
+        {
+            "path": "mods/soundtweaks-1.0.1+1.8.9.jar",
+            "hashes": {
+                "sha1": "ffb4d845235d5638f669cd708d38571a87d70440",
+                "sha512": "1b240ccde12288a330afe4ca065fb944fbc76126a35d97eb1d70b8c1c61167dda5d983855bcb24cd6e01f28fe5bf1b1cec680989dcc1fd709780127b42dfef3a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "7hJZhArg",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/7hJZhArg/versions/7wlBZEVA/soundtweaks-1.0.1%2B1.8.9.jar"
+            ],
+            "fileSize": 24875,
+            "overrides": {}
+        },
+        {
+            "path": "mods/spark-1.10.194-ornithe-1.8.9.jar",
+            "hashes": {
+                "sha1": "54911edd440ec0e3df4443da98522a226562c67f",
+                "sha512": "27c44466061f211d3e27151d3de069041c638f4a1169c9016416e58a89d9b73b8346c1a85c160134965ec894e8ab831219a14f406f778f62a3d0cc4372f60748"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "spark",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://github.com/Polyfrost/spark/releases/download/1.10.194%2Bmc1.8.9/spark-1.10.194-ornithe-1.8.9.jar"
+            ],
+            "fileSize": 4102542,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/Polyfrost/spark/legacy-1.8.9/spark-ornithe/src/main/resources/assets/spark/icon.png",
+                "name": "spark",
+                "authors": [
+                    "lucko"
+                ],
+                "description": "spark is a performance profiler for Minecraft clients, servers and proxies."
+            }
+        }
+    ],
+    "dependencies": {
+        "fabric-loader": "0.20.1",
+        "minecraft": "1.8.9"
+    }
+}
+

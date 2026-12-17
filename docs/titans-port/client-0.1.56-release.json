@@ -1,0 +1,679 @@
+{
+  "clientVersion": "0.1.56",
+  "revision": 52,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "eeb724b24e54cbe56a6cecb9da2d98f1bd7785fa1881b0125072b74b97cb2a50",
+  "verifiedAt": "2026-12-08T02:29:11.584726+00:00",
+  "assetCount": 38,
+  "packCount": 31,
+  "verifiedHttpsFiles": 48,
+  "rollbackVersion": "0.1.55",
+  "baselineVersion": "0.1.55",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sourceVersion": "1.21.1",
+      "sourceProjects": 23,
+      "artifactVersion": "0.1.56",
+      "buildVersion": "0.1.56",
+      "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.21.1-fabric-0.1.56.jar",
+      "bytes": 512804419,
+      "sha256": "f358b978456cb80b72221104edddb10fefe4d3fe4f3825fb094a1e07813d44c5",
+      "sha1": "b02b7f3b5361f6e025b9905509e19a84495526a0",
+      "sourceBuildVerified": true,
+      "artifactChecksPassed": true,
+      "errors": [],
+      "baselineVersion": "0.1.55",
+      "latestArtifactSmoke": {
+        "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.21.1-fabric-0.1.56.jar",
+        "sha256": "f358b978456cb80b72221104edddb10fefe4d3fe4f3825fb094a1e07813d44c5",
+        "minecraft": "1.21.1",
+        "java": "C:\\Program Files\\Java\\jdk-25\\bin\\java",
+        "exitCode": 1,
+        "timedOut": true,
+        "rendererReady": true,
+        "startupPassed": true,
+        "rendererBackend": "OpenGL",
+        "criticalLines": [],
+        "windowBrandingApplied": true,
+        "windowBrandingErrors": [],
+        "audioMuted": true,
+        "freshProfile": true,
+        "authenticated": false,
+        "gameplayVerified": false,
+        "onlineFeaturesVerified": false,
+        "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\f358b978456c-1796691633048",
+        "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\f358b978456c-1796691633048\\process.log",
+        "completed": "2026-12-08T01:02:33.810Z"
+      },
+      "nativeExpansionUiVerified": false,
+      "fullGameUiVerified": false,
+      "authenticatedCrossVersionVerified": false
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sourceVersion": "1.21.10",
+      "sourceProjects": 23,
+      "artifactVersion": "0.1.56",
+      "buildVersion": "0.1.56",
+      "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.21.10-fabric-0.1.56.jar",
+      "bytes": 513064700,
+      "sha256": "4ad1387bd2d84f03b863392a736818cd3b6eefece411475f490e0b0a458733d7",
+      "sha1": "6b2c1778cbf6c5db90aa2b744d34eee7164c2a87",
+      "sourceBuildVerified": true,
+      "artifactChecksPassed": true,
+      "errors": [],
+      "baselineVersion": "0.1.55",
+      "latestArtifactSmoke": {
+        "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.21.10-fabric-0.1.56.jar",
+        "sha256": "4ad1387bd2d84f03b863392a736818cd3b6eefece411475f490e0b0a458733d7",
+        "minecraft": "1.21.10",
+        "java": "C:\\Program Files\\Java\\jdk-25\\bin\\java",
+        "exitCode": 1,
+        "timedOut": true,
+        "rendererReady": true,
+        "startupPassed": true,
+        "rendererBackend": "OpenGL",
+        "criticalLines": [],
+        "windowBrandingApplied": true,
+        "windowBrandingErrors": [],
+        "audioMuted": true,
+        "freshProfile": true,
+        "authenticated": false,
+        "gameplayVerified": false,
+        "onlineFeaturesVerified": false,
+        "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\4ad1387bd2d8-1796691780817",
+        "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\4ad1387bd2d8-1796691780817\\process.log",
+        "completed": "2026-12-08T01:05:01.867Z"
+      },
+      "nativeExpansionUiVerified": false,
+      "fullGameUiVerified": false,
+      "authenticatedCrossVersionVerified": false
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sourceVersion": "1.21.11",
+      "sourceProjects": 24,
+      "artifactVersion": "0.1.56",
+      "buildVersion": "0.1.56",
+      "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.21.11-fabric-0.1.56.jar",
+      "bytes": 539764803,
+      "sha256": "c443071d8e135136657f76ae68eb5eebe792db8194691ced3291d170f71271cd",
+      "sha1": "8898d3b04a124fdc2029390559912f667b5ea051",
+      "sourceBuildVerified": true,
+      "artifactChecksPassed": true,
+      "errors": [],
+      "baselineVersion": "0.1.55",
+      "latestArtifactSmoke": {
+        "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.21.11-fabric-0.1.56.jar",
+        "sha256": "c443071d8e135136657f76ae68eb5eebe792db8194691ced3291d170f71271cd",
+        "minecraft": "1.21.11",
+        "java": "C:\\Program Files\\Java\\jdk-25\\bin\\java",
+        "exitCode": 1,
+        "timedOut": true,
+        "rendererReady": true,
+        "startupPassed": true,
+        "rendererBackend": "Blaze",
+        "criticalLines": [],
+        "windowBrandingApplied": true,
+        "windowBrandingErrors": [],
+        "audioMuted": true,
+        "freshProfile": true,
+        "authenticated": false,
+        "gameplayVerified": false,
+        "onlineFeaturesVerified": false,
+        "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\c443071d8e13-1796691932429",
+        "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\c443071d8e13-1796691932429\\process.log",
+        "completed": "2026-12-08T01:07:33.030Z"
+      },
+      "nativeExpansionUiVerified": false,
+      "fullGameUiVerified": false,
+      "authenticatedCrossVersionVerified": false
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sourceVersion": "1.8.9",
+      "sourceProjects": 35,
+      "artifactVersion": "0.1.56",
+      "buildVersion": "0.1.56",
+      "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.8.9-ornithe-0.1.56.jar",
+      "bytes": 527867839,
+      "sha256": "e4695db9704d626c1d8d371e766109d9b7b5217dbccf261c9354ea07ea03b51e",
+      "sha1": "139a56d2b3e6a2a0241830ddfd0bfd7065a5042b",
+      "sourceBuildVerified": true,
+      "artifactChecksPassed": true,
+      "errors": [],
+      "baselineVersion": "0.1.55",
+      "latestArtifactSmoke": {
+        "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-1.8.9-ornithe-0.1.56.jar",
+        "sha256": "e4695db9704d626c1d8d371e766109d9b7b5217dbccf261c9354ea07ea03b51e",
+        "minecraft": "1.8.9",
+        "java": "C:\\Program Files\\Java\\jdk-25\\bin\\java",
+        "exitCode": 1,
+        "timedOut": true,
+        "rendererReady": true,
+        "startupPassed": true,
+        "rendererBackend": "OpenGL",
+        "criticalLines": [],
+        "windowBrandingApplied": true,
+        "windowBrandingErrors": [],
+        "audioMuted": true,
+        "freshProfile": true,
+        "authenticated": false,
+        "gameplayVerified": false,
+        "onlineFeaturesVerified": false,
+        "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\e4695db9704d-1796692087535",
+        "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\e4695db9704d-1796692087535\\process.log",
+        "completed": "2026-12-08T01:10:08.101Z"
+      },
+      "nativeExpansionUiVerified": false,
+      "fullGameUiVerified": false,
+      "authenticatedCrossVersionVerified": false
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sourceVersion": "26.1",
+      "sourceProjects": 24,
+      "artifactVersion": "0.1.56",
+      "buildVersion": "0.1.56",
+      "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-26.1.2-fabric-0.1.56.jar",
+      "bytes": 545777395,
+      "sha256": "997a6c2c196e06c185acbd499ef87f22d5d70d95cab73e77c8151f82d38c8bba",
+      "sha1": "8a98257ffaeb1bc0b1e681c95c31ce76de968605",
+      "sourceBuildVerified": true,
+      "artifactChecksPassed": true,
+      "errors": [],
+      "baselineVersion": "0.1.55",
+      "latestArtifactSmoke": {
+        "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-26.1.2-fabric-0.1.56.jar",
+        "sha256": "997a6c2c196e06c185acbd499ef87f22d5d70d95cab73e77c8151f82d38c8bba",
+        "minecraft": "26.1.2",
+        "java": "C:\\Program Files\\Java\\jdk-25\\bin\\java",
+        "exitCode": 1,
+        "timedOut": true,
+        "rendererReady": true,
+        "startupPassed": true,
+        "rendererBackend": "Blaze",
+        "criticalLines": [],
+        "windowBrandingApplied": true,
+        "windowBrandingErrors": [],
+        "audioMuted": true,
+        "freshProfile": true,
+        "authenticated": false,
+        "gameplayVerified": false,
+        "onlineFeaturesVerified": false,
+        "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\997a6c2c196e-1796692231749",
+        "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\997a6c2c196e-1796692231749\\process.log",
+        "completed": "2026-12-08T01:12:32.373Z"
+      },
+      "nativeExpansionUiVerified": false,
+      "fullGameUiVerified": false,
+      "authenticatedCrossVersionVerified": false
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sourceVersion": "26.2",
+      "sourceProjects": 24,
+      "artifactVersion": "0.1.56",
+      "buildVersion": "0.1.56",
+      "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-26.2-fabric-0.1.56.jar",
+      "bytes": 514657818,
+      "sha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459",
+      "sha1": "b9c8086aff2d1d197119c5829059603d7290fd8d",
+      "sourceBuildVerified": true,
+      "artifactChecksPassed": true,
+      "errors": [],
+      "baselineVersion": "0.1.55",
+      "latestArtifactSmoke": {
+        "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-26.2-fabric-0.1.56.jar",
+        "sha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459",
+        "minecraft": "26.2",
+        "java": "C:\\Program Files\\Java\\jdk-25\\bin\\java",
+        "exitCode": 1,
+        "timedOut": true,
+        "rendererReady": true,
+        "startupPassed": true,
+        "rendererBackend": "Blaze",
+        "criticalLines": [],
+        "windowBrandingApplied": true,
+        "windowBrandingErrors": [],
+        "audioMuted": true,
+        "freshProfile": true,
+        "authenticated": false,
+        "gameplayVerified": false,
+        "onlineFeaturesVerified": false,
+        "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\751c68e050bb-1796692369772",
+        "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\751c68e050bb-1796692369772\\process.log",
+        "completed": "2026-12-08T01:14:50.306Z"
+      },
+      "nativeExpansionUiVerified": true,
+      "fullGameUiVerified": false,
+      "authenticatedCrossVersionVerified": false
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sourceVersion": "26.3",
+      "sourceProjects": 24,
+      "artifactVersion": "0.1.56",
+      "buildVersion": "0.1.56",
+      "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-26.3-fabric-0.1.56.jar",
+      "bytes": 514564198,
+      "sha256": "c877c6259a88400af4fd49e5ffbb50154bf74db261d4aabffdbdb6e04462db8f",
+      "sha1": "fe88c70ed0261bdf7e8f9bc867b62a342ca86ef8",
+      "sourceBuildVerified": true,
+      "artifactChecksPassed": true,
+      "errors": [],
+      "baselineVersion": "0.1.55",
+      "latestArtifactSmoke": {
+        "artifact": "D:\\Badlion-Builds\\0.1.56\\Badlion-Client-26.3-fabric-0.1.56.jar",
+        "sha256": "c877c6259a88400af4fd49e5ffbb50154bf74db261d4aabffdbdb6e04462db8f",
+        "minecraft": "26.3",
+        "java": "C:\\Program Files\\Java\\jdk-25\\bin\\java",
+        "exitCode": 1,
+        "timedOut": true,
+        "rendererReady": true,
+        "startupPassed": true,
+        "rendererBackend": "Blaze",
+        "criticalLines": [],
+        "windowBrandingApplied": true,
+        "windowBrandingErrors": [],
+        "audioMuted": true,
+        "freshProfile": true,
+        "authenticated": false,
+        "gameplayVerified": false,
+        "onlineFeaturesVerified": false,
+        "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\c877c6259a88-1796692508161",
+        "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\c877c6259a88-1796692508161\\process.log",
+        "completed": "2026-12-08T01:17:08.687Z"
+      },
+      "nativeExpansionUiVerified": false,
+      "fullGameUiVerified": false,
+      "authenticatedCrossVersionVerified": false
+    }
+  ],
+  "correspondingSources": {
+    "artifact": "D:\\Badlion-Builds\\0.1.56\\sources\\Badlion-Client-0.1.56-sources.zip",
+    "files": 18936,
+    "size": 412596559,
+    "sha256": "8fc82a436edbfd914ee0a029649fc62432deccf0649d38da4a6302f027820d06",
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.56-sources.zip",
+    "httpsVerified": true
+  },
+  "nativeEvidence": "D:\\OneLauncher-Aufbewahrung\\20261208-033346\\oneclient-unified\\build\\expansion60-release\\native-validation.json",
+  "sourceByteChecks": {
+    "passed": true,
+    "versions": [
+      {
+        "minecraft": "1.21.1",
+        "sha256": "f358b978456cb80b72221104edddb10fefe4d3fe4f3825fb094a1e07813d44c5",
+        "sourceEntriesChecked": 5788,
+        "passed": true
+      },
+      {
+        "minecraft": "1.21.10",
+        "sha256": "4ad1387bd2d84f03b863392a736818cd3b6eefece411475f490e0b0a458733d7",
+        "sourceEntriesChecked": 5791,
+        "passed": true
+      },
+      {
+        "minecraft": "1.21.11",
+        "sha256": "c443071d8e135136657f76ae68eb5eebe792db8194691ced3291d170f71271cd",
+        "sourceEntriesChecked": 5797,
+        "passed": true
+      },
+      {
+        "minecraft": "1.8.9",
+        "sha256": "e4695db9704d626c1d8d371e766109d9b7b5217dbccf261c9354ea07ea03b51e",
+        "sourceEntriesChecked": 5766,
+        "passed": true
+      },
+      {
+        "minecraft": "26.1.2",
+        "sha256": "997a6c2c196e06c185acbd499ef87f22d5d70d95cab73e77c8151f82d38c8bba",
+        "sourceEntriesChecked": 5796,
+        "passed": true
+      },
+      {
+        "minecraft": "26.2",
+        "sha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459",
+        "sourceEntriesChecked": 5800,
+        "passed": true
+      },
+      {
+        "minecraft": "26.3",
+        "sha256": "c877c6259a88400af4fd49e5ffbb50154bf74db261d4aabffdbdb6e04462db8f",
+        "sourceEntriesChecked": 5800,
+        "passed": true
+      }
+    ]
+  },
+  "frameEvidence": {
+    "passed": true,
+    "minecraft": "26.2",
+    "measuredSha256": "82205300436814fc1f70a257f62cc91bef01fc372e035971c414a43214155547",
+    "releaseSha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459",
+    "unchangedEntries": 42222,
+    "allowedDifferences": [
+      "fabric.mod.json",
+      "SupportScreenKt*: Replay work-in-progress label"
+    ],
+    "frameReport": "oneclient-unified/build/expansion60/frame-comparison.json"
+  },
+  "visualReview": {
+    "passed": true,
+    "minecraft": "26.2",
+    "sha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459",
+    "images": [
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\expansion60-ui-1796692636117\\screenshots\\2026-12-08_02.18.18.png",
+        "sha256": "bd7619ba180355a23c1554b7aba0eed64679ad92ffa0ae4739349c665dfd24f1"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\expansion60-ui-1796692636117\\screenshots\\2026-12-08_02.18.31.png",
+        "sha256": "08920b3af21b56f624a86f914000b7725b0a658a65d605f9be07b50060104530"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\expansion60-ui-1796692636117\\screenshots\\2026-12-08_02.18.33.png",
+        "sha256": "766562fbaf059826bb7f213fb6472f2b08f2ef8ae45a931ccbcc1c1af2eeedbd"
+      }
+    ],
+    "observations": [
+      "Support shows Client 0.1.56, Minecraft 26.2 and Replay-System: Momentan noch in Arbeit.",
+      "960x540 selection shows Golden Alpha equipped, highlighted and local-only status after native Equip click.",
+      "Compact preview displays Golden Alpha on the avatar, Back to selection and Equip controls."
+    ],
+    "scope": "Native final release pages; other page composition and pointer checks are in native-validation.json. The offline fixture intentionally displays sample HUD widgets behind the translucent menu."
+  },
+  "externalMultiplayerTested": false,
+  "limits": [
+    "All seven exact artifacts passed isolated offline startup and renderer readiness.",
+    "Native pointer/menu acceptance ran on 26.2, including compact view, saved filter, A/B comparison, focus and benchmark lifecycle.",
+    "A fixed local 26.2 F5 experiment passed; authenticated multiplayer, all hardware/controllers and all feature combinations are not covered.",
+    "Replay-System: Momentan noch in Arbeit. It is not installed or available in this release."
+  ],
+  "replayStatus": "Momentan noch in Arbeit",
+  "publicAssets": [
+    {
+      "path": "sources/Badlion-Client-0.1.56-sources.zip",
+      "sha256": "8fc82a436edbfd914ee0a029649fc62432deccf0649d38da4a6302f027820d06",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "rollback.json",
+      "sha256": "1c91290fac6540243a772f8301bafd97c6b0227476a3e8a8ec14c71c46996957",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/f358b978456cb80b72221104edddb10fefe4d3fe4f3825fb094a1e07813d44c5/Badlion-Client-1.21.1-fabric-0.1.56.jar.delta.json",
+      "sha256": "2197dd7e0c776af4d9f7dcf212fca3a80d0b70ec34ffb501be6e814d95394834",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/4ad1387bd2d84f03b863392a736818cd3b6eefece411475f490e0b0a458733d7/Badlion-Client-1.21.10-fabric-0.1.56.jar.delta.json",
+      "sha256": "c44ae8471af540b9f927caaaac3c84c3727f8c631a6e885c751179e5902b935f",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/c443071d8e135136657f76ae68eb5eebe792db8194691ced3291d170f71271cd/Badlion-Client-1.21.11-fabric-0.1.56.jar.delta.json",
+      "sha256": "93bd0bf7c59d04fa4a3dbfe2eb888267a47a8a8aed6c8e20665e0660f62c0495",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/e4695db9704d626c1d8d371e766109d9b7b5217dbccf261c9354ea07ea03b51e/Badlion-Client-1.8.9-ornithe-0.1.56.jar.delta.json",
+      "sha256": "a5f12c561f2233a6c2dfae576da03a2a661f4d7c345f5666d8da32fa942c34cc",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/997a6c2c196e06c185acbd499ef87f22d5d70d95cab73e77c8151f82d38c8bba/Badlion-Client-26.1.2-fabric-0.1.56.jar.delta.json",
+      "sha256": "3f968c698aa808931163f67b3c46edaecbec9375a7f4fc0ac136d4334f467104",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459/Badlion-Client-26.2-fabric-0.1.56.jar.delta.json",
+      "sha256": "fb9b119b1e42055b0c43bacea05e811aac8165083c0c9b961729b600ab056b1e",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/c877c6259a88400af4fd49e5ffbb50154bf74db261d4aabffdbdb6e04462db8f/Badlion-Client-26.3-fabric-0.1.56.jar.delta.json",
+      "sha256": "469dc04a5615851ddefc892e335fe6f661c9aa192f97be29d8bbf3aadba0b2b7",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/26ecde7c01a376f72b5e7fab12e32b26b1a4cdc0e86ef33b63b4e7ba1193d35a.mrpack",
+      "sha256": "26ecde7c01a376f72b5e7fab12e32b26b1a4cdc0e86ef33b63b4e7ba1193d35a",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/3268e23a29ad4f0a5b4a2e4e967bb94327a543527734cbe0cab74172fc1a7eb2.mrpack",
+      "sha256": "3268e23a29ad4f0a5b4a2e4e967bb94327a543527734cbe0cab74172fc1a7eb2",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/1229058fc711ed4ef662bd1fb8f984c8d4e8057dc91af0a9337399e2cc71aaf3.mrpack",
+      "sha256": "1229058fc711ed4ef662bd1fb8f984c8d4e8057dc91af0a9337399e2cc71aaf3",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/718896ea99f53179ceafc221079efb43505b16b56188415d1f9011d846a3c34f.mrpack",
+      "sha256": "718896ea99f53179ceafc221079efb43505b16b56188415d1f9011d846a3c34f",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/7f56fe279835462d356f2eb21fd584b97d8962f8ddfb095bc32b7401ba8be2fe.mrpack",
+      "sha256": "7f56fe279835462d356f2eb21fd584b97d8962f8ddfb095bc32b7401ba8be2fe",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/7d49c9b995babad814f15e425b014214d8a3e4c362ecc5ad70916fffaa574718.mrpack",
+      "sha256": "7d49c9b995babad814f15e425b014214d8a3e4c362ecc5ad70916fffaa574718",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/91b1be39f2c1bb8516ca8dd5c7f3270b8e9374bedbb7bb9d2bc552210299a94b.mrpack",
+      "sha256": "91b1be39f2c1bb8516ca8dd5c7f3270b8e9374bedbb7bb9d2bc552210299a94b",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/45adbaa7eee6f0ec963b38cded25ad240c2fde8d7485d7bafbb90df8bf0f7aaa.mrpack",
+      "sha256": "45adbaa7eee6f0ec963b38cded25ad240c2fde8d7485d7bafbb90df8bf0f7aaa",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/654300e3ca79225b0b1b1079d56f172fc174e88e37a6f14bdcd616f3b2e63003.mrpack",
+      "sha256": "654300e3ca79225b0b1b1079d56f172fc174e88e37a6f14bdcd616f3b2e63003",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/f3e192f256ccde992e6e76da3b1ad67e8d442279328bbd7a3ddcbc9f7e4418f3.mrpack",
+      "sha256": "f3e192f256ccde992e6e76da3b1ad67e8d442279328bbd7a3ddcbc9f7e4418f3",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/44b6bf6116cd270fdba5c526da767b4d30b764a3499d7b990e294203f3a10eed.mrpack",
+      "sha256": "44b6bf6116cd270fdba5c526da767b4d30b764a3499d7b990e294203f3a10eed",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/2696a5abc8eafebaf9f0571ab483511b71722f1fbbfec23c05a54c2700ee7651.mrpack",
+      "sha256": "2696a5abc8eafebaf9f0571ab483511b71722f1fbbfec23c05a54c2700ee7651",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/5468e49c12e0d02edffa8182151e6434f88a4c5d222927c92936f1bb340d1f3b.mrpack",
+      "sha256": "5468e49c12e0d02edffa8182151e6434f88a4c5d222927c92936f1bb340d1f3b",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/d43586e2293c0042a4d62991f895a200bd8268f9848263b1e5d68095de550abf.mrpack",
+      "sha256": "d43586e2293c0042a4d62991f895a200bd8268f9848263b1e5d68095de550abf",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/c1f769119b15f7ce2fec1057a830f348b2a38be38ec431f52a81d3cf7f61ac5a.mrpack",
+      "sha256": "c1f769119b15f7ce2fec1057a830f348b2a38be38ec431f52a81d3cf7f61ac5a",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/b0f28cda5e41a492b1e7a879671621ce00b241cc697a272de6ddeae223041fac.mrpack",
+      "sha256": "b0f28cda5e41a492b1e7a879671621ce00b241cc697a272de6ddeae223041fac",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/2319923ec844e0e2a888f7e039ebe23f6262420b0a95e7de397161ebf6f8b478.mrpack",
+      "sha256": "2319923ec844e0e2a888f7e039ebe23f6262420b0a95e7de397161ebf6f8b478",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/0861f8ceb2e066da1b77794f5e19583802c51d0c8bbdf22d0f2b08f6b2a70731.mrpack",
+      "sha256": "0861f8ceb2e066da1b77794f5e19583802c51d0c8bbdf22d0f2b08f6b2a70731",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/f14889ecf8bc87ca9c83ddf3d555fb205a26ab881d4baf247f6fc5d504966d26.mrpack",
+      "sha256": "f14889ecf8bc87ca9c83ddf3d555fb205a26ab881d4baf247f6fc5d504966d26",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/9050bb9197f2eaef109aa67cec18b471047a5d4c19d37e67d13455319a63a2b9.mrpack",
+      "sha256": "9050bb9197f2eaef109aa67cec18b471047a5d4c19d37e67d13455319a63a2b9",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/c17e2759ff90db8f6b7150bea96a90b791ba7cf768422c3b7b0b384cc742f959.mrpack",
+      "sha256": "c17e2759ff90db8f6b7150bea96a90b791ba7cf768422c3b7b0b384cc742f959",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/4f7e466cc7bbb03e8446a944c66fbb2674787207a00d435521c1f62d211ad740.mrpack",
+      "sha256": "4f7e466cc7bbb03e8446a944c66fbb2674787207a00d435521c1f62d211ad740",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/d136dc7e56199c1021315a59abd390cedaab58cbca9d1992d224705bbc9a7666.mrpack",
+      "sha256": "d136dc7e56199c1021315a59abd390cedaab58cbca9d1992d224705bbc9a7666",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/af4a860daccd0eab03403416b87d60335dce4e9818ef3ca38bb90b837561937c.mrpack",
+      "sha256": "af4a860daccd0eab03403416b87d60335dce4e9818ef3ca38bb90b837561937c",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/48b499cc516849f6ad1f3020b819d26cfb442f145f1c29e2ab5e905ab2afed51.mrpack",
+      "sha256": "48b499cc516849f6ad1f3020b819d26cfb442f145f1c29e2ab5e905ab2afed51",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/a61008f25bd0f2a9da2464a18196ab141a1f200b9a3b80b8654678bd5b393125.mrpack",
+      "sha256": "a61008f25bd0f2a9da2464a18196ab141a1f200b9a3b80b8654678bd5b393125",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/32fc70e194cb3a1fcfd2efebd41d517e617672fe74cbc8a7de774f58f00a487d.mrpack",
+      "sha256": "32fc70e194cb3a1fcfd2efebd41d517e617672fe74cbc8a7de774f58f00a487d",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/3f6b3a718478d1c3f6daa4d2af8be0e1ae445c65dcf2be5acff55c72a3d8b659.mrpack",
+      "sha256": "3f6b3a718478d1c3f6daa4d2af8be0e1ae445c65dcf2be5acff55c72a3d8b659",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/b31d857a457d26793b3c48641d0153ab289b7bd88ced44b6be80bee1fddf3980.mrpack",
+      "sha256": "b31d857a457d26793b3c48641d0153ab289b7bd88ced44b6be80bee1fddf3980",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/e59c5db75d07b08c0ed8c6dc6bae962d8db93f8f574d32c74638a6c67d609d45.mrpack",
+      "sha256": "e59c5db75d07b08c0ed8c6dc6bae962d8db93f8f574d32c74638a6c67d609d45",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "bundles/89ecb2da9cc89f3e5b2420e47fef8235821866f07db5c1f0f44f40e7aee187aa.mrpack",
+      "sha256": "89ecb2da9cc89f3e5b2420e47fef8235821866f07db5c1f0f44f40e7aee187aa",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/4ad1387bd2d84f03b863392a736818cd3b6eefece411475f490e0b0a458733d7/Badlion-Client-1.21.10-fabric-0.1.56.jar",
+      "sha256": "4ad1387bd2d84f03b863392a736818cd3b6eefece411475f490e0b0a458733d7",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459/Badlion-Client-26.2-fabric-0.1.56.jar",
+      "sha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/997a6c2c196e06c185acbd499ef87f22d5d70d95cab73e77c8151f82d38c8bba/Badlion-Client-26.1.2-fabric-0.1.56.jar",
+      "sha256": "997a6c2c196e06c185acbd499ef87f22d5d70d95cab73e77c8151f82d38c8bba",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/c443071d8e135136657f76ae68eb5eebe792db8194691ced3291d170f71271cd/Badlion-Client-1.21.11-fabric-0.1.56.jar",
+      "sha256": "c443071d8e135136657f76ae68eb5eebe792db8194691ced3291d170f71271cd",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/c877c6259a88400af4fd49e5ffbb50154bf74db261d4aabffdbdb6e04462db8f/Badlion-Client-26.3-fabric-0.1.56.jar",
+      "sha256": "c877c6259a88400af4fd49e5ffbb50154bf74db261d4aabffdbdb6e04462db8f",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/e4695db9704d626c1d8d371e766109d9b7b5217dbccf261c9354ea07ea03b51e/Badlion-Client-1.8.9-ornithe-0.1.56.jar",
+      "sha256": "e4695db9704d626c1d8d371e766109d9b7b5217dbccf261c9354ea07ea03b51e",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "files/f358b978456cb80b72221104edddb10fefe4d3fe4f3825fb094a1e07813d44c5/Badlion-Client-1.21.1-fabric-0.1.56.jar",
+      "sha256": "f358b978456cb80b72221104edddb10fefe4d3fe4f3825fb094a1e07813d44c5",
+      "verification": "full-https-sha256"
+    },
+    {
+      "path": "mods.json",
+      "sha256": "eeb724b24e54cbe56a6cecb9da2d98f1bd7785fa1881b0125072b74b97cb2a50",
+      "verification": "full-https-sha256"
+    }
+  ],
+  "finalPublicVerification": {
+    "passed": true,
+    "clientVersion": "0.1.56",
+    "revision": 52,
+    "signedCatalogVerified": true,
+    "sevenPublicJarChecksMatched": true,
+    "httpsVerifiedFiles": 48,
+    "launcherVersion": "2.9.20",
+    "launcherManifestMatchesVerifiedRelease": true,
+    "serviceVersion": 20,
+    "rollbackVersion": "0.1.55",
+    "rollbackSignatureVerified": true,
+    "deltaSidecarsVerified": 7,
+    "replayStatus": "Momentan noch in Arbeit",
+    "verifiedAt": "2026-12-08T02:30:07.158599+00:00"
+  },
+  "cleanup": {
+    "archive": "D:\\OneLauncher-Aufbewahrung\\20261208-033346",
+    "deletedTargets": 23001,
+    "diskFreeIncreaseBytes": 33807114240,
+    "sourceFilesVerified": 45630,
+    "buildSourceFilesRetained": 1395,
+    "runtimeDependenciesVerified": 315,
+    "retainedClientVersions": [
+      "0.1.56",
+      "0.1.55"
+    ],
+    "retainedReleaseHashesVerified": true,
+    "errors": [],
+    "completedAt": "2026-12-08T03:38:39.5835914+01:00",
+    "archivedReleaseEvidenceVerified": true,
+    "freedGiB": 31.49
+  },
+  "evidenceArchive": "D:\\OneLauncher-Aufbewahrung\\20261208-033346"
+}

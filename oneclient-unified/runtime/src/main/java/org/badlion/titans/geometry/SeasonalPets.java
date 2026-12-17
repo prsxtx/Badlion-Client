@@ -1,0 +1,21 @@
+package org.badlion.titans.geometry;
+// Adapted from Titans (CC0); original geometry and animation formulas.
+/** Six shoulder companions with festive details and species-specific motion. */
+final class SeasonalPets {
+    private final PoseStack p;private final MeshBuffer c;private final int light,tint;private final boolean sleep;
+    private SeasonalPets(PoseStack p,MeshBuffer c,int light,int tint,boolean sleep){this.p=p;this.c=c;this.light=light;this.tint=tint;this.sleep=sleep;}
+    private void box(double x,double y,double z,double w,double h,double d,int color){WardrobeGeometry.cube(p,c,(float)x,(float)y,(float)z,(float)w,(float)h,(float)d,WardrobeGeometry.multiply(0xff000000|color,tint),light);}
+    private void eyes(double y,double z){for(int s:new int[]{-1,1}){box(s*.052-.018,y,z,.036,sleep?.01:.035,.012,0x182535);if(!sleep)box(s*.052-.011,y+.004,z-.004,.01,.01,.008,0xffffff);}}
+    private void stick(double x,double y,double z,double h,double width,double angle,int color){p.pushPose();p.translate(x,y,z);p.mulPose(Axis.ZP.rotation((float)angle));box(-width/2,Math.min(h,0),-width/2,width,Math.abs(h),width,color);p.popPose();}
+    private void draw(int i,double t,SeasonalCollection.Theme theme){int main=theme.primary(),accent=theme.secondary();p.translate(0,-.02-(sleep?0:Math.sin(t*2)*.012),0);
+        switch(i){
+            case 0->{box(-.10,-.19,-.07,.20,.18,.16,0x233a53);box(-.075,-.16,-.081,.15,.15,.018,0xf2faff);box(-.11,-.29,-.1,.22,.14,.18,0x233a53);eyes(-.23,-.113);box(-.023,-.18,-.15,.046,.025,.05,0xf1bb65);box(-.115,-.18,-.075,.23,.035,.18,0xc83249);for(int s:new int[]{-1,1}){stick(s*.1,-.15,0,.12,.045,s*(.4+Math.sin(t*4)*.2),main);box(s*.055-.025,-.015,-.07,.05,.035,.07,0xf1bb65);}box(-.13,-.3,-.12,.26,.025,.23,main);box(-.07,-.365,-.05,.14,.08,.12,0xe5f5ff);}
+            case 1->{box(-.075,-.11,-.01,.15,.10,.20,0xa57a4b);box(-.10,-.25,-.13,.20,.16,.17,0xc89a6b);eyes(-.2,-.143);box(-.05,-.14,-.18,.10,.045,.06,0xe8c59c);box(-.025,-.135,-.195,.05,.035,.025,0xd94d56);for(int s:new int[]{-1,1}){stick(s*.07,-.25,-.02,-.12,.025,s*.35,0xe3d0a4);for(int k=0;k<2;k++)stick(s*(.08+k*.025),-.3-k*.025,-.02,-.055,.018,s*.9,0xe3d0a4);for(double z:new double[]{.01,.13})box(s*.06-.015,-.025,z,.03,.045,.04,0x604b3d);}box(-.09,-.11,-.02,.18,.035,.20,accent);}
+            case 2->{box(-.065,-.16,-.04,.13,.13,.09,main);box(-.105,-.29,-.07,.21,.15,.14,main);eyes(-.24,-.083);for(int s:new int[]{-1,1}){stick(s*.06,-.13,0,.1,.04,s*(.8+Math.sin(t*4)*.2),main);box(s*.045-.02,-.035,-.025,.04,.06,.055,main);box(s*.075-.018,-.18,-.085,.036,.018,.012,0xf5a8b6);}for(int k=0;k<3;k++)box(-.01,-.14+k*.035,-.055,.02,.018,.015,accent);box(-.09,-.30,-.075,.18,.022,.15,accent);}
+            case 3->{box(-.085,-.14,-.055,.17,.14,.15,0xeee7d5);box(-.10,-.26,-.115,.20,.15,.18,0xf8efdd);eyes(-.21,-.127);for(int s:new int[]{-1,1}){stick(s*.065,-.26,-.025,-.18,.05,s*(.16+Math.sin(t*2)*.05),main);box(s*.06-.025,-.025,-.045,.05,.045,.075,main);}box(-.12,-.28,-.12,.24,.025,.23,theme.metal());box(-.07,-.355,-.05,.14,.08,.12,theme.metal());box(-.075,-.32,-.055,.15,.02,.13,main);box(-.04,-.10,-.065,.08,.055,.018,main);}
+            case 4->{box(-.075,-.13,-.02,.15,.13,.18,main);box(-.10,-.27,-.13,.20,.16,.18,accent);eyes(-.22,-.143);box(-.05,-.15,-.18,.10,.045,.06,main);for(int s:new int[]{-1,1}){stick(s*.075,-.27,-.025,-.09,.025,s*.35,theme.metal());p.pushPose();p.translate(s*.08,-.12,.04);p.mulPose(Axis.ZP.rotation((float)(s*(.6+Math.sin(t*5)*.35))));box(s<0?-.15:0,-.015,-.01,.15,.025,.14,main);box(s<0?-.12:0,-.025,.015,.12,.02,.08,accent);p.popPose();}stick(0,-.06,.15,.17,.025,1.3+Math.sin(t*3)*.15,main);}
+            case 5->{box(-.07,-.16,-.02,.14,.14,.14,main);box(-.085,-.28,-.10,.17,.14,.17,accent);eyes(-.23,-.113);box(-.025,-.19,-.16,.05,.03,.065,theme.metal());for(int s:new int[]{-1,1})for(int k=0;k<3;k++)stick(s*.06,-.14,k*.035,.17-k*.035,.03,s*(1.0+Math.sin(t*5)*.3),k%2==0?main:accent);for(int k=0;k<3;k++)stick((k-1)*.025,-.06,.1,.22,.025,2.2+k*.16,theme.metal());}
+        }
+    }
+    static void submit(String id,double t,PoseStack p,MeshBuffer c,int light,int tint,boolean sleep){var theme=SeasonalCollection.asset(id);if(theme==null)return;new SeasonalPets(p,c,light,tint,sleep).draw(SeasonalCollection.IDS.indexOf(theme.id()),t,theme);}
+}

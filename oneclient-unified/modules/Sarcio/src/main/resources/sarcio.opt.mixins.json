@@ -1,0 +1,47 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.rdh.sarcio.mixin.opt",
+  "compatibilityLevel": "JAVA_8",
+  "plugin": "dev.rdh.sarcio.mixin.SarcioMixinPlugin",
+  "mixins": [
+    "chunksaving.ServerWorldMixin",
+    "fastrandom.EntityMixin",
+    "fastrandom.ItemMixin",
+    "fastrandom.WorldMixin",
+    "worldgen.ChunkMapMixin",
+    "worldgen.MinecraftServerMixin",
+    "worldgen.NetherChunkGeneratorMixin",
+    "worldgen.OverworldChunkGeneratorMixin",
+    "worldgen.ProtoChunkMixin",
+    "worldgen.ServerChunkCacheMixin",
+    "worldgen.VeinFeatureMixin",
+    "worldgen.WorldCarverMixin",
+    "world.WorldChunkMixin",
+    "world.WorldCollisionMixin",
+    "entity.LivingEntityMixin",
+    "entity.WorldChunkAccessor",
+    "entity.TypeInstanceMultiMapAccessor",
+    "util.Long2ObjectHashMapMixin",
+    "util.Vec3iMixin",
+    "entity.SyncedDataMixin",
+    "world.WorldMixin"
+  ],
+  "client": [
+    "resourcepacks.CustomResourcePackMixin",
+    "resourcepacks.BuiltInResourcePackMixin",
+    "resourcepacks.AssetIndexMixin",
+    "resourcepacks.ResourcePacksMixin",
+    "textures.HttpTextureMixin",
+    "world.ClientChunkCacheMixin",
+    "world.ChunkGapLightingAccessor",
+    "MinecraftMixin",
+    "world.WorldAreaCheckMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.1"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "clientVersion": "0.1.48",
+  "publicRevision": 44,
+  "catalogSha256": "37c860634b55312a569288968608d9dce7533a0769880755f7b3171470a209d7",
+  "signatureVerified": true,
+  "assetCount": 38,
+  "packCount": 31,
+  "launcherVersion": "2.9.19",
+  "sourceArchivePublic": true,
+  "retainedWorlds": 7,
+  "retainedNativeEvidence": true,
+  "retainedRuntimeDependencies": 314,
+  "cleanupPostcheckPassed": true,
+  "cleanupErrors": [],
+  "diskFreeIncreaseBytes": 3500924928,
+  "verifiedAt": "2026-11-26T15:16:40.356572+00:00"
+}

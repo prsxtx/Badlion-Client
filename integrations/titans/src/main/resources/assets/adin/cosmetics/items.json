@@ -1,0 +1,1137 @@
+{
+  "format": 1,
+  "designs": [
+    {
+      "id": "beam_sword",
+      "label": "Beam Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/beam_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond": "adin:textures/wardrobe/items/beam_sword/diamond.png",
+        "gold": "adin:textures/wardrobe/items/beam_sword/gold.png",
+        "iron": "adin:textures/wardrobe/items/beam_sword/iron.png",
+        "netherite": "adin:textures/wardrobe/items/beam_sword/netherite.png",
+        "stone": "adin:textures/wardrobe/items/beam_sword/stone.png",
+        "wood": "adin:textures/wardrobe/items/beam_sword/wood.png"
+      },
+      "tintable": true
+    },
+    {
+      "id": "candy_cane_sword",
+      "label": "Candy Cane Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/candy_cane_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond": "adin:textures/wardrobe/items/candy_cane_sword/diamond.png",
+        "gold": "adin:textures/wardrobe/items/candy_cane_sword/gold.png",
+        "iron": "adin:textures/wardrobe/items/candy_cane_sword/iron.png",
+        "netherite": "adin:textures/wardrobe/items/candy_cane_sword/netherite.png",
+        "stone": "adin:textures/wardrobe/items/candy_cane_sword/stone.png",
+        "wood": "adin:textures/wardrobe/items/candy_cane_sword/wood.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "cupid_bow",
+      "label": "Cupid Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/cupid_bow/arrow.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/cupid_bow/bow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/cupid_bow/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/cupid_bow/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/cupid_bow/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/cupid_bow/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/items/cupid_bow/bow.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "cupid_sword",
+      "label": "Cupid Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/cupid_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond": "adin:textures/wardrobe/items/cupid_sword/diamond.png",
+        "gold": "adin:textures/wardrobe/items/cupid_sword/gold.png",
+        "iron": "adin:textures/wardrobe/items/cupid_sword/iron.png",
+        "netherite": "adin:textures/wardrobe/items/cupid_sword/netherite.png",
+        "stone": "adin:textures/wardrobe/items/cupid_sword/stone.png",
+        "wood": "adin:textures/wardrobe/items/cupid_sword/wood.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "dragon_bow",
+      "label": "Dragon Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/dragon_bow/arrow.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/dragon_bow/bow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/dragon_bow/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/dragon_bow/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/dragon_bow/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/dragon_bow/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/items/dragon_bow/bow.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "dragon_sword",
+      "label": "Dragon Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/dragon_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond": "adin:textures/wardrobe/items/dragon_sword/diamond.png",
+        "gold": "adin:textures/wardrobe/items/dragon_sword/gold.png",
+        "iron": "adin:textures/wardrobe/items/dragon_sword/iron.png",
+        "netherite": "adin:textures/wardrobe/items/dragon_sword/netherite.png",
+        "stone": "adin:textures/wardrobe/items/dragon_sword/stone.png",
+        "wood": "adin:textures/wardrobe/items/dragon_sword/wood.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "fire_bow",
+      "label": "Fire Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/fire_bow/arrow.obj"
+        },
+        {
+          "name": "arrow_0",
+          "model": "adin:models/wardrobe/items/fire_bow/arrow_0.obj"
+        },
+        {
+          "name": "arrow_1",
+          "model": "adin:models/wardrobe/items/fire_bow/arrow_1.obj"
+        },
+        {
+          "name": "arrow_2",
+          "model": "adin:models/wardrobe/items/fire_bow/arrow_2.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/fire_bow/bow.obj"
+        },
+        {
+          "name": "bow_0",
+          "model": "adin:models/wardrobe/items/fire_bow/bow_0.obj"
+        },
+        {
+          "name": "bow_1",
+          "model": "adin:models/wardrobe/items/fire_bow/bow_1.obj"
+        },
+        {
+          "name": "bow_2",
+          "model": "adin:models/wardrobe/items/fire_bow/bow_2.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/fire_bow/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/fire_bow/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/fire_bow/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/fire_bow/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/items/fire_bow/bow.png",
+        "bow_0": "adin:textures/wardrobe/items/fire_bow/bow_0.png",
+        "bow_1": "adin:textures/wardrobe/items/fire_bow/bow_1.png",
+        "bow_2": "adin:textures/wardrobe/items/fire_bow/bow_2.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "fire_bow_blue",
+      "label": "Fire Bow Blue",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/arrow.obj"
+        },
+        {
+          "name": "arrow_0",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/arrow_0.obj"
+        },
+        {
+          "name": "arrow_1",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/arrow_1.obj"
+        },
+        {
+          "name": "arrow_2",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/arrow_2.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/bow.obj"
+        },
+        {
+          "name": "bow_0",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/bow_0.obj"
+        },
+        {
+          "name": "bow_1",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/bow_1.obj"
+        },
+        {
+          "name": "bow_2",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/bow_2.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/fire_bow_blue/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow_0": "adin:textures/wardrobe/items/fire_bow_blue/bow_0.png",
+        "bow_1": "adin:textures/wardrobe/items/fire_bow_blue/bow_1.png",
+        "bow_2": "adin:textures/wardrobe/items/fire_bow_blue/bow_2.png",
+        "bow": "adin:textures/wardrobe/items/fire_bow_blue/bow.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "fire_sword",
+      "label": "Fire Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "blade_0",
+          "model": "adin:models/wardrobe/items/fire_sword/blade_0.obj"
+        },
+        {
+          "name": "blade_1",
+          "model": "adin:models/wardrobe/items/fire_sword/blade_1.obj"
+        },
+        {
+          "name": "blade_2",
+          "model": "adin:models/wardrobe/items/fire_sword/blade_2.obj"
+        },
+        {
+          "name": "blade_3",
+          "model": "adin:models/wardrobe/items/fire_sword/blade_3.obj"
+        },
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/fire_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond_0": "adin:textures/wardrobe/items/fire_sword/diamond_0.png",
+        "diamond_1": "adin:textures/wardrobe/items/fire_sword/diamond_1.png",
+        "diamond_2": "adin:textures/wardrobe/items/fire_sword/diamond_2.png",
+        "diamond_3": "adin:textures/wardrobe/items/fire_sword/diamond_3.png",
+        "gold_0": "adin:textures/wardrobe/items/fire_sword/gold_0.png",
+        "gold_1": "adin:textures/wardrobe/items/fire_sword/gold_1.png",
+        "gold_2": "adin:textures/wardrobe/items/fire_sword/gold_2.png",
+        "gold_3": "adin:textures/wardrobe/items/fire_sword/gold_3.png",
+        "iron_0": "adin:textures/wardrobe/items/fire_sword/iron_0.png",
+        "iron_1": "adin:textures/wardrobe/items/fire_sword/iron_1.png",
+        "iron_2": "adin:textures/wardrobe/items/fire_sword/iron_2.png",
+        "iron_3": "adin:textures/wardrobe/items/fire_sword/iron_3.png",
+        "netherite_0": "adin:textures/wardrobe/items/fire_sword/netherite_0.png",
+        "netherite_1": "adin:textures/wardrobe/items/fire_sword/netherite_1.png",
+        "netherite_2": "adin:textures/wardrobe/items/fire_sword/netherite_2.png",
+        "netherite_3": "adin:textures/wardrobe/items/fire_sword/netherite_3.png",
+        "stone_0": "adin:textures/wardrobe/items/fire_sword/stone_0.png",
+        "stone_1": "adin:textures/wardrobe/items/fire_sword/stone_1.png",
+        "stone_2": "adin:textures/wardrobe/items/fire_sword/stone_2.png",
+        "stone_3": "adin:textures/wardrobe/items/fire_sword/stone_3.png",
+        "wood_0": "adin:textures/wardrobe/items/fire_sword/wood_0.png",
+        "wood_1": "adin:textures/wardrobe/items/fire_sword/wood_1.png",
+        "wood_2": "adin:textures/wardrobe/items/fire_sword/wood_2.png",
+        "wood_3": "adin:textures/wardrobe/items/fire_sword/wood_3.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "fire_sword_blue",
+      "label": "Fire Sword Blue",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "blade_0",
+          "model": "adin:models/wardrobe/items/fire_sword_blue/blade_0.obj"
+        },
+        {
+          "name": "blade_1",
+          "model": "adin:models/wardrobe/items/fire_sword_blue/blade_1.obj"
+        },
+        {
+          "name": "blade_2",
+          "model": "adin:models/wardrobe/items/fire_sword_blue/blade_2.obj"
+        },
+        {
+          "name": "blade_3",
+          "model": "adin:models/wardrobe/items/fire_sword_blue/blade_3.obj"
+        },
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/fire_sword_blue/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond_0": "adin:textures/wardrobe/items/fire_sword_blue/diamond_0.png",
+        "diamond_1": "adin:textures/wardrobe/items/fire_sword_blue/diamond_1.png",
+        "diamond_2": "adin:textures/wardrobe/items/fire_sword_blue/diamond_2.png",
+        "diamond_3": "adin:textures/wardrobe/items/fire_sword_blue/diamond_3.png",
+        "gold_0": "adin:textures/wardrobe/items/fire_sword_blue/gold_0.png",
+        "gold_1": "adin:textures/wardrobe/items/fire_sword_blue/gold_1.png",
+        "gold_2": "adin:textures/wardrobe/items/fire_sword_blue/gold_2.png",
+        "gold_3": "adin:textures/wardrobe/items/fire_sword_blue/gold_3.png",
+        "iron_0": "adin:textures/wardrobe/items/fire_sword_blue/iron_0.png",
+        "iron_1": "adin:textures/wardrobe/items/fire_sword_blue/iron_1.png",
+        "iron_2": "adin:textures/wardrobe/items/fire_sword_blue/iron_2.png",
+        "iron_3": "adin:textures/wardrobe/items/fire_sword_blue/iron_3.png",
+        "netherite_0": "adin:textures/wardrobe/items/fire_sword_blue/netherite_0.png",
+        "netherite_1": "adin:textures/wardrobe/items/fire_sword_blue/netherite_1.png",
+        "netherite_2": "adin:textures/wardrobe/items/fire_sword_blue/netherite_2.png",
+        "netherite_3": "adin:textures/wardrobe/items/fire_sword_blue/netherite_3.png",
+        "stone_0": "adin:textures/wardrobe/items/fire_sword_blue/stone_0.png",
+        "stone_1": "adin:textures/wardrobe/items/fire_sword_blue/stone_1.png",
+        "stone_2": "adin:textures/wardrobe/items/fire_sword_blue/stone_2.png",
+        "stone_3": "adin:textures/wardrobe/items/fire_sword_blue/stone_3.png",
+        "wood_0": "adin:textures/wardrobe/items/fire_sword_blue/wood_0.png",
+        "wood_1": "adin:textures/wardrobe/items/fire_sword_blue/wood_1.png",
+        "wood_2": "adin:textures/wardrobe/items/fire_sword_blue/wood_2.png",
+        "wood_3": "adin:textures/wardrobe/items/fire_sword_blue/wood_3.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "ice_bow",
+      "label": "Ice Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/ice_bow/arrow.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/ice_bow/bow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/ice_bow/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/ice_bow/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/ice_bow/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/ice_bow/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/items/ice_bow/bow.png"
+      },
+      "tintable": true
+    },
+    {
+      "id": "ice_sword",
+      "label": "Ice Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/ice_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond": "adin:textures/wardrobe/items/ice_sword/diamond.png",
+        "gold": "adin:textures/wardrobe/items/ice_sword/gold.png",
+        "iron": "adin:textures/wardrobe/items/ice_sword/iron.png",
+        "netherite": "adin:textures/wardrobe/items/ice_sword/netherite.png",
+        "stone": "adin:textures/wardrobe/items/ice_sword/stone.png",
+        "wood": "adin:textures/wardrobe/items/ice_sword/wood.png"
+      },
+      "tintable": true
+    },
+    {
+      "id": "katana_sword",
+      "label": "Katana Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/katana_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond": "adin:textures/wardrobe/items/katana_sword/diamond.png",
+        "gold": "adin:textures/wardrobe/items/katana_sword/gold.png",
+        "iron": "adin:textures/wardrobe/items/katana_sword/iron.png",
+        "netherite": "adin:textures/wardrobe/items/katana_sword/netherite.png",
+        "stone": "adin:textures/wardrobe/items/katana_sword/stone.png",
+        "wood": "adin:textures/wardrobe/items/katana_sword/wood.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "nether_bow",
+      "label": "Nether Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/nether_bow/arrow.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/nether_bow/bow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/nether_bow/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/nether_bow/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/nether_bow/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/nether_bow/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/items/nether_bow/bow.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "nether_sword",
+      "label": "Nether Sword",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/nether_sword/model.obj"
+        }
+      ],
+      "textures": {
+        "diamond": "adin:textures/wardrobe/items/nether_sword/diamond.png",
+        "gold": "adin:textures/wardrobe/items/nether_sword/gold.png",
+        "iron": "adin:textures/wardrobe/items/nether_sword/iron.png",
+        "netherite": "adin:textures/wardrobe/items/nether_sword/netherite.png",
+        "stone": "adin:textures/wardrobe/items/nether_sword/stone.png",
+        "wood": "adin:textures/wardrobe/items/nether_sword/wood.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "tech_bow",
+      "label": "Tech Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/tech_bow/arrow.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/tech_bow/bow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/tech_bow/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/tech_bow/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/tech_bow/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/tech_bow/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/items/tech_bow/bow.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "tech_bow_orange",
+      "label": "Tech Bow Orange",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/tech_bow_orange/arrow.obj"
+        },
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/tech_bow_orange/bow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/tech_bow_orange/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/tech_bow_orange/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/tech_bow_orange/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/tech_bow_orange/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/items/tech_bow_orange/bow.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_abyssal_sword",
+      "label": "Abyssal Regent Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_abyssal/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/abyssal/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/abyssal/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/abyssal/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/abyssal/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/abyssal/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/abyssal/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_abyssal_bow",
+      "label": "Abyssal Regent Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_abyssal/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_abyssal/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_abyssal/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_abyssal/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_abyssal/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_abyssal/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/abyssal/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_honeycourt_sword",
+      "label": "Honey Court Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_honeycourt/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/honeycourt/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/honeycourt/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/honeycourt/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/honeycourt/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/honeycourt/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/honeycourt/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_honeycourt_bow",
+      "label": "Honey Court Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_honeycourt/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_honeycourt/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_honeycourt/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_honeycourt/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_honeycourt/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_honeycourt/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/honeycourt/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_paperdream_sword",
+      "label": "Paper Dreams Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_paperdream/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/paperdream/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/paperdream/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/paperdream/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/paperdream/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/paperdream/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/paperdream/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_paperdream_bow",
+      "label": "Paper Dreams Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_paperdream/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_paperdream/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_paperdream/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_paperdream/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_paperdream/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_paperdream/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/paperdream/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_stormcaller_sword",
+      "label": "Stormcaller Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_stormcaller/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/stormcaller/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/stormcaller/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/stormcaller/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/stormcaller/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/stormcaller/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/stormcaller/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_stormcaller_bow",
+      "label": "Stormcaller Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_stormcaller/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_stormcaller/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_stormcaller/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_stormcaller/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_stormcaller/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_stormcaller/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/stormcaller/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_frostwarden_sword",
+      "label": "Frost Warden Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_frostwarden/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/frostwarden/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/frostwarden/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/frostwarden/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/frostwarden/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/frostwarden/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/frostwarden/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_frostwarden_bow",
+      "label": "Frost Warden Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_frostwarden/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_frostwarden/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_frostwarden/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_frostwarden/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_frostwarden/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_frostwarden/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/frostwarden/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_emberphoenix_sword",
+      "label": "Ember Phoenix Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_emberphoenix/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/emberphoenix/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/emberphoenix/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/emberphoenix/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/emberphoenix/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/emberphoenix/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/emberphoenix/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_emberphoenix_bow",
+      "label": "Ember Phoenix Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_emberphoenix/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_emberphoenix/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_emberphoenix/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_emberphoenix/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_emberphoenix/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_emberphoenix/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/emberphoenix/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_moonlotus_sword",
+      "label": "Moon Lotus Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_moonlotus/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/moonlotus/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/moonlotus/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/moonlotus/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/moonlotus/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/moonlotus/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/moonlotus/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_moonlotus_bow",
+      "label": "Moon Lotus Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_moonlotus/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_moonlotus/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_moonlotus/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_moonlotus/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_moonlotus/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_moonlotus/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/moonlotus/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_clockwork_sword",
+      "label": "Clockwork Reverie Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_clockwork/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/clockwork/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/clockwork/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/clockwork/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/clockwork/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/clockwork/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/clockwork/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_clockwork_bow",
+      "label": "Clockwork Reverie Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_clockwork/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_clockwork/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_clockwork/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_clockwork/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_clockwork/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_clockwork/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/clockwork/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_ghostlight_sword",
+      "label": "Ghostlight Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_ghostlight/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/ghostlight/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/ghostlight/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/ghostlight/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/ghostlight/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/ghostlight/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/ghostlight/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_ghostlight_bow",
+      "label": "Ghostlight Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_ghostlight/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_ghostlight/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_ghostlight/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_ghostlight/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_ghostlight/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_ghostlight/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/ghostlight/palette.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_coralreef_sword",
+      "label": "Coral Reef Blade",
+      "kind": "sword",
+      "parts": [
+        {
+          "name": "model",
+          "model": "adin:models/wardrobe/items/atelier_coralreef/model.obj"
+        }
+      ],
+      "textures": {
+        "wood": "adin:textures/wardrobe/atelier/coralreef/wood.png",
+        "stone": "adin:textures/wardrobe/atelier/coralreef/stone.png",
+        "iron": "adin:textures/wardrobe/atelier/coralreef/iron.png",
+        "gold": "adin:textures/wardrobe/atelier/coralreef/gold.png",
+        "diamond": "adin:textures/wardrobe/atelier/coralreef/diamond.png",
+        "netherite": "adin:textures/wardrobe/atelier/coralreef/netherite.png"
+      },
+      "tintable": false
+    },
+    {
+      "id": "atelier_coralreef_bow",
+      "label": "Coral Reef Bow",
+      "kind": "bow",
+      "parts": [
+        {
+          "name": "bow",
+          "model": "adin:models/wardrobe/items/atelier_coralreef/bow.obj"
+        },
+        {
+          "name": "arrow",
+          "model": "adin:models/wardrobe/items/atelier_coralreef/arrow.obj"
+        },
+        {
+          "name": "string_0",
+          "model": "adin:models/wardrobe/items/atelier_coralreef/string_0.obj"
+        },
+        {
+          "name": "string_1",
+          "model": "adin:models/wardrobe/items/atelier_coralreef/string_1.obj"
+        },
+        {
+          "name": "string_2",
+          "model": "adin:models/wardrobe/items/atelier_coralreef/string_2.obj"
+        },
+        {
+          "name": "string_3",
+          "model": "adin:models/wardrobe/items/atelier_coralreef/string_3.obj"
+        }
+      ],
+      "textures": {
+        "bow": "adin:textures/wardrobe/atelier/coralreef/palette.png"
+      },
+      "tintable": false
+    }
+  ]
+}

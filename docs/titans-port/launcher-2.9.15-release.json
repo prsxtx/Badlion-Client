@@ -1,0 +1,10 @@
+{
+  "launcherVersion": "2.9.15",
+  "installerSignatureVerified": true,
+  "builtBinarySha256": "3d4668104e5517eaa6b9617e566ff78e0b9c3841177acc6d9bb4d3b17b33c673",
+  "installerSha256": "639224c72a500cfad4f60fd372bfdf165e3e60a3f42141b8348a1bbedc80555f",
+  "manifestSha256": "2ff7d7706f870e62e342cb51d6322ceb02d2c6dfe8e122b8017d282819c5b754",
+  "publicHttpsVerified": true,
+  "authenticationFlow": "Microsoft system browser, with existing device-code fallback.",
+  "realMicrosoftAccountTested": false
+}

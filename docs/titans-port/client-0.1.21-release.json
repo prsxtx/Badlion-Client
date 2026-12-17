@@ -1,0 +1,54 @@
+{
+  "clientVersion": "0.1.21",
+  "revision": 19,
+  "signatureVerified": true,
+  "catalogSha256": "6dd846778ab0df6a7a29016c24db66f1ad78aa7b12b94d8c33c3ec9f0b0b8560",
+  "assetCount": 38,
+  "addedCapes": 1363,
+  "animatedCapes": 909,
+  "capeFrames": 12908,
+  "skippedCapes": {
+    "already imported or identical source": 42,
+    "unsupported atlas": 59,
+    "identical decoded cape": 9
+  },
+  "mutedWorldTestsPassed": 7,
+  "publicCapeCatalogVerified": true,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sha256": "5e9ef34b28d8fd610aca53ea0ac7e543b2ae445ccd2dc5323fce74f89bba4072"
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sha256": "12aa9b6d4cf5774e9848a963a143ad588de91f80ae6b139459a0fae254d96d1c"
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sha256": "15627c51154a00d2aee48c76243e2217d57551801b656d08681ec29f21f58e50"
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sha256": "728d9967c1f1bb987ae92d4ffb42f1e271713ef66d23b081bfafa140358564a6"
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sha256": "3d75dbf6603af038681ba45aaee3ed2250045eb3deb427d7e289338e5a037aa4"
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sha256": "22f03003349a1e96b8236484c0dea9f1af3a43f1534c803968a4cfacf8115ba5"
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sha256": "6d432bc2b2c7a792ab97d120c3b5a399bdfe9aabb4d65bcaa9a7c3b7330d0602"
+    }
+  ]
+}

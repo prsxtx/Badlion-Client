@@ -1,0 +1,130 @@
+service.tar.gz: OK
+time="2026-11-16T12:03:45+01:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+#0 building with "default" instance using docker driver
+
+#1 [cosmetics internal] load build definition from Dockerfile
+#1 transferring dockerfile: 843B 0.1s done
+#1 DONE 0.1s
+
+#2 [cosmetics internal] load metadata for docker.io/library/node:24-alpine
+#2 DONE 1.9s
+
+#3 [cosmetics internal] load .dockerignore
+#3 transferring context: 118B done
+#3 DONE 0.1s
+
+#4 [cosmetics internal] load build context
+#4 DONE 0.0s
+
+#5 [cosmetics 1/7] FROM docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#5 resolve docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#5 resolve docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 0.2s done
+#5 DONE 0.3s
+
+#5 [cosmetics 1/7] FROM docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#5 DONE 0.3s
+
+#6 [cosmetics 2/7] WORKDIR /app
+#6 CACHED
+
+#4 [cosmetics internal] load build context
+#4 transferring context: 31.82MB 3.2s done
+#4 DONE 3.2s
+
+#7 [cosmetics 3/7] COPY --chown=node:node staff-cosmetics.mjs ./
+#7 DONE 0.6s
+
+#8 [cosmetics 4/7] COPY --chown=node:node staff-art ./staff-art
+#8 DONE 1.1s
+
+#9 [cosmetics 5/7] COPY --chown=node:node package.json server.mjs private-sync.mjs premium.mjs holograms.mjs ranks.mjs friends.mjs sprays.mjs configs.mjs community.mjs config-schema.json config-templates.json catalog.json seasonal.mjs seasonal.json package-lock.json launcher-social.mjs cosmetic-activity.mjs ./
+#9 DONE 0.8s
+
+#10 [cosmetics 6/7] RUN npm ci --omit=dev --ignore-scripts
+#10 6.189
+#10 6.189 added 1 package, and audited 2 packages in 5s
+#10 6.200
+#10 6.200 found 0 vulnerabilities
+#10 6.215 npm notice
+#10 6.215 npm notice New major version of npm available! 11.19.1 -> 12.2.2
+#10 6.215 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+#10 6.215 npm notice To update run: npm install -g npm@12.2.2
+#10 6.215 npm notice
+#10 DONE 6.9s
+
+#11 [cosmetics 7/7] RUN mkdir /app/data && chown node:node /app/data
+#11 DONE 3.7s
+
+#12 [cosmetics] exporting to image
+#12 exporting layers
+#12 exporting layers 6.1s done
+#12 exporting manifest sha256:d1901478e6fdce7b9c63811d715e9f52ba79c287e3869bf01056a26febb176f1 0.1s done
+#12 exporting config sha256:11523c9137dd5f2feeed5659bf6fc23259aa2dc6c6a8f256828306662cfcf376 0.1s done
+#12 exporting attestation manifest sha256:c2b520e07e5bb667e1c44d251fa03d72c8dabcdc0d8b55701305d288ce6f23be 0.1s done
+#12 exporting manifest list sha256:b754b624c69e3f8105ecb2927eab123da4e2493b777592c039c72326ba89b611
+#12 exporting manifest list sha256:b754b624c69e3f8105ecb2927eab123da4e2493b777592c039c72326ba89b611 0.1s done
+#12 naming to docker.io/library/adin-cosmetics-cosmetics:latest done
+#12 unpacking to docker.io/library/adin-cosmetics-cosmetics:latest
+#12 unpacking to docker.io/library/adin-cosmetics-cosmetics:latest 1.8s done
+#12 DONE 8.7s
+
+#13 [cosmetics] resolving provenance for metadata file
+#13 DONE 0.2s
+ cosmetics  Built
+✔ emote start and stop wake only subscribed players while heartbeat updates stay silent (36.21332ms)
+✔ cancellation, late subscriptions and service restart recover without replaying expired actions (9.851262ms)
+✔ private sync authenticates the owner, verifies bytes and rejects stale revisions (4240.131495ms)
+✔ complete sets and bounded pet styling roundtrip while legacy profiles remain supported (2442.956823ms)
+✔ private staff capes and shields enforce viewer and wearer roles with immediate server revocation (306.613429ms)
+✔ cosmetic activity delivers short actions independently from wardrobe refreshes (2034.014672ms)
+✔ actual HTTP service blocks future profiles and sprays, then unlocks without restarting (2404.640638ms)
+✔ all ten Atelier collections and all ten emotes roundtrip between verified Minecraft users (1435.054172ms)
+✔ inline hologram formats are shared by regular verified accounts (1738.411491ms)
+✔ premium HTTP protects private actions while verified accounts can publish any released cosmetic (2183.472052ms)
+✔ holograms normalize colors and persist across rank expiry until explicitly cleared (1571.392286ms)
+✔ community HTTP routes authenticate accounts and reserve report/verification actions for administrators (1793.252517ms)
+✔ account state is bound to the verified session without publishing or leaking another identity (2035.51347ms)
+✔ account state immediately reflects rank expiry and separately granted premium time (2190.666208ms)
+✔ public health/catalog and two independent Minecraft identities exchange selections (1519.117579ms)
+✔ unauthenticated, forged, mismatched and replayed authentication are rejected (1852.107082ms)
+✔ authentication cannot write or delete another UUID supplied in a request body (4208.63723ms)
+✔ strict allowlist, ranges, JSON, UUIDs and batch bounds (3516.859579ms)
+✔ challenge expiry, upstream identity failures and session expiry (4721.158725ms)
+✔ inactive mod profiles disappear after two minutes (2620.403585ms)
+✔ atomic persistence, concurrent updates, restart and no tokens in storage (6319.591839ms)
+✔ corrupt storage is not silently overwritten and failed saves roll back (4920.833139ms)
+✔ rate limit cannot be bypassed with a forged proxy header by default (1577.009528ms)
+✔ ranks require the separate administrator key and cannot be forged by cosmetic clients (2191.097707ms)
+✔ temporary ranks expire to user, permanent ranks persist, and absent mod users have no badge (2358.433791ms)
+✔ rank validation, separate atomic persistence and restart do not expose administrator keys (3110.268274ms)
+✔ failed rank persistence preserves the previous grant and queued concurrent grants survive restart (75.49033ms)
+✔ wardrobe v4 shares hats, buddies, colors, material-specific items and bounded emote ages (2622.672726ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 67165.391365
+ Container adin-cosmetics-cosmetics-1  Recreate
+ Container adin-cosmetics-cosmetics-1  Recreated
+ Container adin-cosmetics-cosmetics-1  Starting
+ Container adin-cosmetics-cosmetics-1  Started
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:8080
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+    errno: -111,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 8080
+  }
+}
+
+Node.js v24.22.3
+READY - Private staff cosmetics v19. Rollback: bash /root/badlion-before-staff-cosmetics-U6lQaQOh/rollback.sh

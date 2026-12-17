@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/CCBlueX/Minecraft-Agent",
+  "commit": "0abf69ac35157f33348310326017f4e3fea6b95f",
+  "sourceStatus": "Pinned common library bundled in published 0.1.48; native adapters verified on seven versions",
+  "license": "GPL-3.0-or-later",
+  "library": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\integrations\\liquidbounce\\minecraft-agent\\common\\build\\libs\\minecraft-agent-common-1.0.0-SNAPSHOT.jar",
+  "sha256": "36ac3d88f63e5d5833568ec68c3fc0f0ff539ee4f884565f532300625bbfb73d",
+  "buildLog": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-agent-common-build.log",
+  "buildPassed": true,
+  "includedInClient": true,
+  "clientReleasePublished": true,
+  "clientVersion": "0.1.48",
+  "correspondingSources": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.48-sources.zip"
+}

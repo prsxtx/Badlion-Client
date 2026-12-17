@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+
+  "id": "legacy-skin-layers",
+  "version": "${version}",
+  "name": "LegacySkinLayers",
+  "description": "Three dimensional skin layers for Fabric 1.8.9.",
+
+  "authors": [
+    {
+      "name": "Lunasa (ohlunasa)",
+      "contact": {
+        "email": "me@lunasa.dev",
+        "homepage": "https://lunasa.dev"
+      }
+    }
+  ],
+
+  "license": "GPL-3.0-only",
+  "icon": "assets/legacy-skin-layers/icon.png",
+  "environment": "client",
+
+  "entrypoints": {
+    "client-init": [
+      "org.polyfrost.skinlayers.SkinLayersEntrypoint"
+    ]
+  },
+
+  "mixins": [
+    "legacy-skin-layers.mixins.json"
+  ],
+
+  "depends": {
+    "minecraft": "1.8.9",
+    "fabricloader": ">=0.18.0",
+    "osl-config": ">=0.6.0",
+    "osl-entrypoints": ">=0.6.0"
+  }
+}

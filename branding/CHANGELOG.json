@@ -1,0 +1,78 @@
+[
+  {
+    "version": "2.9.22",
+    "body": "### BAC moderation\n\n- Before the BAC preview starts, the launcher checks the account and its Badlion-specific Windows installation identifier.\n- Launcher Admins and Owners can generate a one-time code in the BAC tab to link their Discord account with /bac link."
+  },
+  {
+    "version": "2.9.21",
+    "body": "### BAC preview for Windows\n\n- Download and update the signed BAC preview for all seven Minecraft versions from the BAC tab.\n- Use Play preview to start a separate installation with its own worlds and settings. The verified runtime is Oracle OpenJDK 25+36-3489.\n- The 26.3 preview uses the Minecraft main menu while the Badlion menu crash is being investigated."
+  },
+  {
+    "version": "2.9.20",
+    "body": "### Profiles, downloads and support\n\n- Optional sync of supported mod/HUD settings with conflict handling and receiver consent.\n- Prioritized download queue with pause/resume and verified full-download fallback for delta updates.\n- Explicit selection of a signed, reviewed rollback client; cache budget preserves linked runtime dependencies.\n- Local screenshot cropping, redaction and captions; bounded support export removes credentials.\n- Dependencies and conflicts are checked before manually activating local mods.\n\n### In Arbeit\n\nReplay-System: Momentan noch in Arbeit."
+  },
+  {
+    "version": "2.9.19",
+    "body": "### Account ranks\n\n- Displays all eleven Badlion ranks, including Beta, VIP, Insider+ and Owner.\n- Uses the same rank IDs as the Discord rank command and keeps the current account, freshness and expiry checks."
+  },
+  {
+    "version": "2.9.14",
+    "body": "### Local game profiles\n\n- Mod settings, HUD layouts and in-game configuration profiles stay on this computer.\n- Automatic cloud sync excludes these files and does not restore them from older backups.\n- Older cloud snapshots are cleaned when retrieved. Minecraft options and UUID-bound cosmetic appearances retain their existing behavior."
+  },
+  {
+    "version": "2.9.13",
+    "body": "### Keyboard navigation\n\n- Alt+1, Alt+2 and Alt+3 work while a search field is focused without changing its text.\n- AltGr remains available for typing. Dialogs keep control of their keyboard input."
+  },
+  {
+    "version": "2.9.12",
+    "body": "### Launcher\n\n- Checks game files before play and offers repair or Java settings when startup fails.\n- Resumes interrupted downloads for files with a known size and checksum. Shows transfer speed and data remaining.\n- Shows confirmed account ranks and disk usage for worlds, resources, and temporary files.\n- Adds keyboard controls for version selection, search, and settings.\n- Displays Badlion service availability and planned maintenance."
+  },
+  {
+    "version": "2.9.11",
+    "body": "### Minecraft startup\n\n- Fixed Minecraft starting without Badlion Client on Windows.\n- Existing installations are repaired automatically before launch; managed folders remain hidden."
+  },
+  {
+    "version": "2.9.10",
+    "body": "### Chat\n\n- Removed the upstream staff welcome group from the inbox and notifications.\n- Groups have a visible Leave group button. Failed requests keep the conversation open.\n\n### Discord\n\n- Rich Presence shows Playing Minecraft with the version, on the joined server address, and the server icon with a small Badlion badge.\n- Menus and singleplayer show the Badlion logo."
+  },
+  {
+    "version": "2.9.9",
+    "body": "### Launcher\n\n- API, Storage and Developer options are available only to currently verified administrators, including settings search and direct navigation.\n- Managed mod files and their cache folders are hidden in Windows Explorer after installation and updates."
+  },
+  {
+    "version": "2.9.8",
+    "body": "### Cloud sync\n\n- Badlion profiles now sync private settings through the Badlion service using the signed-in Minecraft account."
+  },
+  {
+    "version": "2.9.7",
+    "body": "### Launcher\n\n- Removed the Mods tab and loader version picker from managed profiles.\n- Signed-in accounts use automatic cloud sync for installed Badlion versions.\n- The launcher checks the selected Microsoft account for a confirmed rank.\n- Badlion can share the server list, compatible options and resource packs with Minecraft.\n- Renamed local launcher metadata files to Badlion."
+  },
+  {
+    "version": "2.9.6",
+    "body": "### Badlion branding\n\n- Launcher settings refer to Badlion Config consistently.\n- Outdated downloaded translations fall back to the current Badlion text."
+  },
+  {
+    "version": "2.9.5",
+    "body": "### Cosmetics\n\n- Removed the Cosmetics tab from the launcher navigation. Open Cosmetics inside Badlion Client to use the free client collection.\n\n### Badlion Anti-Cheat\n\n- Added Minecraft 1.8.9 verification through a dedicated holding lobby."
+  },
+  {
+    "version": "2.9.4",
+    "body": "### Version selection\n\n- Pick a Badlion version directly on Home using the version menu above Play. The gear opens that version's settings.\n- Version cards and details show the Badlion name without a loader label."
+  },
+  {
+    "version": "2.9.3",
+    "body": "### Setup\n\n- Setup goes from sign-in to appearance settings. Badlion versions use the approved mod catalog automatically.\n- Optional mod offers are available to verified administrators.\n\n### Launcher\n\n- The Badlion Launcher changelog is available offline.\n- Discord Rich Presence uses the adin Client application with the Minecraft version and elapsed time."
+  },
+  {
+    "version": "2.9.2",
+    "body": "### Updates\n\n- Signed launcher and mod updates are checked on startup and every three minutes.\n- Managed profiles receive mod updates while idle.\n- Windows Explorer hides the managed mod folders and package cache by default."
+  },
+  {
+    "version": "2.9.1",
+    "body": "### Cosmetics\n\n- Wardrobe was renamed to Cosmetics. Cosmetic cards show cape artwork, covers, or a model preview."
+  },
+  {
+    "version": "2.9.0",
+    "body": "### Badlion Launcher\n\n- Versions lists the seven managed Badlion profiles.\n- The launcher uses signed update channels for Windows releases and the managed mod catalog."
+  }
+]

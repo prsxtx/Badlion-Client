@@ -1,0 +1,19 @@
+// Class-transformation audits only: Fabric JUnit prepares a loader, never launches the game loop.
+allprojects {
+    pluginManager.withPlugin('java') {
+        dependencies.add('testRuntimeOnly', 'org.junit.platform:junit-platform-launcher:6.1.3')
+    }
+}
+gradle.projectsEvaluated {
+    gradle.rootProject.allprojects.each { p ->
+        p.tasks.withType(Test).configureEach {
+            classpath = p.sourceSets.test.runtimeClasspath + p.files(System.getProperty('oneclient.unified.runtime'))
+            def auditFolder = new File(p.rootProject.projectDir, '../../build/runtime/mixin-audits/' + p.name)
+            doFirst { auditFolder.mkdirs() }
+            workingDir auditFolder
+            environment 'LOCALAPPDATA', new File(auditFolder, 'local-app-data').absolutePath
+            systemProperty 'java.awt.headless', 'true'
+            maxParallelForks = 1
+        }
+    }
+}

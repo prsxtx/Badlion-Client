@@ -1,0 +1,75 @@
+{
+  "clientVersion": "0.1.37",
+  "revision": 35,
+  "signatureVerified": true,
+  "catalogSha256": "b8d0ed6a2952531f34dabf953a4fe14791a5f202008b56623adc879e3d820dbd",
+  "assetCount": 38,
+  "mutedWorldTestsPassed": 7,
+  "rollbackVersion": "0.1.35",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.37",
+      "sha256": "516696a8db0c7006f496d490388287f1891768af83b0e55a2652ec4b8a638f0f",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.37",
+      "sha256": "476b3dc6246b6c619e941e68b8b1428db2235427cc89ff586d45f67bef99d12e",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.37",
+      "sha256": "6aa27e4be827a87ca2602daaa9a2030994a65cc58e09e399a56e287182a2d785",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.37",
+      "sha256": "e22089002078819161c70d207c1dda61b665490f2d7e7b9fab259535cb6bb549",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": true,
+      "individualUnequipPassed": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.37",
+      "sha256": "55dfe809d9b9450294fdcba889ba7898e95ff6b92593de41022a00a7a30d5ee4",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.37",
+      "sha256": "1e6c585f6fdea1c545bf496786796d0490a42b97e29b2cb4781ffd10ad28f88f",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.37",
+      "sha256": "7d174cd7a98a70aefb03254c1614a053849b50f88c1d91fba93bec6007d8811e",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true
+    }
+  ],
+  "realMicrosoftAccountTested": false
+}

@@ -1,0 +1,147 @@
+{
+  "clientVersion": "0.1.44",
+  "revision": 40,
+  "signatureVerified": true,
+  "catalogSha256": "3d11b27cb67527a0490625ce510ef78cda052fc1b2b0b1279e8041e34a3ef37b",
+  "assetCount": 38,
+  "mutedWorldTestsPassed": 7,
+  "rollbackVersion": "0.1.43",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.44",
+      "sha256": "9229c6c166fb03c2dee19bc5b0bf901d18b4f5edb0997576394606960ba5193d",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.44",
+      "sha256": "f3df795f4da533fea755dc0c3120a93f776c79283fa5a514c57fc1b09df9ef90",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.44",
+      "sha256": "80694840f2a53cb69c1b782be6a8ce8138aedd87b68c92cdf2ea142ca7210812",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.44",
+      "sha256": "8772dd8e6eb803d6b1a450f22b60b409c8b5295f3beef7c66e412095b0c6e4c7",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": true,
+      "individualUnequipPassed": true,
+      "keepSprintRestoredVersion": "0.1.37",
+      "keepSprintSharedWorldPassed": true,
+      "keepSprintAbsentServerPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.44",
+      "sha256": "879938e3049171f6496886c8daf2eead56fc7b5b25795afc39f81e27fdfd80b1",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.44",
+      "sha256": "f61ae68fc23094a8c22142c7855e01d97a4bd3c8606227b275dac5d086943ad0",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.44",
+      "sha256": "8867979c9e367d9db560a41b7689c85ca914e6e0d8abcaeaecc40b7a2b849b1e",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    }
+  ],
+  "realMicrosoftAccountTested": false,
+  "updatedWorldTestsPassed": 7,
+  "keepSprintSettings": {
+    "enabled": true,
+    "vanillaCombatMovement": false,
+    "role": "admin"
+  },
+  "keepSprintTestScope": "isolated native attack with simulated shared-world and absent-server states",
+  "adminMultiplayerTestScope": "isolated native client attack and incoming motion/explosion packets with simulated external-server context",
+  "comboWindowMillis": {
+    "default": 750,
+    "minimum": 100,
+    "maximum": 3000
+  },
+  "legacyComboConfirmation": "1.8.9 hurt event correlated to a recent own attack; attacker identity is unavailable in this protocol",
+  "adminOptionsTestScope": "native damage-event confirmation and timeout, settings filters, keys, packet impulses, explosions, profiles and access checks",
+  "rankCount": 11,
+  "ownerInheritsAdmin": true,
+  "rankOwnerServiceDeployment": {
+    "deployed": true,
+    "sourceFiles": {
+      "ranks.mjs": {
+        "before": "f15379b138a19966a64fec3267d2b48f06f430b99c1cf56e253b5209a705a161",
+        "after": "9b4a44f956b133dd155718273495f74a6a844017b93c8bd289a71afebd21e711"
+      },
+      "premium.mjs": {
+        "before": "58d14acabee05b10fcb80400e408b92fcabe7e79350ec934d30a4f003bc8537f",
+        "after": "023a5fcdb32d08c19fe1c9ceda2ff32421d24a0f4b82768060211b4c66ab2619"
+      },
+      "holograms.mjs": {
+        "before": "b1a6da510e86780899f6700ba0ff43bbc91a595e5738a2ed672e7470677c6829",
+        "after": "f43c5ca7e66e5d955b88e14c408e39973842ddf91ed384986f0645e41925e3f9"
+      },
+      "staff-cosmetics.mjs": {
+        "before": "f45154a594793d07aa3925e0abda4bee7607e4f128fd99f39d7aa0a407c55e9c",
+        "after": "96f0b374b9fb4f3cf453b105ea8c86fdcddbddd10a886c9f2b44ef8169afb923"
+      }
+    },
+    "rankCount": 11,
+    "ownerInheritsAdmin": true,
+    "isolatedHttpChecksPassed": true,
+    "remoteBackup": "/root/badlion-rank-owner-20261123-42389e364cd6/before.tar.gz",
+    "checkedAt": "2026-11-23T18:12:48Z",
+    "publicHealthVerified": true,
+    "publicRankCatalogVerified": true,
+    "unauthenticatedPrivateAccessDenied": true,
+    "liveSourceHashesVerified": true
+  },
+  "rankOwnerTestScope": "native glyph fonts, textures, TAB and nametag paths, confirmed Owner authorization and expiry fixtures across seven versions"
+}

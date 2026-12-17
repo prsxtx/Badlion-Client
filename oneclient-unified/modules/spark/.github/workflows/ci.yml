@@ -1,0 +1,54 @@
+name: Build Gradle
+
+on:
+  push:
+    branches:
+      - 'legacy-1.8.9'
+    tags:
+      - '*\+mc1.8.9'
+  pull_request:
+    branches:
+      - 'legacy-1.8.9'
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  build-gradle:
+    strategy:
+      matrix:
+        os: [ubuntu-latest] # , windows-latest, macos-latest]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate Gradle wrapper
+        uses: gradle/actions/wrapper-validation@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '25'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Run build and tests with Gradle wrapper
+        run: ./gradlew :spark-ornithe:test :spark-ornithe:build
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v7
+        if: matrix.os == 'ubuntu-latest'
+        with:
+          name: jars
+          path: |
+            spark-ornithe/build/libs/spark-1.*-*.jar
+          archive: false
+          if-no-files-found: error

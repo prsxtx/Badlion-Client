@@ -1,0 +1,25 @@
+{
+  "snapshotId": "5097f905fab84580a5966860744b4351",
+  "sources": {
+    "server.mjs": "55f6d3224167b46e47bbe3d9293017ab3be9d93f099a18aef3290e1ef6f4a202",
+    "Dockerfile": "24d9094a43025203060c48a356b393ab0cce46d39e0184ad08ea3acc6b72a1ac",
+    "package.json": "0c702d044f0cf80e6e4bb4178344ccd10bb8a85fa932d96d7e277a1c5ab4f324",
+    "package-lock.json": "f681d052d5cad7c9a67d3b36754dca3e7bb887b868f3a4b50bb42bf26cf2b717",
+    "catalog.json": "4cc8b3a01f30c751e30401130ecde60615e6df3acdf5eae09a2c28ca7842331a",
+    "ranks.mjs": "61812ac2e418c5355ae5d0f7285e87688ca82e76cf7c2c54a8c9235552bfb72a",
+    "friends.mjs": "87d8ebe0c4fe5b7fc5460e9f16f25b18d71d95ad2e22f7cf4e5c268d4a8ab6f8",
+    "sprays.mjs": "bcf7cb828ec6dae31c3d9473cfab8d20b9dbf9a148d3521fae287b0a8341a300",
+    "configs.mjs": "d9b6e7a2e8ad5530a465445303427ba5b36d581510592534fabc5b98008db722",
+    "community.mjs": "a3d5e1fcc806729fd6f4e16d5ada3588c6ee6da56c9261738bf560e297f5b598",
+    "holograms.mjs": "b1a6da510e86780899f6700ba0ff43bbc91a595e5738a2ed672e7470677c6829",
+    "premium.mjs": "58d14acabee05b10fcb80400e408b92fcabe7e79350ec934d30a4f003bc8537f",
+    "private-sync.mjs": "ff5141600882d9785ae849113f283af4374ed641ff297cfae62054099d21c0a8",
+    "launcher-social.mjs": "0115b649c763cb878057edccc9f22c8ba56dc28556a6d70fc47fff68d4856d53",
+    "cosmetic-activity.mjs": "1ad36bc1df0ef8ee8ca36f2988a19c1fb89d4961432584cbc333219367207c2c",
+    "config-schema.json": "fd48bf4540217abc620e9e36cc8c421b6769a544e8732c7ccb9e4165aa12e73d",
+    "config-templates.json": "740eefe6bde3811c170e1e80ee55f7ed1b86b671e81302b6fc2bb459e64dd8a3",
+    "seasonal.mjs": "a5adad1989f2bd675faba29be804f37b5312ec5a4516299b38596add15064e62",
+    "seasonal.json": "66ecb2010043d4ec29ad11241ab479e4e591b6c660bcd49d9e4a3405a56c03a7",
+    ".dockerignore": "1fe47b148d319d37aa0496e3add44758523778c135b6b8c262c58f2603aff134"
+  }
+}

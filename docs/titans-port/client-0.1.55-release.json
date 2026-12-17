@@ -1,0 +1,253 @@
+{
+  "clientVersion": "0.1.55",
+  "revision": 51,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "d927522236b3dea15a336d89d787218726096b1960208c246d011f92d4b0f8eb",
+  "verifiedAt": "2026-12-05T21:08:12.298218+00:00",
+  "assetCount": 38,
+  "packCount": 31,
+  "rollbackVersion": "0.1.48",
+  "baselineVersion": "0.1.54",
+  "versions": [
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.55",
+      "artifact": "D:\\Badlion-Builds\\0.1.55\\Badlion-Client-26.3-fabric-0.1.55.jar",
+      "sha256": "b7563451690d3266f417da8c11808f107e20c598bb7c399d4510663fb54063a3",
+      "sourceBuildVerified": true,
+      "nativeScrollbarUiVerified": false,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticCard$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$1$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$2.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$3.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$4.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansSprayTile$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt.class"
+      ]
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.55",
+      "artifact": "D:\\Badlion-Builds\\0.1.55\\Badlion-Client-26.1.2-fabric-0.1.55.jar",
+      "sha256": "89400318eb0d75537aa12ed975c7b2afb46ad88c159cbd6bcbbc4952ccf1a875",
+      "sourceBuildVerified": true,
+      "nativeScrollbarUiVerified": false,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticCard$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$1$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$2.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$3.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$4.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansSprayTile$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.55",
+      "artifact": "D:\\Badlion-Builds\\0.1.55\\Badlion-Client-1.21.11-fabric-0.1.55.jar",
+      "sha256": "e7e4d220f5cb6d214a4839122876023010298f9d82d4de1744b7d48b93a84b75",
+      "sourceBuildVerified": true,
+      "nativeScrollbarUiVerified": false,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticCard$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$1$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$2.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$3.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$4.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansSprayTile$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.55",
+      "artifact": "D:\\Badlion-Builds\\0.1.55\\Badlion-Client-1.21.10-fabric-0.1.55.jar",
+      "sha256": "f600bf9b0340f333205245ecf25a8033911ff3a5df94098761bc23a39cc24895",
+      "sourceBuildVerified": true,
+      "nativeScrollbarUiVerified": false,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticCard$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$1$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$2.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$3.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$4.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansSprayTile$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.55",
+      "artifact": "D:\\Badlion-Builds\\0.1.55\\Badlion-Client-1.21.1-fabric-0.1.55.jar",
+      "sha256": "322e631e4884f808a28f1e6c512cb199790e622dd98d22d436bffcb7fa633934",
+      "sourceBuildVerified": true,
+      "nativeScrollbarUiVerified": false,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticCard$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$1$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$2.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$3.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$4.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansSprayTile$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt.class"
+      ]
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.55",
+      "artifact": "D:\\Badlion-Builds\\0.1.55\\Badlion-Client-1.8.9-ornithe-0.1.55.jar",
+      "sha256": "4b689139f02acfca6eab38cf4db1e6024b5e590b559b3c0c10dd06c0d9f9f810",
+      "sourceBuildVerified": true,
+      "nativeScrollbarUiVerified": false,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticCard$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$1$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$2.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$3.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$4.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansSprayTile$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt.class"
+      ]
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.55",
+      "artifact": "D:\\Badlion-Builds\\0.1.55\\Badlion-Client-26.2-fabric-0.1.55.jar",
+      "sha256": "be71f3d169346f48a9f85bbb07b44529aee40607217edf6f9070ea4e4750ed73",
+      "sourceBuildVerified": true,
+      "nativeScrollbarUiVerified": true,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticCard$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$1$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$1$1$1$1$2$1$1$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$2.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$3.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansCosmeticGrid$lambda$0$1$0$0$$inlined$items$default$4.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt$TitansSprayTile$art$2$1.class",
+        "org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGridKt.class"
+      ]
+    }
+  ],
+  "correspondingSources": {
+    "artifact": "D:\\Badlion-Builds\\0.1.55\\sources\\Badlion-Client-0.1.55-sources.zip",
+    "files": 3156,
+    "size": 117294673,
+    "sha256": "62301ee9fde7165ce16cc7e45c49fa3351932968275cca2b300a179b096962d8",
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.55-sources.zip",
+    "httpsVerified": true,
+    "canonicalVerification": {
+      "canonicalUrl": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.55-sources.zip",
+      "sha256": "62301ee9fde7165ce16cc7e45c49fa3351932968275cca2b300a179b096962d8",
+      "httpsVerified": true
+    }
+  },
+  "nativeEvidence": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\cosmetics-scrollbar\\native-validation.json",
+  "nativeEvidenceSha256": "95e8cf951a59ce3397f76062e3b843876bad4e807670a0bb108122ce6ea1a121",
+  "sourceByteChecks": {
+    "passed": true,
+    "versions": [
+      {
+        "minecraft": "26.3",
+        "passed": true,
+        "nativeClasses": 9,
+        "sha256": "b7563451690d3266f417da8c11808f107e20c598bb7c399d4510663fb54063a3",
+        "unrelatedCompressedEntriesPreserved": true
+      },
+      {
+        "minecraft": "26.1.2",
+        "passed": true,
+        "nativeClasses": 9,
+        "sha256": "89400318eb0d75537aa12ed975c7b2afb46ad88c159cbd6bcbbc4952ccf1a875",
+        "unrelatedCompressedEntriesPreserved": true
+      },
+      {
+        "minecraft": "1.21.11",
+        "passed": true,
+        "nativeClasses": 9,
+        "sha256": "e7e4d220f5cb6d214a4839122876023010298f9d82d4de1744b7d48b93a84b75",
+        "unrelatedCompressedEntriesPreserved": true
+      },
+      {
+        "minecraft": "1.21.10",
+        "passed": true,
+        "nativeClasses": 9,
+        "sha256": "f600bf9b0340f333205245ecf25a8033911ff3a5df94098761bc23a39cc24895",
+        "unrelatedCompressedEntriesPreserved": true
+      },
+      {
+        "minecraft": "1.21.1",
+        "passed": true,
+        "nativeClasses": 9,
+        "sha256": "322e631e4884f808a28f1e6c512cb199790e622dd98d22d436bffcb7fa633934",
+        "unrelatedCompressedEntriesPreserved": true
+      },
+      {
+        "minecraft": "1.8.9",
+        "passed": true,
+        "nativeClasses": 9,
+        "sha256": "4b689139f02acfca6eab38cf4db1e6024b5e590b559b3c0c10dd06c0d9f9f810",
+        "unrelatedCompressedEntriesPreserved": true
+      },
+      {
+        "minecraft": "26.2",
+        "passed": true,
+        "nativeClasses": 9,
+        "sha256": "be71f3d169346f48a9f85bbb07b44529aee40607217edf6f9070ea4e4750ed73",
+        "unrelatedCompressedEntriesPreserved": true
+      }
+    ]
+  },
+  "visualReview": {
+    "passed": true,
+    "nativeVersion": "26.2",
+    "images": [
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.55-scrollbar-1796503710793\\screenshots\\2026-12-05_21.49.11.png",
+        "sha256": "bc3ad9218204e7cc6f8b5d45e9d9d6901fa3360fe1be0ba0db2757f4f8f36c74"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.55-scrollbar-1796503710793\\screenshots\\2026-12-05_21.49.13.png",
+        "sha256": "51ba8987c281a1c97d6437a5ddc43729a16c0a467a93676fdc45810535c85ab9"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.55-scrollbar-1796503710793\\screenshots\\2026-12-05_21.49.16.png",
+        "sha256": "d9422436783b53226853c46fd326bd943db05bc4721f67e077dd1fcbc9537f61"
+      }
+    ],
+    "observations": [
+      "Scrollbar remains in its gutter beside four cosmetic columns.",
+      "Thumb drag and track click passed in the native client.",
+      "An empty query result has no scrollbar; clearing the query restores it."
+    ]
+  },
+  "externalMultiplayerTested": false,
+  "limits": [
+    "All seven variants compile and match their native source-built scrollbar classes.",
+    "Native drag, track click, empty search and restoring search are verified in the isolated 26.2 client.",
+    "Other native Minecraft versions were not launched for this UI-only change.",
+    "All unrelated compressed client records, including render and combat code, are preserved."
+  ]
+}

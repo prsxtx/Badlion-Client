@@ -1,0 +1,41 @@
+    Checking freya-core v0.5.0
+    Checking oneclient_common v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_common)
+    Checking polyio v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\polyio)
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+    Checking freya-clipboard v0.5.0
+warning: `polyio` (lib) generated 1 warning
+    Checking oneclient_net v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net)
+    Checking freya-router v0.5.0
+    Checking freya-animation v0.5.0
+    Checking freya-edit v0.5.0
+    Checking freya-sdk v0.5.0
+    Checking oneclient_db v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db)
+    Checking freya-components v0.5.0
+    Checking oneclient_auth v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_auth)
+    Checking freya-winit v0.5.0
+    Checking oneclient_cluster v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_cluster)
+   Compiling oneclient_app v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app)
+    Checking freya-metrics-plugin v0.5.0
+    Checking freya-borderless-plugin v0.5.0
+    Checking oneclient_content v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content)
+    Checking oneclient_polyplus v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus)
+    Checking oneclient_discord v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_discord)
+    Checking oneclient_mc v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_mc)
+    Checking oneclient_java v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_java)
+    Checking freya-query v0.5.0
+    Checking freya-radio v0.5.0
+    Checking freya v0.5.0
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-bd928b27b599be63.dll.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-bd928b27b599be63.dll.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_macro` (lib) generated 1 warning
+    Checking oneclient_core v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 31s

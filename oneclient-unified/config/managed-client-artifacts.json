@@ -1,0 +1,30 @@
+[
+  {
+    "minecraft": "1.8.9",
+    "sha1": "d4082f6bbf4afc7083e6053fa70473502c2fc07f"
+  },
+  {
+    "minecraft": "1.21.1",
+    "sha1": "6e6a0705670212dea7171d607a8c80900bbe268a"
+  },
+  {
+    "minecraft": "1.21.10",
+    "sha1": "41a4e4c1b35f14a0456f21c0b3993e65beea4477"
+  },
+  {
+    "minecraft": "1.21.11",
+    "sha1": "f07be92d5001234ddcec26fd45899164b3e12bf7"
+  },
+  {
+    "minecraft": "26.1.2",
+    "sha1": "bfed11e3f2c41276e52fd8655713c508668a4238"
+  },
+  {
+    "minecraft": "26.3",
+    "sha1": "bb5dff7459ee94249f863e2115adaf4228cf722b"
+  },
+  {
+    "minecraft": "26.2",
+    "sha1": "4b3b30a6f368834f1607746c40c7557fc37d9f21"
+  }
+]

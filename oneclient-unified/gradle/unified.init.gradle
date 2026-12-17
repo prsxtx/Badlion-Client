@@ -1,0 +1,18 @@
+// The bridge is compile-only here; it is added once to the final unified mod.
+def bridge = System.getProperty('oneclient.unified.runtime')
+if (bridge == null) throw new GradleException('Missing -Doneclient.unified.runtime=/absolute/path/runtime.jar')
+allprojects { targetProject ->
+    // Dependency source remapping is an IDE aid, not needed for production compilation.
+    System.setProperty('fabric.loom.ci', 'true')
+    targetProject.tasks.matching { it.name == 'sourcesJar' || it.name == 'remapSourcesJar' }.configureEach {
+        enabled = false
+    }
+    targetProject.pluginManager.withPlugin('java') {
+        targetProject.extensions.getByType(JavaPluginExtension).sourceSets.configureEach { sourceSet ->
+            targetProject.dependencies.add(sourceSet.compileOnlyConfigurationName, targetProject.files(bridge))
+            if (sourceSet.name != 'main') {
+                targetProject.dependencies.add(sourceSet.runtimeOnlyConfigurationName, targetProject.files(bridge))
+            }
+        }
+    }
+}

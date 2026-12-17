@@ -1,0 +1,104 @@
+service.tar.gz: OK
+patch_service.py: OK
+update.sh: OK
+rollback.sh: OK
+package/launcher-social.mjs: OK
+package/package-lock.json: OK
+test/launcher-social.test.mjs: OK
+test/server.test.mjs: OK
+time="2026-11-13T13:17:40+01:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+#0 building with "default" instance using docker driver
+
+#1 [cosmetics internal] load build definition from Dockerfile
+#1 transferring dockerfile: 691B 0.0s done
+#1 DONE 0.1s
+
+#2 [cosmetics internal] load metadata for docker.io/library/node:24-alpine
+#2 DONE 2.9s
+
+#3 [cosmetics internal] load .dockerignore
+#3 transferring context: 118B 0.0s done
+#3 DONE 0.0s
+
+#4 [cosmetics internal] load build context
+#4 DONE 0.0s
+
+#5 [cosmetics 1/5] FROM docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#5 resolve docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 0.1s done
+#5 DONE 0.2s
+
+#6 [cosmetics 2/5] WORKDIR /app
+#6 CACHED
+
+#4 [cosmetics internal] load build context
+#4 transferring context: 62.25kB 0.2s done
+#4 DONE 0.4s
+
+#7 [cosmetics 3/5] COPY --chown=node:node package.json server.mjs private-sync.mjs premium.mjs holograms.mjs ranks.mjs friends.mjs sprays.mjs configs.mjs community.mjs config-schema.json config-templates.json catalog.json seasonal.mjs seasonal.json package-lock.json launcher-social.mjs ./
+#7 DONE 1.2s
+
+#8 [cosmetics 4/5] RUN npm ci --omit=dev --ignore-scripts
+#8 8.637
+#8 8.637 added 1 package, and audited 2 packages in 5s
+#8 8.637
+#8 8.637 found 0 vulnerabilities
+#8 8.646 npm notice
+#8 8.646 npm notice New major version of npm available! 11.19.1 -> 12.2.2
+#8 8.646 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+#8 8.646 npm notice To update run: npm install -g npm@12.2.2
+#8 8.646 npm notice
+#8 DONE 9.6s
+
+#9 [cosmetics 5/5] RUN mkdir /app/data && chown node:node /app/data
+#9 DONE 2.7s
+
+#10 [cosmetics] exporting to image
+#10 exporting layers
+#10 exporting layers 2.0s done
+#10 exporting manifest sha256:9c4f5e38578ea3edda09e8961653b3ad206959ff679500dcee23148a903ef783
+#10 exporting manifest sha256:9c4f5e38578ea3edda09e8961653b3ad206959ff679500dcee23148a903ef783 1.2s done
+#10 exporting config sha256:b542b4e9a06b3f73b32fa68ba5ab2c4e5c8333571b53b3bfc6d148aa2846d36c
+#10 exporting config sha256:b542b4e9a06b3f73b32fa68ba5ab2c4e5c8333571b53b3bfc6d148aa2846d36c 0.1s done
+#10 exporting attestation manifest sha256:e275efafb8e710c9e5b644805f6ba02a7aeb8332da5fa45000a559dae7f80a6e
+#10 exporting attestation manifest sha256:e275efafb8e710c9e5b644805f6ba02a7aeb8332da5fa45000a559dae7f80a6e 1.0s done
+#10 exporting manifest list sha256:55d369929a287aeeabc6319f4458231c75a20d9700a9ba54ccbe48f9d3ba129a
+#10 exporting manifest list sha256:55d369929a287aeeabc6319f4458231c75a20d9700a9ba54ccbe48f9d3ba129a 0.2s done
+#10 naming to docker.io/library/adin-cosmetics-cosmetics:latest
+#10 naming to docker.io/library/adin-cosmetics-cosmetics:latest 0.0s done
+#10 unpacking to docker.io/library/adin-cosmetics-cosmetics:latest
+#10 unpacking to docker.io/library/adin-cosmetics-cosmetics:latest 1.0s done
+#10 DONE 6.1s
+
+#11 [cosmetics] resolving provenance for metadata file
+#11 DONE 0.1s
+ cosmetics  Built
+✔ launcher chat requires a verified Minecraft proof, rejects replay and preserves the existing health service (1035.694593ms)
+✔ mutual friends exchange persistent DMs, idempotent messages and authenticated live edits without leaking to a third account (1197.981946ms)
+✔ groups enforce consent through mutual friends, transfer ownership on leave and stop history and live access immediately (160.608357ms)
+✔ friend request ownership, blocks, private presence and invalid bounds are enforced (613.111431ms)
+✔ history and membership survive restart while tokens do not, and corrupt storage is preserved (139.143026ms)
+✔ party invitations require acceptance, keep a separate chat and remain compatible with the launcher controls (242.58606ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4847.415552
+✔ private sync authenticates the owner, verifies bytes and rejects stale revisions (444.335426ms)
+✔ public health/catalog and two independent Minecraft identities exchange selections (180.099313ms)
+✔ wardrobe v4 shares hats, buddies, colors, material-specific items and bounded emote ages (368.137681ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1930.047228
+ Container adin-cosmetics-cosmetics-1  Recreate
+ Container adin-cosmetics-cosmetics-1  Recreated
+ Container adin-cosmetics-cosmetics-1  Starting
+ Container adin-cosmetics-cosmetics-1  Started
+READY - Badlion launcher chat v17. Rollback: bash /root/badlion-before-launcher-chat-qUkDTTOx/rollback.sh

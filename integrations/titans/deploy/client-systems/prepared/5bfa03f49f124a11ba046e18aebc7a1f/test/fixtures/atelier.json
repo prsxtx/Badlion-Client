@@ -1,0 +1,92 @@
+[
+  {
+    "id": "abyssal",
+    "label": "Abyssal Regent",
+    "hat": "Kraken Tricorne",
+    "pet": "Pearl Kraken",
+    "primary": 3726280,
+    "secondary": 12189682,
+    "metal": 11847636
+  },
+  {
+    "id": "honeycourt",
+    "label": "Honey Court",
+    "hat": "Honey Monarch",
+    "pet": "Clover Bee",
+    "primary": 16365607,
+    "secondary": 16772527,
+    "metal": 13933120
+  },
+  {
+    "id": "paperdream",
+    "label": "Paper Dreams",
+    "hat": "Origami Fox Ears",
+    "pet": "Paper Fox",
+    "primary": 16029080,
+    "secondary": 12183499,
+    "metal": 16116952
+  },
+  {
+    "id": "stormcaller",
+    "label": "Stormcaller",
+    "hat": "Thunder Horns",
+    "pet": "Nimbus Drake",
+    "primary": 4246015,
+    "secondary": 14808831,
+    "metal": 9545426
+  },
+  {
+    "id": "frostwarden",
+    "label": "Frost Warden",
+    "hat": "Snow Owl Hood",
+    "pet": "Crystal Owl",
+    "primary": 9561599,
+    "secondary": 16055807,
+    "metal": 12044257
+  },
+  {
+    "id": "emberphoenix",
+    "label": "Ember Phoenix",
+    "hat": "Phoenix Crest",
+    "pet": "Ember Chick",
+    "primary": 16737077,
+    "secondary": 16769169,
+    "metal": 13211969
+  },
+  {
+    "id": "moonlotus",
+    "label": "Moon Lotus",
+    "hat": "Lunar Lotus Halo",
+    "pet": "Moon Rabbit",
+    "primary": 13017594,
+    "secondary": 16765418,
+    "metal": 14082036
+  },
+  {
+    "id": "clockwork",
+    "label": "Clockwork Reverie",
+    "hat": "Clockmaker Goggles",
+    "pet": "Copper Scarab",
+    "primary": 6673599,
+    "secondary": 15911804,
+    "metal": 12290121
+  },
+  {
+    "id": "ghostlight",
+    "label": "Ghostlight",
+    "hat": "Spirit Lantern",
+    "pet": "Lantern Wisp",
+    "primary": 10354656,
+    "secondary": 15073272,
+    "metal": 10794939
+  },
+  {
+    "id": "coralreef",
+    "label": "Coral Reef",
+    "hat": "Pearl Coral Tiara",
+    "pet": "Pearl Seahorse",
+    "primary": 16752553,
+    "secondary": 8184803,
+    "metal": 16242336
+  }
+]

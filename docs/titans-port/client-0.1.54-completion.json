@@ -1,0 +1,14 @@
+{
+  "version": "0.1.54",
+  "published": true,
+  "catalogRevision": 50,
+  "nativeVersions": 7,
+  "httpsFilesVerified": 40,
+  "cleanup": {
+    "report": "oneclient-unified/build/logs/workspace-cleanup-20261202-193034-result.json",
+    "deletedTargets": 49,
+    "diskFreeIncreaseBytes": 1621397504,
+    "retainedHashesVerified": true,
+    "postCheckEmpty": true
+  }
+}

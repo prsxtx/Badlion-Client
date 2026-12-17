@@ -1,0 +1,321 @@
+{
+  "published": true,
+  "revision": 53,
+  "clientVersion": "0.1.57",
+  "signatureVerified": true,
+  "verifiedAt": "2026-12-13T15:09:12.865482+01:00",
+  "catalogSha256": "c8d21a2ab1572dc431f3349e1d4d9fe0fa1f653bbd02b9d620131872c60d03ba",
+  "rollbackSha256": "1c91290fac6540243a772f8301bafd97c6b0227476a3e8a8ec14c71c46996957",
+  "assets": [
+    {
+      "path": "bundles/06fa8e4e339f94e08602eb02b0bfd4e11f648023fadce916777adaf9ff70d70a.mrpack",
+      "sha256": "06fa8e4e339f94e08602eb02b0bfd4e11f648023fadce916777adaf9ff70d70a",
+      "bytes": 11724,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/0782a1a8928671fec843b2a37d36c7ce1ac4deb94461b1a7d014fa7035833c9b.mrpack",
+      "sha256": "0782a1a8928671fec843b2a37d36c7ce1ac4deb94461b1a7d014fa7035833c9b",
+      "bytes": 11034,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/16718aa5dfbf244a73f305bf4d5a4335aee1913e1c6c55e21dca91167c67fda9.mrpack",
+      "sha256": "16718aa5dfbf244a73f305bf4d5a4335aee1913e1c6c55e21dca91167c67fda9",
+      "bytes": 2302,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/218e418519a96bad53b466eb0e0c48c1baa9ecbec28c97a71091f9165da6920d.mrpack",
+      "sha256": "218e418519a96bad53b466eb0e0c48c1baa9ecbec28c97a71091f9165da6920d",
+      "bytes": 5625,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/2b109d07d618b9cd5150f2ff3d4fb66d916929101a3f9234a1951b4f306db448.mrpack",
+      "sha256": "2b109d07d618b9cd5150f2ff3d4fb66d916929101a3f9234a1951b4f306db448",
+      "bytes": 2829,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/3201d9fb6d87ca800f37936a3f5990aebb8a7cb5df4cebd1d9938bb4fe80df62.mrpack",
+      "sha256": "3201d9fb6d87ca800f37936a3f5990aebb8a7cb5df4cebd1d9938bb4fe80df62",
+      "bytes": 2813,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/3e56b3bef931e3fe51e206449a8c1da6a321929e7619142938f851c208fb1a0c.mrpack",
+      "sha256": "3e56b3bef931e3fe51e206449a8c1da6a321929e7619142938f851c208fb1a0c",
+      "bytes": 11562,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/44ba1a40a13c99a8ea32802a62019b9919d8ba08cf57349ddfba34cd039cffe1.mrpack",
+      "sha256": "44ba1a40a13c99a8ea32802a62019b9919d8ba08cf57349ddfba34cd039cffe1",
+      "bytes": 3259,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/46e1c5f30bccf8fae1096817537380439eff5b784d51de0e346333739bc553cb.mrpack",
+      "sha256": "46e1c5f30bccf8fae1096817537380439eff5b784d51de0e346333739bc553cb",
+      "bytes": 7983,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/537112e4d000cd5834675ba952f2249315a910024d64748d2f1180a2851aab27.mrpack",
+      "sha256": "537112e4d000cd5834675ba952f2249315a910024d64748d2f1180a2851aab27",
+      "bytes": 10868,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/54d84b625e8ae83b680ed79d83ed895f51d9ce9fc72ad458d78763d0d4ba1ae7.mrpack",
+      "sha256": "54d84b625e8ae83b680ed79d83ed895f51d9ce9fc72ad458d78763d0d4ba1ae7",
+      "bytes": 8407,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/6b8ef1e69b28c437b9b730ae3cf3645b003d48e1cd42182138d5395ee78d205f.mrpack",
+      "sha256": "6b8ef1e69b28c437b9b730ae3cf3645b003d48e1cd42182138d5395ee78d205f",
+      "bytes": 7914,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/6d55f9d6f183063df85c80b61875f86fec978492f5982643b389e1b0411cdb2e.mrpack",
+      "sha256": "6d55f9d6f183063df85c80b61875f86fec978492f5982643b389e1b0411cdb2e",
+      "bytes": 4497,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/99f0a531df4f860c0b930210f2087563f200c5dd09076dc3e6ea49d34ab84649.mrpack",
+      "sha256": "99f0a531df4f860c0b930210f2087563f200c5dd09076dc3e6ea49d34ab84649",
+      "bytes": 2678,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/a016759a2636d438102ebac5fe2018c1d5c3520c8f854d33a57eafc3f22282a3.mrpack",
+      "sha256": "a016759a2636d438102ebac5fe2018c1d5c3520c8f854d33a57eafc3f22282a3",
+      "bytes": 8221,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/a4c3cd5c948ca1cc09255ef352ab65ff19ab05ba54f69a0c5916ba7acdb10fb8.mrpack",
+      "sha256": "a4c3cd5c948ca1cc09255ef352ab65ff19ab05ba54f69a0c5916ba7acdb10fb8",
+      "bytes": 1761,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/b151132a5dc7a0fa39da5b6f21da851bb46372beb3eb9983688e3e5325f45626.mrpack",
+      "sha256": "b151132a5dc7a0fa39da5b6f21da851bb46372beb3eb9983688e3e5325f45626",
+      "bytes": 5644,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/b56d559c6b478988a04bfce3963dfcf488bc068818bcdd62696b829e86b8a7fe.mrpack",
+      "sha256": "b56d559c6b478988a04bfce3963dfcf488bc068818bcdd62696b829e86b8a7fe",
+      "bytes": 3181,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/b5f799985274dda4aa521d86bd1108bdf0d0f6890509b77d11a24e110244f28e.mrpack",
+      "sha256": "b5f799985274dda4aa521d86bd1108bdf0d0f6890509b77d11a24e110244f28e",
+      "bytes": 2684,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/bccac6b81b6f29649cc93a59b292c3df738690610eec2d093f420c16eb6b8401.mrpack",
+      "sha256": "bccac6b81b6f29649cc93a59b292c3df738690610eec2d093f420c16eb6b8401",
+      "bytes": 2838,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/be050c824027e26368e652fe5c3d0769b8bf6c059e64c89209c28b8232ee8487.mrpack",
+      "sha256": "be050c824027e26368e652fe5c3d0769b8bf6c059e64c89209c28b8232ee8487",
+      "bytes": 11013,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/d02177e4c82cb7e55d852e94c912e5292d5c446edba4e4dd70dab2f0aad1fef4.mrpack",
+      "sha256": "d02177e4c82cb7e55d852e94c912e5292d5c446edba4e4dd70dab2f0aad1fef4",
+      "bytes": 5420,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/d0b255c6b4adb1bc9905b7df34c498e8beb500cca3275a5a5fdec7b132752821.mrpack",
+      "sha256": "d0b255c6b4adb1bc9905b7df34c498e8beb500cca3275a5a5fdec7b132752821",
+      "bytes": 8356,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/d74cf2b875c20847d719fbbb0a67534f2d3d302c55b781f866c0fd81a77a2be7.mrpack",
+      "sha256": "d74cf2b875c20847d719fbbb0a67534f2d3d302c55b781f866c0fd81a77a2be7",
+      "bytes": 7849,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/eac8a784532180ef00e87c55093136610d7077388d47a1c187570ac200445d3f.mrpack",
+      "sha256": "eac8a784532180ef00e87c55093136610d7077388d47a1c187570ac200445d3f",
+      "bytes": 11083,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f266777def2b47c32423c74d90a6140fa1fa8da9d25a78ac44070b830e68945c.mrpack",
+      "sha256": "f266777def2b47c32423c74d90a6140fa1fa8da9d25a78ac44070b830e68945c",
+      "bytes": 2997,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f3d15d972c3bb4d098e71b7cf174a74bf2e2a084f11ad26515ba748930a915b6.mrpack",
+      "sha256": "f3d15d972c3bb4d098e71b7cf174a74bf2e2a084f11ad26515ba748930a915b6",
+      "bytes": 5614,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f6e16f3028e4ac7968424b24f22dc4a745ceb312c62772a4a1c3d77bb93a8b01.mrpack",
+      "sha256": "f6e16f3028e4ac7968424b24f22dc4a745ceb312c62772a4a1c3d77bb93a8b01",
+      "bytes": 8663,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f93d35909a281f96b7568d70688a893e647b7b548758340c9adfdf60ce6cb0bb.mrpack",
+      "sha256": "f93d35909a281f96b7568d70688a893e647b7b548758340c9adfdf60ce6cb0bb",
+      "bytes": 5772,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f993d544fb571775c81622271f2d82d2bfb064cdfaeee37d5ee422d7f31bafef.mrpack",
+      "sha256": "f993d544fb571775c81622271f2d82d2bfb064cdfaeee37d5ee422d7f31bafef",
+      "bytes": 5731,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/faaf4be2a18e3d13aa37ca0dc9b968fcacb0ab4111bb3daea150b513398a717c.mrpack",
+      "sha256": "faaf4be2a18e3d13aa37ca0dc9b968fcacb0ab4111bb3daea150b513398a717c",
+      "bytes": 5286,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/1758ed00c03d6658251ef52e8900fa15a4b5318dcf381bb163069eb32500bddf/Badlion-Client-26.1.2-fabric-0.1.57.jar",
+      "sha256": "1758ed00c03d6658251ef52e8900fa15a4b5318dcf381bb163069eb32500bddf",
+      "bytes": 545785271,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/1758ed00c03d6658251ef52e8900fa15a4b5318dcf381bb163069eb32500bddf/Badlion-Client-26.1.2-fabric-0.1.57.jar.delta.json",
+      "sha256": "6d6fc05d7f7ea91d9c609afef1842f7f6115e0f83393aeb748b68f2c006c674a",
+      "bytes": 18604,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/804aec844c94547c8c68220191c0d1ee64b5be4f6bbe6553de74fdb24b29ba5c/Badlion-Client-26.3-fabric-0.1.57.jar",
+      "sha256": "804aec844c94547c8c68220191c0d1ee64b5be4f6bbe6553de74fdb24b29ba5c",
+      "bytes": 514572019,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/804aec844c94547c8c68220191c0d1ee64b5be4f6bbe6553de74fdb24b29ba5c/Badlion-Client-26.3-fabric-0.1.57.jar.delta.json",
+      "sha256": "afa7e170f1a607b75f748ed7527b6a99aa5e0eb870dc94bc9f4e2467b9087808",
+      "bytes": 17960,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/9aeac51c142df0f3a523d3843da8ac8c3623562f4f8cbcaaa2210e3854ef6419/Badlion-Client-1.8.9-ornithe-0.1.57.jar",
+      "sha256": "9aeac51c142df0f3a523d3843da8ac8c3623562f4f8cbcaaa2210e3854ef6419",
+      "bytes": 527875802,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/9aeac51c142df0f3a523d3843da8ac8c3623562f4f8cbcaaa2210e3854ef6419/Badlion-Client-1.8.9-ornithe-0.1.57.jar.delta.json",
+      "sha256": "8c9ea0fa69868d5c0682103c8651d1de22d6475aad2fdfd87790fa1f8cb80e9a",
+      "bytes": 18092,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/b6c6f8b8860afa3049c3a86f018c827cffeb71f5575b210528911874b2fbada4/Badlion-Client-1.21.11-fabric-0.1.57.jar",
+      "sha256": "b6c6f8b8860afa3049c3a86f018c827cffeb71f5575b210528911874b2fbada4",
+      "bytes": 539772858,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/b6c6f8b8860afa3049c3a86f018c827cffeb71f5575b210528911874b2fbada4/Badlion-Client-1.21.11-fabric-0.1.57.jar.delta.json",
+      "sha256": "9d3a55678ca22b558f465044eab252a978cf0c7ae07d80b63b57d18b70d5eb0b",
+      "bytes": 18475,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/c6d74cf1730343e039fcd42404d22ffe3ea66b3ffa845d28dbb02e6697509070/Badlion-Client-26.2-fabric-0.1.57.jar",
+      "sha256": "c6d74cf1730343e039fcd42404d22ffe3ea66b3ffa845d28dbb02e6697509070",
+      "bytes": 514665942,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/c6d74cf1730343e039fcd42404d22ffe3ea66b3ffa845d28dbb02e6697509070/Badlion-Client-26.2-fabric-0.1.57.jar.delta.json",
+      "sha256": "5dd2a2949eea3a1cf81eae6debfe0c234efb4a9a121b8bab24ed83ba8672f91f",
+      "bytes": 17960,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/f5335d39a5ffdb1df8784a61ecffe0f2be5f5ff3ff343dc72d361784f708288e/Badlion-Client-1.21.10-fabric-0.1.57.jar",
+      "sha256": "f5335d39a5ffdb1df8784a61ecffe0f2be5f5ff3ff343dc72d361784f708288e",
+      "bytes": 513072715,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/f5335d39a5ffdb1df8784a61ecffe0f2be5f5ff3ff343dc72d361784f708288e/Badlion-Client-1.21.10-fabric-0.1.57.jar.delta.json",
+      "sha256": "1a79b25095f0ac6092b7fb201ae18d049f93347b8bbb780ad8f32350cac9dfff",
+      "bytes": 17579,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/fef5550aac5584cdc733258633e32e8ee1cd8599f4093a3abecb7ee90f8b29b0/Badlion-Client-1.21.1-fabric-0.1.57.jar",
+      "sha256": "fef5550aac5584cdc733258633e32e8ee1cd8599f4093a3abecb7ee90f8b29b0",
+      "bytes": 512812419,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/fef5550aac5584cdc733258633e32e8ee1cd8599f4093a3abecb7ee90f8b29b0/Badlion-Client-1.21.1-fabric-0.1.57.jar.delta.json",
+      "sha256": "08480d36f3539ab62aceed5069e10eade9028fc212b8a58bd688feb63bc8d47e",
+      "bytes": 17579,
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "sources/Badlion-Client-0.1.57-sources.zip",
+      "sha256": "60a3f657aa585a5692f3693a92591ef773a983d237c534a03cca7f67c18fb776",
+      "bytes": 412609037,
+      "fullHttpsVerified": true
+    }
+  ],
+  "correspondingSources": {
+    "artifact": "D:\\Badlion-Builds\\0.1.57\\sources\\Badlion-Client-0.1.57-sources.zip",
+    "files": 18943,
+    "size": 412609037,
+    "sha256": "60a3f657aa585a5692f3693a92591ef773a983d237c534a03cca7f67c18fb776",
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.57-sources.zip",
+    "changedEntries": [
+      "BASELINE-ARTIFACTS-0.1.56.json",
+      "BUILDING-STABILITY.md",
+      "SOURCE-MANIFEST.json",
+      "mod-sources/mods/Polydium/src/main/java/org/polyfrost/polydium/client/perf/SpirvCache.java",
+      "oneclient-unified/modules/PolyPlus/src/main/java/org/polyfrost/polyplus/client/network/http/SessionProofBackoff.java",
+      "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/OverlayScreen.kt",
+      "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/network/http/PolyAuthorization.kt",
+      "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/ChatIdentity.kt",
+      "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansService.kt",
+      "oneclient-unified/test/fixtures/stability/SessionProofBackoffTest.java",
+      "oneclient-unified/test/fixtures/stability/ShaderCacheTest.java",
+      "oneclient-unified/tools/build-expansion-candidate.py",
+      "oneclient-unified/tools/build-shader-cache.mjs"
+    ],
+    "httpsVerified": true
+  },
+  "sourceBuiltVersions": 7,
+  "verifiedHttpsFiles": 46,
+  "nativeStartupVersions": [
+    "1.8.9",
+    "1.21.1",
+    "1.21.10",
+    "1.21.11",
+    "26.1.2",
+    "26.3",
+    "26.2"
+  ]
+}

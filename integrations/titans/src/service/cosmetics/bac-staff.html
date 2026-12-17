@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAC Moderation</title>
+<link rel="stylesheet" href="./dashboard.css">
+<main>
+  <header><h1>BAC Moderation</h1><button id="sign-out" hidden>Abmelden</button></header>
+  <p id="status" role="status"></p>
+  <form id="sign-in">
+    <label>Einmalcode aus dem Launcher <input id="code" required maxlength="22" spellcheck="false" autocomplete="off"></label>
+    <button>Anmelden</button>
+  </form>
+  <section id="workspace" hidden>
+    <p id="overview"></p>
+    <div class="columns">
+      <section>
+        <h2>Fallhistorie</h2>
+        <nav><button id="previous">Zurück</button><button id="next">Weiter</button></nav>
+        <ol id="history"></ol>
+      </section>
+      <section id="case-panel" hidden>
+        <h2>Fall</h2>
+        <p id="case-id"></p>
+        <ol id="case-events"></ol>
+        <form id="annotation">
+          <label>Aktion
+            <select id="action">
+              <option value="note">Notiz hinzufügen</option>
+              <option value="appeal-accepted">Einspruch annehmen</option>
+              <option value="appeal-denied">Einspruch ablehnen</option>
+            </select>
+          </label>
+          <label>Begründung <input id="message" maxlength="600" required></label>
+          <button>Speichern</button>
+          <small>Globale Sperren verwaltest du mit den autorisierten Discord-Befehlen.</small>
+        </form>
+      </section>
+    </div>
+  </section>
+</main>
+<script type="module" src="./dashboard.js"></script>
+</html>

@@ -1,0 +1,36 @@
+{
+  "snapshotId": "5bfa03f49f124a11ba046e18aebc7a1f",
+  "archiveSha256": "fedbb4f4701bb72126c3ed636269028f77a1b45dc3c07bdd4d25c5a8baef316c",
+  "deployed": true,
+  "health": {
+    "service": "titans-cosmetics",
+    "version": 20,
+    "capabilities": [
+      "sprays",
+      "wings",
+      "wardrobe",
+      "emotes",
+      "configs",
+      "sets",
+      "petStyle",
+      "community",
+      "parties",
+      "holograms",
+      "premium",
+      "inlineHolograms",
+      "atelierCollection",
+      "seasonalCosmetics",
+      "accountState",
+      "freeCosmetics",
+      "cosmeticSizes",
+      "privateSync",
+      "hatPositions",
+      "launcherChat",
+      "cosmeticActivity",
+      "staffCosmetics",
+      "clientPolicy",
+      "supportIssues",
+      "controlAudit"
+    ]
+  }
+}

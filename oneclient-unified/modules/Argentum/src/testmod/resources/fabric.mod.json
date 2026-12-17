@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "argentum-font-test",
+  "version": "1.0.0",
+  "name": "Argentum Font Test",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.rdh.argentum.test.ArgentumTestMod"]
+  },
+  "mixins": ["portal-benchmark.mixins.json"],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "1.8.9",
+    "argentum": "*",
+    "osl-lifecycle-events": "*"
+  }
+}

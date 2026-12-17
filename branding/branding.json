@@ -1,0 +1,7 @@
+{
+  "clientName": "Badlion Client",
+  "launcherName": "Badlion Launcher",
+  "clientArtifactPrefix": "Badlion-Client",
+  "launcherExecutable": "badlion_launcher",
+  "logo": "logo.png"
+}

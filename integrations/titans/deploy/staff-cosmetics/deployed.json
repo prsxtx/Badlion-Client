@@ -1,0 +1,35 @@
+{
+  "serviceVersion": 19,
+  "staffCosmetics": true,
+  "archiveSha256": "ffbeafd8146d1eabb7977ac12c9a83ec26ffa7dc12385d9c3636be0a524d89bb",
+  "health": {
+    "service": "titans-cosmetics",
+    "version": 19,
+    "capabilities": [
+      "sprays",
+      "wings",
+      "wardrobe",
+      "emotes",
+      "configs",
+      "sets",
+      "petStyle",
+      "community",
+      "parties",
+      "holograms",
+      "premium",
+      "inlineHolograms",
+      "atelierCollection",
+      "seasonalCosmetics",
+      "accountState",
+      "freeCosmetics",
+      "cosmeticSizes",
+      "privateSync",
+      "hatPositions",
+      "launcherChat",
+      "cosmeticActivity",
+      "staffCosmetics"
+    ]
+  },
+  "unauthenticatedDenied": true,
+  "assetCount": 208
+}

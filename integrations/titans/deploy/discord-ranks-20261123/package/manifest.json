@@ -1,0 +1,10 @@
+{
+  "ranks.mjs": {
+    "before": "61812ac2e418c5355ae5d0f7285e87688ca82e76cf7c2c54a8c9235552bfb72a",
+    "after": "f15379b138a19966a64fec3267d2b48f06f430b99c1cf56e253b5209a705a161"
+  },
+  "discord/rank_command.py": {
+    "before": "1359f01db9b5ce7428ab560fe207648e62ecd448962b3085d09b9bcf7a1ed5de",
+    "after": "af6ead5c3e53d0ff843a862cb39501c5a3bd970a378afdb3b379370d4f947736"
+  }
+}

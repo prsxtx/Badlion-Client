@@ -1,0 +1,1297 @@
+Compiled from "PlayerTabOverlay.java"
+public class net.minecraft.client.gui.components.PlayerTabOverlay {
+  private static final net.minecraft.resources.ResourceLocation PING_UNKNOWN_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation PING_1_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation PING_2_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation PING_3_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation PING_4_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation PING_5_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_CONTAINER_BLINKING_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_CONTAINER_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_FULL_BLINKING_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_HALF_BLINKING_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_ABSORBING_FULL_BLINKING_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_FULL_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_ABSORBING_HALF_BLINKING_SPRITE;
+
+  private static final net.minecraft.resources.ResourceLocation HEART_HALF_SPRITE;
+
+  private static final java.util.Comparator<net.minecraft.client.multiplayer.PlayerInfo> PLAYER_COMPARATOR;
+
+  public static final int MAX_ROWS_PER_COL;
+
+  private final net.minecraft.client.Minecraft minecraft;
+
+  private final net.minecraft.client.gui.Gui gui;
+
+  private net.minecraft.network.chat.Component footer;
+
+  private net.minecraft.network.chat.Component header;
+
+  private boolean visible;
+
+  private final java.util.Map<java.util.UUID, net.minecraft.client.gui.components.PlayerTabOverlay$HealthState> healthStates;
+
+  public net.minecraft.client.gui.components.PlayerTabOverlay(net.minecraft.client.Minecraft, net.minecraft.client.gui.Gui);
+    Code:
+         0: aload_0
+         1: invokespecial #64                 // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: new           #66                 // class it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap
+         8: dup
+         9: invokespecial #67                 // Method it/unimi/dsi/fastutil/objects/Object2ObjectOpenHashMap."<init>":()V
+        12: putfield      #69                 // Field healthStates:Ljava/util/Map;
+        15: aload_0
+        16: aload_1
+        17: putfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+        20: aload_0
+        21: aload_2
+        22: putfield      #73                 // Field gui:Lnet/minecraft/client/gui/Gui;
+        25: return
+
+  public net.minecraft.network.chat.Component getNameForDisplay(net.minecraft.client.multiplayer.PlayerInfo);
+    Code:
+         0: aload_1
+         1: invokevirtual #84                 // Method net/minecraft/client/multiplayer/PlayerInfo.getTabListDisplayName:()Lnet/minecraft/network/chat/Component;
+         4: ifnull        22
+         7: aload_0
+         8: aload_1
+         9: aload_1
+        10: invokevirtual #84                 // Method net/minecraft/client/multiplayer/PlayerInfo.getTabListDisplayName:()Lnet/minecraft/network/chat/Component;
+        13: invokeinterface #90,  1           // InterfaceMethod net/minecraft/network/chat/Component.copy:()Lnet/minecraft/network/chat/MutableComponent;
+        18: invokevirtual #94                 // Method decorateName:(Lnet/minecraft/client/multiplayer/PlayerInfo;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/Component;
+        21: areturn
+        22: aload_0
+        23: aload_1
+        24: aload_1
+        25: invokevirtual #98                 // Method net/minecraft/client/multiplayer/PlayerInfo.getTeam:()Lnet/minecraft/world/scores/PlayerTeam;
+        28: aload_1
+        29: invokevirtual #102                // Method net/minecraft/client/multiplayer/PlayerInfo.getProfile:()Lcom/mojang/authlib/GameProfile;
+        32: invokevirtual #108                // Method com/mojang/authlib/GameProfile.getName:()Ljava/lang/String;
+        35: invokestatic  #112                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+        38: invokestatic  #118                // Method net/minecraft/world/scores/PlayerTeam.formatNameForTeam:(Lnet/minecraft/world/scores/Team;Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+        41: invokevirtual #94                 // Method decorateName:(Lnet/minecraft/client/multiplayer/PlayerInfo;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/Component;
+        44: areturn
+
+  private net.minecraft.network.chat.Component decorateName(net.minecraft.client.multiplayer.PlayerInfo, net.minecraft.network.chat.MutableComponent);
+    Code:
+         0: aload_1
+         1: invokevirtual #124                // Method net/minecraft/client/multiplayer/PlayerInfo.getGameMode:()Lnet/minecraft/world/level/GameType;
+         4: getstatic     #130                // Field net/minecraft/world/level/GameType.SPECTATOR:Lnet/minecraft/world/level/GameType;
+         7: if_acmpne     20
+        10: aload_2
+        11: getstatic     #136                // Field net/minecraft/ChatFormatting.ITALIC:Lnet/minecraft/ChatFormatting;
+        14: invokevirtual #142                // Method net/minecraft/network/chat/MutableComponent.withStyle:(Lnet/minecraft/ChatFormatting;)Lnet/minecraft/network/chat/MutableComponent;
+        17: goto          21
+        20: aload_2
+        21: areturn
+
+  public void setVisible(boolean);
+    Code:
+         0: aload_0
+         1: getfield      #148                // Field visible:Z
+         4: iload_1
+         5: if_icmpeq     68
+         8: aload_0
+         9: getfield      #69                 // Field healthStates:Ljava/util/Map;
+        12: invokeinterface #153,  1          // InterfaceMethod java/util/Map.clear:()V
+        17: aload_0
+        18: iload_1
+        19: putfield      #148                // Field visible:Z
+        22: iload_1
+        23: ifeq          68
+        26: aload_0
+        27: invokevirtual #157                // Method getPlayerInfos:()Ljava/util/List;
+        30: ldc           #159                // String ,
+        32: invokestatic  #112                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+        35: aload_0
+        36: invokedynamic #176,  0            // InvokeDynamic #0:apply:(Lnet/minecraft/client/gui/components/PlayerTabOverlay;)Ljava/util/function/Function;
+        41: invokestatic  #182                // Method net/minecraft/network/chat/ComponentUtils.formatList:(Ljava/util/Collection;Lnet/minecraft/network/chat/Component;Ljava/util/function/Function;)Lnet/minecraft/network/chat/MutableComponent;
+        44: astore_2
+        45: aload_0
+        46: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+        49: invokevirtual #188                // Method net/minecraft/client/Minecraft.getNarrator:()Lnet/minecraft/client/GameNarrator;
+        52: ldc           #190                // String multiplayer.player.list.narration
+        54: iconst_1
+        55: anewarray     #4                  // class java/lang/Object
+        58: dup
+        59: iconst_0
+        60: aload_2
+        61: aastore
+        62: invokestatic  #194                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+        65: invokevirtual #200                // Method net/minecraft/client/GameNarrator.sayNow:(Lnet/minecraft/network/chat/Component;)V
+        68: return
+
+  private java.util.List<net.minecraft.client.multiplayer.PlayerInfo> getPlayerInfos();
+    Code:
+         0: aload_0
+         1: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+         4: getfield      #206                // Field net/minecraft/client/Minecraft.player:Lnet/minecraft/client/player/LocalPlayer;
+         7: getfield      #212                // Field net/minecraft/client/player/LocalPlayer.connection:Lnet/minecraft/client/multiplayer/ClientPacketListener;
+        10: invokevirtual #218                // Method net/minecraft/client/multiplayer/ClientPacketListener.getListedOnlinePlayers:()Ljava/util/Collection;
+        13: invokeinterface #224,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+        18: getstatic     #226                // Field PLAYER_COMPARATOR:Ljava/util/Comparator;
+        21: invokeinterface #232,  2          // InterfaceMethod java/util/stream/Stream.sorted:(Ljava/util/Comparator;)Ljava/util/stream/Stream;
+        26: ldc2_w        #233                // long 80l
+        29: invokeinterface #238,  3          // InterfaceMethod java/util/stream/Stream.limit:(J)Ljava/util/stream/Stream;
+        34: invokeinterface #241,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+        39: areturn
+
+  public void render(net.minecraft.client.gui.GuiGraphics, int, net.minecraft.world.scores.Scoreboard, net.minecraft.world.scores.Objective);
+    Code:
+         0: aload_0
+         1: invokevirtual #157                // Method getPlayerInfos:()Ljava/util/List;
+         4: astore        5
+         6: new           #249                // class java/util/ArrayList
+         9: dup
+        10: aload         5
+        12: invokeinterface #255,  1          // InterfaceMethod java/util/List.size:()I
+        17: invokespecial #258                // Method java/util/ArrayList."<init>":(I)V
+        20: astore        6
+        22: aload_0
+        23: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+        26: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+        29: ldc_w         #264                // String
+        32: invokevirtual #270                // Method net/minecraft/client/gui/Font.width:(Ljava/lang/String;)I
+        35: istore        7
+        37: iconst_0
+        38: istore        8
+        40: iconst_0
+        41: istore        9
+        43: aload         5
+        45: invokeinterface #274,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        50: astore        10
+        52: aload         10
+        54: invokeinterface #286,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+        59: ifeq          240
+        62: aload         10
+        64: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        69: checkcast     #80                 // class net/minecraft/client/multiplayer/PlayerInfo
+        72: astore        11
+        74: aload_0
+        75: aload         11
+        77: invokevirtual #163                // Method getNameForDisplay:(Lnet/minecraft/client/multiplayer/PlayerInfo;)Lnet/minecraft/network/chat/Component;
+        80: astore        12
+        82: iload         8
+        84: aload_0
+        85: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+        88: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+        91: aload         12
+        93: invokevirtual #293                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/network/chat/FormattedText;)I
+        96: invokestatic  #299                // Method java/lang/Math.max:(II)I
+        99: istore        8
+       101: iconst_0
+       102: istore        13
+       104: aconst_null
+       105: astore        14
+       107: iconst_0
+       108: istore        15
+       110: aload         4
+       112: ifnull        214
+       115: aload         11
+       117: invokevirtual #102                // Method net/minecraft/client/multiplayer/PlayerInfo.getProfile:()Lcom/mojang/authlib/GameProfile;
+       120: invokestatic  #305                // InterfaceMethod net/minecraft/world/scores/ScoreHolder.fromGameProfile:(Lcom/mojang/authlib/GameProfile;)Lnet/minecraft/world/scores/ScoreHolder;
+       123: astore        16
+       125: aload_3
+       126: aload         16
+       128: aload         4
+       130: invokevirtual #309                // Method net/minecraft/world/scores/Scoreboard.getPlayerScoreInfo:(Lnet/minecraft/world/scores/ScoreHolder;Lnet/minecraft/world/scores/Objective;)Lnet/minecraft/world/scores/ReadOnlyScoreInfo;
+       133: astore        17
+       135: aload         17
+       137: ifnull        149
+       140: aload         17
+       142: invokeinterface #313,  1          // InterfaceMethod net/minecraft/world/scores/ReadOnlyScoreInfo.value:()I
+       147: istore        13
+       149: aload         4
+       151: invokevirtual #317                // Method net/minecraft/world/scores/Objective.getRenderType:()Lnet/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType;
+       154: getstatic     #321                // Field net/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType.HEARTS:Lnet/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType;
+       157: if_acmpeq     214
+       160: aload         4
+       162: getstatic     #327                // Field net/minecraft/network/chat/numbers/StyledFormat.PLAYER_LIST_DEFAULT:Lnet/minecraft/network/chat/numbers/StyledFormat;
+       165: invokevirtual #331                // Method net/minecraft/world/scores/Objective.numberFormatOrDefault:(Lnet/minecraft/network/chat/numbers/NumberFormat;)Lnet/minecraft/network/chat/numbers/NumberFormat;
+       168: astore        18
+       170: aload         17
+       172: aload         18
+       174: invokestatic  #335                // InterfaceMethod net/minecraft/world/scores/ReadOnlyScoreInfo.safeFormatValue:(Lnet/minecraft/world/scores/ReadOnlyScoreInfo;Lnet/minecraft/network/chat/numbers/NumberFormat;)Lnet/minecraft/network/chat/MutableComponent;
+       177: astore        14
+       179: aload_0
+       180: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       183: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       186: aload         14
+       188: invokevirtual #293                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/network/chat/FormattedText;)I
+       191: istore        15
+       193: iload         9
+       195: iload         15
+       197: ifle          208
+       200: iload         7
+       202: iload         15
+       204: iadd
+       205: goto          209
+       208: iconst_0
+       209: invokestatic  #299                // Method java/lang/Math.max:(II)I
+       212: istore        9
+       214: aload         6
+       216: new           #13                 // class net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry
+       219: dup
+       220: aload         12
+       222: iload         13
+       224: aload         14
+       226: iload         15
+       228: invokespecial #338                // Method net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry."<init>":(Lnet/minecraft/network/chat/Component;ILnet/minecraft/network/chat/Component;I)V
+       231: invokeinterface #342,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       236: pop
+       237: goto          52
+       240: aload_0
+       241: getfield      #69                 // Field healthStates:Ljava/util/Map;
+       244: invokeinterface #345,  1          // InterfaceMethod java/util/Map.isEmpty:()Z
+       249: ifne          304
+       252: aload         5
+       254: invokeinterface #346,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+       259: invokedynamic #355,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+       264: invokeinterface #359,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+       269: invokestatic  #365                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+       272: invokeinterface #369,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+       277: checkcast     #371                // class java/util/Set
+       280: astore        10
+       282: aload_0
+       283: getfield      #69                 // Field healthStates:Ljava/util/Map;
+       286: invokeinterface #375,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+       291: aload         10
+       293: invokedynamic #387,  0            // InvokeDynamic #2:test:(Ljava/util/Set;)Ljava/util/function/Predicate;
+       298: invokeinterface #391,  2          // InterfaceMethod java/util/Set.removeIf:(Ljava/util/function/Predicate;)Z
+       303: pop
+       304: aload         5
+       306: invokeinterface #255,  1          // InterfaceMethod java/util/List.size:()I
+       311: istore        10
+       313: iload         10
+       315: istore        11
+       317: iconst_1
+       318: istore        12
+       320: iload         11
+       322: bipush        20
+       324: if_icmple     345
+       327: iinc          12, 1
+       330: iload         10
+       332: iload         12
+       334: iadd
+       335: iconst_1
+       336: isub
+       337: iload         12
+       339: idiv
+       340: istore        11
+       342: goto          320
+       345: aload_0
+       346: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       349: invokevirtual #394                // Method net/minecraft/client/Minecraft.isLocalServer:()Z
+       352: ifne          371
+       355: aload_0
+       356: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       359: invokevirtual #398                // Method net/minecraft/client/Minecraft.getConnection:()Lnet/minecraft/client/multiplayer/ClientPacketListener;
+       362: invokevirtual #401                // Method net/minecraft/client/multiplayer/ClientPacketListener.getConnection:()Lnet/minecraft/network/Connection;
+       365: invokevirtual #406                // Method net/minecraft/network/Connection.isEncrypted:()Z
+       368: ifeq          375
+       371: iconst_1
+       372: goto          376
+       375: iconst_0
+       376: istore        13
+       378: aload         4
+       380: ifnull        408
+       383: aload         4
+       385: invokevirtual #317                // Method net/minecraft/world/scores/Objective.getRenderType:()Lnet/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType;
+       388: getstatic     #321                // Field net/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType.HEARTS:Lnet/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType;
+       391: if_acmpne     401
+       394: bipush        90
+       396: istore        14
+       398: goto          411
+       401: iload         9
+       403: istore        14
+       405: goto          411
+       408: iconst_0
+       409: istore        14
+       411: iload         12
+       413: iload         13
+       415: ifeq          423
+       418: bipush        9
+       420: goto          424
+       423: iconst_0
+       424: iload         8
+       426: iadd
+       427: iload         14
+       429: iadd
+       430: bipush        13
+       432: iadd
+       433: imul
+       434: iload_2
+       435: bipush        50
+       437: isub
+       438: invokestatic  #409                // Method java/lang/Math.min:(II)I
+       441: iload         12
+       443: idiv
+       444: istore        15
+       446: iload_2
+       447: iconst_2
+       448: idiv
+       449: iload         15
+       451: iload         12
+       453: imul
+       454: iload         12
+       456: iconst_1
+       457: isub
+       458: iconst_5
+       459: imul
+       460: iadd
+       461: iconst_2
+       462: idiv
+       463: isub
+       464: istore        16
+       466: bipush        10
+       468: istore        17
+       470: iload         15
+       472: iload         12
+       474: imul
+       475: iload         12
+       477: iconst_1
+       478: isub
+       479: iconst_5
+       480: imul
+       481: iadd
+       482: istore        18
+       484: aconst_null
+       485: astore        19
+       487: aload_0
+       488: getfield      #411                // Field header:Lnet/minecraft/network/chat/Component;
+       491: ifnull        567
+       494: aload_0
+       495: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       498: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       501: aload_0
+       502: getfield      #411                // Field header:Lnet/minecraft/network/chat/Component;
+       505: iload_2
+       506: bipush        50
+       508: isub
+       509: invokevirtual #415                // Method net/minecraft/client/gui/Font.split:(Lnet/minecraft/network/chat/FormattedText;I)Ljava/util/List;
+       512: astore        19
+       514: aload         19
+       516: invokeinterface #274,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       521: astore        20
+       523: aload         20
+       525: invokeinterface #286,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       530: ifeq          567
+       533: aload         20
+       535: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       540: checkcast     #417                // class net/minecraft/util/FormattedCharSequence
+       543: astore        21
+       545: iload         18
+       547: aload_0
+       548: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       551: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       554: aload         21
+       556: invokevirtual #420                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/util/FormattedCharSequence;)I
+       559: invokestatic  #299                // Method java/lang/Math.max:(II)I
+       562: istore        18
+       564: goto          523
+       567: aconst_null
+       568: astore        20
+       570: aload_0
+       571: getfield      #422                // Field footer:Lnet/minecraft/network/chat/Component;
+       574: ifnull        650
+       577: aload_0
+       578: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       581: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       584: aload_0
+       585: getfield      #422                // Field footer:Lnet/minecraft/network/chat/Component;
+       588: iload_2
+       589: bipush        50
+       591: isub
+       592: invokevirtual #415                // Method net/minecraft/client/gui/Font.split:(Lnet/minecraft/network/chat/FormattedText;I)Ljava/util/List;
+       595: astore        20
+       597: aload         20
+       599: invokeinterface #274,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       604: astore        21
+       606: aload         21
+       608: invokeinterface #286,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       613: ifeq          650
+       616: aload         21
+       618: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       623: checkcast     #417                // class net/minecraft/util/FormattedCharSequence
+       626: astore        22
+       628: iload         18
+       630: aload_0
+       631: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       634: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       637: aload         22
+       639: invokevirtual #420                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/util/FormattedCharSequence;)I
+       642: invokestatic  #299                // Method java/lang/Math.max:(II)I
+       645: istore        18
+       647: goto          606
+       650: aload         19
+       652: ifnull        804
+       655: aload_1
+       656: iload_2
+       657: iconst_2
+       658: idiv
+       659: iload         18
+       661: iconst_2
+       662: idiv
+       663: isub
+       664: iconst_1
+       665: isub
+       666: iload         17
+       668: iconst_1
+       669: isub
+       670: iload_2
+       671: iconst_2
+       672: idiv
+       673: iload         18
+       675: iconst_2
+       676: idiv
+       677: iadd
+       678: iconst_1
+       679: iadd
+       680: iload         17
+       682: aload         19
+       684: invokeinterface #255,  1          // InterfaceMethod java/util/List.size:()I
+       689: aload_0
+       690: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       693: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       696: invokestatic  #427                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+       699: pop
+       700: bipush        9
+       702: imul
+       703: iadd
+       704: ldc_w         #428                // int -2147483648
+       707: invokevirtual #432                // Method net/minecraft/client/gui/GuiGraphics.fill:(IIIII)V
+       710: aload         19
+       712: invokeinterface #274,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       717: astore        21
+       719: aload         21
+       721: invokeinterface #286,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       726: ifeq          801
+       729: aload         21
+       731: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       736: checkcast     #417                // class net/minecraft/util/FormattedCharSequence
+       739: astore        22
+       741: aload_0
+       742: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       745: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       748: aload         22
+       750: invokevirtual #420                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/util/FormattedCharSequence;)I
+       753: istore        23
+       755: aload_1
+       756: aload_0
+       757: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       760: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       763: aload         22
+       765: iload_2
+       766: iconst_2
+       767: idiv
+       768: iload         23
+       770: iconst_2
+       771: idiv
+       772: isub
+       773: iload         17
+       775: iconst_m1
+       776: invokevirtual #436                // Method net/minecraft/client/gui/GuiGraphics.drawString:(Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;III)I
+       779: pop
+       780: iload         17
+       782: aload_0
+       783: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       786: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       789: invokestatic  #427                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+       792: pop
+       793: bipush        9
+       795: iadd
+       796: istore        17
+       798: goto          719
+       801: iinc          17, 1
+       804: aload_1
+       805: iload_2
+       806: iconst_2
+       807: idiv
+       808: iload         18
+       810: iconst_2
+       811: idiv
+       812: isub
+       813: iconst_1
+       814: isub
+       815: iload         17
+       817: iconst_1
+       818: isub
+       819: iload_2
+       820: iconst_2
+       821: idiv
+       822: iload         18
+       824: iconst_2
+       825: idiv
+       826: iadd
+       827: iconst_1
+       828: iadd
+       829: iload         17
+       831: iload         11
+       833: bipush        9
+       835: imul
+       836: iadd
+       837: ldc_w         #428                // int -2147483648
+       840: invokevirtual #432                // Method net/minecraft/client/gui/GuiGraphics.fill:(IIIII)V
+       843: aload_0
+       844: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       847: getfield      #440                // Field net/minecraft/client/Minecraft.options:Lnet/minecraft/client/Options;
+       850: ldc_w         #441                // int 553648127
+       853: invokevirtual #447                // Method net/minecraft/client/Options.getBackgroundColor:(I)I
+       856: istore        21
+       858: iconst_0
+       859: istore        22
+       861: iload         22
+       863: iload         10
+       865: if_icmpge     1198
+       868: iload         22
+       870: iload         11
+       872: idiv
+       873: istore        23
+       875: iload         22
+       877: iload         11
+       879: irem
+       880: istore        24
+       882: iload         16
+       884: iload         23
+       886: iload         15
+       888: imul
+       889: iadd
+       890: iload         23
+       892: iconst_5
+       893: imul
+       894: iadd
+       895: istore        25
+       897: iload         17
+       899: iload         24
+       901: bipush        9
+       903: imul
+       904: iadd
+       905: istore        26
+       907: aload_1
+       908: iload         25
+       910: iload         26
+       912: iload         25
+       914: iload         15
+       916: iadd
+       917: iload         26
+       919: bipush        8
+       921: iadd
+       922: iload         21
+       924: invokevirtual #432                // Method net/minecraft/client/gui/GuiGraphics.fill:(IIIII)V
+       927: invokestatic  #452                // Method com/mojang/blaze3d/systems/RenderSystem.enableBlend:()V
+       930: iload         22
+       932: aload         5
+       934: invokeinterface #255,  1          // InterfaceMethod java/util/List.size:()I
+       939: if_icmpge     1192
+       942: aload         5
+       944: iload         22
+       946: invokeinterface #456,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       951: checkcast     #80                 // class net/minecraft/client/multiplayer/PlayerInfo
+       954: astore        27
+       956: aload         6
+       958: iload         22
+       960: invokeinterface #456,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       965: checkcast     #13                 // class net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry
+       968: astore        28
+       970: aload         27
+       972: invokevirtual #102                // Method net/minecraft/client/multiplayer/PlayerInfo.getProfile:()Lcom/mojang/authlib/GameProfile;
+       975: astore        29
+       977: iload         13
+       979: ifeq          1067
+       982: aload_0
+       983: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       986: getfield      #460                // Field net/minecraft/client/Minecraft.level:Lnet/minecraft/client/multiplayer/ClientLevel;
+       989: aload         29
+       991: invokevirtual #464                // Method com/mojang/authlib/GameProfile.getId:()Ljava/util/UUID;
+       994: invokevirtual #470                // Method net/minecraft/client/multiplayer/ClientLevel.getPlayerByUUID:(Ljava/util/UUID;)Lnet/minecraft/world/entity/player/Player;
+       997: astore        30
+       999: aload         30
+      1001: ifnull        1016
+      1004: aload         30
+      1006: invokestatic  #476                // Method net/minecraft/client/renderer/entity/LivingEntityRenderer.isEntityUpsideDown:(Lnet/minecraft/world/entity/LivingEntity;)Z
+      1009: ifeq          1016
+      1012: iconst_1
+      1013: goto          1017
+      1016: iconst_0
+      1017: istore        31
+      1019: aload         30
+      1021: ifnull        1039
+      1024: aload         30
+      1026: getstatic     #484                // Field net/minecraft/world/entity/player/PlayerModelPart.HAT:Lnet/minecraft/world/entity/player/PlayerModelPart;
+      1029: invokevirtual #488                // Method net/minecraft/world/entity/player/Player.isModelPartShown:(Lnet/minecraft/world/entity/player/PlayerModelPart;)Z
+      1032: ifeq          1039
+      1035: iconst_1
+      1036: goto          1040
+      1039: iconst_0
+      1040: istore        32
+      1042: aload_1
+      1043: aload         27
+      1045: invokevirtual #492                // Method net/minecraft/client/multiplayer/PlayerInfo.getSkin:()Lnet/minecraft/client/resources/PlayerSkin;
+      1048: invokevirtual #498                // Method net/minecraft/client/resources/PlayerSkin.texture:()Lnet/minecraft/resources/ResourceLocation;
+      1051: iload         25
+      1053: iload         26
+      1055: bipush        8
+      1057: iload         32
+      1059: iload         31
+      1061: invokestatic  #504                // Method net/minecraft/client/gui/components/PlayerFaceRenderer.draw:(Lnet/minecraft/client/gui/GuiGraphics;Lnet/minecraft/resources/ResourceLocation;IIIZZ)V
+      1064: iinc          25, 9
+      1067: aload_1
+      1068: aload_0
+      1069: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+      1072: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+      1075: aload         28
+      1077: getfield      #507                // Field net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry.name:Lnet/minecraft/network/chat/Component;
+      1080: iload         25
+      1082: iload         26
+      1084: aload         27
+      1086: invokevirtual #124                // Method net/minecraft/client/multiplayer/PlayerInfo.getGameMode:()Lnet/minecraft/world/level/GameType;
+      1089: getstatic     #130                // Field net/minecraft/world/level/GameType.SPECTATOR:Lnet/minecraft/world/level/GameType;
+      1092: if_acmpne     1101
+      1095: ldc_w         #508                // int -1862270977
+      1098: goto          1102
+      1101: iconst_m1
+      1102: invokevirtual #511                // Method net/minecraft/client/gui/GuiGraphics.drawString:(Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)I
+      1105: pop
+      1106: aload         4
+      1108: ifnull        1167
+      1111: aload         27
+      1113: invokevirtual #124                // Method net/minecraft/client/multiplayer/PlayerInfo.getGameMode:()Lnet/minecraft/world/level/GameType;
+      1116: getstatic     #130                // Field net/minecraft/world/level/GameType.SPECTATOR:Lnet/minecraft/world/level/GameType;
+      1119: if_acmpeq     1167
+      1122: iload         25
+      1124: iload         8
+      1126: iadd
+      1127: iconst_1
+      1128: iadd
+      1129: istore        30
+      1131: iload         30
+      1133: iload         14
+      1135: iadd
+      1136: istore        31
+      1138: iload         31
+      1140: iload         30
+      1142: isub
+      1143: iconst_5
+      1144: if_icmple     1167
+      1147: aload_0
+      1148: aload         4
+      1150: iload         26
+      1152: aload         28
+      1154: iload         30
+      1156: iload         31
+      1158: aload         29
+      1160: invokevirtual #464                // Method com/mojang/authlib/GameProfile.getId:()Ljava/util/UUID;
+      1163: aload_1
+      1164: invokevirtual #515                // Method renderTablistScore:(Lnet/minecraft/world/scores/Objective;ILnet/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry;IILjava/util/UUID;Lnet/minecraft/client/gui/GuiGraphics;)V
+      1167: aload_0
+      1168: aload_1
+      1169: iload         15
+      1171: iload         25
+      1173: iload         13
+      1175: ifeq          1183
+      1178: bipush        9
+      1180: goto          1184
+      1183: iconst_0
+      1184: isub
+      1185: iload         26
+      1187: aload         27
+      1189: invokevirtual #519                // Method renderPingIcon:(Lnet/minecraft/client/gui/GuiGraphics;IIILnet/minecraft/client/multiplayer/PlayerInfo;)V
+      1192: iinc          22, 1
+      1195: goto          861
+      1198: aload         20
+      1200: ifnull        1361
+      1203: iload         17
+      1205: iload         11
+      1207: bipush        9
+      1209: imul
+      1210: iconst_1
+      1211: iadd
+      1212: iadd
+      1213: istore        17
+      1215: aload_1
+      1216: iload_2
+      1217: iconst_2
+      1218: idiv
+      1219: iload         18
+      1221: iconst_2
+      1222: idiv
+      1223: isub
+      1224: iconst_1
+      1225: isub
+      1226: iload         17
+      1228: iconst_1
+      1229: isub
+      1230: iload_2
+      1231: iconst_2
+      1232: idiv
+      1233: iload         18
+      1235: iconst_2
+      1236: idiv
+      1237: iadd
+      1238: iconst_1
+      1239: iadd
+      1240: iload         17
+      1242: aload         20
+      1244: invokeinterface #255,  1          // InterfaceMethod java/util/List.size:()I
+      1249: aload_0
+      1250: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+      1253: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+      1256: invokestatic  #427                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      1259: pop
+      1260: bipush        9
+      1262: imul
+      1263: iadd
+      1264: ldc_w         #428                // int -2147483648
+      1267: invokevirtual #432                // Method net/minecraft/client/gui/GuiGraphics.fill:(IIIII)V
+      1270: aload         20
+      1272: invokeinterface #274,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      1277: astore        22
+      1279: aload         22
+      1281: invokeinterface #286,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      1286: ifeq          1361
+      1289: aload         22
+      1291: invokeinterface #290,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      1296: checkcast     #417                // class net/minecraft/util/FormattedCharSequence
+      1299: astore        23
+      1301: aload_0
+      1302: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+      1305: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+      1308: aload         23
+      1310: invokevirtual #420                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/util/FormattedCharSequence;)I
+      1313: istore        24
+      1315: aload_1
+      1316: aload_0
+      1317: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+      1320: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+      1323: aload         23
+      1325: iload_2
+      1326: iconst_2
+      1327: idiv
+      1328: iload         24
+      1330: iconst_2
+      1331: idiv
+      1332: isub
+      1333: iload         17
+      1335: iconst_m1
+      1336: invokevirtual #436                // Method net/minecraft/client/gui/GuiGraphics.drawString:(Lnet/minecraft/client/gui/Font;Lnet/minecraft/util/FormattedCharSequence;III)I
+      1339: pop
+      1340: iload         17
+      1342: aload_0
+      1343: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+      1346: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+      1349: invokestatic  #427                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      1352: pop
+      1353: bipush        9
+      1355: iadd
+      1356: istore        17
+      1358: goto          1279
+      1361: return
+
+  protected void renderPingIcon(net.minecraft.client.gui.GuiGraphics, int, int, int, net.minecraft.client.multiplayer.PlayerInfo);
+    Code:
+         0: aload         5
+         2: invokevirtual #575                // Method net/minecraft/client/multiplayer/PlayerInfo.getLatency:()I
+         5: ifge          16
+         8: getstatic     #577                // Field PING_UNKNOWN_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        11: astore        6
+        13: goto          97
+        16: aload         5
+        18: invokevirtual #575                // Method net/minecraft/client/multiplayer/PlayerInfo.getLatency:()I
+        21: sipush        150
+        24: if_icmpge     35
+        27: getstatic     #579                // Field PING_5_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        30: astore        6
+        32: goto          97
+        35: aload         5
+        37: invokevirtual #575                // Method net/minecraft/client/multiplayer/PlayerInfo.getLatency:()I
+        40: sipush        300
+        43: if_icmpge     54
+        46: getstatic     #581                // Field PING_4_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        49: astore        6
+        51: goto          97
+        54: aload         5
+        56: invokevirtual #575                // Method net/minecraft/client/multiplayer/PlayerInfo.getLatency:()I
+        59: sipush        600
+        62: if_icmpge     73
+        65: getstatic     #583                // Field PING_3_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        68: astore        6
+        70: goto          97
+        73: aload         5
+        75: invokevirtual #575                // Method net/minecraft/client/multiplayer/PlayerInfo.getLatency:()I
+        78: sipush        1000
+        81: if_icmpge     92
+        84: getstatic     #585                // Field PING_2_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        87: astore        6
+        89: goto          97
+        92: getstatic     #587                // Field PING_1_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        95: astore        6
+        97: aload_1
+        98: invokevirtual #593                // Method net/minecraft/client/gui/GuiGraphics.pose:()Lcom/mojang/blaze3d/vertex/PoseStack;
+       101: invokevirtual #598                // Method com/mojang/blaze3d/vertex/PoseStack.pushPose:()V
+       104: aload_1
+       105: invokevirtual #593                // Method net/minecraft/client/gui/GuiGraphics.pose:()Lcom/mojang/blaze3d/vertex/PoseStack;
+       108: fconst_0
+       109: fconst_0
+       110: ldc_w         #599                // float 100.0f
+       113: invokevirtual #603                // Method com/mojang/blaze3d/vertex/PoseStack.translate:(FFF)V
+       116: aload_1
+       117: aload         6
+       119: iload_3
+       120: iload_2
+       121: iadd
+       122: bipush        11
+       124: isub
+       125: iload         4
+       127: bipush        10
+       129: bipush        8
+       131: invokevirtual #607                // Method net/minecraft/client/gui/GuiGraphics.blitSprite:(Lnet/minecraft/resources/ResourceLocation;IIII)V
+       134: aload_1
+       135: invokevirtual #593                // Method net/minecraft/client/gui/GuiGraphics.pose:()Lcom/mojang/blaze3d/vertex/PoseStack;
+       138: invokevirtual #610                // Method com/mojang/blaze3d/vertex/PoseStack.popPose:()V
+       141: return
+
+  private void renderTablistScore(net.minecraft.world.scores.Objective, int, net.minecraft.client.gui.components.PlayerTabOverlay$ScoreDisplayEntry, int, int, java.util.UUID, net.minecraft.client.gui.GuiGraphics);
+    Code:
+         0: aload_1
+         1: invokevirtual #317                // Method net/minecraft/world/scores/Objective.getRenderType:()Lnet/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType;
+         4: getstatic     #321                // Field net/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType.HEARTS:Lnet/minecraft/world/scores/criteria/ObjectiveCriteria$RenderType;
+         7: if_acmpne     30
+        10: aload_0
+        11: iload_2
+        12: iload         4
+        14: iload         5
+        16: aload         6
+        18: aload         7
+        20: aload_3
+        21: getfield      #615                // Field net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry.score:I
+        24: invokevirtual #619                // Method renderTablistHearts:(IIILjava/util/UUID;Lnet/minecraft/client/gui/GuiGraphics;I)V
+        27: goto          65
+        30: aload_3
+        31: getfield      #622                // Field net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry.formattedScore:Lnet/minecraft/network/chat/Component;
+        34: ifnull        65
+        37: aload         7
+        39: aload_0
+        40: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+        43: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+        46: aload_3
+        47: getfield      #622                // Field net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry.formattedScore:Lnet/minecraft/network/chat/Component;
+        50: iload         5
+        52: aload_3
+        53: getfield      #625                // Field net/minecraft/client/gui/components/PlayerTabOverlay$ScoreDisplayEntry.scoreWidth:I
+        56: isub
+        57: iload_2
+        58: ldc_w         #626                // int 16777215
+        61: invokevirtual #511                // Method net/minecraft/client/gui/GuiGraphics.drawString:(Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)I
+        64: pop
+        65: return
+
+  private void renderTablistHearts(int, int, int, java.util.UUID, net.minecraft.client.gui.GuiGraphics, int);
+    Code:
+         0: aload_0
+         1: getfield      #69                 // Field healthStates:Ljava/util/Map;
+         4: aload         4
+         6: iload         6
+         8: invokedynamic #637,  0            // InvokeDynamic #3:apply:(I)Ljava/util/function/Function;
+        13: invokeinterface #641,  3          // InterfaceMethod java/util/Map.computeIfAbsent:(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+        18: checkcast     #11                 // class net/minecraft/client/gui/components/PlayerTabOverlay$HealthState
+        21: astore        7
+        23: aload         7
+        25: iload         6
+        27: aload_0
+        28: getfield      #73                 // Field gui:Lnet/minecraft/client/gui/Gui;
+        31: invokevirtual #646                // Method net/minecraft/client/gui/Gui.getGuiTicks:()I
+        34: i2l
+        35: invokevirtual #650                // Method net/minecraft/client/gui/components/PlayerTabOverlay$HealthState.update:(IJ)V
+        38: iload         6
+        40: aload         7
+        42: invokevirtual #653                // Method net/minecraft/client/gui/components/PlayerTabOverlay$HealthState.displayedValue:()I
+        45: invokestatic  #299                // Method java/lang/Math.max:(II)I
+        48: iconst_2
+        49: invokestatic  #658                // Method net/minecraft/util/Mth.positiveCeilDiv:(II)I
+        52: istore        8
+        54: iload         6
+        56: aload         7
+        58: invokevirtual #653                // Method net/minecraft/client/gui/components/PlayerTabOverlay$HealthState.displayedValue:()I
+        61: bipush        20
+        63: invokestatic  #299                // Method java/lang/Math.max:(II)I
+        66: invokestatic  #299                // Method java/lang/Math.max:(II)I
+        69: iconst_2
+        70: idiv
+        71: istore        9
+        73: aload         7
+        75: aload_0
+        76: getfield      #73                 // Field gui:Lnet/minecraft/client/gui/Gui;
+        79: invokevirtual #646                // Method net/minecraft/client/gui/Gui.getGuiTicks:()I
+        82: i2l
+        83: invokevirtual #662                // Method net/minecraft/client/gui/components/PlayerTabOverlay$HealthState.isBlinking:(J)Z
+        86: istore        10
+        88: iload         8
+        90: ifgt          94
+        93: return
+        94: iload_3
+        95: iload_2
+        96: isub
+        97: iconst_4
+        98: isub
+        99: i2f
+       100: iload         9
+       102: i2f
+       103: fdiv
+       104: ldc_w         #663                // float 9.0f
+       107: invokestatic  #666                // Method java/lang/Math.min:(FF)F
+       110: invokestatic  #670                // Method net/minecraft/util/Mth.floor:(F)I
+       113: istore        11
+       115: iload         11
+       117: iconst_3
+       118: if_icmpgt     259
+       121: iload         6
+       123: i2f
+       124: ldc_w         #671                // float 20.0f
+       127: fdiv
+       128: fconst_0
+       129: fconst_1
+       130: invokestatic  #675                // Method net/minecraft/util/Mth.clamp:(FFF)F
+       133: fstore        12
+       135: fconst_1
+       136: fload         12
+       138: fsub
+       139: ldc_w         #676                // float 255.0f
+       142: fmul
+       143: f2i
+       144: bipush        16
+       146: ishl
+       147: fload         12
+       149: ldc_w         #676                // float 255.0f
+       152: fmul
+       153: f2i
+       154: bipush        8
+       156: ishl
+       157: ior
+       158: istore        13
+       160: iload         6
+       162: i2f
+       163: fconst_2
+       164: fdiv
+       165: fstore        14
+       167: ldc_w         #678                // String multiplayer.player.list.hp
+       170: iconst_1
+       171: anewarray     #4                  // class java/lang/Object
+       174: dup
+       175: iconst_0
+       176: fload         14
+       178: invokestatic  #684                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+       181: aastore
+       182: invokestatic  #194                // InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+       185: astore        15
+       187: iload_3
+       188: aload_0
+       189: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       192: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       195: aload         15
+       197: invokevirtual #293                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/network/chat/FormattedText;)I
+       200: isub
+       201: iload_2
+       202: if_icmplt     212
+       205: aload         15
+       207: astore        16
+       209: goto          222
+       212: fload         14
+       214: invokestatic  #688                // Method java/lang/Float.toString:(F)Ljava/lang/String;
+       217: invokestatic  #112                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       220: astore        16
+       222: aload         5
+       224: aload_0
+       225: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       228: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       231: aload         16
+       233: iload_3
+       234: iload_2
+       235: iadd
+       236: aload_0
+       237: getfield      #71                 // Field minecraft:Lnet/minecraft/client/Minecraft;
+       240: getfield      #262                // Field net/minecraft/client/Minecraft.font:Lnet/minecraft/client/gui/Font;
+       243: aload         16
+       245: invokevirtual #293                // Method net/minecraft/client/gui/Font.width:(Lnet/minecraft/network/chat/FormattedText;)I
+       248: isub
+       249: iconst_2
+       250: idiv
+       251: iload_1
+       252: iload         13
+       254: invokevirtual #511                // Method net/minecraft/client/gui/GuiGraphics.drawString:(Lnet/minecraft/client/gui/Font;Lnet/minecraft/network/chat/Component;III)I
+       257: pop
+       258: return
+       259: iload         10
+       261: ifeq          270
+       264: getstatic     #690                // Field HEART_CONTAINER_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       267: goto          273
+       270: getstatic     #692                // Field HEART_CONTAINER_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       273: astore        12
+       275: iload         8
+       277: istore        13
+       279: iload         13
+       281: iload         9
+       283: if_icmpge     311
+       286: aload         5
+       288: aload         12
+       290: iload_2
+       291: iload         13
+       293: iload         11
+       295: imul
+       296: iadd
+       297: iload_1
+       298: bipush        9
+       300: bipush        9
+       302: invokevirtual #607                // Method net/minecraft/client/gui/GuiGraphics.blitSprite:(Lnet/minecraft/resources/ResourceLocation;IIII)V
+       305: iinc          13, 1
+       308: goto          279
+       311: iconst_0
+       312: istore        13
+       314: iload         13
+       316: iload         8
+       318: if_icmpge     507
+       321: aload         5
+       323: aload         12
+       325: iload_2
+       326: iload         13
+       328: iload         11
+       330: imul
+       331: iadd
+       332: iload_1
+       333: bipush        9
+       335: bipush        9
+       337: invokevirtual #607                // Method net/minecraft/client/gui/GuiGraphics.blitSprite:(Lnet/minecraft/resources/ResourceLocation;IIII)V
+       340: iload         10
+       342: ifeq          413
+       345: iload         13
+       347: iconst_2
+       348: imul
+       349: iconst_1
+       350: iadd
+       351: aload         7
+       353: invokevirtual #653                // Method net/minecraft/client/gui/components/PlayerTabOverlay$HealthState.displayedValue:()I
+       356: if_icmpge     379
+       359: aload         5
+       361: getstatic     #694                // Field HEART_FULL_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       364: iload_2
+       365: iload         13
+       367: iload         11
+       369: imul
+       370: iadd
+       371: iload_1
+       372: bipush        9
+       374: bipush        9
+       376: invokevirtual #607                // Method net/minecraft/client/gui/GuiGraphics.blitSprite:(Lnet/minecraft/resources/ResourceLocation;IIII)V
+       379: iload         13
+       381: iconst_2
+       382: imul
+       383: iconst_1
+       384: iadd
+       385: aload         7
+       387: invokevirtual #653                // Method net/minecraft/client/gui/components/PlayerTabOverlay$HealthState.displayedValue:()I
+       390: if_icmpne     413
+       393: aload         5
+       395: getstatic     #696                // Field HEART_HALF_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       398: iload_2
+       399: iload         13
+       401: iload         11
+       403: imul
+       404: iadd
+       405: iload_1
+       406: bipush        9
+       408: bipush        9
+       410: invokevirtual #607                // Method net/minecraft/client/gui/GuiGraphics.blitSprite:(Lnet/minecraft/resources/ResourceLocation;IIII)V
+       413: iload         13
+       415: iconst_2
+       416: imul
+       417: iconst_1
+       418: iadd
+       419: iload         6
+       421: if_icmpge     457
+       424: aload         5
+       426: iload         13
+       428: bipush        10
+       430: if_icmplt     439
+       433: getstatic     #698                // Field HEART_ABSORBING_FULL_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       436: goto          442
+       439: getstatic     #700                // Field HEART_FULL_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       442: iload_2
+       443: iload         13
+       445: iload         11
+       447: imul
+       448: iadd
+       449: iload_1
+       450: bipush        9
+       452: bipush        9
+       454: invokevirtual #607                // Method net/minecraft/client/gui/GuiGraphics.blitSprite:(Lnet/minecraft/resources/ResourceLocation;IIII)V
+       457: iload         13
+       459: iconst_2
+       460: imul
+       461: iconst_1
+       462: iadd
+       463: iload         6
+       465: if_icmpne     501
+       468: aload         5
+       470: iload         13
+       472: bipush        10
+       474: if_icmplt     483
+       477: getstatic     #702                // Field HEART_ABSORBING_HALF_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       480: goto          486
+       483: getstatic     #704                // Field HEART_HALF_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       486: iload_2
+       487: iload         13
+       489: iload         11
+       491: imul
+       492: iadd
+       493: iload_1
+       494: bipush        9
+       496: bipush        9
+       498: invokevirtual #607                // Method net/minecraft/client/gui/GuiGraphics.blitSprite:(Lnet/minecraft/resources/ResourceLocation;IIII)V
+       501: iinc          13, 1
+       504: goto          314
+       507: return
+
+  public void setFooter(net.minecraft.network.chat.Component);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: putfield      #422                // Field footer:Lnet/minecraft/network/chat/Component;
+         5: return
+
+  public void setHeader(net.minecraft.network.chat.Component);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: putfield      #411                // Field header:Lnet/minecraft/network/chat/Component;
+         5: return
+
+  public void reset();
+    Code:
+         0: aload_0
+         1: aconst_null
+         2: putfield      #411                // Field header:Lnet/minecraft/network/chat/Component;
+         5: aload_0
+         6: aconst_null
+         7: putfield      #422                // Field footer:Lnet/minecraft/network/chat/Component;
+        10: return
+
+  private static net.minecraft.client.gui.components.PlayerTabOverlay$HealthState method_45591(int, java.util.UUID);
+    Code:
+         0: new           #11                 // class net/minecraft/client/gui/components/PlayerTabOverlay$HealthState
+         3: dup
+         4: iload_0
+         5: invokespecial #713                // Method net/minecraft/client/gui/components/PlayerTabOverlay$HealthState."<init>":(I)V
+         8: areturn
+
+  private static boolean method_45593(java.util.Set, java.util.UUID);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: invokeinterface #716,  2          // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+         7: ifne          14
+        10: iconst_1
+        11: goto          15
+        14: iconst_0
+        15: ireturn
+
+  private static java.util.UUID method_45594(net.minecraft.client.multiplayer.PlayerInfo);
+    Code:
+         0: aload_0
+         1: invokevirtual #102                // Method net/minecraft/client/multiplayer/PlayerInfo.getProfile:()Lcom/mojang/authlib/GameProfile;
+         4: invokevirtual #464                // Method com/mojang/authlib/GameProfile.getId:()Ljava/util/UUID;
+         7: areturn
+
+  private static java.lang.String method_46511(net.minecraft.client.multiplayer.PlayerInfo);
+    Code:
+         0: aload_0
+         1: invokevirtual #102                // Method net/minecraft/client/multiplayer/PlayerInfo.getProfile:()Lcom/mojang/authlib/GameProfile;
+         4: invokevirtual #108                // Method com/mojang/authlib/GameProfile.getName:()Ljava/lang/String;
+         7: areturn
+
+  private static java.lang.String method_45595(net.minecraft.client.multiplayer.PlayerInfo);
+    Code:
+         0: aload_0
+         1: invokevirtual #98                 // Method net/minecraft/client/multiplayer/PlayerInfo.getTeam:()Lnet/minecraft/world/scores/PlayerTeam;
+         4: invokedynamic #724,  0            // InvokeDynamic #4:apply:()Ljava/util/function/Function;
+         9: ldc_w         #726                // String
+        12: invokestatic  #732                // Method net/minecraft/Optionull.mapOrDefault:(Ljava/lang/Object;Ljava/util/function/Function;Ljava/lang/Object;)Ljava/lang/Object;
+        15: checkcast     #734                // class java/lang/String
+        18: areturn
+
+  private static int method_45592(net.minecraft.client.multiplayer.PlayerInfo);
+    Code:
+         0: aload_0
+         1: invokevirtual #124                // Method net/minecraft/client/multiplayer/PlayerInfo.getGameMode:()Lnet/minecraft/world/level/GameType;
+         4: getstatic     #130                // Field net/minecraft/world/level/GameType.SPECTATOR:Lnet/minecraft/world/level/GameType;
+         7: if_acmpne     14
+        10: iconst_1
+        11: goto          15
+        14: iconst_0
+        15: ireturn
+
+  static {};
+    Code:
+         0: ldc_w         #739                // String icon/ping_unknown
+         3: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+         6: putstatic     #577                // Field PING_UNKNOWN_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+         9: ldc_w         #745                // String icon/ping_1
+        12: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        15: putstatic     #587                // Field PING_1_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        18: ldc_w         #747                // String icon/ping_2
+        21: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        24: putstatic     #585                // Field PING_2_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        27: ldc_w         #749                // String icon/ping_3
+        30: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        33: putstatic     #583                // Field PING_3_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        36: ldc_w         #751                // String icon/ping_4
+        39: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        42: putstatic     #581                // Field PING_4_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        45: ldc_w         #753                // String icon/ping_5
+        48: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        51: putstatic     #579                // Field PING_5_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        54: ldc_w         #755                // String hud/heart/container_blinking
+        57: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        60: putstatic     #690                // Field HEART_CONTAINER_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        63: ldc_w         #757                // String hud/heart/container
+        66: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        69: putstatic     #692                // Field HEART_CONTAINER_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        72: ldc_w         #759                // String hud/heart/full_blinking
+        75: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        78: putstatic     #694                // Field HEART_FULL_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        81: ldc_w         #761                // String hud/heart/half_blinking
+        84: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        87: putstatic     #696                // Field HEART_HALF_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        90: ldc_w         #763                // String hud/heart/absorbing_full_blinking
+        93: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+        96: putstatic     #698                // Field HEART_ABSORBING_FULL_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+        99: ldc_w         #765                // String hud/heart/full
+       102: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+       105: putstatic     #700                // Field HEART_FULL_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       108: ldc_w         #767                // String hud/heart/absorbing_half_blinking
+       111: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+       114: putstatic     #702                // Field HEART_ABSORBING_HALF_BLINKING_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       117: ldc_w         #769                // String hud/heart/half
+       120: invokestatic  #743                // Method net/minecraft/resources/ResourceLocation.withDefaultNamespace:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+       123: putstatic     #704                // Field HEART_HALF_SPRITE:Lnet/minecraft/resources/ResourceLocation;
+       126: invokedynamic #779,  0            // InvokeDynamic #5:applyAsInt:()Ljava/util/function/ToIntFunction;
+       131: invokestatic  #785                // InterfaceMethod java/util/Comparator.comparingInt:(Ljava/util/function/ToIntFunction;)Ljava/util/Comparator;
+       134: invokedynamic #790,  0            // InvokeDynamic #6:apply:()Ljava/util/function/Function;
+       139: invokeinterface #794,  2          // InterfaceMethod java/util/Comparator.thenComparing:(Ljava/util/function/Function;)Ljava/util/Comparator;
+       144: invokedynamic #798,  0            // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+       149: invokedynamic #810,  0            // InvokeDynamic #8:compare:()Ljava/util/Comparator;
+       154: invokeinterface #813,  3          // InterfaceMethod java/util/Comparator.thenComparing:(Ljava/util/function/Function;Ljava/util/Comparator;)Ljava/util/Comparator;
+       159: putstatic     #226                // Field PLAYER_COMPARATOR:Ljava/util/Comparator;
+       162: return
+}

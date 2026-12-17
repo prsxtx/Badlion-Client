@@ -1,0 +1,33 @@
+{
+  "clientVersion": "0.1.53",
+  "revision": 49,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "b4704939b4ded2c2d99358a57f4f6636ac713df892583f7cafba1a4cb8a5dac8",
+  "verifiedHttpsFiles": 40,
+  "nativeVersions": 7,
+  "worldScenes": 126,
+  "performanceComparison": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\visual-overhead\\performance-comparison.json",
+  "performanceImproved": true,
+  "wholeFrameP95ConsistentlyImproved": false,
+  "cleanup": {
+    "receipt": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\workspace-cleanup-20261129-210543-result.json",
+    "deletedTargets": 38,
+    "diskFreeIncreaseBytes": 830488576,
+    "retainedClientHashesVerified": true,
+    "retainedVersions": [
+      "0.1.53",
+      "0.1.48"
+    ],
+    "postcheckEmpty": true,
+    "errors": []
+  },
+  "limits": [
+    "Owned offline scenes; external multiplayer FPS cannot be guaranteed.",
+    "OpenGL CPU/GPU performance measured on 1.8.9 at 2560x1440 with 64 targets and both static/distance colors.",
+    "Median whole-frame times improved in all measured modes; whole-frame p95 spikes remain and were not consistently reduced.",
+    "The Vulkan batching adapter compiles, but the native runtime matrix used OpenGL.",
+    "All seven versions pass the visual style/authority matrix; unrelated classes and assets retain 0.1.52 bytes."
+  ],
+  "completedAt": "2026-11-29T21:06:33.279767+01:00"
+}

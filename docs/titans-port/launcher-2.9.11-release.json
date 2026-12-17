@@ -1,0 +1,31 @@
+{
+  "launcherVersion": "2.9.11",
+  "stage": "active",
+  "installerSignatureVerified": true,
+  "installerSha256": "91493fbc683b00c9054824295e67a78a9f4e645f8e435ebc2dc8844c3bcbc64a",
+  "manifestSha256": "185a0379f4749c1a903c06d0a42904ce9f229255b7f1adfa1e689a14132638e6",
+  "targetedRustTestsPassed": 18,
+  "nativeStartupTests": [
+    {
+      "minecraft": "1.8.9",
+      "modsLoaded": 81,
+      "passed": true
+    },
+    {
+      "minecraft": "26.3",
+      "modsLoaded": 65,
+      "passed": true
+    }
+  ],
+  "managedDirectoriesRemainHidden": true,
+  "activeJarHiddenFlagsRepairedBeforeLaunch": true,
+  "clientCatalogUnchanged": true,
+  "localInstallationVerified": true,
+  "localBinarySha256": "24d77e1f45d73df5fbb3312fa127444ff650468da516c884aff0f45ca6e2afd1",
+  "localMinecraft189Discovery": {
+    "directoryHidden": true,
+    "jars": 39,
+    "candidates": 39
+  },
+  "localMinecraft189ClientHashVerified": true
+}

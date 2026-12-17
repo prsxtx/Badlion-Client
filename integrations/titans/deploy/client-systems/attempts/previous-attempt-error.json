@@ -1,0 +1,4 @@
+{
+  "archiveSha256": "8693c70c337419a5abed49b0ab94ad3ed5d075d17c9f3955aeb2cb03280b3847",
+  "error": "Service update failed; rollback was requested. Review deploy.log before preparing another package."
+}

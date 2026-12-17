@@ -1,0 +1,35 @@
+   Compiling oneclient_common v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_common)
+   Compiling polyio v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\polyio)
+   Compiling oneclient_events v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_events)
+   Compiling oneclient_db v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db)
+   Compiling oneclient_discord v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_discord)
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling oneclient_net v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net)
+   Compiling oneclient_auth v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_auth)
+warning: `polyio` (lib) generated 1 warning
+   Compiling oneclient_cluster v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_cluster)
+   Compiling oneclient_polyplus v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus)
+   Compiling oneclient_content v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content)
+   Compiling oneclient_mc v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_mc)
+   Compiling oneclient_java v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_java)
+   Compiling oneclient_core v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core)
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\cloud_sync-4f9823a9cf209fcf.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\cloud_sync-4f9823a9cf209fcf.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "cloud_sync") generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3m 37s
+     Running tests\cloud_sync.rs (target\debug\deps\cloud_sync-4f9823a9cf209fcf.exe)
+
+running 1 test
+test managed_cloud_restores_settings_into_the_existing_version ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 3.10s
+

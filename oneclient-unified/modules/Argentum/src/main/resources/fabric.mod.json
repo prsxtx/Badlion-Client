@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "argentum",
+  "name": "Argentum",
+  "version": "${version}",
+  "environment": "client",
+  "description": "Client rendering improvements for Minecraft 1.8.9",
+  "contact": {
+    "sources": "https://github.com/QuicksilverMC/argentum"
+  },
+  "icon": {
+    "64": "assets/argentum/textures/gui/64.png",
+    "512": "assets/argentum/textures/gui/512.png"
+  },
+  "authors": ["rdh"],
+  "contributors": ["embeddedt", "JellySquid", "IMS212"],
+  "entrypoints": {
+    "client": ["dev.rdh.argentum.impl.Argentum"],
+    "modmenu": ["dev.rdh.argentum.impl.config.ModMenuCompat"]
+  },
+  "depends": {
+    "minecraft": "1.8.9"
+  },
+  "breaks": {
+    "pylon": "<0.2.1",
+    "sarcio": "<=1.1.1"
+  },
+  "accessWidener": "argentum.classtweaker",
+  "mixins": ["mixins.argentum.json"],
+  "custom": {
+    "sarcio:disable": ["bugfix.render.entities_outside_world"]
+  }
+}

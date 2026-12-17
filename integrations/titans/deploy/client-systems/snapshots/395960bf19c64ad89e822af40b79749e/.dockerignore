@@ -1,0 +1,8 @@
+data
+.env
+test
+README.md
+discord/node_modules
+discord/test
+secrets
+bot-config

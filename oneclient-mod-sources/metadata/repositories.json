@@ -1,0 +1,3615 @@
+[
+  {
+    "name": "AutoText",
+    "full_name": "Polyfrost/AutoText",
+    "url": "https://github.com/Polyfrost/AutoText",
+    "branch": "main",
+    "commit": "0d70993cb71fb7235ea676296df31460b7259e5c",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\AutoText",
+    "verified": true,
+    "project_titles": [
+      "Auto Text"
+    ],
+    "project_ids": [],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/autotext-0.1.0+1.21.1.jar",
+        "sha1": "4d193978f0c3086598373e8bb497eb1e6b05546d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/autotext-0.1.0+1.21.10.jar",
+        "sha1": "22d58733509ca723f48ffed764d50eaefb675b34",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/autotext-0.1.0+1.21.11.jar",
+        "sha1": "0654bdd92f3ccc23b3ec3f95214ff91a4cebfb49",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/autotext-0.1.0+1.8.9.jar",
+        "sha1": "e6b76005497276152bd54a851c840b0ab10fd5f7",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/autotext-0.1.0+26.1.jar",
+        "sha1": "fcbeeae60d4af6a2bb33ca7000f52b6055c3ee89",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/autotext-0.1.0+26.2.jar",
+        "sha1": "1d23012f1d131c2c1215011ad0946524dea755e9",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/autotext-0.1.0+26.3.jar",
+        "sha1": "1c6412106da1398a4acba2c6c763f7925737dde9",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "Blur",
+    "full_name": "Polyfrost/Blur",
+    "url": "https://github.com/Polyfrost/Blur",
+    "branch": "ornithe-1.8.9",
+    "commit": "ee20a8288113edd926af99214458e91d6b668170",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\Blur",
+    "verified": true,
+    "project_titles": [
+      "Legacy GUI Blur"
+    ],
+    "project_ids": [
+      "DAQQfcTq"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/LegacyGuiBlur-6.3.5+mc1.8.9-fabric.jar",
+        "sha1": "6f441dd4eb79bccf0f9472b23c73348cc1f51af8",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "BehindYouV3",
+    "full_name": "Polyfrost/BehindYouV3",
+    "url": "https://github.com/Polyfrost/BehindYouV3",
+    "branch": "3.x",
+    "commit": "44f3689a4f7dd705a2d0c91d6707d7175f46bf7a",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\BehindYouV3",
+    "verified": true,
+    "project_titles": [
+      "BehindYou (SnapLook)"
+    ],
+    "project_ids": [
+      "sAFPANmp"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/behindyouv3-3.5.0+1.21.1.jar",
+        "sha1": "227f41cc7f75f171357922ddf2d5923cc8616ca6",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/behindyouv3-3.5.0+1.21.10.jar",
+        "sha1": "f1490f1d004e34cc4333e00de297d3ed2c1dd87c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/behindyouv3-3.5.0+1.21.11.jar",
+        "sha1": "a3b6f4edf2bb311be41d820f4830670cb7c577fb",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/behindyouv3-3.5.0+1.8.9.jar",
+        "sha1": "ae154af3af313c93d4c3dc59d5bdde5bc850de5e",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/behindyouv3-3.5.0+26.1.jar",
+        "sha1": "cc459c873749157e977494cb7735b9213c28740b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/behindyouv3-3.5.0+26.2.jar",
+        "sha1": "98b7091a7c9de732fff359c04883cb924d4e131f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/behindyouv3-3.5.0+26.3.jar",
+        "sha1": "70113204f0b752dfccbc0a9e8594616a4a58fb16",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "Argentum",
+    "full_name": "Polyfrost/Argentum",
+    "url": "https://github.com/Polyfrost/Argentum",
+    "branch": "main",
+    "commit": "98fd5913f1dbbc852ab9c48825114399b47740e3",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\Argentum",
+    "verified": true,
+    "project_titles": [
+      "QRMV06RW",
+      "Tc8Lbsu7",
+      "z4ctq7MO"
+    ],
+    "project_ids": [],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/argentum-1.0.3-beta.1.jar",
+        "sha1": "2776c1ff41a3842c585fd2f0c583538d36c1e99f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/argentum-extras-1.0.3-beta.1.jar",
+        "sha1": "1997f2a707ceb560a4c947de9769a3a3d3bef119",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/cera-1.0.3-beta.1.jar",
+        "sha1": "71eaa22cddcc8ae60ad0f531b30dee73cf9b4508",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "ColorSaturation",
+    "full_name": "Polyfrost/ColorSaturation",
+    "url": "https://github.com/Polyfrost/ColorSaturation",
+    "branch": "main",
+    "commit": "a7cbe15e6af1193e1561cb859bb4e04396380140",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\ColorSaturation",
+    "verified": true,
+    "project_titles": [
+      "ColorSaturation (Color Boost)"
+    ],
+    "project_ids": [
+      "fLNnSWgM"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/colorsaturation-1.3.1+1.21.1.jar",
+        "sha1": "b4bb0659795853a2db02e4f48f08a6a3483d14f7",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/colorsaturation-1.3.1+1.21.10.jar",
+        "sha1": "f85ff38ab638b6a4e0b08ea4eb2f22628a4221b0",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/colorsaturation-1.3.1+1.21.11.jar",
+        "sha1": "eb1746a4d152622b4afc4ca8ed913f2c493d3a19",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/colorsaturation-1.3.1+1.8.9.jar",
+        "sha1": "9954aafe4aa2b5bd4472680e7f3a85b86177607c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/colorsaturation-1.3.1+26.1.jar",
+        "sha1": "0c63ebaaa912da155095bfafb1ee414d8cb4816f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/colorsaturation-1.3.1+26.2.jar",
+        "sha1": "ab013aa1867494d5a3d65ad16d83c6e71daeb304",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/colorsaturation-1.3.1+26.3.jar",
+        "sha1": "6ebef386659013f37372d9ff660c8430125fdb48",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "ChatTweaks",
+    "full_name": "Polyfrost/ChatTweaks",
+    "url": "https://github.com/Polyfrost/ChatTweaks",
+    "branch": "master",
+    "commit": "529a1c1b4387fd8d2c662517521fba5cb5ba5f5f",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\ChatTweaks",
+    "verified": true,
+    "project_titles": [
+      "ChatTweaks (Compact Chat + More)"
+    ],
+    "project_ids": [
+      "8LNT47ZH"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/chattweaks-1.2.3+1.21.1.jar",
+        "sha1": "f812a55ed187c3726971c22d306e751942c933ea",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/chattweaks-1.2.3+1.21.10.jar",
+        "sha1": "c45108b06aac6749ffc9c157de63156140e9aa2d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/chattweaks-1.2.3+1.21.11.jar",
+        "sha1": "352feb9f47f6674ad499f03770067ff6e86abd1e",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/chattweaks-1.2.3+1.8.9.jar",
+        "sha1": "b5d7601245397d72fed291b5e3044b75cc85bf9f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/chattweaks-1.2.3+26.1.jar",
+        "sha1": "8706d54e770e0b9cbdfc545fe907ffb393fec947",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/chattweaks-1.2.3+26.2.jar",
+        "sha1": "b1168fb6176752caaf060f78a56b36c21dd262c9",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/chattweaks-1.2.3+26.3.jar",
+        "sha1": "ee889207eb805cf05fe8a0cb321cae0dd0f6a1f1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "DamageTint",
+    "full_name": "Polyfrost/DamageTint",
+    "url": "https://github.com/Polyfrost/DamageTint",
+    "branch": "main",
+    "commit": "60882209800f0bebd9f2f21cdf7550beca9cc762",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\DamageTint",
+    "verified": true,
+    "project_titles": [
+      "DamageTint (Hit Color)"
+    ],
+    "project_ids": [
+      "6zatK8W5"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/damagetint-3.7.2+1.21.1.jar",
+        "sha1": "60954eba7047c425569b97b0b8fe32a576ae47a1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/damagetint-3.7.2+1.21.10.jar",
+        "sha1": "f600e278beb46cc026ec2d7479539de645b4b6c3",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/damagetint-3.7.2+1.21.11.jar",
+        "sha1": "82d4d3de773fd7c7eb4c4b02b8bbdda1b993c58e",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/damagetint-3.7.2+1.8.9.jar",
+        "sha1": "2b741162c30b1fafd8eb3523ac372c563c6d6e8d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/damagetint-3.7.2+26.1.jar",
+        "sha1": "b1840f6bf6dbf955adeabb8dddbf177b76f5f8d7",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/damagetint-3.7.2+26.2.jar",
+        "sha1": "b58e2ef75b2e8f05c7b045bdf3710848687525a0",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/damagetint-3.7.2+26.3.jar",
+        "sha1": "84496d12032e37bd900a3d6591c435033848915e",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "CrashPatch",
+    "full_name": "Polyfrost/CrashPatch",
+    "url": "https://github.com/Polyfrost/CrashPatch",
+    "branch": "main",
+    "commit": "1b8d0921dd92429ec8be1e19898acfbecf140796",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\CrashPatch",
+    "verified": true,
+    "project_titles": [
+      "CrashPatch (Crash Preventer)"
+    ],
+    "project_ids": [
+      "nZ3E8WQz"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/CrashPatch-2.2.3+1.21.1.jar",
+        "sha1": "4a2574755f956ebb4c44e2ef589afb660aa20d94",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/CrashPatch-2.2.3+1.21.10.jar",
+        "sha1": "4ec396f8e906edc8980ae89f3fa538b7b40c4c1d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/CrashPatch-2.2.3+1.21.11.jar",
+        "sha1": "239377eaf16cb1479cc1cb68e1439e37904caa70",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/CrashPatch-2.2.3+1.8.9.jar",
+        "sha1": "2afd126588ba6bb40ed92eaaa0bf379add0a3a8c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/CrashPatch-2.2.3+26.1.2.jar",
+        "sha1": "5663ed5a016f032085073bdb9157def3660d9b0d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/CrashPatch-2.2.3+26.2.jar",
+        "sha1": "2847148c9347fbf790b5e41751d9229b1ba5e5e8",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/CrashPatch-2.2.3+26.3.jar",
+        "sha1": "201cf2bf98a5971cfc5db5ed4cad622b99ddc828",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      }
+    ]
+  },
+  {
+    "name": "Chatting",
+    "full_name": "Polyfrost/Chatting",
+    "url": "https://github.com/Polyfrost/Chatting",
+    "branch": "main",
+    "commit": "6a3128517d4617e3102ef0e38de3cb5a79242e38",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\Chatting",
+    "verified": true,
+    "project_titles": [
+      "Chatting (Chat Animations + More)"
+    ],
+    "project_ids": [
+      "8pJYUDNi"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/chatting-3.2.5+1.21.1.jar",
+        "sha1": "e982e87f890c2e9ec7c3679cee3792f3f270abe9",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/chatting-3.2.5+1.21.10.jar",
+        "sha1": "c5f390a19e2eb32a322f67d184eab32d15198c7b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/chatting-3.2.5+1.21.11.jar",
+        "sha1": "efb22a46f6433637f0c39ed315c2fe449e0bcb22",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/chatting-3.2.5+1.8.9.jar",
+        "sha1": "4580c125616856e56aa2f43b696d76c84c4971f6",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/chatting-3.2.5+26.1.jar",
+        "sha1": "c4fb9c0689b6ed1650647f4aebd83e097c56e323",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/chatting-3.2.5+26.2.jar",
+        "sha1": "b4a51ee133c73607b489de5176fafd0ce3221b9a",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/chatting-3.2.5+26.3.jar",
+        "sha1": "bb99cb0b219573a326a32d3a58bbafef4cdb3e57",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "Dynamic-FPS",
+    "full_name": "Polyfrost/Dynamic-FPS",
+    "url": "https://github.com/Polyfrost/Dynamic-FPS",
+    "branch": "1.8.9",
+    "commit": "99f3c39210410354c3d148ee752797eb5c84f354",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\Dynamic-FPS",
+    "verified": true,
+    "project_titles": [
+      "Legacy Dynamic FPS"
+    ],
+    "project_ids": [
+      "rCItxJku"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/dynamic-fps-1.0.0.jar",
+        "sha1": "4b7de672ca2ec46b8a8e20862dd635ae025702eb",
+        "bundle_enabled": true,
+        "file_enabled": false,
+        "hidden": false,
+        "file_type": ""
+      }
+    ]
+  },
+  {
+    "name": "GlintColorizer",
+    "full_name": "Polyfrost/GlintColorizer",
+    "url": "https://github.com/Polyfrost/GlintColorizer",
+    "branch": "main",
+    "commit": "9d09f37e8e5c475415216b42cd8e9009f417929e",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\GlintColorizer",
+    "verified": true,
+    "project_titles": [
+      "GlintColorizer"
+    ],
+    "project_ids": [
+      "SevsTfWN"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/glintcolorizer-3.0.2+1.8.9.jar",
+        "sha1": "f533d6dc1cf84050e2211ea58659ddf3dc7c564c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      }
+    ]
+  },
+  {
+    "name": "LegacySkinLayers",
+    "full_name": "Polyfrost/LegacySkinLayers",
+    "url": "https://github.com/Polyfrost/LegacySkinLayers",
+    "branch": "master",
+    "commit": "b811d887a474b6accc175e3bc2970aa17dd9e23e",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\LegacySkinLayers",
+    "verified": true,
+    "project_titles": [
+      "Legacy 3D Skin Layers"
+    ],
+    "project_ids": [
+      "Ni3Wk7yd"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/LegacySkinLayers-1.0.1.jar",
+        "sha1": "464768a9db5dda5395434a5bc2a747d428fd27ad",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "ForgeCompat",
+    "full_name": "Polyfrost/ForgeCompat",
+    "url": "https://github.com/Polyfrost/ForgeCompat",
+    "branch": "main",
+    "commit": "e688d4f5ba2ba1dbb4cb681f8895addee3ded504",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\ForgeCompat",
+    "verified": true,
+    "project_titles": [
+      "Forge Compat"
+    ],
+    "project_ids": [],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/forgecompat-1.0.1+1.8.9.jar",
+        "sha1": "eb6b9c39ddfede8600b7873e54f68a59b4691858",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "EvergreenHUD",
+    "full_name": "Polyfrost/EvergreenHUD",
+    "url": "https://github.com/Polyfrost/EvergreenHUD",
+    "branch": "oneconfig",
+    "commit": "b5277751eea8c11bf2fb7a2b714b79c17b71870e",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\EvergreenHUD",
+    "verified": true,
+    "project_titles": [
+      "EvergreenHUD (FPS / CPS / Keystrokes HUD)"
+    ],
+    "project_ids": [
+      "1yIQcc2b"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.10 Fabric [HUD]",
+        "path": "mods/evergreenhud-3.9.17+1.21.10.jar",
+        "sha1": "a83d4d2a064b6174ffc6dc864def76969965d8fa",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.1 Fabric [HUD]",
+        "path": "mods/evergreenhud-3.9.17+1.21.1.jar",
+        "sha1": "1deb0ce56174177cbf4c879b3cca087104d805c8",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.11 Fabric [HUD]",
+        "path": "mods/evergreenhud-3.9.17+1.21.11.jar",
+        "sha1": "f2aa583b311abe5779400c1757ca29da6c32c9b3",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.8.9 Ornithe [HUD]",
+        "path": "mods/evergreenhud-3.9.17+1.8.9.jar",
+        "sha1": "a2a874c93f8ea972908659afe0735ffb6ac299e9",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.1.2 Fabric [HUD]",
+        "path": "mods/evergreenhud-3.9.17+26.1.jar",
+        "sha1": "c19387b68308c1c8a598c756cc3af872d9d75172",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.2 Fabric [HUD]",
+        "path": "mods/evergreenhud-3.9.17+26.2.jar",
+        "sha1": "19df43cfecf9d549ed1d6c96f64afa2340061a02",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.3 Fabric [HUD]",
+        "path": "mods/evergreenhud-3.9.17+26.3.jar",
+        "sha1": "4a959719e2e5615691a47cf3d09f79a125dec0b7",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "LegacyWaveyCapes",
+    "full_name": "Polyfrost/LegacyWaveyCapes",
+    "url": "https://github.com/Polyfrost/LegacyWaveyCapes",
+    "branch": "master",
+    "commit": "6794db719cf6a489835d198a4139be4d4d09031f",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\LegacyWaveyCapes",
+    "verified": true,
+    "project_titles": [
+      "Legacy WaveyCapes"
+    ],
+    "project_ids": [
+      "Hmd9emlf"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/LegacyWaveyCapes-1.0.1.jar",
+        "sha1": "9c731446e86494cf6a12b07da88c79602716c32a",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      }
+    ]
+  },
+  {
+    "name": "PolyBlur",
+    "full_name": "Polyfrost/PolyBlur",
+    "url": "https://github.com/Polyfrost/PolyBlur",
+    "branch": "main",
+    "commit": "3decac4975cb5f91c1c246134136203e10539f4d",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyBlur",
+    "verified": true,
+    "project_titles": [
+      "PolyBlur (Motion Blur)"
+    ],
+    "project_ids": [
+      "xT45UG5o"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/polyblur-2.2.8+1.21.1.jar",
+        "sha1": "a5270541c184daf5933a2348ae3e36f3188248b1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/polyblur-2.2.8+1.21.10.jar",
+        "sha1": "b884d74cbf91537f224d70e08724a8298a30025c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/polyblur-2.2.8+1.21.11.jar",
+        "sha1": "ddc415e104d053cfc145651a3e786bc51f228100",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/polyblur-2.2.8+1.8.9.jar",
+        "sha1": "8cb4d37d1e9c04b1541d22a6feed7d1e6080b292",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/polyblur-2.2.8+26.1.jar",
+        "sha1": "72890fab63074bdb03d964afef7da2aaf18e45ce",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/polyblur-2.2.8+26.2.jar",
+        "sha1": "5dc860ac44ede6a752ccd0731b43efbe977b124d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/polyblur-2.2.8+26.3.jar",
+        "sha1": "b95c1d068b564cf277d2682aa6fce88c669a17b1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      }
+    ]
+  },
+  {
+    "name": "OverflowAnimationsV2",
+    "full_name": "Polyfrost/OverflowAnimationsV2",
+    "url": "https://github.com/Polyfrost/OverflowAnimationsV2",
+    "branch": "stonecutter",
+    "commit": "d18446d55294ba1595e2bca4402419d8855ef5fb",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\OverflowAnimationsV2",
+    "verified": true,
+    "project_titles": [
+      "OverflowAnimations (Old Animations)"
+    ],
+    "project_ids": [
+      "4Hfmgaef"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/overflowanimations-5.1.5+1.21.11-fabric.jar",
+        "sha1": "3d05b63519ccf926bdc53130c1a318b0686f85d0",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/overflowanimations-5.1.5+1.8.9-fabric.jar",
+        "sha1": "47b390fe25f14ebaa983d285fa0b6c27b3458542",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/overflowanimations-5.1.5+26.1.2-fabric.jar",
+        "sha1": "ba9c5f3da13aae7a4c76a731e27f35fe698a72ad",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/overflowanimations-5.1.5+26.2-fabric.jar",
+        "sha1": "2c6cddef262fe884e2ade843b5e42779e706c841",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/overflowanimations-5.1.5+26.3-fabric.jar",
+        "sha1": "9b661fe5d1de320c0e4077d657710c164b0ed07d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      }
+    ]
+  },
+  {
+    "name": "OverflowParticles",
+    "full_name": "Polyfrost/OverflowParticles",
+    "url": "https://github.com/Polyfrost/OverflowParticles",
+    "branch": "main",
+    "commit": "c04d92a6fc19268ce4b10391d189cbb8fd16cf04",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\OverflowParticles",
+    "verified": true,
+    "project_titles": [
+      "OverflowParticles (Particles Mod)"
+    ],
+    "project_ids": [
+      "61g97TVF"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/overflowparticles-1.2.5+1.21.1.jar",
+        "sha1": "2af16357350de5f4957082549e51ae947da284d8",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/overflowparticles-1.2.5+1.21.10.jar",
+        "sha1": "1ebadb4a63551b719a1843a7e98a1009c9659b0b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/overflowparticles-1.2.5+1.21.11.jar",
+        "sha1": "1589dab92c8fffc01f0033df1e9672a875ba9aab",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/overflowparticles-1.2.5+1.8.9.jar",
+        "sha1": "e2e026bcd249df9aed08af20ff887b62d1f45654",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/overflowparticles-1.2.5+26.1.jar",
+        "sha1": "767b150cfef737ca7758612243b588c6f00eb7cf",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/overflowparticles-1.2.5+26.2.jar",
+        "sha1": "2a517b39b75ce56d0704b575c27431e8e540d5bb",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/overflowparticles-1.2.5+26.3.jar",
+        "sha1": "136283039ddbba45ac46bac3865eddb3d8afaad4",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "PolyCrosshair",
+    "full_name": "Polyfrost/PolyCrosshair",
+    "url": "https://github.com/Polyfrost/PolyCrosshair",
+    "branch": "main",
+    "commit": "11081ace5b10e1a9e5e4f101be712309d9552fa9",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyCrosshair",
+    "verified": true,
+    "project_titles": [
+      "PolyCrosshair (Custom Crosshairs)"
+    ],
+    "project_ids": [
+      "obfJASPU"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/polycrosshair-2.0.9+1.21.1.jar",
+        "sha1": "a1542cb4756b97c6aa044aed381bcc9ee2624b49",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/polycrosshair-2.0.9+1.21.10.jar",
+        "sha1": "63eb477e7b8b88442f76a84ba7fff1df190be2a6",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/polycrosshair-2.0.9+1.21.11.jar",
+        "sha1": "b54a78221ea436ce15d5ca23588661019907ed79",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/polycrosshair-2.0.9+1.8.9.jar",
+        "sha1": "cea5cfecf86534c04ecb35f78ac1b13665a28359",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/polycrosshair-2.0.9+26.1.jar",
+        "sha1": "45acb84712c261c210e09f6c01099bcfc653beab",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/polycrosshair-2.0.9+26.2.jar",
+        "sha1": "be8d825edfb0bcab673e31ee4965a284d4729fc0",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/polycrosshair-2.0.9+26.3.jar",
+        "sha1": "7cc903ac3802f94aa9ffec6fd90dd7f68b2a9a65",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      }
+    ]
+  },
+  {
+    "name": "PolyFullBright",
+    "full_name": "Polyfrost/PolyFullBright",
+    "url": "https://github.com/Polyfrost/PolyFullBright",
+    "branch": "master",
+    "commit": "6b11db9c880fd975976ffda3e4245dd207d2f47d",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyFullBright",
+    "verified": true,
+    "project_titles": [
+      "PolyFullbright (1.8 Fullbright)"
+    ],
+    "project_ids": [
+      "p6m1u5Bu"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/fullbright-1.1.1+1.8.9.jar",
+        "sha1": "7ad20587eedc096642da187110c277f7c2009509",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "PolyHitbox",
+    "full_name": "Polyfrost/PolyHitbox",
+    "url": "https://github.com/Polyfrost/PolyHitbox",
+    "branch": "main",
+    "commit": "ac776dc19d67136352d1695e6aa4a3bfefd9d9c0",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyHitbox",
+    "verified": true,
+    "project_titles": [
+      "PolyHitbox (Custom Hitboxes)"
+    ],
+    "project_ids": [
+      "Mptc0jo6"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/polyhitbox-1.3.9+1.21.1.jar",
+        "sha1": "cea3c52b7d036e075ebd96ab024daa474804ca48",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/polyhitbox-1.3.9+1.21.10.jar",
+        "sha1": "157820eb094eb50885a7894794b50aa01d2b296d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/polyhitbox-1.3.9+1.21.11.jar",
+        "sha1": "846cd45d598fe45640d31cffb901a0660aa47b72",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/polyhitbox-1.3.9+1.8.9.jar",
+        "sha1": "21e9556397ee870141ac11315eff724bd04d4e24",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/polyhitbox-1.3.9+26.1.jar",
+        "sha1": "41cd5813b30d5de0985856457672d1723df6a8be",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/polyhitbox-1.3.9+26.2.jar",
+        "sha1": "2c66733c2dfebcdd52cad095a7fa353bbf6c44a2",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/polyhitbox-1.3.9+26.3.jar",
+        "sha1": "291365a07a61e0b7cf1cfa91d4f360013ba36b76",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "PolyNametag",
+    "full_name": "Polyfrost/PolyNametag",
+    "url": "https://github.com/Polyfrost/PolyNametag",
+    "branch": "main",
+    "commit": "095579d9346eb6fb622724b771071229137c6d73",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyNametag",
+    "verified": true,
+    "project_titles": [
+      "PolyNametag (Nametags)"
+    ],
+    "project_ids": [
+      "HK3p7LMj"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/polynametag-1.2.5+1.21.1.jar",
+        "sha1": "9b7a60413dfd1c54e1ac59caab895c4e0dbde8cd",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/polynametag-1.2.5+1.21.10.jar",
+        "sha1": "d2bd8e3e06a3da97dc3b3bb8993acadccaa7ab13",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/polynametag-1.2.5+1.21.11.jar",
+        "sha1": "47e8d070c609131eb0ba2fe05acbf2ce1118e8e1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/polynametag-1.2.5+1.8.9.jar",
+        "sha1": "e326dddbb93c515ce05367b63234ce285d95e330",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/polynametag-1.2.5+26.1.jar",
+        "sha1": "915a01d34fd2314596059a2dcbdd5cb52466d149",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/polynametag-1.2.5+26.2.jar",
+        "sha1": "9dc00e8db14b535265417d3d818d3a11355fce33",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/polynametag-1.2.5+26.3.jar",
+        "sha1": "ca55d5bd24e7265fa9484f86285599c13ff15d09",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "OneConfig",
+    "full_name": "Polyfrost/OneConfig",
+    "url": "https://github.com/Polyfrost/OneConfig",
+    "branch": "v1",
+    "commit": "c2181c6ddd313d6028e2434d1c9229ac4f35a8cb",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\OneConfig",
+    "verified": true,
+    "project_titles": [
+      "OneConfig",
+      "Compose Multiplatform"
+    ],
+    "project_ids": [
+      "AibBIVmj",
+      "eHe8QhtD"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/OneConfig-1.21.1-fabric-1.6.2.jar",
+        "sha1": "60dee73f7b7d8bc77868660ed8160f9c53154a21",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.10 Fabric [HUD]",
+        "path": "mods/OneConfig-1.21.10-fabric-1.6.2.jar",
+        "sha1": "42e62b71fe68d251c4f640516e532e4e5d186c65",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.10 Fabric [HUD]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.1 Fabric [HUD]",
+        "path": "mods/OneConfig-1.21.1-fabric-1.6.2.jar",
+        "sha1": "60dee73f7b7d8bc77868660ed8160f9c53154a21",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.1 Fabric [HUD]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.1 Fabric [Performance]",
+        "path": "mods/OneConfig-1.21.1-fabric-1.6.2.jar",
+        "sha1": "60dee73f7b7d8bc77868660ed8160f9c53154a21",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.1 Fabric [Performance]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/OneConfig-1.21.1-fabric-1.6.2.jar",
+        "sha1": "60dee73f7b7d8bc77868660ed8160f9c53154a21",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/OneConfig-1.21.10-fabric-1.6.2.jar",
+        "sha1": "42e62b71fe68d251c4f640516e532e4e5d186c65",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/OneConfig-1.21.10-fabric-1.6.2.jar",
+        "sha1": "42e62b71fe68d251c4f640516e532e4e5d186c65",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.11 Fabric [HUD]",
+        "path": "mods/OneConfig-1.21.11-fabric-1.6.2.jar",
+        "sha1": "283269d20850f122fcf6d0c796f5238085d85552",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.11 Fabric [HUD]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.10 Fabric [Performance]",
+        "path": "mods/OneConfig-1.21.10-fabric-1.6.2.jar",
+        "sha1": "42e62b71fe68d251c4f640516e532e4e5d186c65",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.10 Fabric [Performance]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.11 Fabric [Performance]",
+        "path": "mods/OneConfig-1.21.11-fabric-1.6.2.jar",
+        "sha1": "283269d20850f122fcf6d0c796f5238085d85552",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.11 Fabric [Performance]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.8.9 Ornithe [HUD]",
+        "path": "mods/OneConfig-1.8.9-ornithe-1.6.2.jar",
+        "sha1": "d5afb40fb01aeb90c68920388358eed89e9b4339",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.8.9 Ornithe [HUD]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02-ornithe.jar",
+        "sha1": "f38f49990310d7daf137d8952403c30d83f26530",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/OneConfig-1.21.11-fabric-1.6.2.jar",
+        "sha1": "283269d20850f122fcf6d0c796f5238085d85552",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/OneConfig-1.21.11-fabric-1.6.2.jar",
+        "sha1": "283269d20850f122fcf6d0c796f5238085d85552",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/OneConfig-1.8.9-ornithe-1.6.2.jar",
+        "sha1": "d5afb40fb01aeb90c68920388358eed89e9b4339",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02-ornithe.jar",
+        "sha1": "f38f49990310d7daf137d8952403c30d83f26530",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/OneConfig-1.8.9-ornithe-1.6.2.jar",
+        "sha1": "d5afb40fb01aeb90c68920388358eed89e9b4339",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02-ornithe.jar",
+        "sha1": "f38f49990310d7daf137d8952403c30d83f26530",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.1.2 Fabric [Performance]",
+        "path": "mods/OneConfig-26.1-fabric-1.6.2.jar",
+        "sha1": "cfd151be835903fb17ab5dc06dbe415bd8a529db",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.1.2 Fabric [Performance]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.1.2 Fabric [HUD]",
+        "path": "mods/OneConfig-26.1-fabric-1.6.2.jar",
+        "sha1": "cfd151be835903fb17ab5dc06dbe415bd8a529db",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.1.2 Fabric [HUD]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/OneConfig-26.1-fabric-1.6.2.jar",
+        "sha1": "cfd151be835903fb17ab5dc06dbe415bd8a529db",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/OneConfig-1.8.9-ornithe-1.6.2.jar",
+        "sha1": "d5afb40fb01aeb90c68920388358eed89e9b4339",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02-ornithe.jar",
+        "sha1": "f38f49990310d7daf137d8952403c30d83f26530",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.1.2 Fabric [SkyBlock]",
+        "path": "mods/OneConfig-26.1-fabric-1.6.2.jar",
+        "sha1": "cfd151be835903fb17ab5dc06dbe415bd8a529db",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.1.2 Fabric [SkyBlock]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.2 Fabric [HUD]",
+        "path": "mods/OneConfig-26.2-fabric-1.6.2.jar",
+        "sha1": "a50d8d3ece29967f714da6893fd042030fc9fc3d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.2 Fabric [HUD]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/OneConfig-26.1-fabric-1.6.2.jar",
+        "sha1": "cfd151be835903fb17ab5dc06dbe415bd8a529db",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.2 Fabric [Performance]",
+        "path": "mods/OneConfig-26.2-fabric-1.6.2.jar",
+        "sha1": "a50d8d3ece29967f714da6893fd042030fc9fc3d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.2 Fabric [Performance]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/OneConfig-26.2-fabric-1.6.2.jar",
+        "sha1": "a50d8d3ece29967f714da6893fd042030fc9fc3d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.2 Fabric [SkyBlock]",
+        "path": "mods/OneConfig-26.2-fabric-1.6.2.jar",
+        "sha1": "a50d8d3ece29967f714da6893fd042030fc9fc3d",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.2 Fabric [SkyBlock]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/OneConfig-26.2-fabric-1.6.2.jar",
+        "sha1": "a50d8d3ece29967f714da6893fd042030fc9fc3d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.3 Fabric [HUD]",
+        "path": "mods/OneConfig-26.3-fabric-1.6.2.jar",
+        "sha1": "41f7ae9b6108ac0dc5fb57e5c51f85e4c998acda",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.3 Fabric [HUD]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.3 Fabric [Performance]",
+        "path": "mods/OneConfig-26.3-fabric-1.6.2.jar",
+        "sha1": "41f7ae9b6108ac0dc5fb57e5c51f85e4c998acda",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.3 Fabric [Performance]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/OneConfig-26.3-fabric-1.6.2.jar",
+        "sha1": "41f7ae9b6108ac0dc5fb57e5c51f85e4c998acda",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.3 Fabric [SkyBlock]",
+        "path": "mods/OneConfig-26.3-fabric-1.6.2.jar",
+        "sha1": "41f7ae9b6108ac0dc5fb57e5c51f85e4c998acda",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.3 Fabric [SkyBlock]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/OneConfig-26.3-fabric-1.6.2.jar",
+        "sha1": "41f7ae9b6108ac0dc5fb57e5c51f85e4c998acda",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+        "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      }
+    ]
+  },
+  {
+    "name": "PolySprint",
+    "full_name": "Polyfrost/PolySprint",
+    "url": "https://github.com/Polyfrost/PolySprint",
+    "branch": "main",
+    "commit": "52752ec8a3d01996b0582b62f4cf53ca43884911",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolySprint",
+    "verified": true,
+    "project_titles": [
+      "PolySprint (Toggle Sprint / Sneak)"
+    ],
+    "project_ids": [
+      "i9xRThb3"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/polysprint-1.3.3+1.21.1.jar",
+        "sha1": "1844dc2e09e286d7178b5217e8d215be21301f95",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/polysprint-1.3.3+1.21.10.jar",
+        "sha1": "f0e1edb88b467b89506b478c5f41e409e6fad068",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/polysprint-1.3.3+1.21.11.jar",
+        "sha1": "3b2237c130c2bb9dd71e37e3c388e268ae31b273",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/polysprint-1.3.3+1.8.9.jar",
+        "sha1": "a674e851197251865395b23d322183335b8eedb0",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/polysprint-1.3.3+26.1.jar",
+        "sha1": "2e58eab710dc1d57b5134b04ae59b8b9de3533f7",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/polysprint-1.3.3+26.2.jar",
+        "sha1": "37e6050b7fab72d7cf4d8e6fb83878d135991138",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/polysprint-1.3.3+26.3.jar",
+        "sha1": "f89841b7325e1c580e94cb711e0e3c90981dfd36",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "PolyWeather",
+    "full_name": "Polyfrost/PolyWeather",
+    "url": "https://github.com/Polyfrost/PolyWeather",
+    "branch": "main",
+    "commit": "33844b1ce54d3bb74b5a4408135cb7f0da1401a4",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyWeather",
+    "verified": true,
+    "project_titles": [
+      "PolyWeather (Weather Changer)"
+    ],
+    "project_ids": [
+      "r8Cr8YRg"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/polyweather-1.3.1+1.21.1.jar",
+        "sha1": "9a710fca5fd340fcc20d14f5c12af4236d00f5ad",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/polyweather-1.3.1+1.21.10.jar",
+        "sha1": "0766f536fba874b2d3d4e8239ca4102bd8e5f647",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/polyweather-1.3.1+1.21.11.jar",
+        "sha1": "fd9163110fc0bb32bc3b9fcb7d51315fdd10242d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/polyweather-1.3.1+1.8.9.jar",
+        "sha1": "b61ece3da71c92fe5a1f4a45f3079069a234a85c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/polyweather-1.3.1+26.1.jar",
+        "sha1": "fee3db3514c81c1d45d3877bb5201c241135cf90",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/polyweather-1.3.1+26.2.jar",
+        "sha1": "b6b33e35491f392f5460d64ff4faefa20f92d74a",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/polyweather-1.3.1+26.3.jar",
+        "sha1": "c482a406c06157d0fa33ab8a962e7d5c6fe7f523",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "PolyTime",
+    "full_name": "Polyfrost/PolyTime",
+    "url": "https://github.com/Polyfrost/PolyTime",
+    "branch": "main",
+    "commit": "04f9005b91e7c30168dec7d69c1452bcf68bb9b3",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyTime",
+    "verified": true,
+    "project_titles": [
+      "PolyTime (Time Changer)"
+    ],
+    "project_ids": [
+      "m3kNp1iP"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/polytime-1.3.3+1.21.1.jar",
+        "sha1": "a21be6ac423b106472c5cd72165ff6bde10a8099",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/polytime-1.3.3+1.21.10.jar",
+        "sha1": "0cbf9b1bc55bbe43e887124e5196f848c8683ad2",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/polytime-1.3.3+1.21.11.jar",
+        "sha1": "e651dfd18006122892a4577e9ed82d1877b91f2f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/polytime-1.3.3+1.8.9.jar",
+        "sha1": "90653af9437bc9ae7c478a3aadabe05c9f620b16",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/polytime-1.3.3+26.1.jar",
+        "sha1": "bff110631abd9daa1f4eef446671d02e1008d857",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/polytime-1.3.3+26.2.jar",
+        "sha1": "ae3bd48e20954cb6422c3a8653f6d4bdfa18906e",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/polytime-1.3.3+26.3.jar",
+        "sha1": "1d347482d2685c0e1a0dc45d408740a11715cf06",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "PolyZoom",
+    "full_name": "Polyfrost/PolyZoom",
+    "url": "https://github.com/Polyfrost/PolyZoom",
+    "branch": "main",
+    "commit": "1dfcbdc00356eb4d08c563da7c01372894ffc44e",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyZoom",
+    "verified": true,
+    "project_titles": [
+      "PolyZoom (1.8 Zoom)"
+    ],
+    "project_ids": [
+      "KRkUREPv"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/PolyZoom-1.0.3.jar",
+        "sha1": "2bf38bdb417a622fc5ae6ad726295454b0b03782",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      }
+    ]
+  },
+  {
+    "name": "SoundTweaks",
+    "full_name": "Polyfrost/SoundTweaks",
+    "url": "https://github.com/Polyfrost/SoundTweaks",
+    "branch": "master",
+    "commit": "08b2789292bba1406915fa0ea2ff5da45b5cfc0e",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\SoundTweaks",
+    "verified": true,
+    "project_titles": [
+      "SoundTweaks"
+    ],
+    "project_ids": [
+      "7hJZhArg"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/soundtweaks-1.0.1+1.21.1.jar",
+        "sha1": "dc0edc45d1265c4594732b2e23e180c1e98ea98a",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/soundtweaks-1.0.1+1.21.10.jar",
+        "sha1": "72f24a8d33271c19c0d8d0b70c1797dee9ea64e1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/soundtweaks-1.0.1+1.21.11.jar",
+        "sha1": "7f8c56d2efceaec592b52bd37a9a01bd001c0375",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/soundtweaks-1.0.1+1.8.9.jar",
+        "sha1": "ffb4d845235d5638f669cd708d38571a87d70440",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/soundtweaks-1.0.1+26.1.jar",
+        "sha1": "8c45396872d68991f0fe68ca4c12279bd25a0e4f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/soundtweaks-1.0.1+26.2.jar",
+        "sha1": "2f51aaa83182d5d1b117ab29b60ce0927c5725fd",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/soundtweaks-1.0.1+26.3.jar",
+        "sha1": "90bd32596aac49c9ca0436c812832bc8450e9362",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      }
+    ]
+  },
+  {
+    "name": "SmartSearch",
+    "full_name": "Polyfrost/SmartSearch",
+    "url": "https://github.com/Polyfrost/SmartSearch",
+    "branch": "master",
+    "commit": "bbdf050364d6482bde89ce956de81d719e1e9f30",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\SmartSearch",
+    "verified": true,
+    "project_titles": [
+      "SmartSearch"
+    ],
+    "project_ids": [
+      "N5EQhK31"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/smartsearch-1.2.1.jar",
+        "sha1": "885697e6481cbe19e49de5ed537baab7ec54863c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/smartsearch-1.2.1.jar",
+        "sha1": "885697e6481cbe19e49de5ed537baab7ec54863c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/smartsearch-1.2.1.jar",
+        "sha1": "885697e6481cbe19e49de5ed537baab7ec54863c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/smartsearch-1.2.1-ornithe.jar",
+        "sha1": "7a81af41a06363e9fe451efe24c651627a889a50",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/smartsearch-1.2.1.jar",
+        "sha1": "885697e6481cbe19e49de5ed537baab7ec54863c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/smartsearch-1.2.1.jar",
+        "sha1": "885697e6481cbe19e49de5ed537baab7ec54863c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/smartsearch-1.2.1.jar",
+        "sha1": "885697e6481cbe19e49de5ed537baab7ec54863c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "advanced"
+      }
+    ]
+  },
+  {
+    "name": "Sarcio",
+    "full_name": "Polyfrost/Sarcio",
+    "url": "https://github.com/Polyfrost/Sarcio",
+    "branch": "main",
+    "commit": "d7c541093b93a6dfc559629d8762427b812b5f11",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\Sarcio",
+    "verified": true,
+    "project_titles": [
+      "sarcio"
+    ],
+    "project_ids": [],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/Sarcio-1.2.0-beta.1.jar",
+        "sha1": "8721cbd5a59592c0e63f9f38d159ba68e41d216d",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "PolyPlus",
+    "full_name": "Polyfrost/PolyPlus",
+    "url": "https://github.com/Polyfrost/PolyPlus",
+    "branch": "main",
+    "commit": "c68c30a41c43e67a755a28659d4fed4107bcd4c6",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\PolyPlus",
+    "verified": true,
+    "project_titles": [
+      "Poly+ (PolyPlus)"
+    ],
+    "project_ids": [
+      "Iw9mZi4a"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.1 Fabric [Utility]",
+        "path": "mods/polyplus-1.4.6+1.21.1.jar",
+        "sha1": "1af0ebcb367c3952af10fd7e34fe8a9a751e698b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.10 Fabric [HUD]",
+        "path": "mods/polyplus-1.4.6+1.21.10.jar",
+        "sha1": "422f24e4e1f23e4a57a7612a230b6a5762e34e2f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.1 Fabric [HUD]",
+        "path": "mods/polyplus-1.4.6+1.21.1.jar",
+        "sha1": "1af0ebcb367c3952af10fd7e34fe8a9a751e698b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.1 Fabric [Performance]",
+        "path": "mods/polyplus-1.4.6+1.21.1.jar",
+        "sha1": "1af0ebcb367c3952af10fd7e34fe8a9a751e698b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/polyplus-1.4.6+1.21.1.jar",
+        "sha1": "1af0ebcb367c3952af10fd7e34fe8a9a751e698b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.10 Fabric [Utility]",
+        "path": "mods/polyplus-1.4.6+1.21.10.jar",
+        "sha1": "422f24e4e1f23e4a57a7612a230b6a5762e34e2f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/polyplus-1.4.6+1.21.10.jar",
+        "sha1": "422f24e4e1f23e4a57a7612a230b6a5762e34e2f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.11 Fabric [HUD]",
+        "path": "mods/polyplus-1.4.6+1.21.11.jar",
+        "sha1": "688f76eab9742d315174cf484a1eb46fcee5e6b6",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.10 Fabric [Performance]",
+        "path": "mods/polyplus-1.4.6+1.21.10.jar",
+        "sha1": "422f24e4e1f23e4a57a7612a230b6a5762e34e2f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.21.11 Fabric [Performance]",
+        "path": "mods/polyplus-1.4.6+1.21.11.jar",
+        "sha1": "688f76eab9742d315174cf484a1eb46fcee5e6b6",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.8.9 Ornithe [HUD]",
+        "path": "mods/polyplus-1.4.6+1.8.9.jar",
+        "sha1": "6db3be27fb703ee6047159bb00a1af80cbf8b9a1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/polyplus-1.4.6+1.21.11.jar",
+        "sha1": "688f76eab9742d315174cf484a1eb46fcee5e6b6",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.21.11 Fabric [Utility]",
+        "path": "mods/polyplus-1.4.6+1.21.11.jar",
+        "sha1": "688f76eab9742d315174cf484a1eb46fcee5e6b6",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Performance",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Performance]",
+        "path": "mods/polyplus-1.4.6+1.8.9.jar",
+        "sha1": "6db3be27fb703ee6047159bb00a1af80cbf8b9a1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/polyplus-1.4.6+1.8.9.jar",
+        "sha1": "6db3be27fb703ee6047159bb00a1af80cbf8b9a1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.1.2 Fabric [Performance]",
+        "path": "mods/polyplus-1.4.6+26.1.jar",
+        "sha1": "d837832d2c4f5b351a91ea5d893d5db0b2beec38",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.1.2 Fabric [HUD]",
+        "path": "mods/polyplus-1.4.6+26.1.jar",
+        "sha1": "d837832d2c4f5b351a91ea5d893d5db0b2beec38",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/polyplus-1.4.6+26.1.jar",
+        "sha1": "d837832d2c4f5b351a91ea5d893d5db0b2beec38",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/polyplus-1.4.6+1.8.9.jar",
+        "sha1": "6db3be27fb703ee6047159bb00a1af80cbf8b9a1",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.1.2 Fabric [SkyBlock]",
+        "path": "mods/polyplus-1.4.6+26.1.jar",
+        "sha1": "d837832d2c4f5b351a91ea5d893d5db0b2beec38",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.2 Fabric [HUD]",
+        "path": "mods/polyplus-1.4.6+26.2.jar",
+        "sha1": "b72d8b6b9cdedb49127e11f1aacce2d872778a90",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.1.2 Fabric [Utility]",
+        "path": "mods/polyplus-1.4.6+26.1.jar",
+        "sha1": "d837832d2c4f5b351a91ea5d893d5db0b2beec38",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.2 Fabric [Performance]",
+        "path": "mods/polyplus-1.4.6+26.2.jar",
+        "sha1": "b72d8b6b9cdedb49127e11f1aacce2d872778a90",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/polyplus-1.4.6+26.2.jar",
+        "sha1": "b72d8b6b9cdedb49127e11f1aacce2d872778a90",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.2 Fabric [SkyBlock]",
+        "path": "mods/polyplus-1.4.6+26.2.jar",
+        "sha1": "b72d8b6b9cdedb49127e11f1aacce2d872778a90",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.2 Fabric [Utility]",
+        "path": "mods/polyplus-1.4.6+26.2.jar",
+        "sha1": "b72d8b6b9cdedb49127e11f1aacce2d872778a90",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.3 Fabric [HUD]",
+        "path": "mods/polyplus-1.4.6+26.3.jar",
+        "sha1": "db64e60664ce53dade3a3a4d87ecedd182e0ef62",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Performance",
+        "bundle_name": "OneClient 26.3 Fabric [Performance]",
+        "path": "mods/polyplus-1.4.6+26.3.jar",
+        "sha1": "db64e60664ce53dade3a3a4d87ecedd182e0ef62",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/polyplus-1.4.6+26.3.jar",
+        "sha1": "db64e60664ce53dade3a3a4d87ecedd182e0ef62",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "SkyBlock",
+        "bundle_name": "OneClient 26.3 Fabric [SkyBlock]",
+        "path": "mods/polyplus-1.4.6+26.3.jar",
+        "sha1": "db64e60664ce53dade3a3a4d87ecedd182e0ef62",
+        "bundle_enabled": false,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "Utility",
+        "bundle_name": "OneClient 26.3 Fabric [Utility]",
+        "path": "mods/polyplus-1.4.6+26.3.jar",
+        "sha1": "db64e60664ce53dade3a3a4d87ecedd182e0ef62",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      }
+    ]
+  },
+  {
+    "name": "REDACTION",
+    "full_name": "Polyfrost/REDACTION",
+    "url": "https://github.com/Polyfrost/REDACTION",
+    "branch": "main",
+    "commit": "fd5845a19038e293434c7677bd3b409b4ba7c187",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\REDACTION",
+    "verified": true,
+    "project_titles": [
+      "Redaction"
+    ],
+    "project_ids": [
+      "Gapz72zt"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.1 Fabric [QoL]",
+        "path": "mods/REDACTION-2.1.1+1.21.1.jar",
+        "sha1": "6ec2cc8ec3f70c26e2af886702e8fefcb94dae97",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.10 Fabric [QoL]",
+        "path": "mods/REDACTION-2.1.1+1.21.10.jar",
+        "sha1": "9a5b56d74f131d6d2dd283f0f5b077cbb95db024",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.21.11 Fabric [QoL]",
+        "path": "mods/REDACTION-2.1.1+1.21.11.jar",
+        "sha1": "88ffd3c8aec6656923d28553d41ab5d6189ec14f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/REDACTION-2.1.1+1.8.9.jar",
+        "sha1": "c863f1114a3a6460224821645290de3e089cbf3c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": ""
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.1.2 Fabric [QoL]",
+        "path": "mods/REDACTION-2.1.1+26.1.jar",
+        "sha1": "62ae5d7885e2a0cf60d429e7f38e844eb10b3fd3",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.2 Fabric [QoL]",
+        "path": "mods/REDACTION-2.1.1+26.2.jar",
+        "sha1": "4f93ca2e2362f67bb9539981a9cab485341cff90",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "QoL",
+        "bundle_name": "OneClient 26.3 Fabric [QoL]",
+        "path": "mods/REDACTION-2.1.1+26.3.jar",
+        "sha1": "8bccbb71f6494df4f322a4b12a0a052eddd35b94",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "VanillaHUD",
+    "full_name": "Polyfrost/VanillaHUD",
+    "url": "https://github.com/Polyfrost/VanillaHUD",
+    "branch": "main",
+    "commit": "3f5ad1c3ef405cb9e19966aca4c987f8d274c42c",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\VanillaHUD",
+    "verified": true,
+    "project_titles": [
+      "VanillaHUD (Scoreboard / Hotbar / More)"
+    ],
+    "project_ids": [
+      "pWXJaKrX"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.21.10",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.10 Fabric [HUD]",
+        "path": "mods/vanillahud-3.5.10+1.21.10.jar",
+        "sha1": "abb2f65f2490b8b4629dad1ec301459c55c5198e",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.1",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.1 Fabric [HUD]",
+        "path": "mods/vanillahud-3.5.10+1.21.1.jar",
+        "sha1": "b37e848a12e4bd6d130a349c80942dc41538c08f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.21.11",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.21.11 Fabric [HUD]",
+        "path": "mods/vanillahud-3.5.10+1.21.11.jar",
+        "sha1": "920b6db598e45daa4299c5f29dc3059427ebe24b",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "HUD",
+        "bundle_name": "OneClient 1.8.9 Ornithe [HUD]",
+        "path": "mods/vanillahud-3.5.10+1.8.9.jar",
+        "sha1": "d0539f0612488a1db712e5f6906770f3f7573bfa",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.1.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.1.2 Fabric [HUD]",
+        "path": "mods/vanillahud-3.5.10+26.1.jar",
+        "sha1": "da06e39e2cc03396ef4121accd0fa21ea6527791",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.2",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.2 Fabric [HUD]",
+        "path": "mods/vanillahud-3.5.10+26.2.jar",
+        "sha1": "93251bc70a8129a51e8f3d2fe6bb7dad2a762911",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      },
+      {
+        "mc_version": "26.3",
+        "loader": "fabric",
+        "category": "HUD",
+        "bundle_name": "OneClient 26.3 Fabric [HUD]",
+        "path": "mods/vanillahud-3.5.10+26.3.jar",
+        "sha1": "177c5acce97ef05a232442336d69323298c21351",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "Tooltip-Scroll-Fabric",
+    "full_name": "Polyfrost/Tooltip-Scroll-Fabric",
+    "url": "https://github.com/Polyfrost/Tooltip-Scroll-Fabric",
+    "branch": "1.8.9",
+    "commit": "2288d7de37bc848e2fa01b241fa846ea725f50dc",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\Tooltip-Scroll-Fabric",
+    "verified": true,
+    "project_titles": [
+      "Legacy Tooltip Scroll"
+    ],
+    "project_ids": [
+      "krmfSula"
+    ],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "QoL",
+        "bundle_name": "OneClient 1.8.9 Ornithe [QoL]",
+        "path": "mods/Tooltip-Scroll-Ornithe-1.1.0.jar",
+        "sha1": "8b246cbb0f7f0e7e87a812994ae5b2349992178c",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": false,
+        "file_type": "normal"
+      }
+    ]
+  },
+  {
+    "name": "spark",
+    "full_name": "Polyfrost/spark",
+    "url": "https://github.com/Polyfrost/spark",
+    "branch": "legacy-1.8.9",
+    "commit": "5f4d25aaa1d511459cc1a38891b1bf22a3b96602",
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-mod-sources\\sources\\spark",
+    "verified": true,
+    "project_titles": [
+      "spark"
+    ],
+    "project_ids": [],
+    "occurrences": [
+      {
+        "mc_version": "1.8.9",
+        "loader": "ornithe",
+        "category": "Utility",
+        "bundle_name": "OneClient 1.8.9 Ornithe [Utility]",
+        "path": "mods/spark-1.10.194-ornithe-1.8.9.jar",
+        "sha1": "54911edd440ec0e3df4443da98522a226562c67f",
+        "bundle_enabled": true,
+        "file_enabled": true,
+        "hidden": true,
+        "file_type": "advanced"
+      }
+    ]
+  }
+]

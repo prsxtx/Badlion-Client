@@ -1,0 +1,20 @@
+{
+  "name": "oneclient-unified",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Source integration of the Polyfrost components shipped with OneClient, with one mod descriptor per Minecraft build.",
+  "scripts": {
+    "prepare:sources": "node tools/prepare-sources.mjs",
+    "build:runtime": "node tools/build-runtime.mjs",
+    "prepare:legacy": "node tools/bootstrap-legacy-libraries.mjs",
+    "build": "node tools/build.mjs",
+    "assemble": "node tools/assemble.mjs",
+    "pretest": "node tools/build-runtime.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.2"
+  },
+  "engines": { "node": ">=22" }
+}

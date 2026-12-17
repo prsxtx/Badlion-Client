@@ -1,0 +1,51 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.rdh.argentum.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "core.GameOptionsMixin", "core.MinecraftMixin", "core.render.BufferBuilderMixin", "core.render.DebugOverlayMixin",
+    "core.render.FrustumCullerMixin", "core.render.WorldRendererMixin",
+    "core.world.ClientChunkCacheAccessor", "core.world.MultiplayerChunkCacheMixin", "features.cloud.WorldRendererMixin", "features.framebuffer.GameRendererMixin", "features.framebuffer.MinecraftMixin", "features.framebuffer.PostPassMixin", "features.framebuffer.RenderTargetMixin", "features.framebuffer.ScreenshotMixin", "features.framebuffer.WorldRendererInvoker",
+    "features.entity.shadow.EntityRendererMixin", "features.entity.culling.EntityRendererMixin", "features.font.TextRendererMixin", "features.hud.ChatGuiMixin",
+    "features.hud.CreativeInventoryScreenMixin", "features.hud.GameGuiMixin", "features.hud.GlStateManagerMixin", "features.hud.GuiElementMixin", "features.hud.GuiItemRendererMixin", "features.hud.ScreenMixin", "features.hud.GuiItemFlushMixin", "features.hud.PlayerTabOverlayMixin", "features.model.BufferBuilderAccessor",
+    "features.model.ModelPartMixin", "features.model.PolygonMixin", "features.model.instancing.AbstractTextureMixin",
+    "features.model.instancing.ArrowRendererMixin", "features.model.instancing.BlockModelRendererMixin",
+    "features.model.instancing.BoxAccessor", "features.model.instancing.EntityRendererAccessor",
+    "features.model.instancing.GlStateManagerMixin", "features.model.instancing.ItemEntityRendererMixin",
+    "features.model.instancing.ItemRendererMixin", "features.model.instancing.LivingEntityRendererMixin",
+    "features.model.instancing.MinecraftMixin", "features.model.instancing.MobSpawnerRendererMixin",
+    "features.model.instancing.ModelPartAccessor", "features.model.instancing.PolygonAccessor",
+    "features.nametag.EntityRendererMixin", "features.nametag.GLXMixin", "features.nametag.GlStateManagerMixin",
+    "features.nametag.LivingEntityRendererMixin", "features.nametag.TesselatorMixin", "features.options.OptionPageFrameMixin",
+    "features.options.OptionsScreenMixin", "features.particle.ParticleManagerMixin", "features.particle.ParticleMixin",
+    "features.blockentity.BlockEntityRenderDispatcherMixin",
+    "features.blockentity.baking.BannerRendererMixin", "features.blockentity.baking.ChestBlockEntityMixin",
+    "features.blockentity.baking.ClientPlayNetworkHandlerMixin", "features.blockentity.baking.EnderChestBlockEntityMixin",
+    "features.blockentity.baking.EntityMixin", "features.blockentity.baking.ItemFrameEntityMixin",
+    "features.blockentity.baking.ItemFrameRendererMixin", "features.blockentity.baking.MapRendererMixin",
+    "features.blockentity.baking.HttpTextureMixin",
+    "features.blockentity.baking.SignBlockEntityMixin", "features.blockentity.baking.SignEditScreenMixin",
+    "features.blockentity.baking.SignRendererMixin", "features.blockentity.baking.TextRendererMixin",
+    "features.blockentity.baking.SkullBlockEntityMixin", "features.blockentity.baking.StitcherMixin",
+    "features.blockentity.baking.TextureAtlasMixin", "features.blockentity.baking.WorldMixin",
+    "features.terrain.BakedQuadMixin", "features.terrain.BlockModelRendererMixin",
+    "features.text.SignRendererMixin",
+    "features.terrain.FaceBakeryMixin", "features.terrain.FlatLightPipelineMixin",
+    "features.terrain.BiomeColorsMixin",
+    "features.texture.ItemRendererMixin",
+    "features.texture.TextureAtlasMixin", "features.texture.TextureAtlasSpriteMixin",
+    "features.texture.TextureManagerMixin", "features.texture.TextureUtilMixin",
+    "features.weather.GameRendererMixin", "features.portal.EndPortalRendererMixin",
+    "features.portal.TesselatorMixin", "features.portal.GlStateManagerMixin", "features.portal.GLXMixin"
+  ],
+  "mixins": [
+    "core.DirectionMixin", "core.collections.TypeInstanceMultimapMixin", "core.world.ChunkCacheMixin",
+    "core.world.WorldChunkMixin", "core.world.WorldMixin",
+    "features.blockentity.BlockEntityMixin",
+    "features.text.SignBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

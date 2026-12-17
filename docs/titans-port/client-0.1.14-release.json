@@ -1,0 +1,56 @@
+{
+  "clientVersion": "0.1.14",
+  "revision": 12,
+  "signatureVerified": true,
+  "catalogSha256": "f70a95066da6c975684a8dc5c48d3dbc02c67218f60e7cf95516a1a1899f188c",
+  "assetCount": 38,
+  "mutedUuidSwitchTestsPassed": 7,
+  "accountPreferencesBoundToMinecraftUuid": true,
+  "cosmeticsRemainFree": true,
+  "geometryPreparedAsynchronously": true,
+  "legacyWingPreparationBenchmark": {
+    "scope": "CPU geometry preparation request, not overall FPS",
+    "before": {
+      "samples": 80,
+      "nonempty": 100,
+      "p95RequestMillis": 1.1545,
+      "maxRequestMillis": 1.1925
+    },
+    "after": {
+      "samples": 80,
+      "nonempty": 98,
+      "p95RequestMillis": 0.1424,
+      "maxRequestMillis": 0.1888
+    }
+  },
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "f2c72443741832d747fdf63b3a62971604e190e819a7cba6fa2b6a5aee949275"
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "43faac9ee7e340dd78fcd8b7120e2a50d25a20592213b3bc189426a469a7c685"
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "1879bd4c1a6eeae8e05f3e10cbd02e9c54402156aabc9bcfdff99346da3cb2f7"
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "bc9f0f755c18662158704b18ecb3ce276933f3e61092d3a631f7c818a0a681af"
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "907522567687d45e5427051e10b9fd1e241c274041c8617bc6c13c3aa7941c1c"
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "d99113e051cb99db615f839aa9492b2f20398a0ec53354009396f8059248eb1e"
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "f72a5a580ebe06a0235db2c1c83a53acb63ef9e05ece8a6ed2ca45c739ea8491"
+    }
+  ]
+}

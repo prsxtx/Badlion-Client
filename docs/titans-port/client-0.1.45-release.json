@@ -1,0 +1,346 @@
+{
+  "clientVersion": "0.1.45",
+  "revision": 41,
+  "signatureVerified": true,
+  "catalogSha256": "11b1204f762fd357dc881c22bc1843c9ff549fc05a3edc8213528575ecb52dae",
+  "assetCount": 38,
+  "mutedWorldTestsPassed": 7,
+  "rollbackVersion": "0.1.44",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.45",
+      "sha256": "5a80c854c7548a8830ff6ac63e4a2655dac38d0c84e090f4c5d9ca1b748dce88",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.45",
+      "sha256": "02cdf901e1f92194a71b663d502ed5295d5aeb2e1d309edba1827a0287fc85f8",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.45",
+      "sha256": "39092537e4dc7e837ec6b3169d5d0e1b3ea9eb5a7a118d6cba711897f9382f49",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.45",
+      "sha256": "a9e05604639dac34c841fff283739204fe390011172acc2fe915c2f64aa0b2c2",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": true,
+      "individualUnequipPassed": true,
+      "keepSprintRestoredVersion": "0.1.37",
+      "keepSprintSharedWorldPassed": true,
+      "keepSprintAbsentServerPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.45",
+      "sha256": "1cdaac0baf065b7edd7b82dad7b15228e249369e9fc216c00491829583a4a5da",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.45",
+      "sha256": "d07de5b19795471a82d9b98df0d7b6c0f36330b961998372ed9b31f6a59e7df7",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.45",
+      "sha256": "ed5b72d03468f8e09d57bec8f61ec0ceb7a915c8c3195b3e5fe61a8e5a277856",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true,
+      "rankOwnerPassed": true
+    }
+  ],
+  "realMicrosoftAccountTested": false,
+  "updatedWorldTestsPassed": 7,
+  "keepSprintSettings": {
+    "enabled": true,
+    "vanillaCombatMovement": false,
+    "role": "admin"
+  },
+  "keepSprintTestScope": "isolated native attack with simulated shared-world and absent-server states",
+  "adminMultiplayerTestScope": "isolated native client attack and incoming motion/explosion packets with simulated external-server context",
+  "comboWindowMillis": {
+    "default": 750,
+    "minimum": 100,
+    "maximum": 3000
+  },
+  "legacyComboConfirmation": "1.8.9 hurt event correlated to a recent own attack; attacker identity is unavailable in this protocol",
+  "adminOptionsTestScope": "native damage-event confirmation and timeout, settings filters, keys, packet impulses, explosions, profiles and access checks",
+  "rankCount": 11,
+  "ownerInheritsAdmin": true,
+  "rankOwnerServiceDeployment": {
+    "deployed": true,
+    "sourceFiles": {
+      "ranks.mjs": {
+        "before": "f15379b138a19966a64fec3267d2b48f06f430b99c1cf56e253b5209a705a161",
+        "after": "9b4a44f956b133dd155718273495f74a6a844017b93c8bd289a71afebd21e711"
+      },
+      "premium.mjs": {
+        "before": "58d14acabee05b10fcb80400e408b92fcabe7e79350ec934d30a4f003bc8537f",
+        "after": "023a5fcdb32d08c19fe1c9ceda2ff32421d24a0f4b82768060211b4c66ab2619"
+      },
+      "holograms.mjs": {
+        "before": "b1a6da510e86780899f6700ba0ff43bbc91a595e5738a2ed672e7470677c6829",
+        "after": "f43c5ca7e66e5d955b88e14c408e39973842ddf91ed384986f0645e41925e3f9"
+      },
+      "staff-cosmetics.mjs": {
+        "before": "f45154a594793d07aa3925e0abda4bee7607e4f128fd99f39d7aa0a407c55e9c",
+        "after": "96f0b374b9fb4f3cf453b105ea8c86fdcddbddd10a886c9f2b44ef8169afb923"
+      }
+    },
+    "rankCount": 11,
+    "ownerInheritsAdmin": true,
+    "isolatedHttpChecksPassed": true,
+    "remoteBackup": "/root/badlion-rank-owner-20261123-42389e364cd6/before.tar.gz",
+    "checkedAt": "2026-11-23T18:12:48Z",
+    "publicHealthVerified": true,
+    "publicRankCatalogVerified": true,
+    "unauthenticatedPrivateAccessDenied": true,
+    "liveSourceHashesVerified": true
+  },
+  "rankOwnerTestScope": "native glyph fonts, textures, TAB and nametag paths, confirmed Owner authorization and expiry fixtures across seven versions",
+  "exactRankIconAudit": {
+    "checkedAt": "2026-11-23T18:25:42.053810+00:00",
+    "clientVersion": "0.1.45",
+    "launcherVersion": "2.9.19",
+    "defaultRank": "user",
+    "passed": true,
+    "publishedLauncherSha256": "499da39999603e46b0b472da21f7144483038240a006518471d8944eb10ae396",
+    "installedLauncherSha256": "499da39999603e46b0b472da21f7144483038240a006518471d8944eb10ae396",
+    "launcherVerification": "Exact original SHA-256 metadata in compressed RustEmbed assets; published binary matches verified release receipt.",
+    "icons": {
+      "user": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion_user.png",
+        "sha256": "1572dfd2a4a3e22e2c68e64536f99317c67c62b4bd535bd9e4a80bea570b7262",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "vip": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion_vip.png",
+        "sha256": "2f3964da2dfcfae7fb1fe976c69bbd39acb3cb467275916209cbc9660057d706",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "admin": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion admin.png",
+        "sha256": "0b2c7eb772a31eb02c0b528532b664b982aba63189e365a80e0866e1a54f29db",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "beta": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion beta.png",
+        "sha256": "0911b6b8e0e69fe2255284aeeb1e113fe04317c1a7d43ccbab3d931c967f8c90",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "insider": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion insider.png",
+        "sha256": "a3d6340cc03b21028ab866317c6509ab8b73663fc40f71b3662609ae08428d7f",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "insiderplus": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion insiderplus.png",
+        "sha256": "429b00330a64b86ceef05b0622b459097d8b847347a56932134be958775261e3",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "mod": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion moderator.png",
+        "sha256": "c7af72db5bb4e561a8c695c27317517e327e09897bf6b682190ebabe55048160",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "owner": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion owner.png",
+        "sha256": "6c348566e0bd3182efe975db47a1e08a9784beeaf50116336104f3d849ff8fe9",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "srmod": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion srmod.png",
+        "sha256": "e1d6071a37313a8f47a5cbc11075350488677a9ac4fa0757c86beb10d99e207b",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "twitch": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion twitch.png",
+        "sha256": "14ed35c9d06e902882116fdc650be5009d6cca39e975ab5877741541b1345c1a",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      },
+      "youtube": {
+        "input": "C:\\Users\\TX\\Pictures\\blc\\badlion youtube.png",
+        "sha256": "a83b9cc09a30ea02c7b1c7486d0890e01e2733ee8cb5f0c106166db090ef9678",
+        "clientSourceExact": true,
+        "launcherSourceExact": true,
+        "publishedLauncherOriginalSha256Embedded": true,
+        "installedLauncherOriginalSha256Embedded": true,
+        "versions": {
+          "1.21.1": true,
+          "1.21.10": true,
+          "1.21.11": true,
+          "1.8.9": true,
+          "26.1.2": true,
+          "26.2": true,
+          "26.3": true
+        }
+      }
+    }
+  }
+}

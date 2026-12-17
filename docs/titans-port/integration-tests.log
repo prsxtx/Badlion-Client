@@ -1,0 +1,39 @@
+
+> oneclient-unified@0.1.0 test
+> node --test test/*.test.mjs
+
+✔ produces one actual mod descriptor with direct classes and no nested mod JARs (27.153ms)
+✔ flattens nested dependencies and preserves their component identities (5.3531ms)
+✔ orders feature entrypoints after their source-integrated dependencies (6.7096ms)
+✔ refuses conflicting classes instead of silently choosing an implementation (2.7762ms)
+✔ identical shared classes are deduplicated (14.2264ms)
+✔ deduplicates identical library contents despite different ZIP compression and directory records (6.3862ms)
+✔ writes one version-correct resource pack header and retains original legacy descriptors (5.4979ms)
+✔ combines ServiceLoader registrations and keeps both projects licenses (5.5819ms)
+✔ combines Netty module version registries and rejects contradictory versions (21.0654ms)
+✔ retains separate icons and module metadata for the shared config UI (4.5644ms)
+✔ intersects required dependency ranges and unions forbidden ranges (4.7529ms)
+✔ merges access rules and rejects mismatching mapped namespaces (1.0846ms)
+✔ does not confuse access-widener and class-tweaker format version numbers (0.2456ms)
+✔ refuses missing mixin configs, undeclared payload JARs, and archive traversal (4.4923ms)
+✔ integrates the private GUI API shim as isolated class resources, without a nested JAR (4.0334ms)
+✔ the same inputs generate reproducible output bytes (4.7001ms)
+✔ uses the checksum matching the actual replacement native binary (3.8185ms)
+✔ omits only legacy integration entrypoints whose upstream source classes are excluded (4.1593ms)
+✔ runtime tests keep one latest ASM artifact regardless of cached launch order (3.1337ms)
+✔ native classifiers, non-Maven entries and untouched JVM/game options survive normalization (0.3226ms)
+✔ component metadata bridge preserves original identities without adding loader mods (2772.7359ms)
+✔ runtime bridge also works with the older Gson API present in legacy Minecraft (2412.0257ms)
+✔ Rust and Java serialize the same UUID across processes; another account and released proofs remain usable (20221.8732ms)
+✔ Packaged Titans assets and selections work with modern Gson (19561.3253ms)
+✔ Packaged Titans assets and selections work with legacy Gson (20321.1972ms)
+✔ Titans Java protocol works with modern Gson against the actual service (12246.5636ms)
+✔ Titans Java protocol works with legacy Gson against the actual service (11644.1695ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 40070.334

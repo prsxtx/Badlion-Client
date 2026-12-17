@@ -1,0 +1,161 @@
+{
+  "buildVersion": "0.1.57",
+  "baseline": "0.1.56",
+  "published": false,
+  "versions": [
+    {
+      "minecraft": "1.8.9",
+      "file": "Badlion-Client-1.8.9-ornithe-0.1.57.jar",
+      "sha256": "9aeac51c142df0f3a523d3843da8ac8c3623562f4f8cbcaaa2210e3854ef6419",
+      "baselineSha256": "e4695db9704d626c1d8d371e766109d9b7b5217dbccf261c9354ea07ea03b51e",
+      "crcVerified": true,
+      "classes": 31472,
+      "configReferences": 150,
+      "menus": [
+        "SocialOverlayScreen",
+        "AccountSwitcherScreen"
+      ],
+      "worldLoaded": true,
+      "localCosmeticsAndOfflineChat": true,
+      "shaderCacheStress": false
+    },
+    {
+      "minecraft": "1.21.1",
+      "file": "Badlion-Client-1.21.1-fabric-0.1.57.jar",
+      "sha256": "fef5550aac5584cdc733258633e32e8ee1cd8599f4093a3abecb7ee90f8b29b0",
+      "baselineSha256": "f358b978456cb80b72221104edddb10fefe4d3fe4f3825fb094a1e07813d44c5",
+      "crcVerified": true,
+      "classes": 25497,
+      "configReferences": 150,
+      "menus": [
+        "SocialOverlayScreen",
+        "AccountSwitcherScreen"
+      ],
+      "worldLoaded": true,
+      "localCosmeticsAndOfflineChat": true,
+      "shaderCacheStress": false
+    },
+    {
+      "minecraft": "1.21.10",
+      "file": "Badlion-Client-1.21.10-fabric-0.1.57.jar",
+      "sha256": "f5335d39a5ffdb1df8784a61ecffe0f2be5f5ff3ff343dc72d361784f708288e",
+      "baselineSha256": "4ad1387bd2d84f03b863392a736818cd3b6eefece411475f490e0b0a458733d7",
+      "crcVerified": true,
+      "classes": 25656,
+      "configReferences": 150,
+      "menus": [
+        "SocialOverlayScreen",
+        "AccountSwitcherScreen"
+      ],
+      "worldLoaded": true,
+      "localCosmeticsAndOfflineChat": true,
+      "shaderCacheStress": false
+    },
+    {
+      "minecraft": "1.21.11",
+      "file": "Badlion-Client-1.21.11-fabric-0.1.57.jar",
+      "sha256": "b6c6f8b8860afa3049c3a86f018c827cffeb71f5575b210528911874b2fbada4",
+      "baselineSha256": "c443071d8e135136657f76ae68eb5eebe792db8194691ced3291d170f71271cd",
+      "crcVerified": true,
+      "classes": 29177,
+      "configReferences": 150,
+      "menus": [
+        "SocialOverlayScreen",
+        "AccountSwitcherScreen"
+      ],
+      "worldLoaded": true,
+      "localCosmeticsAndOfflineChat": true,
+      "shaderCacheStress": false
+    },
+    {
+      "minecraft": "26.1.2",
+      "file": "Badlion-Client-26.1.2-fabric-0.1.57.jar",
+      "sha256": "1758ed00c03d6658251ef52e8900fa15a4b5318dcf381bb163069eb32500bddf",
+      "baselineSha256": "997a6c2c196e06c185acbd499ef87f22d5d70d95cab73e77c8151f82d38c8bba",
+      "crcVerified": true,
+      "classes": 30442,
+      "configReferences": 150,
+      "menus": [
+        "SocialOverlayScreen",
+        "AccountSwitcherScreen"
+      ],
+      "worldLoaded": true,
+      "localCosmeticsAndOfflineChat": true,
+      "shaderCacheStress": false
+    },
+    {
+      "minecraft": "26.3",
+      "file": "Badlion-Client-26.3-fabric-0.1.57.jar",
+      "sha256": "804aec844c94547c8c68220191c0d1ee64b5be4f6bbe6553de74fdb24b29ba5c",
+      "baselineSha256": "c877c6259a88400af4fd49e5ffbb50154bf74db261d4aabffdbdb6e04462db8f",
+      "crcVerified": true,
+      "classes": 26289,
+      "configReferences": 150,
+      "menus": [
+        "SocialOverlayScreen",
+        "AccountSwitcherScreen"
+      ],
+      "worldLoaded": true,
+      "localCosmeticsAndOfflineChat": true,
+      "shaderCacheStress": true
+    },
+    {
+      "minecraft": "26.2",
+      "file": "Badlion-Client-26.2-fabric-0.1.57.jar",
+      "sha256": "c6d74cf1730343e039fcd42404d22ffe3ea66b3ffa845d28dbb02e6697509070",
+      "baselineSha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459",
+      "crcVerified": true,
+      "classes": 26319,
+      "configReferences": 150,
+      "menus": [
+        "SocialOverlayScreen",
+        "AccountSwitcherScreen"
+      ],
+      "worldLoaded": true,
+      "localCosmeticsAndOfflineChat": true,
+      "shaderCacheStress": true
+    }
+  ],
+  "scope": "All seven offline worlds. Additional F5 sample on 26.2 only. No live multiplayer or authenticated account switching.",
+  "frameSample": {
+    "minecraft": "26.2",
+    "sha256": "c6d74cf1730343e039fcd42404d22ffe3ea66b3ffa845d28dbb02e6697509070",
+    "fpsCap": 240,
+    "resolution": "1280x720",
+    "otherMinecraftProcessStartedDuringRun": true,
+    "metrics": {
+      "firstPerson": {
+        "frames": 6421,
+        "fps": 237.44,
+        "medianMs": 4.167,
+        "p95Ms": 5.737,
+        "p99Ms": 6.549,
+        "maxMs": 16.568,
+        "over50ms": 0
+      },
+      "thirdPersonEmpty": {
+        "frames": 6187,
+        "fps": 237.63,
+        "medianMs": 4.168,
+        "p95Ms": 5.753,
+        "p99Ms": 6.526,
+        "maxMs": 16.39,
+        "over50ms": 0
+      },
+      "thirdPersonCosmetics": {
+        "frames": 6007,
+        "fps": 230.7,
+        "medianMs": 4.169,
+        "p95Ms": 6.25,
+        "p99Ms": 7.665,
+        "maxMs": 25.184,
+        "over50ms": 0
+      }
+    }
+  },
+  "testsPassed": {
+    "launcher": 113,
+    "client": 35,
+    "cosmeticsService": 74
+  }
+}

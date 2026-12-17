@@ -1,0 +1,165 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Configuration on demand is an incubating feature.
+Running Stonecutter 0.9.7
+
+> Configure project :1.21.1
+Fabric Loom: 1.19.4
+Bloom v0.2.0
+
+> Configure project :1.21.10
+Fabric Loom: 1.19.4
+Bloom v0.2.0
+
+> Configure project :1.21.11
+Fabric Loom: 1.19.4
+Bloom v0.2.0
+
+> Configure project :1.8.9
+Fabric Loom: 1.19.4
+Bloom v0.2.0
+Ploceus: 1.17.4
+
+> Configure project :26.1
+Fabric Loom: 1.19.4
+Bloom v0.2.0
+
+> Configure project :26.2
+Fabric Loom: 1.19.4
+Bloom v0.2.0
+
+> Task :1.21.1:stonecutterPrepare UP-TO-DATE
+> Task :1.21.10:stonecutterPrepare UP-TO-DATE
+> Task :1.21.1:stonecutterGenerate UP-TO-DATE
+> Task :1.21.10:stonecutterGenerate UP-TO-DATE
+> Task :1.21.1:bloomReplaceJava UP-TO-DATE
+> Task :1.21.10:bloomReplaceJava UP-TO-DATE
+> Task :1.21.1:bloomReplaceKotlin UP-TO-DATE
+> Task :1.21.1:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :1.21.10:bloomReplaceKotlin UP-TO-DATE
+> Task :1.21.10:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :1.21.1:compileKotlin UP-TO-DATE
+> Task :1.21.10:compileKotlin UP-TO-DATE
+> Task :1.21.1:compileJava UP-TO-DATE
+> Task :1.21.10:compileJava UP-TO-DATE
+> Task :1.21.1:processResources UP-TO-DATE
+> Task :1.21.10:processResources UP-TO-DATE
+> Task :1.21.1:classes UP-TO-DATE
+> Task :1.21.10:classes UP-TO-DATE
+> Task :1.21.10:jar UP-TO-DATE
+> Task :1.21.1:jar UP-TO-DATE
+> Task :1.21.10:stonecutterPrepareTest
+> Task :1.21.1:stonecutterPrepareTest
+> Task :1.21.10:stonecutterGenerateTest
+> Task :1.21.1:stonecutterGenerateTest
+> Task :1.21.1:bloomReplaceJavaTest NO-SOURCE
+> Task :1.21.10:bloomReplaceJavaTest NO-SOURCE
+> Task :1.21.10:bloomReplaceKotlinTest
+> Task :1.21.1:bloomReplaceKotlinTest
+> Task :1.21.10:compileTestKotlin
+> Task :1.21.1:compileTestKotlin
+> Task :1.21.1:compileTestJava NO-SOURCE
+> Task :1.21.10:compileTestJava NO-SOURCE
+> Task :1.21.10:processTestResources NO-SOURCE
+> Task :1.21.1:processTestResources NO-SOURCE
+> Task :1.21.10:testClasses UP-TO-DATE
+> Task :1.21.1:testClasses UP-TO-DATE
+> Task :1.21.10:test
+> Task :1.21.11:stonecutterPrepare UP-TO-DATE
+> Task :1.21.11:stonecutterGenerate UP-TO-DATE
+> Task :1.21.11:bloomReplaceJava UP-TO-DATE
+> Task :1.21.11:bloomReplaceKotlin UP-TO-DATE
+> Task :1.21.11:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :1.21.11:compileKotlin UP-TO-DATE
+> Task :1.21.11:compileJava UP-TO-DATE
+> Task :1.21.11:processResources UP-TO-DATE
+> Task :1.21.11:classes UP-TO-DATE
+> Task :1.21.11:jar UP-TO-DATE
+> Task :1.21.11:stonecutterPrepareTest
+> Task :1.21.11:stonecutterGenerateTest
+> Task :1.21.11:bloomReplaceJavaTest NO-SOURCE
+> Task :1.21.11:bloomReplaceKotlinTest
+> Task :1.21.1:test
+> Task :1.21.11:processTestResources NO-SOURCE
+> Task :1.8.9:stonecutterPrepare UP-TO-DATE
+> Task :1.8.9:stonecutterGenerate UP-TO-DATE
+> Task :1.8.9:bloomReplaceJava UP-TO-DATE
+> Task :1.8.9:bloomReplaceKotlin UP-TO-DATE
+> Task :1.8.9:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :1.8.9:compileKotlin UP-TO-DATE
+> Task :1.8.9:compileJava UP-TO-DATE
+> Task :1.8.9:processResources UP-TO-DATE
+> Task :1.8.9:classes UP-TO-DATE
+> Task :1.8.9:jar UP-TO-DATE
+> Task :1.8.9:stonecutterPrepareTest
+> Task :1.8.9:stonecutterGenerateTest
+> Task :1.8.9:bloomReplaceJavaTest NO-SOURCE
+> Task :1.8.9:bloomReplaceKotlinTest
+> Task :1.21.11:compileTestKotlin
+> Task :1.21.11:compileTestJava NO-SOURCE
+> Task :1.21.11:testClasses UP-TO-DATE
+> Task :1.8.9:compileTestKotlin
+> Task :1.8.9:compileTestJava NO-SOURCE
+> Task :1.8.9:processTestResources
+> Task :1.8.9:testClasses
+> Task :1.8.9:test
+> Task :26.1:stonecutterPrepare UP-TO-DATE
+> Task :26.1:stonecutterGenerate UP-TO-DATE
+> Task :26.1:bloomReplaceJava UP-TO-DATE
+> Task :26.1:bloomReplaceKotlin UP-TO-DATE
+> Task :26.1:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :26.1:compileKotlin UP-TO-DATE
+> Task :26.1:compileJava UP-TO-DATE
+> Task :26.1:processResources UP-TO-DATE
+> Task :26.1:classes UP-TO-DATE
+> Task :26.1:processIncludeJars UP-TO-DATE
+> Task :26.1:jar UP-TO-DATE
+> Task :26.1:stonecutterPrepareTest
+> Task :26.1:stonecutterGenerateTest
+> Task :26.1:bloomReplaceJavaTest NO-SOURCE
+> Task :26.1:bloomReplaceKotlinTest
+> Task :26.1:compileTestKotlin
+> Task :26.1:compileTestJava NO-SOURCE
+> Task :26.1:processTestResources NO-SOURCE
+> Task :26.1:testClasses UP-TO-DATE
+> Task :1.21.11:test
+> Task :26.2:stonecutterPrepare UP-TO-DATE
+> Task :26.2:stonecutterGenerate UP-TO-DATE
+> Task :26.2:bloomReplaceJava UP-TO-DATE
+> Task :26.2:bloomReplaceKotlin UP-TO-DATE
+> Task :26.2:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :26.2:compileKotlin UP-TO-DATE
+> Task :26.2:compileJava UP-TO-DATE
+> Task :26.2:processResources UP-TO-DATE
+> Task :26.2:classes UP-TO-DATE
+> Task :26.2:processIncludeJars UP-TO-DATE
+> Task :26.2:jar UP-TO-DATE
+> Task :26.2:stonecutterPrepareTest
+> Task :26.2:stonecutterGenerateTest
+> Task :26.2:bloomReplaceJavaTest NO-SOURCE
+> Task :26.2:bloomReplaceKotlinTest
+> Task :26.2:compileTestKotlin
+> Task :26.2:compileTestJava NO-SOURCE
+> Task :26.2:processTestResources NO-SOURCE
+> Task :26.2:testClasses UP-TO-DATE
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/C:/Users/TX/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.8/fc0a71dad90a2cf41d82a76156a0e700af8e4f8d/joml-1.10.8.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/C:/Users/TX/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.8/fc0a71dad90a2cf41d82a76156a0e700af8e4f8d/joml-1.10.8.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+> Task :26.1:test
+> Task :26.2:test
+
+[Incubating] Problems report is available at: file:///C:/Users/TX/Desktop/OneLauncher-main/oneclient-unified/modules/BehindYouV3/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 45s
+81 actionable tasks: 31 executed, 50 up-to-date

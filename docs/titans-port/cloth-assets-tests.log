@@ -1,0 +1,12 @@
+✔ runtime tests keep one latest ASM artifact regardless of cached launch order (1.6097ms)
+✔ native classifiers, non-Maven entries and untouched JVM/game options survive normalization (0.3675ms)
+✔ Packaged Titans assets and selections work with modern Gson (45343.0883ms)
+✔ Packaged Titans assets and selections work with legacy Gson (27668.9381ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 73332.7587

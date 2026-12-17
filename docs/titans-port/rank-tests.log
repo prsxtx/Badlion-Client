@@ -1,0 +1,298 @@
+ Downloading crates ...
+  Downloaded async-tungstenite v0.35.0
+  Downloaded tungstenite v0.30.0
+   Compiling windows-sys v0.61.2
+   Compiling scopeguard v1.2.0
+   Compiling lock_api v0.4.14
+   Compiling parking_lot v0.12.5
+   Compiling log v0.4.34
+   Compiling serde_core v1.0.229
+   Compiling tokio-io v0.1.13
+   Compiling futures-util v0.3.34
+   Compiling socket2 v0.6.5
+   Compiling mio v1.2.3
+   Compiling serde v1.0.229
+   Compiling tokio v1.53.1
+   Compiling tracing-core v0.1.36
+   Compiling num-traits v0.2.19
+   Compiling tracing v0.1.44
+   Compiling rustls v0.23.45
+   Compiling serde_json v1.0.151
+   Compiling hashbrown v0.17.1
+   Compiling indexmap v2.14.2
+   Compiling rustls-webpki v0.103.15
+   Compiling tokio-util v0.7.19
+   Compiling windows-core v0.62.2
+   Compiling h2 v0.4.19
+   Compiling async-compression v0.4.48
+   Compiling bitflags v2.13.2
+   Compiling winapi v0.3.9
+   Compiling chrono v0.4.45
+   Compiling hyper v1.11.1
+   Compiling url v2.5.8
+   Compiling either v1.18.0
+   Compiling regex-syntax v0.8.11
+   Compiling bytemuck v1.25.2
+   Compiling binrw_derive v0.15.2
+   Compiling regex-automata v0.4.18
+   Compiling hyper-util v0.1.21
+   Compiling tower v0.5.3
+   Compiling windows-future v0.3.2
+   Compiling tokio-rustls v0.26.6
+   Compiling windows-numerics v0.3.1
+   Compiling windows-collections v0.3.2
+   Compiling sha1 v0.11.0
+   Compiling uuid v1.26.1
+   Compiling fastrand v2.5.0
+   Compiling futures-lite v2.6.1
+   Compiling encoding_rs v0.8.42
+   Compiling binrw v0.15.2
+   Compiling serde_urlencoded v0.7.1
+   Compiling dirs-sys v0.5.0
+   Compiling tower-http v0.6.11
+   Compiling windows v0.62.2
+   Compiling ntapi v0.4.3
+   Compiling hyper-rustls v0.27.10
+   Compiling regex v1.13.1
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling tokio-stream v0.1.19
+   Compiling astral-tokio-tar v0.7.0
+   Compiling reqwest v0.13.5
+   Compiling sanitize-filename v0.6.0
+   Compiling async_zip v0.0.19
+   Compiling directories v6.0.0
+   Compiling async-tempfile v0.8.0
+   Compiling interfrost v1.5.0
+   Compiling sha2 v0.11.0
+   Compiling junction v2.1.0
+   Compiling tungstenite v0.28.0
+   Compiling polyio v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\polyio)
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `polyio` (lib) generated 1 warning
+   Compiling oneclient_events v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_events)
+   Compiling moxcms v0.8.1
+   Compiling sysinfo v0.39.6
+   Compiling oneclient_common v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_common)
+   Compiling oneclient_net v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net)
+   Compiling png v0.18.1
+   Compiling async-tungstenite v0.32.1
+   Compiling tungstenite v0.30.0
+   Compiling image v0.25.10
+   Compiling oneclient_auth v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_auth)
+   Compiling async-tungstenite v0.35.0
+   Compiling reqwest-websocket v0.6.0
+   Compiling oneclient_polyplus v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus)
+error: #[serde(other)] must be on the last variant
+  --> packages\oneclient_polyplus\src\titans\model.rs:9:5
+   |
+ 9 | /     #[default]
+10 | |     #[serde(other)]
+11 | |     User,
+   | |________^
+
+error[E0277]: the trait bound `model::Rank: serde::Serialize` is not satisfied
+    --> packages\oneclient_polyplus\src\titans\model.rs:43:39
+     |
+  43 | #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+     |                                       ^^^^^^^^^ unsatisfied trait bound
+...
+  49 |     pub rank: Rank,
+     |     --- required by a bound introduced by this call
+     |
+help: the trait `Serialize` is not implemented for `model::Rank`
+    --> packages\oneclient_polyplus\src\titans\model.rs:8:1
+     |
+   8 | pub enum Rank {
+     | ^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Serialize)]` to your `model::Rank` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `Serialize`:
+               &'a T
+               &'a mut T
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+               (T0, T1, T2, T3)
+               (T0, T1, T2, T3, T4)
+             and 207 others
+note: required by a bound in `api::_::_serde::ser::SerializeStruct::serialize_field`
+    --> C:\Users\TX\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\src\ser\mod.rs:1917:21
+     |
+1915 |     fn serialize_field<T>(&mut self, key: &'static str, value: &T) -> Result<(), Self::Error>
+     |        --------------- required by a bound in this associated function
+1916 |     where
+1917 |         T: ?Sized + Serialize;
+     |                     ^^^^^^^^^ required by this bound in `SerializeStruct::serialize_field`
+     = note: this error originates in the derive macro `Serialize` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0277]: the trait bound `model::Rank: serde::Deserialize<'de>` is not satisfied
+    --> packages\oneclient_polyplus\src\titans\model.rs:49:15
+     |
+  49 |     pub rank: Rank,
+     |               ^^^^ unsatisfied trait bound
+     |
+help: the trait `Deserialize<'_>` is not implemented for `model::Rank`
+    --> packages\oneclient_polyplus\src\titans\model.rs:8:1
+     |
+   8 | pub enum Rank {
+     | ^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `model::Rank` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `Deserialize<'de>`:
+               &'a Path
+               &'a [u8]
+               &'a str
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+               (T0, T1, T2, T3)
+             and 254 others
+note: required by a bound in `next_element`
+    --> C:\Users\TX\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\src\de\mod.rs:1771:12
+     |
+1769 |     fn next_element<T>(&mut self) -> Result<Option<T>, Self::Error>
+     |        ------------ required by a bound in this associated function
+1770 |     where
+1771 |         T: Deserialize<'de>,
+     |            ^^^^^^^^^^^^^^^^ required by this bound in `SeqAccess::next_element`
+
+error[E0277]: the trait bound `model::Rank: serde::Deserialize<'de>` is not satisfied
+    --> packages\oneclient_polyplus\src\titans\model.rs:49:15
+     |
+  49 |     pub rank: Rank,
+     |               ^^^^ unsatisfied trait bound
+     |
+help: the trait `Deserialize<'_>` is not implemented for `model::Rank`
+    --> packages\oneclient_polyplus\src\titans\model.rs:8:1
+     |
+   8 | pub enum Rank {
+     | ^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `model::Rank` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `Deserialize<'de>`:
+               &'a Path
+               &'a [u8]
+               &'a str
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+               (T0, T1, T2, T3)
+             and 254 others
+note: required by a bound in `next_value`
+    --> C:\Users\TX\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\src\de\mod.rs:1916:12
+     |
+1914 |     fn next_value<V>(&mut self) -> Result<V, Self::Error>
+     |        ---------- required by a bound in this associated function
+1915 |     where
+1916 |         V: Deserialize<'de>,
+     |            ^^^^^^^^^^^^^^^^ required by this bound in `MapAccess::next_value`
+
+error[E0277]: the trait bound `model::Rank: serde::Deserialize<'de>` is not satisfied
+  --> packages\oneclient_polyplus\src\titans\model.rs:43:50
+   |
+43 | #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+   |                                                  ^^^^^^^^^^^ unsatisfied trait bound
+   |
+help: the trait `Deserialize<'_>` is not implemented for `model::Rank`
+  --> packages\oneclient_polyplus\src\titans\model.rs:8:1
+   |
+ 8 | pub enum Rank {
+   | ^^^^^^^^^^^^^
+   = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `model::Rank` type
+   = note: for types from other crates check whether the crate offers a `serde` feature flag
+   = help: the following other types implement trait `Deserialize<'de>`:
+             &'a Path
+             &'a [u8]
+             &'a str
+             ()
+             (T,)
+             (T0, T1)
+             (T0, T1, T2)
+             (T0, T1, T2, T3)
+           and 254 others
+note: required by a bound in `api::_::_serde::__private229::de::missing_field`
+  --> C:\Users\TX\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:26:8
+   |
+24 | pub fn missing_field<'de, V, E>(field: &'static str) -> Result<V, E>
+   |        ------------- required by a bound in this function
+25 | where
+26 |     V: Deserialize<'de>,
+   |        ^^^^^^^^^^^^^^^^ required by this bound in `missing_field`
+   = note: this error originates in the derive macro `Deserialize` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0277]: the trait bound `model::Rank: serde::Deserialize<'de>` is not satisfied
+    --> packages\oneclient_polyplus\src\titans\model.rs:139:30
+     |
+ 139 |             let rank: Rank = serde_json::from_str(&format!("\"{id}\"")).unwrap();
+     |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ unsatisfied trait bound
+     |
+help: the trait `Deserialize<'_>` is not implemented for `model::Rank`
+    --> packages\oneclient_polyplus\src\titans\model.rs:8:1
+     |
+   8 | pub enum Rank {
+     | ^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `model::Rank` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `Deserialize<'de>`:
+               &'a Path
+               &'a [u8]
+               &'a str
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+               (T0, T1, T2, T3)
+             and 254 others
+note: required by a bound in `serde_json::from_str`
+    --> C:\Users\TX\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_json-1.0.151\src\de.rs:2711:8
+     |
+2709 | pub fn from_str<'a, T>(s: &'a str) -> Result<T>
+     |        -------- required by a bound in this function
+2710 | where
+2711 |     T: de::Deserialize<'a>,
+     |        ^^^^^^^^^^^^^^^^^^^ required by this bound in `from_str`
+
+error[E0277]: the trait bound `model::Rank: serde::Deserialize<'de>` is not satisfied
+    --> packages\oneclient_polyplus\src\titans\model.rs:142:43
+     |
+ 142 |         assert_eq!(serde_json::from_str::<Rank>("\"owner\"").unwrap(), Rank::User);
+     |                                           ^^^^ unsatisfied trait bound
+     |
+help: the trait `Deserialize<'_>` is not implemented for `model::Rank`
+    --> packages\oneclient_polyplus\src\titans\model.rs:8:1
+     |
+   8 | pub enum Rank {
+     | ^^^^^^^^^^^^^
+     = note: for local types consider adding `#[derive(serde::Deserialize)]` to your `model::Rank` type
+     = note: for types from other crates check whether the crate offers a `serde` feature flag
+     = help: the following other types implement trait `Deserialize<'de>`:
+               &'a Path
+               &'a [u8]
+               &'a str
+               ()
+               (T,)
+               (T0, T1)
+               (T0, T1, T2)
+               (T0, T1, T2, T3)
+             and 254 others
+note: required by a bound in `serde_json::from_str`
+    --> C:\Users\TX\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_json-1.0.151\src\de.rs:2711:8
+     |
+2709 | pub fn from_str<'a, T>(s: &'a str) -> Result<T>
+     |        -------- required by a bound in this function
+2710 | where
+2711 |     T: de::Deserialize<'a>,
+     |        ^^^^^^^^^^^^^^^^^^^ required by this bound in `from_str`
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `oneclient_polyplus` (lib test) due to 7 previous errors

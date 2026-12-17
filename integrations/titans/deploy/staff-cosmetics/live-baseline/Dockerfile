@@ -1,0 +1,10 @@
+FROM node:24-alpine
+WORKDIR /app
+COPY --chown=node:node package.json server.mjs private-sync.mjs premium.mjs holograms.mjs ranks.mjs friends.mjs sprays.mjs configs.mjs community.mjs config-schema.json config-templates.json catalog.json seasonal.mjs seasonal.json package-lock.json launcher-social.mjs cosmetic-activity.mjs ./
+RUN npm ci --omit=dev --ignore-scripts
+RUN mkdir /app/data && chown node:node /app/data
+USER node
+ENV HOST=0.0.0.0 PORT=8080 DATA_DIR=/app/data TRUST_PROXY=1
+EXPOSE 8080
+HEALTHCHECK --interval=30s --timeout=5s CMD node -e "fetch('http://127.0.0.1:8080/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+CMD ["node", "server.mjs"]

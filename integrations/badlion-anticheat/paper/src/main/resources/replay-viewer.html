@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAC Replay</title>
+<style>
+body { font: 15px system-ui; background: #111923; color: #edf2ff; max-width: 1200px; margin: 24px auto; padding: 16px; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 16px 0; }
+button, input, select { font: inherit; }
+canvas { width: 100%; background: #182332; border: 1px solid #53617b; border-radius: 12px; }
+#timeline { flex: 1; min-width: 12rem; }
+#events { max-height: 12rem; overflow: auto; }
+p { color: #bdc9df; }
+</style>
+<h1>BAC Replay</h1>
+<p>Serverseitig rekonstruierte Spielerpositionen und Ereignisse. Beide Dateien bleiben im Browser.</p>
+<div class="controls">
+  <label>Replay <input id="file" type="file" accept=".json,application/json"></label>
+  <label>SHA-256-Datei <input id="checksum" type="file" accept=".sha256"></label>
+</div>
+<p id="status" role="status">Replay-Datei auswählen.</p>
+<div class="controls">
+  <button id="play" disabled>Abspielen</button>
+  <label>Tempo <select id="speed"><option>.25</option><option>.5</option><option selected>1</option><option>2</option><option>4</option></select></label>
+  <label>Spieler <select id="player"></select></label>
+  <label>Ansicht <input id="camera" type="range" min="0" max="360" value="45"></label>
+  <input id="timeline" aria-label="Zeitleiste" type="range" min="0" max="0" step="1" value="0">
+</div>
+<canvas id="scene" width="1000" height="500" aria-label="Isometrische Ansicht der rekonstruierten Positionen"></canvas>
+<p id="stats"></p>
+<canvas id="network" width="1000" height="100" aria-label="Ping- und TPS-Verlauf"></canvas>
+<ol id="events"></ol>
+<details><summary>BAC-Beobachtungen zum Fall</summary>
+<label>Check <select id="check-filter"></select></label><ol id="findings"></ol></details>
+<script>
+const field = id => document.getElementById(id);
+const canvas = field('scene');
+const ctx = canvas.getContext('2d');
+const MAX_FILE = 32 * 1024 * 1024;
+let replay;
+let integrity;
+let timeline = 0;
+let playing = false;
+let last = 0;
+let zoom = 12;
+let camera = Math.PI / 4;
+let loadRevision = 0;
+
+function validate(data) {
+  if (data?.format !== 1 || typeof data.case !== 'string' || typeof data.subject !== 'string'
+      || !Array.isArray(data.frames) || data.frames.length < 1 || data.frames.length > 601
+      || !Array.isArray(data.events) || data.events.length > 2000) throw Error('Unbekanntes Replayformat.');
+  let previous = -Infinity;
+  for (const frame of data.frames) {
+    if (!Number.isFinite(frame.at) || frame.at < previous || !Array.isArray(frame.players) || frame.players.length > 128) {
+      throw Error('Ungültiger Zeitstempel oder Spielerframe.');
+    }
+    if (frame.players.some(player => typeof player.uuid !== 'string' || typeof player.name !== 'string'
+        || ![player.x, player.y, player.z, player.yaw].every(Number.isFinite))) throw Error('Ungültige Spielerdaten.');
+    previous = frame.at;
+  }
+  if (data.events.some(event => !Number.isFinite(event.at) || typeof event.actor !== 'string'
+      || typeof event.type !== 'string' || typeof event.target !== 'string')) throw Error('Ungültige Ereignisdaten.');
+  if ('observations' in data && (!Array.isArray(data.observations) || data.observations.length > 32
+      || data.observations.some(item => typeof item.check !== 'string' || typeof item.level !== 'string'
+        || ![item.at, item.value, item.limit].every(Number.isFinite)))) throw Error('Ungültige BAC-Beobachtungen.');
+}
+
+async function load() {
+  const revision = ++loadRevision;
+  playing = false;
+  replay = null;
+  field('play').disabled = true;
+  field('play').textContent = 'Abspielen';
+  field('player').replaceChildren();
+  field('events').replaceChildren();
+  field('findings').replaceChildren();
+  field('check-filter').replaceChildren();
+  field('stats').textContent = '';
+  draw();
+  try {
+    const file = field('file').files[0];
+    if (!file || file.size > MAX_FILE) throw Error('Replay-Datei fehlt oder ist größer als 32 MiB.');
+    const bytes = await file.arrayBuffer();
+    const checksum = field('checksum').files[0];
+    let verification = 'Dateiprüfsumme nicht geprüft';
+    if (checksum) {
+      if (checksum.size > 256 || !globalThis.crypto?.subtle) throw Error('Die Prüfsummendatei kann in diesem Browser nicht geprüft werden.');
+      const expected = (await checksum.text()).trim().toLowerCase();
+      const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+      const actual = Array.from(hash, value => value.toString(16).padStart(2, '0')).join('');
+      if (actual !== expected) throw Error('Die SHA-256-Prüfsumme stimmt nicht überein.');
+      verification = 'SHA-256-Prüfsumme stimmt überein';
+    }
+    const data = JSON.parse(new TextDecoder().decode(bytes));
+    validate(data);
+    if (revision !== loadRevision) return;
+    replay = data;
+    integrity = verification;
+    timeline = 0;
+    field('timeline').max = data.frames.at(-1).at - data.frames[0].at;
+    field('timeline').value = 0;
+    field('play').disabled = false;
+    const players = new Map();
+    for (const frame of data.frames) {
+      for (const player of frame.players) players.set(player.uuid, player.name.slice(0, 32));
+    }
+    for (const [id, name] of players) field('player').add(new Option(name, id));
+    field('player').value = data.subject;
+    field('check-filter').add(new Option('Alle Checks', ''));
+    for (const check of new Set((data.observations ?? []).map(item => item.check))) {
+      field('check-filter').add(new Option(check, check));
+    }
+    field('check-filter').value = '';
+    drawFindings();
+    draw();
+  } catch (error) {
+    if (revision === loadRevision) field('status').textContent = error.message;
+  }
+}
+
+function drawFindings() {
+  if (!replay) return;
+  const check = field('check-filter').value;
+  field('findings').replaceChildren(...(replay.observations ?? []).filter(item => !check || item.check === check).map(finding => {
+      const item = document.createElement('li');
+      const jump = document.createElement('button');
+      jump.textContent = `${finding.level} · ${finding.check} · ${finding.value.toFixed(2)} > ${finding.limit.toFixed(2)}`;
+      jump.onclick = () => seek(finding.at - replay.frames[0].at);
+      item.append(jump);
+      return item;
+  }));
+}
+
+function project(x, y, z) {
+  return [500 + (x * Math.cos(camera) - z * Math.sin(camera)) * zoom,
+    255 + ((x * Math.sin(camera) + z * Math.cos(camera)) * .64 - y) * zoom];
+}
+
+function segment(a, b) {
+  ctx.beginPath();
+  ctx.moveTo(...a);
+  ctx.lineTo(...b);
+  ctx.stroke();
+}
+
+function frameAt(at) {
+  let start = 0;
+  let end = replay.frames.length - 1;
+  while (start < end) {
+    const middle = Math.ceil((start + end) / 2);
+    if (replay.frames[middle].at <= at) start = middle;
+    else end = middle - 1;
+  }
+  const sample = replay.frames[start];
+  const next = replay.frames[start + 1];
+  if (!next || next.at <= sample.at || next.at - sample.at > 500) return sample;
+  const ratio = (at - sample.at) / (next.at - sample.at);
+  const subsequent = new Map(next.players.map(player => [player.uuid, player]));
+  const lerp = (a, b) => a + (b - a) * ratio;
+  return { ...sample, players: sample.players.map(player => {
+    const later = subsequent.get(player.uuid);
+    if (!later || player.world !== later.world || Math.hypot(later.x - player.x, later.y - player.y, later.z - player.z) > 4) return player;
+    const yawDelta = ((later.yaw - player.yaw + 180) % 360 + 360) % 360 - 180;
+    return { ...player, x: lerp(player.x, later.x), y: lerp(player.y, later.y), z: lerp(player.z, later.z),
+      yaw: player.yaw + yawDelta * ratio };
+  }) };
+}
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  if (!replay) {
+    field('network').getContext('2d').clearRect(0, 0, 1000, 100);
+    return;
+  }
+  const start = replay.frames[0].at;
+  const frame = frameAt(start + timeline);
+  const chosen = field('player').value || replay.subject;
+  const origin = frame.players.find(player => player.uuid === chosen) ?? frame.players[0];
+  if (!origin) return;
+  ctx.strokeStyle = '#344052';
+  for (let i = -16; i <= 16; i += 2) {
+    segment(project(i, 0, -16), project(i, 0, 16));
+    segment(project(-16, 0, i), project(16, 0, i));
+  }
+  const ordered = [...frame.players].filter(player => player.world === origin.world)
+    .sort((a, b) => a.x + a.z - b.x - b.z);
+  for (const player of ordered) {
+    const x = player.x - origin.x;
+    const y = player.y - origin.y;
+    const z = player.z - origin.z;
+    const point = project(x, y, z);
+    ctx.fillStyle = player.uuid === chosen ? '#ffbf56' : '#83d9ff';
+    ctx.strokeStyle = ctx.fillStyle;
+    segment(project(x, 0, z), point);
+    const angle = player.yaw * Math.PI / 180;
+    segment(point, project(x - Math.sin(angle), y, z + Math.cos(angle)));
+    ctx.beginPath();
+    ctx.arc(...point, 4, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.font = '13px system-ui';
+    ctx.fillText(player.name.slice(0, 32), point[0] + 8, point[1] - 8);
+  }
+  field('status').textContent = `Fall ${replay.case} · ${(timeline / 1000).toFixed(1)} s · ${integrity}`;
+  const found = replay.events.filter(event => event.actor === chosen);
+  const damage = found.filter(event => event.type === 'damage').length;
+  const stats = [`${damage} registrierte Schadensereignisse`];
+  if (Number.isFinite(frame.tps)) stats.push(`${frame.tps.toFixed(1)} TPS`);
+  if (Number.isFinite(origin.ping) && origin.ping >= 0) stats.push(`${origin.ping} ms`);
+  field('stats').textContent = stats.join(' · ');
+  drawNetwork(chosen);
+  const nearby = found.filter(event => Math.abs(event.at - (start + timeline)) <= 1500);
+  field('events').replaceChildren(...nearby.slice(0, 30).map(event => {
+    const item = document.createElement('li');
+    const jump = document.createElement('button');
+    jump.textContent = `${((event.at - start) / 1000).toFixed(1)} s · ${event.type} · ${event.target}`;
+    jump.onclick = () => seek(event.at - start);
+    item.append(jump);
+    return item;
+  }));
+}
+
+function drawNetwork(player) {
+  const plot = field('network').getContext('2d');
+  plot.clearRect(0, 0, 1000, 100);
+  const start = replay.frames[0].at;
+  const max = Math.max(1, replay.frames.at(-1).at - start);
+  for (const [label, color, sample, scale] of [
+    ['TPS', '#83d9ff', frame => frame.tps, 20],
+    ['Ping (bis 300 ms)', '#ffbf56', frame => frame.players.find(p => p.uuid === player)?.ping, 300],
+  ]) {
+    plot.strokeStyle = plot.fillStyle = color;
+    plot.beginPath();
+    let active = false;
+    for (const frame of replay.frames) {
+      const value = sample(frame);
+      if (!Number.isFinite(value) || value < 0) { active = false; continue; }
+      const x = 10 + (frame.at - start) / max * 970;
+      const y = 90 - Math.min(1, value / scale) * 70;
+      if (active) plot.lineTo(x, y);
+      else plot.moveTo(x, y);
+      active = true;
+    }
+    plot.stroke();
+    plot.fillText(label, label === 'TPS' ? 12 : 62, 16);
+  }
+  const position = 10 + timeline / max * 970;
+  plot.strokeStyle = '#edf2ff';
+  plot.beginPath();
+  plot.moveTo(position, 20);
+  plot.lineTo(position, 92);
+  plot.stroke();
+}
+
+function seek(time) {
+  timeline = Math.max(0, Math.min(Number(field('timeline').max), time));
+  field('timeline').value = timeline;
+  draw();
+}
+
+field('file').onchange = load;
+field('checksum').onchange = load;
+field('player').onchange = draw;
+field('check-filter').onchange = drawFindings;
+field('camera').oninput = () => { camera = Number(field('camera').value) * Math.PI / 180; draw(); };
+field('timeline').oninput = () => seek(Number(field('timeline').value));
+field('play').onclick = () => {
+  if (!replay) return;
+  playing = !playing;
+  if (playing && timeline >= Number(field('timeline').max)) seek(0);
+  field('play').textContent = playing ? 'Pause' : 'Abspielen';
+  last = 0;
+};
+canvas.onwheel = event => {
+  event.preventDefault();
+  zoom = Math.max(3, Math.min(42, zoom * (event.deltaY > 0 ? .9 : 1.1)));
+  draw();
+};
+
+function tick(now) {
+  if (playing) {
+    if (last) seek(timeline + (now - last) * Number(field('speed').value));
+    if (timeline >= Number(field('timeline').max)) {
+      playing = false;
+      field('play').textContent = 'Abspielen';
+    }
+    last = now;
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
+</html>

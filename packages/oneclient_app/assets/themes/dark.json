@@ -1,0 +1,15 @@
+{
+  "name": "Badlion Dark",
+  "font": "Open Sans",
+  "colors": {
+    "light": false,
+    "page": "#121212",
+    "page_elevated": "#161616",
+    "card": "#202020",
+    "component": "#202020",
+    "border": "#FFFFFF1A",
+    "text": "#F9F9F9",
+    "text_secondary": "#A0A0A0",
+    "accent": "#27CBEC"
+  }
+}

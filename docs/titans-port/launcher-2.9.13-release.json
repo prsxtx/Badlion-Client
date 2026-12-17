@@ -1,0 +1,44 @@
+{
+  "launcherVersion": "2.9.13",
+  "stage": "active",
+  "installerSignatureVerified": true,
+  "installerSha256": "86012e3de0e3d1b898541c32112ed678f3cae5ba066899467fa9510113047583",
+  "manifestSha256": "b07ebc616fb2037a683cf8bd483e318e6d552632785dc7b006cf01537eb2d411",
+  "localInstallationVerified": true,
+  "localBinarySha256": "6b39ff2e23074540244a1f9fddfb9b046fbe26e3f0c9f17a330ae2b032521e75",
+  "targetedRustTestsPassed": 25,
+  "networkOnlyTestsIgnored": 3,
+  "testLogs": {
+    "launcher-download-integrity-tests.log": 11,
+    "launcher-service-status-tests.log": 1,
+    "launcher-storage-tests.log": 4,
+    "launcher-navigation-final.log": 3,
+    "launcher-dropdown-tests.log": 1,
+    "launcher-transfer-tests.log": 5
+  },
+  "clientVersion": "0.1.16",
+  "clientCatalogRevision": 14,
+  "mutedIsolatedWorldTestsPassed": 7,
+  "performanceLimit": "No full online PvP, total FPS, or end-to-end input-latency benchmark.",
+  "automaticUpdateObservation": {
+    "fromVersion": "2.9.12",
+    "toVersion": "2.9.13",
+    "method": "automatic signed updater",
+    "beforeProcessId": 31280,
+    "afterProcessId": 29804,
+    "afterProcessStartedLocal": "2026-11-14T07:08:48+01:00",
+    "manualInstallerLaunched": false,
+    "installedBinaryHashVerified": true,
+    "liveUi": {
+      "versionLabel": "Badlion Launcher v2.9.13 (release)",
+      "alt3Settings": true,
+      "controlFSearchFocus": true,
+      "alt2FromFocusedSearch": true,
+      "alt1Home": true,
+      "versionMenuArrows": true,
+      "enterCommitsAndCloses": true,
+      "selectedVersionAfterTest": "1.8.9",
+      "restrictedSettingsAbsent": true
+    }
+  }
+}

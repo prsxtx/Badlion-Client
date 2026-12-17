@@ -1,0 +1,153 @@
+{
+  "clientVersion": "0.1.49",
+  "testCount": 135,
+  "suiteCount": 24,
+  "passed": true,
+  "suites": [
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.AimbotEngineTest",
+      "passed": 5,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.AimbotEngineTest.log",
+      "sha256": "3f4d383aca98386876d2a9284853826d4f806801cb429e53a3c4660243c2850f"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.AimGeometryTest",
+      "passed": 4,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.AimGeometryTest.log",
+      "sha256": "8f391f0a0f6b3e134d11f391d4709eda5f639d4a414a649d4a1395d5c1ea2d08"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.AimPointTrackerTest",
+      "passed": 5,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.AimPointTrackerTest.log",
+      "sha256": "bed6b903aeb4e631dc839ae0a1c6fb0dd3a7ebe86366f4b02aba0a7ef6daed22"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.AimRaytraceTest",
+      "passed": 3,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.AimRaytraceTest.log",
+      "sha256": "2ff41002040b863228e1ef3b101118f4ebfe8eb5b8a431cec3b50718783374e1"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.AngleSmoothingTest",
+      "passed": 4,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.AngleSmoothingTest.log",
+      "sha256": "f66f3ded88add68e2de6c12bf8f50682247dc56be760866f706c57e8fcf1d11a"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.CombatRotationModelTest",
+      "passed": 5,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.CombatRotationModelTest.log",
+      "sha256": "e959d6a9c005a33f48d501820f07cfd7812ec244d82f3bbcb174ff22bd5835ff"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.PrivateRotationsTest",
+      "passed": 5,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.PrivateRotationsTest.log",
+      "sha256": "c4a26c92b6f05bc8647623be419ddebad5a83d4fcb02feee99c442a1e58778a7"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.aiming.TargetMarkerTest",
+      "passed": 7,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-aiming.TargetMarkerTest.log",
+      "sha256": "438eecf25ad2b5411e32b298e24e1cdf5a611ab5556c27d96258a6afe003f954"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.AutoToolSettingsTest",
+      "passed": 4,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-AutoToolSettingsTest.log",
+      "sha256": "1e6b292ea79bbdeac632696462b49610959637d35a5a6702ae6adb365ec0c712"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.backtrack.BacktrackStateTest",
+      "passed": 8,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-backtrack.BacktrackStateTest.log",
+      "sha256": "2091204951ac834e2b5b79f7c2e5c08250c61539adddb04be2e348ff0ea5d982"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.backtrack.BacktrackWireframeTest",
+      "passed": 3,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-backtrack.BacktrackWireframeTest.log",
+      "sha256": "865d675d14c9d23b9b14841a5fbdd0f8e7d03c631e5eae5dd174595db877031f"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.clicking.AttackClickerTest",
+      "passed": 5,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-clicking.AttackClickerTest.log",
+      "sha256": "4a21c897f3c7fb15392a9634c87965c3a1ed42e7ad87b012979c9a97541e947b"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.clicking.ClickPlanTest",
+      "passed": 10,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-clicking.ClickPlanTest.log",
+      "sha256": "2de514ee4cf94290f7a59d0085398b91248acc2d111ae11b5fa1339de4c5f1f2"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.clicking.CriticalDecisionTest",
+      "passed": 4,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-clicking.CriticalDecisionTest.log",
+      "sha256": "8f1c606c162af8b5d6534f909eb98900d51456f90ee195cd76f00508a4c232c6"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.clicking.CrosshairAttackPlanTest",
+      "passed": 4,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-clicking.CrosshairAttackPlanTest.log",
+      "sha256": "ba87cd1800f3e3ab16f25f0cecf43a2c126e862d40c56ad74460999b1a53b731"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.combat.ServerAttackClockTest",
+      "passed": 2,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-combat.ServerAttackClockTest.log",
+      "sha256": "797a8104a1e2048e3496afe978fb96b275178a070f470e9070842a88f1d539b9"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.input.ModuleBindStateTest",
+      "passed": 4,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-input.ModuleBindStateTest.log",
+      "sha256": "1c5bba7c70f751919939847a47a0dd9660edff18f2b61c92fef6c6068313b7ec"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.inventory.HotbarPlanTest",
+      "passed": 5,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-inventory.HotbarPlanTest.log",
+      "sha256": "a07d3b581c10621bdbe076dd37207af390540f09e25282bda9f4bacf395cc1df"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.scaffold.ScaffoldEngineTest",
+      "passed": 8,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-scaffold.ScaffoldEngineTest.log",
+      "sha256": "7dc924cec7cb5b559950d613ae80a1cd81514d1075a3e75bcc9f053287a1b0c3"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.scaffold.ScaffoldGeometryTest",
+      "passed": 8,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-scaffold.ScaffoldGeometryTest.log",
+      "sha256": "7c72a869e44c08cfb8de174b032fd7f8f3dc8b90823b219dd680a487c7772117"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.tickbase.TickBaseEngineTest",
+      "passed": 7,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-tickbase.TickBaseEngineTest.log",
+      "sha256": "5a558fcfd8528d80f2a90a995d41e8fc2f94b47f5f62939fb8d63ca718680fca"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.timing.TimerLedgerTest",
+      "passed": 8,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-timing.TimerLedgerTest.log",
+      "sha256": "73a3daa21abf6f9ad046d548ad40449a557cec2ca488774b531fe5b3c9c5ef57"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.tpaura.TpAuraEngineTest",
+      "passed": 10,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-tpaura.TpAuraEngineTest.log",
+      "sha256": "99e1be605c0610bc44a65118a86d03aed6cc753ae586ed37a81e19d54927a357"
+    },
+    {
+      "name": "org.polyfrost.polyplus.client.admin.visual.VisualGeometryTest",
+      "passed": 7,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\admin-tools-unit-visual.VisualGeometryTest.log",
+      "sha256": "0c70a072d617c1dda71f3e8379c0a9ccf70905cf7793fab5443c2319885445fc"
+    }
+  ],
+  "scope": "Deterministic module, rotation, timing, bindings, geometry, image mapping and shader-parameter contracts. Native GPU behavior is recorded separately."
+}

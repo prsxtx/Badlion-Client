@@ -1,0 +1,15 @@
+{
+  "clientVersion": "0.1.49",
+  "revision": 45,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "451e8a338ad5f62055039edbf716e57e8b380fe4bdfdf80b93f3482400618f8b",
+  "bundleCount": 31,
+  "verifiedAssetCount": 38,
+  "nativeVersions": 7,
+  "focusedUnitTests": 135,
+  "worldScenes": 126,
+  "rollback": "0.1.48",
+  "sourcesHttpsVerified": true,
+  "verifiedAt": "2026-11-26T19:27:47.910560+00:00"
+}

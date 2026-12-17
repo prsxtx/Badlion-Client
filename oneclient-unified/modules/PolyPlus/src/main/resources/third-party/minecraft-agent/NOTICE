@@ -1,0 +1,9 @@
+Minecraft Agent common library
+Copyright (c) 2026 CCBlueX
+https://github.com/CCBlueX/Minecraft-Agent
+GNU General Public License version 3 or later; see COPYING.
+Source commit: 0abf69ac35157f33348310326017f4e3fea6b95f
+The common library is unmodified. PolyPlus supplies native version adapters
+in client/admin/tpaura and client/admin/scaffold. Collision queries and
+transport lifecycle differ from the stock Fabric adapter. Original upstream
+sources, the native adapters and build scripts are provided with the release.

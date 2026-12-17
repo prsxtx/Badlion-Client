@@ -1,0 +1,16 @@
+// Pure login-gate tests: they exercise real JVM/OS locks without booting a Minecraft/Fabric client.
+allprojects {
+    pluginManager.withPlugin('java') {
+        dependencies.add('testRuntimeOnly', 'org.junit.platform:junit-platform-launcher:6.1.3')
+    }
+}
+gradle.projectsEvaluated {
+    gradle.rootProject.allprojects.each { p ->
+        p.tasks.withType(Test).configureEach {
+            classpath = p.sourceSets.test.runtimeClasspath.filter { !it.name.startsWith('fabric-loader-junit-') }
+            classpath += p.files(System.getProperty('oneclient.unified.runtime'))
+            environment 'LOCALAPPDATA', new File(p.rootProject.projectDir, '../../build/runtime/proof-unit-tests').absolutePath
+            maxParallelForks = 1
+        }
+    }
+}

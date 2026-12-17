@@ -1,0 +1,3214 @@
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\chat.rs:522:
+         self.messages
+             .retain(|group_id, _| kept.contains(group_id) || active == Some(*group_id));
+         let messages = &self.messages;
+-        self.synced.retain(|group_id, _| messages.contains_key(group_id));
++        self.synced
++            .retain(|group_id, _| messages.contains_key(group_id));
+         self.sort();
+         self.status = AsyncStatus::Ready;
+         self.error = None;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\icons.rs:70:
+         let tint = use_hook(try_consume_context::<IconTint>);
+ 
+         if self.icon == IconType::IconLogo {
+-            return ImageViewer::new(("logo.png", AppAssets::get_bytes("logo.png").unwrap_or_default()))
+-                .width(Size::px(size))
+-                .height(Size::px(size))
+-                .aspect_ratio(AspectRatio::Max)
+-                .into_element();
++            return ImageViewer::new((
++                "logo.png",
++                AppAssets::get_bytes("logo.png").unwrap_or_default(),
++            ))
++            .width(Size::px(size))
++            .height(Size::px(size))
++            .aspect_ratio(AspectRatio::Max)
++            .into_element();
+         }
+ 
+         let color = self
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\instance_row.rs:122:
+             .a11y_focusable(true)
+             .a11y_role(AccessibilityRole::Button)
+             .on_press(move |e| on_press.call(e))
+-            .maybe(self.menu.is_some(), |el| el.on_secondary_down(open_menu_at(menu_at)))
++            .maybe(self.menu.is_some(), |el| {
++                el.on_secondary_down(open_menu_at(menu_at))
++            })
+             .on_pointer_enter(move |_| hovering.set(true))
+             .on_pointer_leave(move |_| hovering.set(false))
+             .maybe_child(self.menu.clone().map(|target| {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\invite_join_popup.rs:24:
+ 
+         match use_invite_join() {
+             None => rect().into_element(),
+-            Some(InviteJoinPrompt::Pick { invite_id, clusters }) => ClusterPickerModal {
++            Some(InviteJoinPrompt::Pick {
++                invite_id,
++                clusters,
++            }) => ClusterPickerModal {
+                 selected: None,
+                 only: Some(clusters),
+                 on_close,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\dialogs.rs:2:
+ use oneclient_polyplus::party;
+ use uuid::Uuid;
+ 
+-use super::{
+-    FriendView, LobbyState, act, is_full, use_friends, use_lobby, use_my_uuid,
+-};
++use super::{FriendView, LobbyState, act, is_full, use_friends, use_lobby, use_my_uuid};
+ use crate::components::{
+     Avatar, Button, Icon, IconType, OVERLAY_MAX_LEVEL, OverlayPopup, TextInput,
+ };
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\dialogs.rs:367:
+                         ),
+                 )
+                 .child(list)
+-                .maybe_child(full.then(|| hint_text(
+-                    t("oneclient.components.lobby.full").to_string(),
+-                    colors::code_warn(),
+-                ))),
++                .maybe_child(full.then(|| {
++                    hint_text(
++                        t("oneclient.components.lobby.full").to_string(),
++                        colors::code_warn(),
++                    )
++                })),
+         )
+     }
+ }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\mod.rs:17:
+ use tokio::sync::broadcast::error::RecvError;
+ use uuid::Uuid;
+ 
+-use crate::components::IconType;
+ use crate::chat::short_player_id;
++use crate::components::IconType;
+ use crate::hooks::{
+     Actions, player_name, settled_or_loading, try_default_account, use_chat_allowed,
+     use_current_account, use_dispatch, use_player_profile, wardrobe::plus_message,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\mod.rs:76:
+     }
+ 
+     fn lost_party(&self, member_as: Option<Uuid>) -> bool {
+-        member_as.is_some()
+-            && self.me == member_as
+-            && self.party.is_none()
+-            && self.error.is_none()
++        member_as.is_some() && self.me == member_as && self.party.is_none() && self.error.is_none()
+     }
+ 
+     fn absorb(&mut self, seen: u64, result: Result<Snapshot, (Option<Uuid>, String)>) -> bool {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\mod.rs:139:
+                 let party = self.party.take_if(|party| party.id == party_id)?;
+                 match reason {
+                     LeftReason::Kicked => Some(Notice::Kicked),
+-                    LeftReason::Disbanded if !is_leader(&party, self.me) => {
+-                        Some(Notice::Disbanded)
+-                    }
++                    LeftReason::Disbanded if !is_leader(&party, self.me) => Some(Notice::Disbanded),
+                     LeftReason::Expired => Some(Notice::PartyLost),
+                     LeftReason::Disbanded | LeftReason::Left | LeftReason::Other => None,
+                 }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\mod.rs:314:
+             spawn(async move {
+                 let name = player_name(sender).await;
+                 dispatch
+-                    .notify(tf("oneclient.components.lobby.toast.invite_received", &[&name]))
++                    .notify(tf(
++                        "oneclient.components.lobby.toast.invite_received",
++                        &[&name],
++                    ))
+                     .body(t("oneclient.components.lobby.toast.invite_received_body"))
+                     .info()
+                     .icon(IconType::Users01)
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\mod.rs:645:
+         let mut state = LobbyState::default();
+         let p = party(1, vec![member(1, 0, true)]);
+         state.outgoing = vec![invite(7, p.id, 2), invite(8, id(999), 3)];
+-        assert_eq!(state.apply(PartyPacket::PartyUpdated { party: p.clone() }), None);
++        assert_eq!(
++            state.apply(PartyPacket::PartyUpdated { party: p.clone() }),
++            None
++        );
+         assert_eq!(state.party_outgoing().len(), 1);
+         assert!(state.is_invited(id(2)));
+         assert!(!state.is_invited(id(3)));
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\panel.rs:9:
+     LobbyState, act, can_invite, is_full, is_leader, online_count, refresh, sorted_members,
+     successor, use_lobby, use_my_uuid, use_player_name,
+ };
+-use crate::components::cluster_menu::open_menu_at;
+-use crate::components::{
+-    Avatar, Button, ContextMenu, Icon, IconType, ScrollArea,
+-};
+ use crate::chat::ChatRoster;
++use crate::components::cluster_menu::open_menu_at;
++use crate::components::{Avatar, Button, ContextMenu, Icon, IconType, ScrollArea};
+ use crate::hooks::{use_chat_roster, use_dispatch};
+ use crate::i18n::{t, tf};
+ use crate::theme::{colors, rounded, text_size};
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\panel.rs:33:
+         let state = use_lobby();
+         let mut dialog = use_state(|| None::<Dialog>);
+ 
+-        let party_key = state.read().party.as_ref().map(|party| (party.id, party.leader));
++        let party_key = state
++            .read()
++            .party
++            .as_ref()
++            .map(|party| (party.id, party.leader));
+         let mut shown_party = use_state(|| party_key);
+         if *shown_party.peek() != party_key {
+             shown_party.set(party_key);
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\panel.rs:183:
+                     )
+                     .child(
+                         label()
+-                            .text(
+-                                snapshot
+-                                    .error
+-                                    .clone()
+-                                    .unwrap_or_else(|| {
+-                                        t("oneclient.components.lobby.empty.body").to_string()
+-                                    }),
+-                            )
++                            .text(snapshot.error.clone().unwrap_or_else(|| {
++                                t("oneclient.components.lobby.empty.body").to_string()
++                            }))
+                             .width(Size::fill())
+                             .max_lines(3)
+                             .text_align(TextAlign::Center)
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\widgets.rs:12:
+ const STACK_OVERLAP: f32 = 6.;
+ 
+ pub fn avatar_stack(party: &Party, me: Option<Uuid>, limit: usize, size: f32, ring: Color) -> Rect {
+-    sorted_members(party, me).iter().take(limit).enumerate().fold(
+-        rect().horizontal(),
+-        |stack, (index, member)| {
++    sorted_members(party, me)
++        .iter()
++        .take(limit)
++        .enumerate()
++        .fold(rect().horizontal(), |stack, (index, member)| {
+             stack.child(
+                 rect()
+                     .corner_radius(rounded(size / 4. + 2.))
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\lobby\widgets.rs:25:
+                     })
+                     .child(Avatar::new(member.player.to_string()).size(size)),
+             )
+-        },
+-    )
++        })
+ }
+ 
+ #[derive(PartialEq)]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\mod.rs:24:
+ mod filter_menu;
+ mod flagged_install_popup;
+ mod generic_prompt;
+-mod invite_join_popup;
+ mod icons;
+ mod instance_row;
++mod invite_join_popup;
+ mod java_install_manager;
+ mod java_prompt;
+ mod link_confirm;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\mod.rs:69:
+ mod version_card;
+ mod warning_card;
+ 
+-pub use cluster_menu::{ClusterContextMenu, ClusterMenuTarget};
+-pub(crate) use lobby::modal;
+-pub use lobby::{LobbyHeroChip, PartyTab, use_player_name, use_provide_lobby};
+ pub use account_switcher::AccountSwitcher;
+ pub use active_cluster_panel::ActiveClusterPanel;
+ pub use asset_image::AssetImage;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\mod.rs:79:
+ pub use blocked_downloads_popup::BlockedDownloadsPopup;
+ pub use bundle_choices_popup::BundleChoicesPopup;
+ pub use bundled_install_warning::{BundledInstallWarning, PendingBundledInstall};
+-pub use button::{Button, ButtonSize, ButtonVariant, copy_button, link_button, open_folder_button, sized_open_folder_button};
++pub use button::{
++    Button, ButtonSize, ButtonVariant, copy_button, link_button, open_folder_button,
++    sized_open_folder_button,
++};
+ pub use charts::{BarChart, PieChart, ValueUnit, slice_color};
+ pub use checkbox::checkbox_labeled;
++pub use cluster_menu::{ClusterContextMenu, ClusterMenuTarget};
+ pub use cluster_update_popup::ClusterUpdatePopup;
+ pub use code_block::CodeBlock;
+ pub use color_picker::ColorPicker;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\mod.rs:98:
+ pub use flagged_install_popup::FlaggedInstallPopup;
+ pub(crate) use flagged_install_popup::explanation_panel;
+ pub use generic_prompt::GenericPromptOverlay;
+-pub use invite_join_popup::InviteJoinPopup;
+ pub use icons::{Icon, IconTint, IconType};
+ pub use instance_row::InstanceRow;
++pub use invite_join_popup::InviteJoinPopup;
+ pub use java_install_manager::JavaInstallManager;
+ pub use java_prompt::JavaPromptOverlay;
+ pub use link_confirm::ConfirmLinkOverlay;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\components\mod.rs:107:
++pub(crate) use lobby::modal;
++pub use lobby::{LobbyHeroChip, PartyTab, use_player_name, use_provide_lobby};
+ pub use local_image::LocalImage;
+ pub use log_viewer::{LogViewer, clean_line};
+ pub use markdown::{Markdown, MarkdownStyle};
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\events.rs:173:
+                 Event::Game(GameEvent::Stage { cluster_id, stage }) => {
+                     folded.saw_stage = true;
+                     if stage == LaunchStage::Exited {
+-                        crate::hooks::cloud_sync_signal(crate::hooks::CloudSignal::Exited(cluster_id));
++                        crate::hooks::cloud_sync_signal(crate::hooks::CloudSignal::Exited(
++                            cluster_id,
++                        ));
+                     }
+                     if stage.is_busy() {
+                         folded.launched.push(cluster_id);
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\actions.rs:11:
+ pub use external_import::{AlternativePick, ExternalImportJob};
+ mod modpacks;
+ 
+-pub(crate) use modpacks::{listed, modpack_job_in_shared_dir};
+ pub use modpacks::modpack_job_running;
++pub(crate) use modpacks::{listed, modpack_job_in_shared_dir};
+ mod release_migration;
+ mod share;
+ pub use share::{
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\actions.rs:1553:
+                 }
+             };
+ 
+-            actions.settle_install(&state, cluster_id, install, world).await;
++            actions
++                .settle_install(&state, cluster_id, install, world)
++                .await;
+ 
+             finish(&actions);
+         });
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\actions.rs:2626:
+ 
+ impl ClusterWrite {
+     fn take(cluster_id: ClusterId) -> Self {
+-        *CLUSTER_WRITES.lock().unwrap().entry(cluster_id).or_default() += 1;
++        *CLUSTER_WRITES
++            .lock()
++            .unwrap()
++            .entry(cluster_id)
++            .or_default() += 1;
+         Self(cluster_id)
+     }
+ }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\chat.rs:18:
+ 
+ use crate::chat::{ChatRoster, ChatToast, FriendRequestStatus, FriendRequests, InviteGame};
+ use crate::components::IconType;
++use crate::essential::POLYPLUS;
+ use crate::hooks::{Actions, ClusterAction, ClusterMutation, PumpSignal};
+ use crate::i18n::{t, tf};
+-use crate::essential::POLYPLUS;
+ use crate::invite_join::{self, InviteJoin};
+ use crate::launcher;
+ use crate::state::{AppChannel, AppState, AsyncStatus, InviteJoinPrompt, SocialTab};
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\chat.rs:665:
+             .clone()
+             .write_channel(AppChannel::Chat)
+             .chat
+-            .add_names(resolved.into_iter().map(|player| (player.id, player.username))),
++            .add_names(
++                resolved
++                    .into_iter()
++                    .map(|player| (player.id, player.username)),
++            ),
+         Err(err) => tracing::warn!("could not resolve player names: {err:#}"),
+     }
+ }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\mod.rs:10:
+ mod view_state;
+ 
+ pub use chat::{
+-    start_invite_join,
+     ChatJob, chat_draft, load_conversations, load_invite_games, load_roster, load_self_status,
+     mark_read as mark_chat_read, notify_chat, player_name, resync_chat, save_chat_draft,
++    start_invite_join,
+ };
+ 
+ pub use debounce::use_debounced;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\mod.rs:36:
+     use_provide_start_maximized, use_splash, use_start_maximized,
+ };
+ 
++pub(crate) use actions::listed;
+ pub use actions::{
++    Actions, AlternativePick, ExternalImportJob, NotificationBuilder, PumpSignal, exporting,
++    modpack_job_running, update_check_running,
++};
++pub use actions::{
+     CloudSignal, add_collaborator, cloud_engine, cloud_sync_signal, forget_deleted_cluster,
+     load_collaborators, load_is_shared, load_owner_check, load_setting_files, load_sync_left_out,
+     remove_collaborator,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\mod.rs:43:
+ };
+-pub use actions::{
+-    Actions, AlternativePick, ExternalImportJob, NotificationBuilder, PumpSignal, exporting,
+-    modpack_job_running, update_check_running,
+-};
+-pub(crate) use actions::listed;
+ pub use queries::ALL_VERSIONS;
+ pub(crate) use queries::use_folder_watch;
+-pub use queries::{BisectAction, BisectMutation, use_bisect, use_bisect_mutation};
+ pub use queries::wardrobe;
+ pub use queries::{
+     AddOfflineAccountKeys, AvailableBundlesQuery, BROWSE_PAGE_SIZE, BeginMicrosoftLoginMutation,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\mod.rs:61:
+     UseDiscardLeftovers, UseLogAction, UseRefreshAccount, UseRemoveAccount, UseScreenshotAction,
+     UseSetDefaultAccount, UseStorageAction, UseUploadLog, VERSIONS_PAGE_SIZE,
+     accounts_have_microsoft, available_bundles, bundle_overrides_map, bundles_with_status_items,
+-    imported_modpacks_list, modpack_sources_map, use_imported_modpacks, use_modpack_sources,
+     category_list, changelog_entries, changelog_error, changelog_is_loading, cluster_art_url,
+     cluster_content_items, content_type_for_slug, disable_warnings, game_versions,
+-    has_migration_data, invalidate_auth_queries, invalidate_cluster_content_queries,
+-    invalidate_cluster_queries, invalidate_java_queries, invalidate_leftovers_queries,
+-    invalidate_logs_queries, invalidate_profile_queries, invalidate_screenshots_queries,
+-    invalidate_storage_queries, java_majors, java_runtimes, latest_changelog_version, loaded_image,
+-    loader_versions, login_code_already_handled, migration_detection, mutation_error,
+-    mutation_is_pending, mutation_is_running, mutation_ok, onboarding_bundles_items,
+-    package_meta_batch, package_updates, pick_version_metadata, project_detail, project_web_urls,
+-    provider_versions, query_error, query_is_busy, query_is_loading, refresh_version_art_gallery,
++    has_migration_data, imported_modpacks_list, invalidate_auth_queries,
++    invalidate_cluster_content_queries, invalidate_cluster_queries, invalidate_java_queries,
++    invalidate_leftovers_queries, invalidate_logs_queries, invalidate_profile_queries,
++    invalidate_screenshots_queries, invalidate_storage_queries, java_majors, java_runtimes,
++    latest_changelog_version, loaded_image, loader_versions, login_code_already_handled,
++    migration_detection, modpack_sources_map, mutation_error, mutation_is_pending,
++    mutation_is_running, mutation_ok, onboarding_bundles_items, package_meta_batch,
++    package_updates, pick_version_metadata, project_detail, project_web_urls, provider_versions,
++    query_error, query_is_busy, query_is_loading, refresh_version_art_gallery,
+     reset_login_code_dedup, resolve_art_url, search_items, search_pending, search_total,
+     settled_or_loading, stale_hashes, terms_document, terms_error, terms_is_loading, try_account,
+     try_accounts, try_cluster_analytics, try_cluster_logs, try_cluster_screenshots,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\mod.rs:81:
+     use_bundle_overrides, use_bundle_updates, use_bundles_with_status, use_cached_image,
+     use_cancel_microsoft_login, use_changelog, use_cluster, use_cluster_analytics,
+     use_cluster_content, use_cluster_logs, use_cluster_mutation, use_cluster_profile,
+-    use_cluster_screenshots, use_cluster_settings, use_clusters, use_shared_groups, use_current_account,
++    use_cluster_screenshots, use_cluster_settings, use_clusters, use_current_account,
+     use_default_account, use_disable_warnings, use_discard_leftovers, use_finish_microsoft_login,
+-    use_game_profile, use_game_versions, use_global_analytics, use_java_majors, use_java_runtimes,
+-    use_leftovers, use_loader_versions, use_local_image, use_log_action, use_log_content,
+-    use_migratable_routes, use_migration, use_mods_folder_sync, use_named_profiles,
+-    use_onboarding_bundles, use_package_categories, use_package_meta_batch, use_package_project,
+-    use_package_search, use_package_updates, use_package_versions_when, use_player_profile,
+-    use_player_skin, use_project_web_urls, use_provider_versions, use_refresh_account,
+-    use_refresh_all_accounts, use_remove_account, use_screenshot_action,
+-    use_screenshot_folder_watch, use_set_default_account, use_shadowed_mods, use_storage_action,
+-    use_storage_report, use_terms, use_upload_log, use_version_art, use_version_art_gallery,
+-    use_version_loaders, use_version_metadata, use_versions, version_list, versions_metadata,
+-    versions_total,
++    use_game_profile, use_game_versions, use_global_analytics, use_imported_modpacks,
++    use_java_majors, use_java_runtimes, use_leftovers, use_loader_versions, use_local_image,
++    use_log_action, use_log_content, use_migratable_routes, use_migration, use_modpack_sources,
++    use_mods_folder_sync, use_named_profiles, use_onboarding_bundles, use_package_categories,
++    use_package_meta_batch, use_package_project, use_package_search, use_package_updates,
++    use_package_versions_when, use_player_profile, use_player_skin, use_project_web_urls,
++    use_provider_versions, use_refresh_account, use_refresh_all_accounts, use_remove_account,
++    use_screenshot_action, use_screenshot_folder_watch, use_set_default_account, use_shadowed_mods,
++    use_shared_groups, use_storage_action, use_storage_report, use_terms, use_upload_log,
++    use_version_art, use_version_art_gallery, use_version_loaders, use_version_metadata,
++    use_versions, version_list, versions_metadata, versions_total,
+ };
++pub use queries::{BisectAction, BisectMutation, use_bisect, use_bisect_mutation};
+ pub use queries::{GraphicsBackendQuery, use_graphics_backend};
+ pub use queries::{
+     add_world_datapacks, delete_world, delete_world_datapack, invalidate_world_contents,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\queries\bundles.rs:160:
+         let _ = keys;
+         let state = crate::launcher::state()?;
+         let cluster_id = self.cluster_id;
+-        off_ui(async move {
+-            oneclient_core::clusters::modpack_file_sources(&state, cluster_id).await
+-        })
++        off_ui(
++            async move { oneclient_core::clusters::modpack_file_sources(&state, cluster_id).await },
++        )
+         .await
+     }
+ }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\queries\mod.rs:18:
+ mod clusters;
+ mod disable_warnings;
+ mod external_launchers;
+-mod import_screening;
+ mod folder_watch;
+ mod image;
++mod import_screening;
+ mod java;
+ mod logs;
+ mod migration;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\queries\mod.rs:74:
+ };
+ pub use disable_warnings::{DisableWarningsQuery, disable_warnings, use_disable_warnings};
+ pub use external_launchers::{external_launchers, use_external_launchers};
+-pub use import_screening::{import_screening, retry_import_screening, use_import_screening};
+ pub(crate) use folder_watch::use_folder_watch;
+ pub use image::{CachedImageQuery, loaded_image, use_cached_image};
++pub use import_screening::{import_screening, retry_import_screening, use_import_screening};
+ pub use java::{
+     invalidate_java_queries, java_runtimes, provider_versions, use_java_runtimes,
+     use_provider_versions,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\hooks\queries\versions.rs:270:
+                 resolved
+             };
+ 
+-            let lookups = resolved.into_iter().map(|(id, version, loader, loader_version)| {
+-                let mc = mc.clone();
+-                async move {
+-                    let info = oneclient_core::game::download_version_info(
+-                        &mc,
+-                        None,
+-                        &version,
+-                        loader,
+-                        loader_version.as_ref(),
+-                        false,
+-                    )
+-                    .await
+-                    .ok()?;
+-                    Some((id, info.java_version?.major_version))
+-                }
+-            });
++            let lookups = resolved
++                .into_iter()
++                .map(|(id, version, loader, loader_version)| {
++                    let mc = mc.clone();
++                    async move {
++                        let info = oneclient_core::game::download_version_info(
++                            &mc,
++                            None,
++                            &version,
++                            loader,
++                            loader_version.as_ref(),
++                            false,
++                        )
++                        .await
++                        .ok()?;
++                        Some((id, info.java_version?.major_version))
++                    }
++                });
+ 
+             let majors = futures_util::future::join_all(lookups)
+                 .await
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\invite_join.rs:149:
+     #[test]
+     fn one_match_launches_and_several_ask() {
+         assert_eq!(plan(&known(), vec![4], false, true), InviteJoin::Launch(4));
+-        assert_eq!(plan(&known(), vec![4, 5], false, true), InviteJoin::Pick(vec![4, 5]));
++        assert_eq!(
++            plan(&known(), vec![4, 5], false, true),
++            InviteJoin::Pick(vec![4, 5])
++        );
+     }
+ 
+     #[test]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\invite_join.rs:169:
+     fn an_unknown_game_never_launches_on_its_own() {
+         let unknown = InviteGame::default();
+ 
+-        assert_eq!(plan(&unknown, vec![4], false, true), InviteJoin::Pick(vec![4]));
++        assert_eq!(
++            plan(&unknown, vec![4], false, true),
++            InviteJoin::Pick(vec![4])
++        );
+         assert_eq!(plan(&unknown, Vec::new(), false, true), InviteJoin::Unknown);
+     }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\invite_join.rs:239:
+ 
+         assert!(oneclient_supports(&catalogue, "1.21.1", GameLoader::Fabric));
+         assert!(!oneclient_supports(&catalogue, "1.21.1", GameLoader::Forge));
+-        assert!(!oneclient_supports(&catalogue, "1.21.2", GameLoader::Fabric));
++        assert!(!oneclient_supports(
++            &catalogue,
++            "1.21.2",
++            GameLoader::Fabric
++        ));
+     }
+ 
+     fn artifact(hash: &str, enabled: bool, project: &str) -> LinkedArtifactInfo {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\invite_join.rs:263:
+ 
+     #[test]
+     fn a_disabled_polyplus_is_enabled_instead_of_installed_again() {
+-        let disabled = [artifact("other", false, "else"), artifact("plus", false, POLYPLUS.project_id)];
++        let disabled = [
++            artifact("other", false, "else"),
++            artifact("plus", false, POLYPLUS.project_id),
++        ];
+         assert!(!has_polyplus(&disabled, &[]));
+         assert_eq!(disabled_polyplus(&disabled, &[]), Some("plus"));
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\invite_join.rs:271:
+         assert!(has_polyplus(&enabled, &[]));
+         assert_eq!(disabled_polyplus(&enabled, &[]), None);
+ 
+-        assert_eq!(disabled_polyplus(&[artifact("other", false, "else")], &[]), None);
++        assert_eq!(
++            disabled_polyplus(&[artifact("other", false, "else")], &[]),
++            None
++        );
+     }
+ 
+     #[test]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\layout\animated_outlet.rs:131:
+ 
+         let on_global_key = move |e: Event<KeyboardEventData>| {
+             if e.code == Code::KeyO
+-                && e.modifiers.contains(Modifiers::ctrl_or_meta() | Modifiers::SHIFT)
++                && e.modifiers
++                    .contains(Modifiers::ctrl_or_meta() | Modifiers::SHIFT)
+             {
+                 if let Ok(dir) = oneclient_common::paths::logs_dir() {
+                     crate::platform::open_path(&dir.to_string_lossy());
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\layout\app_shell.rs:22:
+ 
+ use crate::hooks::{
+     ActiveClusterState, BROWSER_COMPAT_DEFAULT, BrowserCompatState, BrowserStateStore,
+-    BrowserTypeState, DataPackWorldState, settled_or_loading, use_active_cluster_id,
+-    use_clusters, use_current_account, use_dispatch, use_game_snapshot, use_launcher,
+-    use_provide_active_cluster, use_provide_browser_compat, use_provide_browser_state,
+-    use_provide_browser_type, use_provide_datapack_world, use_splash,
++    BrowserTypeState, DataPackWorldState, settled_or_loading, use_active_cluster_id, use_clusters,
++    use_current_account, use_dispatch, use_game_snapshot, use_launcher, use_provide_active_cluster,
++    use_provide_browser_compat, use_provide_browser_state, use_provide_browser_type,
++    use_provide_datapack_world, use_splash,
+ };
+ use crate::theme::{colors, rounded, text_size};
+ use crate::utils::home_cluster;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\layout\root_layout.rs:4:
+ use crate::components::{
+     AccountSwitcher, BlockedDownloadsPopup, BundleChoicesPopup, ClusterUpdatePopup, ControlCenter,
+     FlaggedInstallPopup, GenericPromptOverlay, InviteJoinPopup, JavaPromptOverlay,
+-    MicrosoftJavaPromptOverlay,
+-    ModpackConfirmPopup, NotificationCenter, OptionalModsPopup, PackageUpdatePopup,
+-    ReleaseMigrationPopup, SplashCurtain, StatusBar, Toasts, TooltipHost, UnpublishedImportPopup,
+-    UpdatePromptOverlay, use_provide_tooltips,
++    MicrosoftJavaPromptOverlay, ModpackConfirmPopup, NotificationCenter, OptionalModsPopup,
++    PackageUpdatePopup, ReleaseMigrationPopup, SplashCurtain, StatusBar, Toasts, TooltipHost,
++    UnpublishedImportPopup, UpdatePromptOverlay, use_provide_tooltips,
+ };
+ use crate::hooks::{SplashState, use_provide_overlay_claims, use_provide_splash};
+ use crate::layout::{HomeArtPrefetch, PendingLaunchDriver, use_ipc_commands};
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\lib.rs:9:
+ mod components;
+ pub mod disable;
+ pub mod essential;
+-pub mod invite_join;
+ pub mod events;
+ pub(crate) mod file_content;
+ pub mod hooks;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\lib.rs:16:
+ pub(crate) mod i18n;
+ mod install;
++pub mod invite_join;
+ pub mod ipc;
+ mod launcher;
+ mod layout;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\ui.rs:109:
+ 
+ pub fn relative_since(at: chrono::DateTime<chrono::Utc>) -> String {
+     let elapsed = (chrono::Utc::now() - at).to_std().unwrap_or_default();
+-    relative_time(Instant::now().checked_sub(elapsed).unwrap_or_else(Instant::now))
++    relative_time(
++        Instant::now()
++            .checked_sub(elapsed)
++            .unwrap_or_else(Instant::now),
++    )
+ }
+ 
+ pub fn last_played_label(ts: Option<chrono::DateTime<chrono::Utc>>) -> String {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\cluster\mods.rs:92:
+             }
+         }
+         let identity = |item: &PackageEntry| {
+-            (!item.author.is_empty()).then(|| (item.name.to_lowercase(), item.author.to_lowercase()))
++            (!item.author.is_empty())
++                .then(|| (item.name.to_lowercase(), item.author.to_lowercase()))
+         };
+         let mut folded = HashSet::new();
+         for i in 0..items.len() {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\cluster\package_manager\mod.rs:431:
+         .mc_loader_version
+         .as_deref()
+         .map_or_else(String::new, |version| format!(" {version}"));
+-    format!("Minecraft {} · {loader}{loader_version}", cluster.mc_version)
++    format!(
++        "Minecraft {} · {loader}{loader_version}",
++        cluster.mc_version
++    )
+ }
+ 
+ fn package_list_text(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\clusters\instance\create.rs:1:
+ use std::collections::{HashMap, HashSet};
+ 
+ use freya::prelude::*;
+-use oneclient_common::GameLoader;
+ use freya::router::RouterContext;
++use oneclient_common::GameLoader;
+ use oneclient_core::GameVersionKind;
+ use oneclient_core::clusters::{ClusterKind, ModpackSource};
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\clusters\instance\create.rs:170:
+         let prefill_loader = self
+             .prefill
+             .as_ref()
+-            .map_or(LoaderChoice::Fabric, |(_, loader)| LoaderChoice::of(*loader));
++            .map_or(LoaderChoice::Fabric, |(_, loader)| {
++                LoaderChoice::of(*loader)
++            });
+         let wizard = Wizard {
+             exact_loader: self.prefill.as_ref().map(|(_, loader)| *loader),
+             step: use_state(|| 0usize),
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\clusters\instance\data.rs:425:
+     let available = settled_or_loading(&available_query);
+     let loader = match choice {
+         TypeChoice::OneClient => version.as_ref().and_then(|id| catalogue.loader_for(id)),
+-        TypeChoice::Scratch | TypeChoice::Modpack | TypeChoice::Import => {
+-            w.loader
+-                .read()
+-                .resolve_exact(available.as_deref().unwrap_or(&[]), w.exact_loader)
+-        }
++        TypeChoice::Scratch | TypeChoice::Modpack | TypeChoice::Import => w
++            .loader
++            .read()
++            .resolve_exact(available.as_deref().unwrap_or(&[]), w.exact_loader),
+     };
+ 
+     let loader_versions = loader_versions(&use_loader_versions(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\clusters\instance\model.rs:359:
+             Some(GameLoader::Ornithe)
+         );
+         assert_eq!(
+-            LoaderChoice::Forge
+-                .resolve_exact(&[GameLoader::Forge], Some(GameLoader::Ornithe)),
++            LoaderChoice::Forge.resolve_exact(&[GameLoader::Forge], Some(GameLoader::Ornithe)),
+             Some(GameLoader::Forge)
+         );
+     }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\mod.rs:69:
+ }
+ 
+ pub(crate) use analytics::{analytics_body, analytics_placeholder};
+-pub use clusters::{Clusters, ExportInstanceModal};
+ pub(crate) use clusters::{
+     ClusterPickerButton, ClusterPickerModal, CreateInstanceModal, DeleteInstanceModal,
+ };
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\app\mod.rs:76:
++pub use clusters::{Clusters, ExportInstanceModal};
+ pub use debug::Debug;
+ pub use home::Home;
+ pub use stats::Stats;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\common.rs:2:
+ use freya::prelude::*;
+ use uuid::Uuid;
+ 
+-use crate::components::{
+-    Avatar, Icon, IconType, overlay_is_topmost, use_open_level,
+-};
++use crate::components::{Avatar, Icon, IconType, overlay_is_topmost, use_open_level};
+ use crate::i18n::t;
+ use crate::theme::{colors, rounded, text_size};
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\common.rs:216:
+             .height(Size::px(30.))
+             .center()
+             .corner_radius(rounded(ROW_RADIUS_PX))
+-            .background(if hot { colors::ghost_overlay() } else { Color::TRANSPARENT })
++            .background(if hot {
++                colors::ghost_overlay()
++            } else {
++                Color::TRANSPARENT
++            })
+             .cursor(CursorIcon::Pointer)
+             .on_pointer_over(move |_| hovered.set(true))
+             .on_pointer_out(move |_| hovered.set(false))
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:155:
+         let mut status_area = use_state(Area::default);
+ 
+         let (dot, status) = match (self.connected, picked) {
+-            (false, _) => (
+-                colors::fg_secondary(),
+-                t("oneclient.chat.status.offline"),
+-            ),
++            (false, _) => (colors::fg_secondary(), t("oneclient.chat.status.offline")),
+             (true, PlayerStatus::Online) => (colors::success(), t("oneclient.chat.status.online")),
+-            (true, PlayerStatus::Offline) => (
+-                colors::fg_secondary(),
+-                t("oneclient.chat.status.invisible"),
+-            ),
++            (true, PlayerStatus::Offline) => {
++                (colors::fg_secondary(), t("oneclient.chat.status.invisible"))
++            }
+         };
+         let pop_out = dispatch.clone();
+         let dock = dispatch.clone();
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:587:
+                     .spacing(4.)
+                     .cross_align(Alignment::Center)
+                     .on_press(|e: Event<PressEventData>| e.stop_propagation())
+-                    .child(accent_button(
+-                        t("oneclient.chat.invites.join"),
+-                        move |_| join.join_invite(id),
+-                    ))
++                    .child(accent_button(t("oneclient.chat.invites.join"), move |_| {
++                        join.join_invite(id)
++                    }))
+                     .child(HeaderButton {
+                         icon: IconType::XClose,
+                         tooltip: t("oneclient.chat.common.decline"),
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:827:
+         let (background, border) = if self.selected {
+             (colors::card(), inset_border(colors::brand()))
+         } else if hovered() {
+-            (colors::ghost_overlay(), inset_border(colors::component_border()))
++            (
++                colors::ghost_overlay(),
++                inset_border(colors::component_border()),
++            )
+         } else {
+             (Color::TRANSPARENT, inset_border(Color::TRANSPARENT))
+         };
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:931:
+ 
+ #[derive(Clone)]
+ enum FriendEntry {
+-    Request { request: FriendRequest, incoming: bool },
+-    Friend { player: Uuid, online: bool },
++    Request {
++        request: FriendRequest,
++        incoming: bool,
++    },
++    Friend {
++        player: Uuid,
++        online: bool,
++    },
+ }
+ 
+ #[derive(PartialEq)]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:1008:
+ 
+         if !requests.is_empty() {
+             section(
+-                tf("oneclient.chat.friends.requests_heading", &[&requests.len()]),
++                tf(
++                    "oneclient.chat.friends.requests_heading",
++                    &[&requests.len()],
++                ),
+                 requests,
+             );
+         }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:1047:
+                         1,
+                         SECTION_HEADING_HEIGHT_PX,
+                         move |index| match entries[index].clone() {
+-                            FriendEntry::Request { request, incoming } => keyed_row(
+-                                request.player,
+-                                RequestRow { request, incoming },
+-                            ),
++                            FriendEntry::Request { request, incoming } => {
++                                keyed_row(request.player, RequestRow { request, incoming })
++                            }
+                             FriendEntry::Friend { player, online } => keyed_row(
+                                 player,
+                                 FriendRow {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:1237:
+         .height(Size::px(28.))
+         .center()
+         .corner_radius(rounded(ROW_RADIUS_PX))
+-        .background(if accent { colors::brand() } else { colors::component_bg() })
++        .background(if accent {
++            colors::brand()
++        } else {
++            colors::component_bg()
++        })
+         .border(inset_border(if accent {
+             Color::TRANSPARENT
+         } else {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:1516:
+         let group_id = self.conversation.id;
+         let view = self.view;
+         let members = self.conversation.members.len();
+-        let sub = tf(
+-            "oneclient.chat.groups.members_online",
+-            &[&online, &members],
+-        );
++        let sub = tf("oneclient.chat.groups.members_online", &[&online, &members]);
+ 
+         rect()
+             .horizontal()
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\list.rs:1659:
+         let name = use_player_name(self.player);
+         let player = self.player;
+ 
+-        person_row(player, name, None, true)
+-            .child(
+-                rect()
+-                    .height(Size::px(28.))
+-                    .padding(Gaps::new_symmetric(0., 12.))
+-                    .center()
+-                    .corner_radius(rounded(ROW_RADIUS_PX))
+-                    .background(colors::component_bg())
+-                    .border(inset_border(colors::component_border()))
+-                    .cursor(CursorIcon::Pointer)
+-                    .on_press(move |_| dispatch.unblock_player(player))
+-                    .child(
+-                        label()
+-                            .text(t("oneclient.chat.blocked.unblock"))
+-                            .font_size(text_size(12.))
+-                            .font_weight(FontWeight::MEDIUM)
+-                            .color(colors::fg_primary()),
+-                    ),
+-            )
++        person_row(player, name, None, true).child(
++            rect()
++                .height(Size::px(28.))
++                .padding(Gaps::new_symmetric(0., 12.))
++                .center()
++                .corner_radius(rounded(ROW_RADIUS_PX))
++                .background(colors::component_bg())
++                .border(inset_border(colors::component_border()))
++                .cursor(CursorIcon::Pointer)
++                .on_press(move |_| dispatch.unblock_player(player))
++                .child(
++                    label()
++                        .text(t("oneclient.chat.blocked.unblock"))
++                        .font_size(text_size(12.))
++                        .font_weight(FontWeight::MEDIUM)
++                        .color(colors::fg_primary()),
++                ),
++        )
+     }
+ }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\mod.rs:7:
+ mod window;
+ 
+ pub use overlay::{DOCKED_INSET_PX, SocialOverlay};
+-pub use window::{
+-    chat_on_screen, close_chat_window, is_chat_window_open, open_chat_window,
+-};
++pub use window::{chat_on_screen, close_chat_window, is_chat_window_open, open_chat_window};
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\panel.rs:1:
+ use freya::prelude::*;
+ use uuid::Uuid;
+ 
+-use crate::components::{IconType, PartyTab};
+ use crate::chat::ThreadStatus;
++use crate::components::{IconType, PartyTab};
+ use crate::hooks::{
+     settled_or_loading, use_chat_inbox, use_chat_roster, use_chat_thread, use_current_account,
+     use_dispatch, use_social_tab,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\chat\window.rs:145:
+ 
+         track_focus(&dispatch, &CHAT_FOCUSED);
+ 
+-        let expanded = Platform::get().current_window().root_size.read().width
+-            >= EXPANDED_MIN_WIDTH_PX;
++        let expanded =
++            Platform::get().current_window().root_size.read().width >= EXPANDED_MIN_WIDTH_PX;
+ 
+         use_drop({
+             let dispatch = dispatch.clone();
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\mod.rs:1:
+ mod not_found;
+-mod single_window;
+ mod relocating;
++mod single_window;
+ mod startup;
+ 
+ pub mod app;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\onboarding\selection.rs:121:
+     fn default_bundles_are_selected_by_default() {
+         let selected = default_selection(&catalog(), None);
+ 
+-        assert!(selected.contains(&pkg_key(1, "Badlion Launcher 1.21.11 Fabric [QoL]", "qol-a")));
+-        assert!(selected.contains(&pkg_key(1, "Badlion Launcher 1.21.11 Fabric [Utility]", "util-a")));
++        assert!(selected.contains(&pkg_key(
++            1,
++            "Badlion Launcher 1.21.11 Fabric [QoL]",
++            "qol-a"
++        )));
++        assert!(selected.contains(&pkg_key(
++            1,
++            "Badlion Launcher 1.21.11 Fabric [Utility]",
++            "util-a"
++        )));
+     }
+ 
+     #[test]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\onboarding\selection.rs:141:
+         let cats = vec!["SkyBlock".to_string()];
+         let selected = default_selection(&catalog(), Some(&cats));
+ 
+-        assert!(selected.contains(&pkg_key(1, "Badlion Launcher 1.21.11 Fabric [SkyBlock]", "sb-a")));
+-        assert!(selected.contains(&pkg_key(1, "Badlion Launcher 1.21.11 Fabric [QoL]", "qol-a")));
++        assert!(selected.contains(&pkg_key(
++            1,
++            "Badlion Launcher 1.21.11 Fabric [SkyBlock]",
++            "sb-a"
++        )));
++        assert!(selected.contains(&pkg_key(
++            1,
++            "Badlion Launcher 1.21.11 Fabric [QoL]",
++            "qol-a"
++        )));
+         assert!(!selected.iter().any(|k| k.contains("[PvP]")));
+     }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\onboarding\selection.rs:151:
+         let cats = vec!["skyblock".to_string()];
+         let selected = default_selection(&catalog(), Some(&cats));
+ 
+-        assert!(selected.contains(&pkg_key(1, "Badlion Launcher 1.21.11 Fabric [SkyBlock]", "sb-a")));
++        assert!(selected.contains(&pkg_key(
++            1,
++            "Badlion Launcher 1.21.11 Fabric [SkyBlock]",
++            "sb-a"
++        )));
+     }
+ 
+     #[test]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app\src\view\onboarding\selection.rs:166:
+         }];
+         let selected = default_selection(&items, None);
+ 
+-        assert!(selected.contains(&pkg_key(1, "Badlion Launcher 1.21.11 Fabric [QoL]", "shown")));
++        assert!(selected.contains(&pkg_key(
++            1,
++            "Badlion Launcher 1.21.11 Fabric [QoL]",
++            "shown"
++        )));
+         assert!(!selected.contains(&pkg_key(1, "Badlion Launcher 1.21.11 Fabric [QoL]", "dep")));
+     }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\install.rs:1306:
+     Ok(())
+ }
+ 
+-pub(crate) async fn detach_artifact(cluster_id: i64, hash: &str, ctx: &ContentCtx) -> ContentResult<()> {
++pub(crate) async fn detach_artifact(
++    cluster_id: i64,
++    hash: &str,
++    ctx: &ContentCtx,
++) -> ContentResult<()> {
+     // Looked up first but never allowed to block removal
+     // a package whose artifact row has gone missing must still be removable
+     let cluster = PackageStore::get_cluster(cluster_id, ctx).await?;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\mod.rs:25:
+     PendingOptionalMod, pending_optional_mods, resolve_optional_mods, skip_optional_mods,
+ };
+ pub use overrides::bundle_override_paths;
+-pub(crate) use updates::compare_version_like;
+ pub use types::{
+     ApplyBundleUpdatesResult, BundleArchive, BundleFile, BundleFileKind, BundleFileType,
+     BundleManifest, BundleOptionalPackage, BundlePackageAddition, BundlePackageRemoval,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\mod.rs:32:
+     BundlePackageUpdate, BundleUpdateCheckResult, BundleWithUpdateStatus, FileUpdateStatus,
+ };
++pub(crate) use updates::compare_version_like;
+ pub use updates::{
+     apply_bundle_updates, apply_bundle_updates_with, check_bundle_updates,
+     cluster_has_bundle_content, get_bundles_with_update_status,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:523:
+     for part in &parts {
+         match parse_json(part) {
+             Ok(value) => merge_missing(&mut merged, &value),
+-            Err(err) => tracing::warn!(path = rel, error = %err, "skipping an unreadable merged override"),
++            Err(err) => {
++                tracing::warn!(path = rel, error = %err, "skipping an unreadable merged override")
++            }
+         }
+     }
+     if rel.ends_with(FABRIC_DEPENDENCIES_FILE) {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:533:
+ }
+ 
+ const FABRIC_DEPENDENCIES_FILE: &str = "fabric_loader_dependencies.json";
+-const FABRIC_DEPENDENCY_KINDS: [&str; 5] = ["depends", "recommends", "suggests", "conflicts", "breaks"];
++const FABRIC_DEPENDENCY_KINDS: [&str; 5] =
++    ["depends", "recommends", "suggests", "conflicts", "breaks"];
+ 
+ fn parse_json(bytes: &[u8]) -> serde_json::Result<serde_json::Value> {
+     serde_json::from_slice(bytes.strip_prefix(b"\xef\xbb\xbf").unwrap_or(bytes))
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:675:
+ }
+ 
+ fn claimed_elsewhere(lock: &OverrideLock, rel: &str) -> bool {
+-    lock.bundles.values().any(|entries| entries.contains_key(rel))
++    lock.bundles
++        .values()
++        .any(|entries| entries.contains_key(rel))
+ }
+ 
+ async fn discard_own_part(root: &Path, rel: &str, bundle_name: &str) {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:714:
+         if let Some(bytes) = &disk
+             && disk_sha1.as_deref() == Some(claimed.as_str())
+         {
+-            polyio::write_atomic(merge_part_path(root, rel, &key), bytes).await.ok();
++            polyio::write_atomic(merge_part_path(root, rel, &key), bytes)
++                .await
++                .ok();
+         }
+     }
+ }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:797:
+             continue;
+         }
+         let part = merge_part_path(root, &rel, bundle_name);
+-        if polyio::try_exists(&part).await.unwrap_or(false) && polyio::remove_file(&part).await.is_ok()
++        if polyio::try_exists(&part).await.unwrap_or(false)
++            && polyio::remove_file(&part).await.is_ok()
+         {
+             apply_merged(root, &rel).await;
+         }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:956:
+     #[test]
+     fn no_parts_returns_the_owner_copy_untouched() {
+         let base = br#"{"overrides":{},"version":1}"#.to_vec();
+-        assert_eq!(compose_bytes(FABRIC_DEPS, Some(base.clone()), Vec::new()), Some(base));
++        assert_eq!(
++            compose_bytes(FABRIC_DEPS, Some(base.clone()), Vec::new()),
++            Some(base)
++        );
+         assert_eq!(compose_bytes(FABRIC_DEPS, None, Vec::new()), None);
+     }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1020:
+         lock.save(root.as_ref()).await.unwrap();
+ 
+         let listed = HashSet::new();
+-        let deleted = sync_file_lock(root.as_ref(), "modpack:file:a", HashMap::new(), &listed).await;
++        let deleted =
++            sync_file_lock(root.as_ref(), "modpack:file:a", HashMap::new(), &listed).await;
+         assert!(deleted.is_empty());
+         assert!(polyio::try_exists(&dest).await.unwrap());
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1027:
+-        let deleted = sync_file_lock(root.as_ref(), "modpack:file:b", HashMap::new(), &listed).await;
++        let deleted =
++            sync_file_lock(root.as_ref(), "modpack:file:b", HashMap::new(), &listed).await;
+         assert_eq!(deleted, vec![rel.to_string()]);
+         assert!(!polyio::try_exists(&dest).await.unwrap());
+     }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1135:
+         .await;
+ 
+         let layers = OverrideLayers::open(&zip, &["overrides/"]).await.unwrap();
+-        let rels: Vec<&str> = layers.entries().iter().map(|(rel, _)| rel.as_str()).collect();
++        let rels: Vec<&str> = layers
++            .entries()
++            .iter()
++            .map(|(rel, _)| rel.as_str())
++            .collect();
+         assert_eq!(rels, vec!["mods/ok.jar"]);
+     }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1327:
+ 
+     const PACK_KEY: &str = "modpack:modrinth:abc";
+     const PACK_DEPS: &[u8] = br#"{"version":1,"overrides":{"pack-mod":{"-depends":{"x":"*"}}}}"#;
+-    const OWNER_DEPS: &[u8] =
+-        br#"{"version":1,"overrides":{"owner-mod":{"+breaks":{"y":"*"}}}}"#;
++    const OWNER_DEPS: &[u8] = br#"{"version":1,"overrides":{"owner-mod":{"+breaks":{"y":"*"}}}}"#;
+ 
+     async fn sync_pack(zip: &Path, root: &Path) -> OverrideSyncReport {
+-        sync_layered_overrides(zip, PACK_KEY, root, &[OVERRIDES_PREFIX], &|_| true, false, None)
+-            .await
+-            .unwrap()
++        sync_layered_overrides(
++            zip,
++            PACK_KEY,
++            root,
++            &[OVERRIDES_PREFIX],
++            &|_| true,
++            false,
++            None,
++        )
++        .await
++        .unwrap()
+     }
+ 
+     async fn deps_bundle(root: &polyio::testing::ScratchDir, name: &str, bytes: &[u8]) -> PathBuf {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1411:
+     const ONECLIENT_PACK_DEPS: &str = "{\n    \"version\": 1,\n    \"overrides\": {\n        \"flashback\": {\n            \"+breaks\": {\n                \"skyblock-item-list\": \"<0.0.23\"\n            }\n        },\n        \"idontwannascrollagain\": {\n            \"-depends\": {\n                \"minecraft\": \"IGNORED\"\n            }\n        },\n        \"nbtac\": {\n            \"+breaks\": {\n                \"nbt_ac\": \"*\"\n            }\n        }\n    }\n}";
+     const QOL_BUNDLE_DEPS: &str = "{\n    \"version\": 1,\n    \"overrides\": {\n        \"flashback\": {\n            \"+breaks\": {\n                \"skyblock-item-list\": \"<0.0.23\"\n            }\n        },\n        \"idontwannascrollagain\": {\n            \"-depends\": {\n                \"minecraft\": \"IGNORED\"\n            }\n        },\n        \"nbtac\": {\n            \"+breaks\": {\n                \"nbt_ac\": \"*\"\n            }\n        }\n    }\n}\n";
+     const SKYBLOCK_BUNDLE_DEPS: &str = "\n{\n    \"version\": 1,\n    \"overrides\": {\n        \"flashback\": {\n            \"+breaks\": {\n                \"skyblock-item-list\": \"<0.0.23\"\n            }\n        }\n    }\n}\n\n";
+-    const DISTANT_HORIZONS_PACK_DEPS: &str = "{\r\n  \"version\": 1,\r\n  \"overrides\": {\r\n\r\n  }\r\n}\r\n";
++    const DISTANT_HORIZONS_PACK_DEPS: &str =
++        "{\r\n  \"version\": 1,\r\n  \"overrides\": {\r\n\r\n  }\r\n}\r\n";
+     const OTHER_PACK_KEY: &str = "modpack:curseforge:123";
+     const FABRIC_KINDS: [&str; 5] = ["depends", "recommends", "suggests", "conflicts", "breaks"];
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1428:
+         let root = value.as_object().expect("object root");
+         assert_eq!(root["version"].as_f64(), Some(1.0), "{text}");
+         for key in root.keys() {
+-            assert!(key == "version" || key == "overrides", "root key {key}: {text}");
++            assert!(
++                key == "version" || key == "overrides",
++                "root key {key}: {text}"
++            );
+         }
+         let Some(overrides) = root.get("overrides") else {
+             return;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1483:
+             }
+             None => write_bundle(&zip, &[("overrides/config/other.toml", b"other")]).await,
+         }
+-        sync_layered_overrides(&zip, key, root.path(), &[OVERRIDES_PREFIX], &|_| true, false, None)
+-            .await
+-            .unwrap();
++        sync_layered_overrides(
++            &zip,
++            key,
++            root.path(),
++            &[OVERRIDES_PREFIX],
++            &|_| true,
++            false,
++            None,
++        )
++        .await
++        .unwrap();
+     }
+ 
+     async fn pack_removed(root: &polyio::testing::ScratchDir, key: &str) {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1564:
+     async fn scenario_two_packs_without_a_bundle() {
+         let root = polyio::testing::ScratchDir::new("s-two-packs");
+         pack_sync(&root, PACK_KEY, Some(ONECLIENT_PACK_DEPS.as_bytes())).await;
+-        pack_sync(&root, OTHER_PACK_KEY, Some(DISTANT_HORIZONS_PACK_DEPS.as_bytes())).await;
++        pack_sync(
++            &root,
++            OTHER_PACK_KEY,
++            Some(DISTANT_HORIZONS_PACK_DEPS.as_bytes()),
++        )
++        .await;
+         let out = deps_on_disk(&root).await.unwrap();
+         assert_fabric_accepts(&out);
+         assert!(override_mods(&out).contains("flashback"));
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1581:
+         let root = polyio::testing::ScratchDir::new("s-bundle-two-packs");
+         owner_sync(&root, "qol", Some(QOL_BUNDLE_DEPS.as_bytes())).await;
+         pack_sync(&root, PACK_KEY, Some(PACK_DEPS)).await;
+-        pack_sync(&root, OTHER_PACK_KEY, Some(DISTANT_HORIZONS_PACK_DEPS.as_bytes())).await;
++        pack_sync(
++            &root,
++            OTHER_PACK_KEY,
++            Some(DISTANT_HORIZONS_PACK_DEPS.as_bytes()),
++        )
++        .await;
+         assert_fabric_accepts(&deps_on_disk(&root).await.unwrap());
+ 
+         pack_removed(&root, PACK_KEY).await;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1590:
+         assert!(!override_mods(&out).contains("pack-mod"));
+ 
+         pack_removed(&root, OTHER_PACK_KEY).await;
+-        assert_eq!(deps_on_disk(&root).await.unwrap(), QOL_BUNDLE_DEPS.as_bytes());
++        assert_eq!(
++            deps_on_disk(&root).await.unwrap(),
++            QOL_BUNDLE_DEPS.as_bytes()
++        );
+     }
+ 
+     #[tokio::test]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1609:
+         let root = polyio::testing::ScratchDir::new("s-pack-update");
+         pack_sync(&root, PACK_KEY, Some(PACK_DEPS)).await;
+         pack_sync(&root, PACK_KEY, Some(ONECLIENT_PACK_DEPS.as_bytes())).await;
+-        assert_eq!(deps_on_disk(&root).await.unwrap(), ONECLIENT_PACK_DEPS.as_bytes());
++        assert_eq!(
++            deps_on_disk(&root).await.unwrap(),
++            ONECLIENT_PACK_DEPS.as_bytes()
++        );
+         pack_sync(&root, PACK_KEY, None).await;
+         assert!(deps_on_disk(&root).await.is_none());
+     }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1618:
+     async fn scenario_bom_on_both_sides_still_merges() {
+         let root = polyio::testing::ScratchDir::new("s-bom-both");
+         let bom = b"\xef\xbb\xbf".as_slice();
+-        owner_sync(&root, "qol", Some(&[bom, QOL_BUNDLE_DEPS.as_bytes()].concat())).await;
++        owner_sync(
++            &root,
++            "qol",
++            Some(&[bom, QOL_BUNDLE_DEPS.as_bytes()].concat()),
++        )
++        .await;
+         pack_sync(&root, PACK_KEY, Some(&[bom, PACK_DEPS].concat())).await;
+         let out = deps_on_disk(&root).await.unwrap();
+         assert_fabric_accepts(&out);
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\bundles\overrides.rs:1646:
+     async fn scenario_user_edit_then_bundle_sync() {
+         let root = polyio::testing::ScratchDir::new("s-user-edit");
+         pack_sync(&root, PACK_KEY, Some(PACK_DEPS)).await;
+-        polyio::write(root.join(FABRIC_DEPS), br#"{"version":1,"overrides":{"mine":{"-depends":{"z":"*"}}}}"#)
+-            .await
+-            .unwrap();
++        polyio::write(
++            root.join(FABRIC_DEPS),
++            br#"{"version":1,"overrides":{"mine":{"-depends":{"z":"*"}}}}"#,
++        )
++        .await
++        .unwrap();
+         owner_sync(&root, "qol", Some(QOL_BUNDLE_DEPS.as_bytes())).await;
+         assert_fabric_accepts(&deps_on_disk(&root).await.unwrap());
+         pack_sync(&root, PACK_KEY, Some(PACK_DEPS)).await;
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\modpacks\duplicates.rs:56:
+ }
+ 
+ #[tracing::instrument(level = "debug", skip(ctx))]
+-pub async fn recheck_duplicates(cluster_id: i64, bundle_name: &str, ctx: &ContentCtx) -> Vec<String> {
++pub async fn recheck_duplicates(
++    cluster_id: i64,
++    bundle_name: &str,
++    ctx: &ContentCtx,
++) -> Vec<String> {
+     match disable_older_duplicates(cluster_id, bundle_name, ctx).await {
+         Ok(disabled) => disabled
+             .into_iter()
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\modpacks\mod.rs:27:
+ 
+ pub use share::{
+     ClusterShare, PackCarryover, SHARE_ENTRY, SHARE_EXTENSION, SHARE_FORMAT, ShareContent,
+-    ShareExportReport, ShareExtras, ShareIcon, ShareScope, SharedBundleChoice, SharedDownload,
+-    SharedFile, SharedFileSource, SharedJava, SharedModpack, SharedOverride, collect_share_content,
+-    ShareFingerprints, icon_entry, install_shared_content, read_cluster_share, read_share_extras,
+-    read_share_icon, replace_share_settings, share_fingerprints, trusted_download,
+-    write_share_archive,
++    ShareExportReport, ShareExtras, ShareFingerprints, ShareIcon, ShareScope, SharedBundleChoice,
++    SharedDownload, SharedFile, SharedFileSource, SharedJava, SharedModpack, SharedOverride,
++    collect_share_content, icon_entry, install_shared_content, read_cluster_share,
++    read_share_extras, read_share_icon, replace_share_settings, share_fingerprints,
++    trusted_download, write_share_archive,
+ };
+ 
+ pub use settings::{
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\modpacks\mod.rs:39:
+     collect_settings, is_setting_path,
+ };
+ 
++pub use duplicates::recheck_duplicates;
+ pub use install::{
+     ModpackInstallReport, find_blocked_downloads, import_blocked_files, install_modpack,
+     store_modpack_archive,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\modpacks\mod.rs:45:
+ };
+-pub use duplicates::recheck_duplicates;
+ pub(crate) use remove::{hand_to_wanting_pack, imported_wants};
+-pub use remove::{
+-    remove_modpack_files, remove_tracked_packages, restore_disabled, retrack_file,
+-};
++pub use remove::{remove_modpack_files, remove_tracked_packages, restore_disabled, retrack_file};
+ pub use screen::{FlaggedPackFile, bundled_mods, screen_modpack};
+ pub use unlisted::{UnlistedMod, UnlistedReport, find_unlisted_mods};
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\modpacks\mod.rs:84:
+ 
+ #[must_use]
+ pub fn shares_game_dir(cluster: &oneclient_db::models::ClusterRow) -> bool {
+-    !cluster.is_isolated() && !oneclient_common::paths::cluster_uses_dedicated_dir(&cluster.folder_name)
++    !cluster.is_isolated()
++        && !oneclient_common::paths::cluster_uses_dedicated_dir(&cluster.folder_name)
+ }
+ 
+ #[must_use]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\modpacks\remove.rs:188:
+     };
+     let Some((owner, wanted)) = wants.iter().find(|(owner, wanted)| {
+         row.bundle_name.as_deref() != Some(owner.as_str())
+-            && (wanted.sha1 == hash || row.package_id.as_deref() == Some(wanted.package_id.as_str()))
++            && (wanted.sha1 == hash
++                || row.package_id.as_deref() == Some(wanted.package_id.as_str()))
+     }) else {
+         return Ok(false);
+     };
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\bad_modpacks.rs:2:
+ 
+ use serde::Deserialize;
+ 
+-use super::bad_mods::{BadMod, BadModList, fetch_flag_list, fetch_md_file, lenient_list, md_file_name};
++use super::bad_mods::{
++    BadMod, BadModList, fetch_flag_list, fetch_md_file, lenient_list, md_file_name,
++};
+ use crate::ctx::ContentCtx;
+ use crate::error::ContentResult;
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\bad_modpacks.rs:71:
+     use crate::packages::ProviderId;
+ 
+     fn parse(raw: &[u8]) -> BadModList {
+-        serde_json::from_slice::<BadModpackFile>(raw).unwrap().into()
++        serde_json::from_slice::<BadModpackFile>(raw)
++            .unwrap()
++            .into()
+     }
+ 
+     const FULL: &[u8] = br#"{
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\bad_mods.rs:316:
+     match fetch_cached(&ctx.net, &url, &cache_path, EtagPolicy::CommitNow).await {
+         Ok(Some(fetched)) => Some(fetched.text()).filter(|text| !text.trim().is_empty()),
+         Ok(None) => {
+-            tracing::warn!(path, "flagged content explanation is unavailable and not cached");
++            tracing::warn!(
++                path,
++                "flagged content explanation is unavailable and not cached"
++            );
+             None
+         }
+         Err(err) => {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:41:
+ /// One installed package that depends on the one being disabled.
+ #[derive(Debug, Clone, PartialEq, Eq)]
+ pub struct DependentPackage {
+-	pub hash: String,
+-	pub name: String,
++    pub hash: String,
++    pub name: String,
+ }
+ 
+ /// What disabling a package would take with it.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:49:
+ #[derive(Debug, Clone, Default, PartialEq, Eq)]
+ pub struct DisableImpact {
+-	/// Installed packages that require the target, transitively. Disabling the
+-	/// target disables all of these with it.
+-	pub required: Vec<DependentPackage>,
+-	/// Installed packages that name the target as an optional dependency. They
+-	/// are listed so the user knows, and then left enabled.
+-	pub optional: Vec<DependentPackage>,
++    /// Installed packages that require the target, transitively. Disabling the
++    /// target disables all of these with it.
++    pub required: Vec<DependentPackage>,
++    /// Installed packages that name the target as an optional dependency. They
++    /// are listed so the user knows, and then left enabled.
++    pub optional: Vec<DependentPackage>,
+ }
+ 
+ impl DisableImpact {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:60:
+-	#[must_use]
+-	pub fn is_empty(&self) -> bool {
+-		self.required.is_empty() && self.optional.is_empty()
+-	}
++    #[must_use]
++    pub fn is_empty(&self) -> bool {
++        self.required.is_empty() && self.optional.is_empty()
++    }
+ 
+-	/// The artifacts to switch off alongside the target.
+-	#[must_use]
+-	pub fn required_hashes(&self) -> Vec<String> {
+-		self.required.iter().map(|dep| dep.hash.clone()).collect()
+-	}
++    /// The artifacts to switch off alongside the target.
++    #[must_use]
++    pub fn required_hashes(&self) -> Vec<String> {
++        self.required.iter().map(|dep| dep.hash.clone()).collect()
++    }
+ }
+ 
+ /// The package a disable starts from.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:73:
+ #[derive(Debug, Clone, PartialEq, Eq)]
+ pub enum DisableRoot {
+-	/// An artifact the cluster has installed, by hash.
+-	Artifact(String),
+-	/// A package a bundle provides that the cluster has not installed yet, so
+-	/// there is no artifact to key on — only the provider's project id.
+-	Package(ProviderId, String),
++    /// An artifact the cluster has installed, by hash.
++    Artifact(String),
++    /// A package a bundle provides that the cluster has not installed yet, so
++    /// there is no artifact to key on — only the provider's project id.
++    Package(ProviderId, String),
+ }
+ 
+ /// Everything the cluster has that would have to go down with `roots`.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:85:
+ /// cluster may hold packages installed before their dependency lists were kept.
+ #[tracing::instrument(level = "debug", skip(ctx))]
+ pub async fn disable_impact(
+-	cluster_id: i64,
+-	roots: &[DisableRoot],
+-	ctx: &ContentCtx,
++    cluster_id: i64,
++    roots: &[DisableRoot],
++    ctx: &ContentCtx,
+ ) -> ContentResult<DisableImpact> {
+-	let linked = PackageStore::list_linked_artifacts(cluster_id, ctx).await?;
+-	let edges = artifact_dao::list_cluster_dependency_edges(&ctx.db, cluster_id).await?;
++    let linked = PackageStore::list_linked_artifacts(cluster_id, ctx).await?;
++    let edges = artifact_dao::list_cluster_dependency_edges(&ctx.db, cluster_id).await?;
+ 
+-	let by_hash: HashMap<&str, &LinkedArtifactInfo> = linked
+-		.iter()
+-		.map(|info| (info.hash.as_str(), info))
+-		.collect();
++    let by_hash: HashMap<&str, &LinkedArtifactInfo> = linked
++        .iter()
++        .map(|info| (info.hash.as_str(), info))
++        .collect();
+ 
+-	let mut keys_by_hash: HashMap<String, Vec<DependencyKey>> = HashMap::new();
+-	for info in &linked {
+-		keys_by_hash.insert(info.hash.clone(), dependency_keys(info));
+-	}
++    let mut keys_by_hash: HashMap<String, Vec<DependencyKey>> = HashMap::new();
++    for info in &linked {
++        keys_by_hash.insert(info.hash.clone(), dependency_keys(info));
++    }
+ 
+-	// Only enabled packages can be taken down by this, and an edge whose
+-	// dependent is already off says nothing the user needs to hear.
+-	let mut dependents: HashMap<DependencyKey, Vec<(String, DependencyKind)>> = HashMap::new();
+-	for edge in edges {
+-		let Some(info) = by_hash.get(edge.hash.as_str()) else {
+-			continue;
+-		};
+-		if !info.enabled {
+-			continue;
+-		}
+-		let Some(provider) = ProviderId::from_repr(edge.provider as u8) else {
+-			continue;
+-		};
+-		let Some(kind) = DependencyKind::parse(&edge.kind) else {
+-			continue;
+-		};
++    // Only enabled packages can be taken down by this, and an edge whose
++    // dependent is already off says nothing the user needs to hear.
++    let mut dependents: HashMap<DependencyKey, Vec<(String, DependencyKind)>> = HashMap::new();
++    for edge in edges {
++        let Some(info) = by_hash.get(edge.hash.as_str()) else {
++            continue;
++        };
++        if !info.enabled {
++            continue;
++        }
++        let Some(provider) = ProviderId::from_repr(edge.provider as u8) else {
++            continue;
++        };
++        let Some(kind) = DependencyKind::parse(&edge.kind) else {
++            continue;
++        };
+ 
+-		for id in [edge.dependency_project_id, edge.dependency_version_id] {
+-			if id.is_empty() {
+-				continue;
+-			}
+-			dependents
+-				.entry((provider, id))
+-				.or_default()
+-				.push((edge.hash.clone(), kind));
+-		}
+-	}
++        for id in [edge.dependency_project_id, edge.dependency_version_id] {
++            if id.is_empty() {
++                continue;
++            }
++            dependents
++                .entry((provider, id))
++                .or_default()
++                .push((edge.hash.clone(), kind));
++        }
++    }
+ 
+-	let mut keys = Vec::new();
+-	let mut root_hashes = HashSet::new();
+-	for root in roots {
+-		let (root_keys, hashes) = root_keys(root, &linked, &keys_by_hash);
+-		keys.extend(root_keys);
+-		root_hashes.extend(hashes);
+-	}
+-	let closure = walk(&keys, &root_hashes, &keys_by_hash, &dependents);
++    let mut keys = Vec::new();
++    let mut root_hashes = HashSet::new();
++    for root in roots {
++        let (root_keys, hashes) = root_keys(root, &linked, &keys_by_hash);
++        keys.extend(root_keys);
++        root_hashes.extend(hashes);
++    }
++    let closure = walk(&keys, &root_hashes, &keys_by_hash, &dependents);
+ 
+-	Ok(DisableImpact {
+-		required: name_all(&closure.required, &by_hash, ctx).await,
+-		optional: name_all(&closure.optional, &by_hash, ctx).await,
+-	})
++    Ok(DisableImpact {
++        required: name_all(&closure.required, &by_hash, ctx).await,
++        optional: name_all(&closure.optional, &by_hash, ctx).await,
++    })
+ }
+ 
+ /// Fetches and stores the dependency lists of any installed release that has
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:154:
+ /// launcher is in offline.
+ #[tracing::instrument(level = "debug", skip(ctx))]
+ pub async fn ensure_cluster_dependencies(cluster_id: i64, ctx: &ContentCtx) -> ContentResult<()> {
+-	let missing = artifact_dao::list_releases_missing_dependencies(&ctx.db, cluster_id).await?;
+-	if missing.is_empty() {
+-		return Ok(());
+-	}
++    let missing = artifact_dao::list_releases_missing_dependencies(&ctx.db, cluster_id).await?;
++    if missing.is_empty() {
++        return Ok(());
++    }
+ 
+-	tracing::debug!(count = missing.len(), "backfilling package dependency lists");
++    tracing::debug!(
++        count = missing.len(),
++        "backfilling package dependency lists"
++    );
+ 
+-	futures_util::stream::iter(missing)
+-		.map(|release| async move {
+-			let Some(provider) = ProviderId::from_repr(release.provider as u8) else {
+-				return;
+-			};
+-			if provider == ProviderId::Local {
+-				return;
+-			}
++    futures_util::stream::iter(missing)
++        .map(|release| async move {
++            let Some(provider) = ProviderId::from_repr(release.provider as u8) else {
++                return;
++            };
++            if provider == ProviderId::Local {
++                return;
++            }
+ 
+-			// Straight to the provider, not through the version cache: the
+-			// cache is filled from the very rows this is here to write, so
+-			// asking it would store "no dependencies" and mark the release
+-			// done.
+-			let version = match fetch_version(provider, &release.project_id, &release.version_id, ctx)
+-				.await
+-			{
+-				Ok(version) => version,
+-				Err(err) => {
+-					tracing::debug!(
+-						project_id = %release.project_id,
+-						version_id = %release.version_id,
+-						%err,
+-						"could not read a version's dependency list"
+-					);
+-					return;
+-				}
+-			};
++            // Straight to the provider, not through the version cache: the
++            // cache is filled from the very rows this is here to write, so
++            // asking it would store "no dependencies" and mark the release
++            // done.
++            let version = match fetch_version(
++                provider,
++                &release.project_id,
++                &release.version_id,
++                ctx,
++            )
++            .await
++            {
++                Ok(version) => version,
++                Err(err) => {
++                    tracing::debug!(
++                        project_id = %release.project_id,
++                        version_id = %release.version_id,
++                        %err,
++                        "could not read a version's dependency list"
++                    );
++                    return;
++                }
++            };
+ 
+-			if let Err(err) =
+-				store_release_dependencies(provider, &release.project_id, &version, ctx).await
+-			{
+-				tracing::warn!(
+-					project_id = %release.project_id,
+-					%err,
+-					"failed to store a version's dependency list"
+-				);
+-			}
+-		})
+-		.buffer_unordered(BACKFILL_CONCURRENCY)
+-		.collect::<Vec<()>>()
+-		.await;
++            if let Err(err) =
++                store_release_dependencies(provider, &release.project_id, &version, ctx).await
++            {
++                tracing::warn!(
++                    project_id = %release.project_id,
++                    %err,
++                    "failed to store a version's dependency list"
++                );
++            }
++        })
++        .buffer_unordered(BACKFILL_CONCURRENCY)
++        .collect::<Vec<()>>()
++        .await;
+ 
+-	Ok(())
++    Ok(())
+ }
+ 
+ async fn fetch_version(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:210:
+-	provider: ProviderId,
+-	project_id: &str,
+-	version_id: &str,
+-	ctx: &ContentCtx,
++    provider: ProviderId,
++    project_id: &str,
++    version_id: &str,
++    ctx: &ContentCtx,
+ ) -> ContentResult<crate::packages::types::VersionDetail> {
+-	ctx.providers
+-		.get(provider)?
+-		.get_version(project_id, version_id, ctx)
+-		.await
++    ctx.providers
++        .get(provider)?
++        .get_version(project_id, version_id, ctx)
++        .await
+ }
+ 
+ /// Every id an installed package answers to.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:222:
+ fn dependency_keys(info: &LinkedArtifactInfo) -> Vec<DependencyKey> {
+-	let Some(provider) = info.provider else {
+-		return Vec::new();
+-	};
++    let Some(provider) = info.provider else {
++        return Vec::new();
++    };
+ 
+-	[info.project_id.clone(), info.version_id.clone()]
+-		.into_iter()
+-		.flatten()
+-		.filter(|id| !id.is_empty())
+-		.map(|id| (provider, id))
+-		.collect()
++    [info.project_id.clone(), info.version_id.clone()]
++        .into_iter()
++        .flatten()
++        .filter(|id| !id.is_empty())
++        .map(|id| (provider, id))
++        .collect()
+ }
+ 
+ /// The keys the walk starts from, and the artifacts that are the target itself
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:236:
+ /// and so must never be reported as depending on it.
+ fn root_keys(
+-	root: &DisableRoot,
+-	linked: &[LinkedArtifactInfo],
+-	keys_by_hash: &HashMap<String, Vec<DependencyKey>>,
++    root: &DisableRoot,
++    linked: &[LinkedArtifactInfo],
++    keys_by_hash: &HashMap<String, Vec<DependencyKey>>,
+ ) -> (Vec<DependencyKey>, HashSet<String>) {
+-	match root {
+-		DisableRoot::Artifact(hash) => (
+-			keys_by_hash.get(hash).cloned().unwrap_or_default(),
+-			HashSet::from([hash.clone()]),
+-		),
+-		DisableRoot::Package(provider, project_id) => {
+-			// A cluster can hold more than one copy of a project; every one of
+-			// them is the target, not a dependent of it.
+-			let own = linked
+-				.iter()
+-				.filter(|info| info.provider == Some(*provider))
+-				.filter(|info| info.project_id.as_deref() == Some(project_id.as_str()))
+-				.map(|info| info.hash.clone())
+-				.collect();
++    match root {
++        DisableRoot::Artifact(hash) => (
++            keys_by_hash.get(hash).cloned().unwrap_or_default(),
++            HashSet::from([hash.clone()]),
++        ),
++        DisableRoot::Package(provider, project_id) => {
++            // A cluster can hold more than one copy of a project; every one of
++            // them is the target, not a dependent of it.
++            let own = linked
++                .iter()
++                .filter(|info| info.provider == Some(*provider))
++                .filter(|info| info.project_id.as_deref() == Some(project_id.as_str()))
++                .map(|info| info.hash.clone())
++                .collect();
+ 
+-			(vec![(*provider, project_id.clone())], own)
+-		}
+-	}
++            (vec![(*provider, project_id.clone())], own)
++        }
++    }
+ }
+ 
+ /// The transitive closure of the reverse graph, in discovery order.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:263:
+ struct Closure {
+-	required: Vec<String>,
+-	optional: Vec<String>,
++    required: Vec<String>,
++    optional: Vec<String>,
+ }
+ 
+ /// Breadth-first over the reverse edges, following required ones only.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:272:
+ /// looping. Providers do publish those: two mods that each declare the other,
+ /// or a chain that closes on itself a few hops out.
+ fn walk(
+-	roots: &[DependencyKey],
+-	root_hashes: &HashSet<String>,
+-	keys_by_hash: &HashMap<String, Vec<DependencyKey>>,
+-	dependents: &HashMap<DependencyKey, Vec<(String, DependencyKind)>>,
++    roots: &[DependencyKey],
++    root_hashes: &HashSet<String>,
++    keys_by_hash: &HashMap<String, Vec<DependencyKey>>,
++    dependents: &HashMap<DependencyKey, Vec<(String, DependencyKind)>>,
+ ) -> Closure {
+-	let mut visited: HashSet<String> = root_hashes.clone();
+-	let mut queued: HashSet<DependencyKey> = roots.iter().cloned().collect();
+-	let mut queue: VecDeque<DependencyKey> = roots.iter().cloned().collect();
++    let mut visited: HashSet<String> = root_hashes.clone();
++    let mut queued: HashSet<DependencyKey> = roots.iter().cloned().collect();
++    let mut queue: VecDeque<DependencyKey> = roots.iter().cloned().collect();
+ 
+-	let mut required = Vec::new();
+-	let mut optional = Vec::new();
+-	let mut optional_seen: HashSet<String> = HashSet::new();
++    let mut required = Vec::new();
++    let mut optional = Vec::new();
++    let mut optional_seen: HashSet<String> = HashSet::new();
+ 
+-	while let Some(key) = queue.pop_front() {
+-		for (hash, kind) in dependents.get(&key).into_iter().flatten() {
+-			match kind {
+-				DependencyKind::Required => {
+-					if !visited.insert(hash.clone()) {
+-						continue;
+-					}
+-					required.push(hash.clone());
++    while let Some(key) = queue.pop_front() {
++        for (hash, kind) in dependents.get(&key).into_iter().flatten() {
++            match kind {
++                DependencyKind::Required => {
++                    if !visited.insert(hash.clone()) {
++                        continue;
++                    }
++                    required.push(hash.clone());
+ 
+-					// Whatever requires this one now goes too.
+-					for next in keys_by_hash.get(hash).into_iter().flatten() {
+-						if queued.insert(next.clone()) {
+-							queue.push_back(next.clone());
+-						}
+-					}
+-				}
+-				// Listed, never followed: a package that only optionally needs
+-				// the target keeps running, so nothing behind it is affected.
+-				DependencyKind::Optional => {
+-					if optional_seen.insert(hash.clone()) {
+-						optional.push(hash.clone());
+-					}
+-				}
+-				DependencyKind::Incompatible | DependencyKind::Embedded => {}
+-			}
+-		}
+-	}
++                    // Whatever requires this one now goes too.
++                    for next in keys_by_hash.get(hash).into_iter().flatten() {
++                        if queued.insert(next.clone()) {
++                            queue.push_back(next.clone());
++                        }
++                    }
++                }
++                // Listed, never followed: a package that only optionally needs
++                // the target keeps running, so nothing behind it is affected.
++                DependencyKind::Optional => {
++                    if optional_seen.insert(hash.clone()) {
++                        optional.push(hash.clone());
++                    }
++                }
++                DependencyKind::Incompatible | DependencyKind::Embedded => {}
++            }
++        }
++    }
+ 
+-	// A package reachable both ways is being disabled, so it belongs in one
+-	// list only — the one that says what happens to it.
+-	optional.retain(|hash| !visited.contains(hash));
++    // A package reachable both ways is being disabled, so it belongs in one
++    // list only — the one that says what happens to it.
++    optional.retain(|hash| !visited.contains(hash));
+ 
+-	Closure { required, optional }
++    Closure { required, optional }
+ }
+ 
+ /// Turns hashes into something worth showing in a modal.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:326:
+ /// release's own display name is the version ("Sodium 0.6.0"), which is why it
+ /// is only the fallback.
+ async fn name_all(
+-	hashes: &[String],
+-	by_hash: &HashMap<&str, &LinkedArtifactInfo>,
+-	ctx: &ContentCtx,
++    hashes: &[String],
++    by_hash: &HashMap<&str, &LinkedArtifactInfo>,
++    ctx: &ContentCtx,
+ ) -> Vec<DependentPackage> {
+-	let mut ids_by_provider: HashMap<ProviderId, Vec<String>> = HashMap::new();
+-	for info in hashes.iter().filter_map(|hash| by_hash.get(hash.as_str())) {
+-		if let (Some(provider), Some(project_id)) = (info.provider, info.project_id.clone()) {
+-			ids_by_provider.entry(provider).or_default().push(project_id);
+-		}
+-	}
++    let mut ids_by_provider: HashMap<ProviderId, Vec<String>> = HashMap::new();
++    for info in hashes.iter().filter_map(|hash| by_hash.get(hash.as_str())) {
++        if let (Some(provider), Some(project_id)) = (info.provider, info.project_id.clone()) {
++            ids_by_provider
++                .entry(provider)
++                .or_default()
++                .push(project_id);
++        }
++    }
+ 
+-	let mut names: HashMap<DependencyKey, String> = HashMap::new();
+-	for (provider, ids) in ids_by_provider {
+-		for (project_id, meta) in read_cached_package_meta(ctx, provider, &ids).await {
+-			if !meta.name.is_empty() {
+-				names.insert((provider, project_id), meta.name);
+-			}
+-		}
+-	}
++    let mut names: HashMap<DependencyKey, String> = HashMap::new();
++    for (provider, ids) in ids_by_provider {
++        for (project_id, meta) in read_cached_package_meta(ctx, provider, &ids).await {
++            if !meta.name.is_empty() {
++                names.insert((provider, project_id), meta.name);
++            }
++        }
++    }
+ 
+-	let mut out: Vec<DependentPackage> = hashes
+-		.iter()
+-		.filter_map(|hash| by_hash.get(hash.as_str()).map(|info| (hash, *info)))
+-		.map(|(hash, info)| {
+-			let cached = info
+-				.provider
+-				.zip(info.project_id.clone())
+-				.and_then(|key| names.get(&key).cloned());
++    let mut out: Vec<DependentPackage> = hashes
++        .iter()
++        .filter_map(|hash| by_hash.get(hash.as_str()).map(|info| (hash, *info)))
++        .map(|(hash, info)| {
++            let cached = info
++                .provider
++                .zip(info.project_id.clone())
++                .and_then(|key| names.get(&key).cloned());
+ 
+-			DependentPackage {
+-				hash: hash.clone(),
+-				name: cached
+-					.or_else(|| info.display_name.clone())
+-					.unwrap_or_else(|| info.file_name.clone()),
+-			}
+-		})
+-		.collect();
++            DependentPackage {
++                hash: hash.clone(),
++                name: cached
++                    .or_else(|| info.display_name.clone())
++                    .unwrap_or_else(|| info.file_name.clone()),
++            }
++        })
++        .collect();
+ 
+-	// Discovery order is breadth-first from the target, which means nothing to
+-	// someone reading a list.
+-	out.sort_by_key(|dep| dep.name.to_lowercase());
+-	out
++    // Discovery order is breadth-first from the target, which means nothing to
++    // someone reading a list.
++    out.sort_by_key(|dep| dep.name.to_lowercase());
++    out
+ }
+ 
+ #[cfg(test)]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\dependents.rs:374:
+ mod tests {
+-	use super::*;
++    use super::*;
+ 
+-	fn key(id: &str) -> DependencyKey {
+-		(ProviderId::Modrinth, id.to_string())
+-	}
++    fn key(id: &str) -> DependencyKey {
++        (ProviderId::Modrinth, id.to_string())
++    }
+ 
+-	/// `(dependent, target, kind)` triples, as they come out of the database.
+-	fn graph(
+-		edges: &[(&str, &str, DependencyKind)],
+-	) -> (
+-		HashMap<String, Vec<DependencyKey>>,
+-		HashMap<DependencyKey, Vec<(String, DependencyKind)>>,
+-	) {
+-		let mut keys_by_hash: HashMap<String, Vec<DependencyKey>> = HashMap::new();
+-		let mut dependents: HashMap<DependencyKey, Vec<(String, DependencyKind)>> = HashMap::new();
++    /// `(dependent, target, kind)` triples, as they come out of the database.
++    fn graph(
++        edges: &[(&str, &str, DependencyKind)],
++    ) -> (
++        HashMap<String, Vec<DependencyKey>>,
++        HashMap<DependencyKey, Vec<(String, DependencyKind)>>,
++    ) {
++        let mut keys_by_hash: HashMap<String, Vec<DependencyKey>> = HashMap::new();
++        let mut dependents: HashMap<DependencyKey, Vec<(String, DependencyKind)>> = HashMap::new();
+ 
+-		for (dependent, target, kind) in edges {
+-			keys_by_hash
+-				.entry((*dependent).to_string())
+-				.or_insert_with(|| vec![key(dependent)]);
+-			keys_by_hash
+-				.entry((*target).to_string())
+-				.or_insert_with(|| vec![key(target)]);
+-			dependents
+-				.entry(key(target))
+-				.or_default()
+-				.push(((*dependent).to_string(), *kind));
+-		}
++        for (dependent, target, kind) in edges {
++            keys_by_hash
++                .entry((*dependent).to_string())
++                .or_insert_with(|| vec![key(dependent)]);
++            keys_by_hash
++                .entry((*target).to_string())
++                .or_insert_with(|| vec![key(target)]);
++            dependents
++                .entry(key(target))
++                .or_default()
++                .push(((*dependent).to_string(), *kind));
++        }
+ 
+-		(keys_by_hash, dependents)
+-	}
++        (keys_by_hash, dependents)
++    }
+ 
+-	fn closure(root: &str, edges: &[(&str, &str, DependencyKind)]) -> (Vec<String>, Vec<String>) {
+-		let (keys_by_hash, dependents) = graph(edges);
+-		let result = walk(
+-			&[key(root)],
+-			&HashSet::from([root.to_string()]),
+-			&keys_by_hash,
+-			&dependents,
+-		);
++    fn closure(root: &str, edges: &[(&str, &str, DependencyKind)]) -> (Vec<String>, Vec<String>) {
++        let (keys_by_hash, dependents) = graph(edges);
++        let result = walk(
++            &[key(root)],
++            &HashSet::from([root.to_string()]),
++            &keys_by_hash,
++            &dependents,
++        );
+ 
+-		(result.required, result.optional)
+-	}
++        (result.required, result.optional)
++    }
+ 
+-	#[test]
+-	fn a_required_dependency_takes_its_dependents_with_it() {
+-		let (required, optional) = closure("api", &[("sodium", "api", DependencyKind::Required)]);
++    #[test]
++    fn a_required_dependency_takes_its_dependents_with_it() {
++        let (required, optional) = closure("api", &[("sodium", "api", DependencyKind::Required)]);
+ 
+-		assert_eq!(required, ["sodium"]);
+-		assert!(optional.is_empty());
+-	}
++        assert_eq!(required, ["sodium"]);
++        assert!(optional.is_empty());
++    }
+ 
+-	#[test]
+-	fn the_closure_is_transitive() {
+-		// c needs b needs a: disabling a has to reach c, not stop at b.
+-		let (required, _) = closure(
+-			"a",
+-			&[
+-				("b", "a", DependencyKind::Required),
+-				("c", "b", DependencyKind::Required),
+-			],
+-		);
++    #[test]
++    fn the_closure_is_transitive() {
++        // c needs b needs a: disabling a has to reach c, not stop at b.
++        let (required, _) = closure(
++            "a",
++            &[
++                ("b", "a", DependencyKind::Required),
++                ("c", "b", DependencyKind::Required),
++            ],
++        );
+ 
+-		assert_eq!(required, ["b", "c"]);
+-	}
++        assert_eq!(required, ["b", "c"]);
++    }
+ 
+-	#[test]
+-	fn a_cycle_terminates() {
+-		// Two mods that each require the other, plus a third hanging off them.
+-		let (required, _) = closure(
+-			"a",
+-			&[
+-				("b", "a", DependencyKind::Required),
+-				("a", "b", DependencyKind::Required),
+-				("c", "b", DependencyKind::Required),
+-			],
+-		);
++    #[test]
++    fn a_cycle_terminates() {
++        // Two mods that each require the other, plus a third hanging off them.
++        let (required, _) = closure(
++            "a",
++            &[
++                ("b", "a", DependencyKind::Required),
++                ("a", "b", DependencyKind::Required),
++                ("c", "b", DependencyKind::Required),
++            ],
++        );
+ 
+-		assert_eq!(required, ["b", "c"], "the target itself is never a dependent");
+-	}
++        assert_eq!(
++            required,
++            ["b", "c"],
++            "the target itself is never a dependent"
++        );
++    }
+ 
+-	#[test]
+-	fn several_roots_are_never_each_others_dependents() {
+-		let (keys_by_hash, dependents) = graph(&[
+-			("b", "a", DependencyKind::Required),
+-			("c", "b", DependencyKind::Required),
+-			("d", "a", DependencyKind::Required),
+-		]);
+-		let result = walk(
+-			&[key("a"), key("b")],
+-			&HashSet::from(["a".to_string(), "b".to_string()]),
+-			&keys_by_hash,
+-			&dependents,
+-		);
++    #[test]
++    fn several_roots_are_never_each_others_dependents() {
++        let (keys_by_hash, dependents) = graph(&[
++            ("b", "a", DependencyKind::Required),
++            ("c", "b", DependencyKind::Required),
++            ("d", "a", DependencyKind::Required),
++        ]);
++        let result = walk(
++            &[key("a"), key("b")],
++            &HashSet::from(["a".to_string(), "b".to_string()]),
++            &keys_by_hash,
++            &dependents,
++        );
+ 
+-		assert_eq!(result.required, ["d", "c"]);
+-	}
++        assert_eq!(result.required, ["d", "c"]);
++    }
+ 
+-	#[test]
+-	fn an_optional_dependent_is_reported_but_not_followed() {
+-		let (required, optional) = closure(
+-			"a",
+-			&[
+-				("b", "a", DependencyKind::Optional),
+-				("c", "b", DependencyKind::Required),
+-			],
+-		);
++    #[test]
++    fn an_optional_dependent_is_reported_but_not_followed() {
++        let (required, optional) = closure(
++            "a",
++            &[
++                ("b", "a", DependencyKind::Optional),
++                ("c", "b", DependencyKind::Required),
++            ],
++        );
+ 
+-		assert!(required.is_empty(), "an optional dependency is not a reason to disable");
+-		assert_eq!(optional, ["b"]);
+-		// c only breaks if b goes, and b is staying.
+-	}
++        assert!(
++            required.is_empty(),
++            "an optional dependency is not a reason to disable"
++        );
++        assert_eq!(optional, ["b"]);
++        // c only breaks if b goes, and b is staying.
++    }
+ 
+-	#[test]
+-	fn a_package_needed_both_ways_is_only_disabled() {
+-		let (required, optional) = closure(
+-			"a",
+-			&[
+-				("b", "a", DependencyKind::Required),
+-				("c", "a", DependencyKind::Optional),
+-				("c", "b", DependencyKind::Required),
+-			],
+-		);
++    #[test]
++    fn a_package_needed_both_ways_is_only_disabled() {
++        let (required, optional) = closure(
++            "a",
++            &[
++                ("b", "a", DependencyKind::Required),
++                ("c", "a", DependencyKind::Optional),
++                ("c", "b", DependencyKind::Required),
++            ],
++        );
+ 
+-		assert_eq!(required, ["b", "c"]);
+-		assert!(
+-			optional.is_empty(),
+-			"a package that is going down must not also be listed as unaffected"
+-		);
+-	}
++        assert_eq!(required, ["b", "c"]);
++        assert!(
++            optional.is_empty(),
++            "a package that is going down must not also be listed as unaffected"
++        );
++    }
+ 
+-	#[test]
+-	fn incompatible_and_embedded_relations_are_ignored() {
+-		let (required, optional) = closure(
+-			"a",
+-			&[
+-				("b", "a", DependencyKind::Incompatible),
+-				("c", "a", DependencyKind::Embedded),
+-			],
+-		);
++    #[test]
++    fn incompatible_and_embedded_relations_are_ignored() {
++        let (required, optional) = closure(
++            "a",
++            &[
++                ("b", "a", DependencyKind::Incompatible),
++                ("c", "a", DependencyKind::Embedded),
++            ],
++        );
+ 
+-		assert!(required.is_empty());
+-		assert!(optional.is_empty());
+-	}
++        assert!(required.is_empty());
++        assert!(optional.is_empty());
++    }
+ 
+-	#[test]
+-	fn a_package_reached_by_two_paths_is_listed_once() {
+-		let (required, _) = closure(
+-			"a",
+-			&[
+-				("b", "a", DependencyKind::Required),
+-				("c", "a", DependencyKind::Required),
+-				("d", "b", DependencyKind::Required),
+-				("d", "c", DependencyKind::Required),
+-			],
+-		);
++    #[test]
++    fn a_package_reached_by_two_paths_is_listed_once() {
++        let (required, _) = closure(
++            "a",
++            &[
++                ("b", "a", DependencyKind::Required),
++                ("c", "a", DependencyKind::Required),
++                ("d", "b", DependencyKind::Required),
++                ("d", "c", DependencyKind::Required),
++            ],
++        );
+ 
+-		assert_eq!(required, ["b", "c", "d"]);
+-	}
++        assert_eq!(required, ["b", "c", "d"]);
++    }
+ 
+-	#[test]
+-	fn a_version_pinned_dependency_still_matches() {
+-		// Modrinth may name only the version; the package answers to both ids,
+-		// so the edge has to find it either way.
+-		let mut keys_by_hash = HashMap::new();
+-		keys_by_hash.insert(
+-			"lib".to_string(),
+-			vec![key("lib-project"), key("lib-version")],
+-		);
+-		keys_by_hash.insert("mod".to_string(), vec![key("mod-project")]);
++    #[test]
++    fn a_version_pinned_dependency_still_matches() {
++        // Modrinth may name only the version; the package answers to both ids,
++        // so the edge has to find it either way.
++        let mut keys_by_hash = HashMap::new();
++        keys_by_hash.insert(
++            "lib".to_string(),
++            vec![key("lib-project"), key("lib-version")],
++        );
++        keys_by_hash.insert("mod".to_string(), vec![key("mod-project")]);
+ 
+-		let mut dependents = HashMap::new();
+-		dependents.insert(
+-			key("lib-version"),
+-			vec![("mod".to_string(), DependencyKind::Required)],
+-		);
++        let mut dependents = HashMap::new();
++        dependents.insert(
++            key("lib-version"),
++            vec![("mod".to_string(), DependencyKind::Required)],
++        );
+ 
+-		let result = walk(
+-			&[key("lib-project"), key("lib-version")],
+-			&HashSet::from(["lib".to_string()]),
+-			&keys_by_hash,
+-			&dependents,
+-		);
++        let result = walk(
++            &[key("lib-project"), key("lib-version")],
++            &HashSet::from(["lib".to_string()]),
++            &keys_by_hash,
++            &dependents,
++        );
+ 
+-		assert_eq!(result.required, ["mod"]);
+-	}
++        assert_eq!(result.required, ["mod"]);
++    }
+ }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\local_manifest.rs:933:
+         assert_eq!(fabric.mod_id.as_deref(), Some("sodium-extra"));
+         assert_eq!(fabric.version.as_deref(), Some("0.9.4+mc26.2"));
+ 
+-        let forge = parse_forge(
+-            "[[mods]]\nmodId = \"jei\"\nversion = \"${file.jarVersion}\"\n",
+-        )
+-        .expect("forge");
++        let forge = parse_forge("[[mods]]\nmodId = \"jei\"\nversion = \"${file.jarVersion}\"\n")
++            .expect("forge");
+         assert_eq!(forge.mod_id.as_deref(), Some("jei"));
+         assert_eq!(forge.version, None);
+     }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\metadata_cache.rs:133:
+         return None;
+     }
+ 
+-    let dependencies = artifact_dao::list_release_dependencies(
+-        &ctx.db,
+-        provider as i64,
+-        project_id,
+-        version_id,
+-    )
+-    .await
+-    .unwrap_or_default()
+-    .into_iter()
+-    .filter_map(|row| {
+-        Some(VersionDependency {
+-            project_id: (!row.dependency_project_id.is_empty())
+-                .then_some(row.dependency_project_id),
+-            version_id: (!row.dependency_version_id.is_empty())
+-                .then_some(row.dependency_version_id),
+-            kind: DependencyKind::parse(&row.kind)?,
+-        })
+-    })
+-    .collect();
++    let dependencies =
++        artifact_dao::list_release_dependencies(&ctx.db, provider as i64, project_id, version_id)
++            .await
++            .unwrap_or_default()
++            .into_iter()
++            .filter_map(|row| {
++                Some(VersionDependency {
++                    project_id: (!row.dependency_project_id.is_empty())
++                        .then_some(row.dependency_project_id),
++                    version_id: (!row.dependency_version_id.is_empty())
++                        .then_some(row.dependency_version_id),
++                    kind: DependencyKind::parse(&row.kind)?,
++                })
++            })
++            .collect();
+ 
+     let game_versions: Vec<String> = serde_json::from_str(&release.mc_versions).unwrap_or_default();
+     let loaders: Vec<GameLoader> = serde_json::from_str(&release.mc_loaders).unwrap_or_default();
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\mod.rs:29:
+     DependencyResolution, ModInstallTarget, ResolvedDependency, artifact_mod_id,
+     find_mod_for_cluster, pick_version, resolve_required, resolves_dependencies,
+ };
++pub use dependents::{
++    DependentPackage, DisableImpact, DisableRoot, disable_impact, ensure_cluster_dependencies,
++};
+ pub use error::{PackageError, PackageResult};
+ pub use file_identity::{FileIdentity, curseforge_fingerprint};
+ pub use local_manifest::{
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content\src\packages\mod.rs:38:
+ pub use metadata_cache::{
+     CachedPackageMeta, cached_project_detail, fetch_package_meta, get_version_cached,
+     read_cached_package_meta,
+-};
+-pub use dependents::{
+-    DependentPackage, DisableImpact, DisableRoot, disable_impact, ensure_cluster_dependencies,
+ };
+ pub use oneclient_common::domain::{ContentType, GameLoader, HashAlgorithm, ProviderId};
+ pub use provider::{PackageProvider, PackageProviderRegistry};
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\examples\import_launcher.rs:47:
+             );
+ 
+             let choices = oneclient_core::ImportChoices::default();
+-            let report = match oneclient_core::import_external_instance(
+-                &state, instance, &choices, None,
+-            )
+-            .await
+-            {
++            let report =
++                match oneclient_core::import_external_instance(&state, instance, &choices, None)
++                    .await
++                {
+                     Ok(report) => report,
+                     Err(err) => {
+                         println!("    import failed: {err}");
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\bisect\mod.rs:379:
+     )
+     .await
+     .unwrap_or_else(|_| {
+-        tracing::warn!(cluster_id, "reading the listed mod dependencies took too long");
++        tracing::warn!(
++            cluster_id,
++            "reading the listed mod dependencies took too long"
++        );
+         Vec::new()
+     });
+     if !listed.is_empty()
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\clusters\modpack.rs:5:
+ use oneclient_cluster::{Cluster, ClusterKind, ClusterUpdate, CreateClusterOptions, DirTarget};
+ use oneclient_common::domain::{GameLoader, ProviderId};
+ use oneclient_common::patch::Patch;
+-use oneclient_content::{ContentCtx, ContentError};
+ use oneclient_content::modpacks::{self, ModpackInstallReport, ModpackManifest, ModpackRelease};
+ use oneclient_content::packages::store::artifact_absolute_path;
+ use oneclient_content::packages::{
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\clusters\modpack.rs:12:
+     PackageStore, ProjectDetail, fetch_modpack_explanation, load_bad_modpacks,
+ };
++use oneclient_content::{ContentCtx, ContentError};
+ use oneclient_db::dao::artifact::get_artifact_by_hash;
+ use oneclient_events::GroupedProgressSession;
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\clusters\modpack_import.rs:100:
+ 
+     #[must_use]
+     pub fn target_bundle_name(&self, existing: ExistingPack) -> &str {
+-        if existing == ExistingPack::KeepBoth && self.previous.is_some() && self.existing().is_some()
++        if existing == ExistingPack::KeepBoth
++            && self.previous.is_some()
++            && self.existing().is_some()
+         {
+             &self.separate_bundle_name
+         } else {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\clusters\modpack_import.rs:279:
+                 match remove_pack(state, &cluster, bundle_name, &content).await {
+                     Ok(failed) if failed.is_empty() => {}
+                     Ok(failed) => {
+-                        tracing::warn!(failed = failed.len(), "could not undo every file of a failed import");
++                        tracing::warn!(
++                            failed = failed.len(),
++                            "could not undo every file of a failed import"
++                        );
+                     }
+                     Err(undo) => {
+                         tracing::warn!(error = %undo, "could not undo a failed import");
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\game\diagnosis.rs:18:
+ 
+ #[derive(Debug, Clone, PartialEq, Eq)]
+ pub enum CrashDiagnosis {
+-    CorruptArchive { file: Option<String> },
++    CorruptArchive {
++        file: Option<String>,
++    },
+     OutOfMemory,
+     UnsupportedJava,
+-    ModLoadFailure { problems: Vec<ModProblem> },
++    ModLoadFailure {
++        problems: Vec<ModProblem>,
++    },
+     ModLinkage,
+     GraphicsDriver,
+-    NativeCrash { frame: Option<String> },
++    NativeCrash {
++        frame: Option<String>,
++    },
+     /// Minecraft's own shutdown watchdog gave up waiting for the game to close
+     /// and turned a slow shutdown into a crash report
+     ShutdownTimeout,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\game\diagnosis.rs:168:
+ const PROBLEMATIC_FRAME_MARKER: &str = "Problematic frame:";
+ 
+ /// The watchdog writes both of these into the report it saves
+-const SHUTDOWN_WATCHDOG_MARKERS: [&str; 2] = [
+-    "ClientShutdownWatchdog",
+-    "Client watchdog shutdown details",
+-];
++const SHUTDOWN_WATCHDOG_MARKERS: [&str; 2] =
++    ["ClientShutdownWatchdog", "Client watchdog shutdown details"];
+ 
+ const GRAPHICS_MARKERS: [&str; 3] = [
+     "org.lwjgl.LWJGLException: Pixel format not accelerated",
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\game\launch.rs:315:
+     // Stats every library and the asset tree, the same work `plan_downloads`
+     // already keeps off the runtime threads. `block_in_place` because
+     // `VersionInfo` is not `Clone` and the sweep only reads it
+-    let missing = tokio::task::block_in_place(|| {
+-        game_files_missing(&version_info, &java.os_arch, updated)
+-    });
++    let missing =
++        tokio::task::block_in_place(|| game_files_missing(&version_info, &java.os_arch, updated));
+     match missing {
+         Ok(true) => {
+             tracing::info!(cluster_id, "missing game files; repairing");
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\game\tail.rs:313:
+         let tail = spawn_log_tail(7, path.clone(), h.events.clone(), None, CrashWatch::new());
+         tail.stop().await;
+ 
+-        assert_eq!(h.drain().last().map(String::as_str), Some("[12:00:01] after"));
++        assert_eq!(
++            h.drain().last().map(String::as_str),
++            Some("[12:00:01] after")
++        );
+     }
+ }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\src\settings\data_dir.rs:66:
+ }
+ 
+ pub fn default_path() -> Result<PathBuf, String> {
+-    paths::config_dir()
+-        .map(Path::to_path_buf)
+-        .map_err(|err| format!("Couldn't work out where Badlion Launcher keeps its settings: {err}"))
++    paths::config_dir().map(Path::to_path_buf).map_err(|err| {
++        format!("Couldn't work out where Badlion Launcher keeps its settings: {err}")
++    })
+ }
+ 
+ #[must_use]
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\tests\bundle_updates.rs:2:
+ use std::sync::Arc;
+ 
+ use oneclient_common::domain::{ContentType, GameLoader, ProviderId};
++use oneclient_content::ContentCtx;
+ use oneclient_content::bundles::{
+     BundleFile, BundleFileKind, BundleFileType, BundleManifest, check_bundle_updates,
+     get_bundles_with_update_status, install_cluster_bundles, on_user_disable_artifact,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core\tests\bundle_updates.rs:8:
+     on_user_remove_artifact, set_bundle_package_enabled,
+ };
+-use oneclient_content::ContentCtx;
+ use oneclient_core::LauncherState;
+ use oneclient_core::clusters::CreateClusterOptions;
+ use oneclient_db::dao::{
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:356:
+ /// would keep reporting a package as needed by something that no longer needs
+ /// it. Empty `dependencies` is meaningful and still marks the release synced.
+ pub async fn replace_release_dependencies(
+-	pool: &SqlitePool,
+-	provider_id: i64,
+-	project_id: &str,
+-	version_id: &str,
+-	dependencies: &[(String, String, String)],
++    pool: &SqlitePool,
++    provider_id: i64,
++    project_id: &str,
++    version_id: &str,
++    dependencies: &[(String, String, String)],
+ ) -> Result<(), sqlx::Error> {
+-	let mut tx = pool.begin().await?;
++    let mut tx = pool.begin().await?;
+ 
+-	sqlx::query!(
+-		r#"
++    sqlx::query!(
++        r#"
+ 		DELETE FROM provider_release_dependencies
+ 		WHERE provider = ? AND project_id = ? AND version_id = ?
+ 		"#,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:372:
+-		provider_id,
+-		project_id,
+-		version_id
+-	)
+-	.execute(&mut *tx)
+-	.await?;
++        provider_id,
++        project_id,
++        version_id
++    )
++    .execute(&mut *tx)
++    .await?;
+ 
+-	for (dependency_project_id, dependency_version_id, kind) in dependencies {
+-		sqlx::query!(
+-			r#"
++    for (dependency_project_id, dependency_version_id, kind) in dependencies {
++        sqlx::query!(
++            r#"
+ 			INSERT INTO provider_release_dependencies (
+ 				provider, project_id, version_id,
+ 				dependency_project_id, dependency_version_id, kind
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:387:
+ 			ON CONFLICT(provider, project_id, version_id, dependency_project_id, dependency_version_id)
+ 			DO UPDATE SET kind = excluded.kind
+ 			"#,
+-			provider_id,
+-			project_id,
+-			version_id,
+-			dependency_project_id,
+-			dependency_version_id,
+-			kind
+-		)
+-		.execute(&mut *tx)
+-		.await?;
+-	}
++            provider_id,
++            project_id,
++            version_id,
++            dependency_project_id,
++            dependency_version_id,
++            kind
++        )
++        .execute(&mut *tx)
++        .await?;
++    }
+ 
+-	sqlx::query!(
+-		r#"
++    sqlx::query!(
++        r#"
+ 		UPDATE provider_releases
+ 		SET dependencies_synced_at = datetime('now')
+ 		WHERE provider = ? AND project_id = ? AND version_id = ?
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:406:
+ 		"#,
+-		provider_id,
+-		project_id,
+-		version_id
+-	)
+-	.execute(&mut *tx)
+-	.await?;
++        provider_id,
++        project_id,
++        version_id
++    )
++    .execute(&mut *tx)
++    .await?;
+ 
+-	tx.commit().await
++    tx.commit().await
+ }
+ 
+ pub async fn list_release_dependencies(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:418:
+-	pool: &SqlitePool,
+-	provider_id: i64,
+-	project_id: &str,
+-	version_id: &str,
++    pool: &SqlitePool,
++    provider_id: i64,
++    project_id: &str,
++    version_id: &str,
+ ) -> Result<Vec<ReleaseDependencyRow>, sqlx::Error> {
+-	sqlx::query_as!(
+-		ReleaseDependencyRow,
+-		r#"
++    sqlx::query_as!(
++        ReleaseDependencyRow,
++        r#"
+ 		SELECT dependency_project_id, dependency_version_id, kind
+ 		FROM provider_release_dependencies
+ 		WHERE provider = ? AND project_id = ? AND version_id = ?
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:429:
+ 		"#,
+-		provider_id,
+-		project_id,
+-		version_id
+-	)
+-	.fetch_all(pool)
+-	.await
++        provider_id,
++        project_id,
++        version_id
++    )
++    .fetch_all(pool)
++    .await
+ }
+ 
+ /// Every dependency declared by an artifact this cluster has installed.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:440:
+ /// One query for the whole cluster: the reverse graph is only useful whole, and
+ /// walking it one package at a time would be a round trip per hop.
+ pub async fn list_cluster_dependency_edges(
+-	pool: &SqlitePool,
+-	cluster_id: i64,
++    pool: &SqlitePool,
++    cluster_id: i64,
+ ) -> Result<Vec<ClusterDependencyEdgeRow>, sqlx::Error> {
+-	sqlx::query_as!(
+-		ClusterDependencyEdgeRow,
+-		r#"
++    sqlx::query_as!(
++        ClusterDependencyEdgeRow,
++        r#"
+ 		SELECT
+ 			ca.hash,
+ 			pr.provider as "provider!: i64",
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:460:
+ 			AND prd.version_id = pr.version_id
+ 		WHERE ca.cluster_id = ?
+ 		"#,
+-		cluster_id
+-	)
+-	.fetch_all(pool)
+-	.await
++        cluster_id
++    )
++    .fetch_all(pool)
++    .await
+ }
+ 
+ /// The cluster's releases whose dependency list has never been recorded.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:471:
+ /// Everything installed before the dependency table existed lands here, which
+ /// is what the backfill walks.
+ pub async fn list_releases_missing_dependencies(
+-	pool: &SqlitePool,
+-	cluster_id: i64,
++    pool: &SqlitePool,
++    cluster_id: i64,
+ ) -> Result<Vec<UnsyncedReleaseRow>, sqlx::Error> {
+-	sqlx::query_as!(
+-		UnsyncedReleaseRow,
+-		r#"
++    sqlx::query_as!(
++        UnsyncedReleaseRow,
++        r#"
+ 		SELECT DISTINCT
+ 			pr.provider as "provider!: i64",
+ 			pr.project_id,
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:485:
+ 		JOIN provider_releases pr ON pr.hash = ca.hash
+ 		WHERE ca.cluster_id = ? AND pr.dependencies_synced_at IS NULL
+ 		"#,
+-		cluster_id
+-	)
+-	.fetch_all(pool)
+-	.await
++        cluster_id
++    )
++    .fetch_all(pool)
++    .await
+ }
+ 
+ /// Switches off a set of the cluster's artifacts, and records the matching
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:505:
+ /// transaction that turns it off. `overrides` carries the rows that have no
+ /// artifact of their own, i.e. a bundle package the cluster has not installed.
+ pub async fn disable_cluster_artifacts(
+-	pool: &SqlitePool,
+-	cluster_id: i64,
+-	hashes: &[String],
+-	overrides: &[(String, String)],
++    pool: &SqlitePool,
++    cluster_id: i64,
++    hashes: &[String],
++    overrides: &[(String, String)],
+ ) -> Result<Vec<ClusterArtifactRow>, sqlx::Error> {
+-	let mut tx = pool.begin().await?;
+-	let mut updated = Vec::with_capacity(hashes.len());
++    let mut tx = pool.begin().await?;
++    let mut updated = Vec::with_capacity(hashes.len());
+ 
+-	for hash in hashes {
+-		let Some(row) = sqlx::query!(
+-			r#"
++    for hash in hashes {
++        let Some(row) = sqlx::query!(
++            r#"
+ 			SELECT cluster_file_name, bundle_name, package_id
+ 			FROM cluster_artifacts
+ 			WHERE cluster_id = ? AND hash = ?
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:522:
+ 			"#,
+-			cluster_id,
+-			hash
+-		)
+-		.fetch_optional(&mut *tx)
+-		.await?
+-		else {
+-			continue;
+-		};
++            cluster_id,
++            hash
++        )
++        .fetch_optional(&mut *tx)
++        .await?
++        else {
++            continue;
++        };
+ 
+-		// The suffix is how a disabled file used to be marked in the game
+-		// folder; the flag is authoritative now, so the stored name is kept
+-		// clean either way.
+-		let file_name = row.cluster_file_name.trim_end_matches(".disabled").to_string();
++        // The suffix is how a disabled file used to be marked in the game
++        // folder; the flag is authoritative now, so the stored name is kept
++        // clean either way.
++        let file_name = row
++            .cluster_file_name
++            .trim_end_matches(".disabled")
++            .to_string();
+ 
+-		updated.push(
+-			sqlx::query_as!(
+-				ClusterArtifactRow,
+-				r#"
++        updated.push(
++            sqlx::query_as!(
++                ClusterArtifactRow,
++                r#"
+ 				UPDATE cluster_artifacts
+ 				SET cluster_file_name = ?, enabled = 0
+ 				WHERE cluster_id = ? AND hash = ?
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:544:
+ 				RETURNING cluster_id, hash, cluster_file_name, enabled, seen_status
+ 				"#,
+-				file_name,
+-				cluster_id,
+-				hash
+-			)
+-			.fetch_one(&mut *tx)
+-			.await?,
+-		);
++                file_name,
++                cluster_id,
++                hash
++            )
++            .fetch_one(&mut *tx)
++            .await?,
++        );
+ 
+-		if let (Some(bundle_name), Some(package_id)) = (row.bundle_name, row.package_id) {
+-			save_override_tx(&mut tx, cluster_id, &bundle_name, &package_id).await?;
+-		}
+-	}
++        if let (Some(bundle_name), Some(package_id)) = (row.bundle_name, row.package_id) {
++            save_override_tx(&mut tx, cluster_id, &bundle_name, &package_id).await?;
++        }
++    }
+ 
+-	for (bundle_name, package_id) in overrides {
+-		save_override_tx(&mut tx, cluster_id, bundle_name, package_id).await?;
+-	}
++    for (bundle_name, package_id) in overrides {
++        save_override_tx(&mut tx, cluster_id, bundle_name, package_id).await?;
++    }
+ 
+-	tx.commit().await?;
+-	Ok(updated)
++    tx.commit().await?;
++    Ok(updated)
+ }
+ 
+ async fn save_override_tx(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:568:
+-	tx: &mut sqlx::Transaction<'_, sqlx::Sqlite>,
+-	cluster_id: i64,
+-	bundle_name: &str,
+-	package_id: &str,
++    tx: &mut sqlx::Transaction<'_, sqlx::Sqlite>,
++    cluster_id: i64,
++    bundle_name: &str,
++    package_id: &str,
+ ) -> Result<(), sqlx::Error> {
+-	let override_type = OverrideType::Disabled.as_str();
+-	sqlx::query!(
+-		r#"
++    let override_type = OverrideType::Disabled.as_str();
++    sqlx::query!(
++        r#"
+ 		INSERT INTO cluster_bundle_overrides (cluster_id, bundle_name, package_id, override_type)
+ 		VALUES (?, ?, ?, ?)
+ 		ON CONFLICT(cluster_id, bundle_name, package_id) DO UPDATE SET
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\dao\artifact.rs:579:
+ 			override_type = excluded.override_type
+ 		"#,
+-		cluster_id,
+-		bundle_name,
+-		package_id,
+-		override_type
+-	)
+-	.execute(&mut **tx)
+-	.await?;
+-	Ok(())
++        cluster_id,
++        bundle_name,
++        package_id,
++        override_type
++    )
++    .execute(&mut **tx)
++    .await?;
++    Ok(())
+ }
+ 
+ pub async fn link_cluster_artifact(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\models\artifact.rs:93:
+ /// Either id may be empty: the providers pin a project, a version, or both.
+ #[derive(Debug, Clone, FromRow)]
+ pub struct ReleaseDependencyRow {
+-	pub dependency_project_id: String,
+-	pub dependency_version_id: String,
+-	pub kind: String,
++    pub dependency_project_id: String,
++    pub dependency_version_id: String,
++    pub kind: String,
+ }
+ 
+ /// A dependency declared by an artifact the cluster has installed.
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\models\artifact.rs:104:
+ /// `dependency_project_id` — so a caller after the reverse graph inverts it.
+ #[derive(Debug, Clone, FromRow)]
+ pub struct ClusterDependencyEdgeRow {
+-	/// The installed artifact that declares the dependency.
+-	pub hash: String,
+-	pub provider: i64,
+-	pub dependency_project_id: String,
+-	pub dependency_version_id: String,
+-	pub kind: String,
++    /// The installed artifact that declares the dependency.
++    pub hash: String,
++    pub provider: i64,
++    pub dependency_project_id: String,
++    pub dependency_version_id: String,
++    pub kind: String,
+ }
+ 
+ /// A release the cluster has installed whose dependency list was never
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db\src\models\artifact.rs:116:
+ /// recorded.
+ #[derive(Debug, Clone, FromRow)]
+ pub struct UnsyncedReleaseRow {
+-	pub provider: i64,
+-	pub project_id: String,
+-	pub version_id: String,
++    pub provider: i64,
++    pub project_id: String,
++    pub version_id: String,
+ }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net\src\config.rs:52:
+         self
+     }
+ 
+-	#[must_use]
+-	pub fn modrinth_headers(&self) -> Vec<(String, String)> {
+-		match &self.modrinth_api_key {
+-			Some(token) => vec![("Authorization".to_string(), token.clone())],
+-			None => Vec::new(),
+-		}
+-	}
++    #[must_use]
++    pub fn modrinth_headers(&self) -> Vec<(String, String)> {
++        match &self.modrinth_api_key {
++            Some(token) => vec![("Authorization".to_string(), token.clone())],
++            None => Vec::new(),
++        }
++    }
+ 
+-	/// Whether `url` targets a host the user explicitly configured as the
+-	/// custom API endpoint or meta URL base.
+-	#[must_use]
+-	pub fn allows_host(&self, url: &reqwest::Url) -> bool {
+-		let Some(host) = url.host_str() else {
+-			return false;
+-		};
+-		let port = url.port_or_known_default();
++    /// Whether `url` targets a host the user explicitly configured as the
++    /// custom API endpoint or meta URL base.
++    #[must_use]
++    pub fn allows_host(&self, url: &reqwest::Url) -> bool {
++        let Some(host) = url.host_str() else {
++            return false;
++        };
++        let port = url.port_or_known_default();
+ 
+-		[
+-			self.metadata_api_url.as_str(),
+-			self.meta_url_base.as_str(),
+-			self.plus_api_url.as_str(),
+-		]
+-			.into_iter()
+-			.filter_map(|base| base.parse::<reqwest::Url>().ok())
+-			.any(|base| {
+-				base.host_str() == Some(host) && base.port_or_known_default() == port
+-			})
+-	}
++        [
++            self.metadata_api_url.as_str(),
++            self.meta_url_base.as_str(),
++            self.plus_api_url.as_str(),
++        ]
++        .into_iter()
++        .filter_map(|base| base.parse::<reqwest::Url>().ok())
++        .any(|base| base.host_str() == Some(host) && base.port_or_known_default() == port)
++    }
+ }
+ 
+ fn non_empty(value: Option<&str>) -> Option<String> {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net\src\config.rs:95:
+ 
+     #[test]
+     fn blank_overrides_fall_back_to_defaults() {
+-        let config = NetConfig::default().with_overrides(Some("   "), Some(""), None, None, Some(" "));
++        let config =
++            NetConfig::default().with_overrides(Some("   "), Some(""), None, None, Some(" "));
+ 
+         assert_eq!(config.curseforge_api_key, constants::CURSEFORGE_API_KEY);
+         assert_eq!(config.modrinth_api_key, None);
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net\src\config.rs:126:
+             None,
+         );
+ 
+-        assert_eq!(config.curseforge_api_key, "key"); 
++        assert_eq!(config.curseforge_api_key, "key");
+         assert_eq!(
+-          config.modrinth_headers(),
+-          vec![("Authorization".to_string(), "token".to_string())]
++            config.modrinth_headers(),
++            vec![("Authorization".to_string(), "token".to_string())]
+         );
+         assert_eq!(config.metadata_api_url, "https://a");
+-	  }
++    }
+ 
+     #[test]
+     fn plus_url_override_applies_only_to_plus() {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net\src\config.rs:155:
+ 
+     #[test]
+     fn allows_host_matches_a_configured_local_endpoint() {
+-        let config = NetConfig::default().with_overrides(None, None, None, Some("http://localhost:8000"), None);
++        let config = NetConfig::default().with_overrides(
++            None,
++            None,
++            None,
++            Some("http://localhost:8000"),
++            None,
++        );
+ 
+         assert!(config.allows_host(&parsed("http://localhost:8000/icon.png")));
+         assert!(config.allows_host(&parsed("http://localhost:8000/")));
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net\src\config.rs:163:
+ 
+     #[test]
+     fn allows_host_requires_the_same_port() {
+-        let config = NetConfig::default().with_overrides(None, None, None, Some("http://localhost:8000"), None);
++        let config = NetConfig::default().with_overrides(
++            None,
++            None,
++            None,
++            Some("http://localhost:8000"),
++            None,
++        );
+ 
+         assert!(
+             !config.allows_host(&parsed("http://localhost:9090/icon.png")),
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net\src\config.rs:173:
+ 
+     #[test]
+     fn allows_host_ignores_hosts_that_were_not_configured() {
+-        let config = NetConfig::default().with_overrides(None, None, Some("http://localhost:8000"), None, None);
++        let config = NetConfig::default().with_overrides(
++            None,
++            None,
++            Some("http://localhost:8000"),
++            None,
++            None,
++        );
+ 
+         assert!(config.allows_host(&parsed("http://localhost:8000/icon.png")));
+         assert!(!config.allows_host(&parsed("http://127.0.0.1:8000/icon.png")));
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\api.rs:240:
+         .map_err(|err| PlusError::Client(err.clone()))
+ }
+ 
+-pub(crate) async fn token_for(account: &MinecraftAccount, stale: Option<&str>) -> Result<String, PlusError> {
++pub(crate) async fn token_for(
++    account: &MinecraftAccount,
++    stale: Option<&str>,
++) -> Result<String, PlusError> {
+     let key = (base_url(), account.id);
+     let mut tokens = TOKENS.lock().await;
+     if let Some((token, issued)) = tokens.get(&key)
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\api.rs:256:
+ }
+ 
+ pub(crate) async fn forget_token(account: Uuid) {
+-    TOKENS.lock().await.retain(|(_, owner), _| *owner != account);
++    TOKENS
++        .lock()
++        .await
++        .retain(|(_, owner), _| *owner != account);
+ }
+ 
+ pub(crate) async fn send_authorized(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\lib.rs:18:
+ 
+ pub use models::{
+     BlockedPlayer, Friend, FriendRequest, GroupKind, GroupMessage, GroupSummary,
+-    IncomingSessionInvite, LastMessage,
+-    MAX_MESSAGE_LENGTH, MAX_PAGE_SIZE, MAX_RESOLVE_BATCH, PlayerStatus, RelationshipKind,
+-    ResolvedPlayer, SessionInvite,
++    IncomingSessionInvite, LastMessage, MAX_MESSAGE_LENGTH, MAX_PAGE_SIZE, MAX_RESOLVE_BATCH,
++    PlayerStatus, RelationshipKind, ResolvedPlayer, SessionInvite,
+ };
+ pub use packets::ClientboundPacket;
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\models.rs:226:
+ 
+     #[test]
+     fn unknown_group_kinds_do_not_fail_the_list() {
+-        let summary: GroupSummary = serde_json::from_str(
+-            r#"{"id":1,"kind":"broadcast","members":[],"unread":false}"#,
+-        )
+-        .expect("an unrecognised kind should still deserialize");
++        let summary: GroupSummary =
++            serde_json::from_str(r#"{"id":1,"kind":"broadcast","members":[],"unread":false}"#)
++                .expect("an unrecognised kind should still deserialize");
+ 
+         assert_eq!(summary.kind, GroupKind::Unknown);
+     }
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\party.rs:13:
+ 
+ pub const MAX_PARTY_SIZE: usize = 8;
+ 
+-static EVENTS: LazyLock<broadcast::Sender<LiveEvent>> =
+-    LazyLock::new(|| broadcast::channel(64).0);
++static EVENTS: LazyLock<broadcast::Sender<LiveEvent>> = LazyLock::new(|| broadcast::channel(64).0);
+ 
+ #[derive(Debug, Clone, PartialEq, Deserialize)]
+ pub struct Party {
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\rest.rs:8:
+ use crate::api::send_to;
+ use crate::models::{
+     BlockedPlayer, CreateGroupRequest, EditMessageRequest, Friend, FriendRequest, GroupMessage,
+-    GroupSummary, IncomingSessionInvite, MAX_PAGE_SIZE, MAX_RESOLVE_BATCH, PlayerStatus, ResolveRequest, ResolveResponse,
+-    ResolvedPlayer, SendMessageRequest, StatusBody,
++    GroupSummary, IncomingSessionInvite, MAX_PAGE_SIZE, MAX_RESOLVE_BATCH, PlayerStatus,
++    ResolveRequest, ResolveResponse, ResolvedPlayer, SendMessageRequest, StatusBody,
+ };
+ use crate::{PlusClient, PlusError, base_url, session};
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\rest.rs:19:
+     }
+ 
+     pub async fn open_direct_message(&self, player: Uuid) -> Result<GroupSummary, PlusError> {
+-        self.json(Method::POST, self.url(&format!("/groups/dm/{player}"))?, None)
+-            .await
++        self.json(
++            Method::POST,
++            self.url(&format!("/groups/dm/{player}"))?,
++            None,
++        )
++        .await
+     }
+ 
+     pub async fn create_group(
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\rest.rs:300:
+ }
+ 
+ fn serialize<T: serde::Serialize>(value: &T) -> Result<serde_json::Value, PlusError> {
+-    serde_json::to_value(value)
+-        .map_err(|err| PlusError::Request(RequestError::SerializeError(err)))
++    serde_json::to_value(value).map_err(|err| PlusError::Request(RequestError::SerializeError(err)))
+ }
+ 
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\session.rs:468:
+ 
+     #[test]
+     fn failures_back_off_up_to_the_cap_and_any_connection_resets_the_wait() {
+-        assert_eq!(next_delay(&Outcome::Failed, RECONNECT_DELAY), RECONNECT_DELAY * 2);
+-        assert_eq!(next_delay(&Outcome::Failed, MAX_RECONNECT_DELAY), MAX_RECONNECT_DELAY);
+-        assert_eq!(next_delay(&Outcome::Connected, MAX_RECONNECT_DELAY), RECONNECT_DELAY);
+-        assert_eq!(next_delay(&Outcome::NoAccount, MAX_RECONNECT_DELAY), RECONNECT_DELAY);
+-        assert_eq!(next_delay(&Outcome::Restart, MAX_RECONNECT_DELAY), RECONNECT_DELAY);
++        assert_eq!(
++            next_delay(&Outcome::Failed, RECONNECT_DELAY),
++            RECONNECT_DELAY * 2
++        );
++        assert_eq!(
++            next_delay(&Outcome::Failed, MAX_RECONNECT_DELAY),
++            MAX_RECONNECT_DELAY
++        );
++        assert_eq!(
++            next_delay(&Outcome::Connected, MAX_RECONNECT_DELAY),
++            RECONNECT_DELAY
++        );
++        assert_eq!(
++            next_delay(&Outcome::NoAccount, MAX_RECONNECT_DELAY),
++            RECONNECT_DELAY
++        );
++        assert_eq!(
++            next_delay(&Outcome::Restart, MAX_RECONNECT_DELAY),
++            RECONNECT_DELAY
++        );
+     }
+ 
+-    fn account(kind: oneclient_auth::AccountKind, token: &str, signed_out: bool) -> MinecraftAccount {
++    fn account(
++        kind: oneclient_auth::AccountKind,
++        token: &str,
++        signed_out: bool,
++    ) -> MinecraftAccount {
+         MinecraftAccount {
+             id: Uuid::from_u128(1),
+             username: "player".to_string(),
+Diff in \\?\C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus\src\session.rs:707:
+         .expect("the lobby should hear the packet");
+ 
+         assert_eq!(received, party_id);
+-        assert!(bus.try_recv().is_err(), "party traffic stays off the chat bus");
++        assert!(
++            bus.try_recv().is_err(),
++            "party traffic stays off the chat bus"
++        );
+     }
+ 
+     #[test]

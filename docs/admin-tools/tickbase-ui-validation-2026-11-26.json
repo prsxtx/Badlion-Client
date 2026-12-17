@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-26",
+  "developmentOnly": true,
+  "published": false,
+  "scope": "Isolated offline native UI. Manual image review confirms Admin Tools sidebar, expanded TickBase form, Toggle/Hold/Smart binding actions, Timer/HoldFirst/BurstFirst choices, boost speed and requirement controls. Media HUD instances removed from the disposable fixture before screenshots; system playback untouched. Not every control was clicked. Role rejection/revocation is tested separately.",
+  "result": {
+    "minecraft": "26.3",
+    "version": "0.1.48-admin-tools-dev",
+    "baseline": false,
+    "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\admin-tools-port\\Badlion-Client-26.3-fabric-0.1.48-admin-tools-dev.jar",
+    "sha256": "0c34acac4d160a87204cab0a0aef4f5ca9365320eb29982eaf3a8ae51e932b68",
+    "audioMuted": true,
+    "isolated": true,
+    "authenticated": false,
+    "fontAtWorld": true,
+    "worldReady": true,
+    "rendererReady": true,
+    "homeMenuVerified": false,
+    "testedCape": null,
+    "proxyLocalUuid": false,
+    "accountSwitchPassed": true,
+    "fontPassed": true,
+    "visualSettingsPassed": true,
+    "clothBenchmark": null,
+    "wingBenchmark": {
+      "samples": 80,
+      "nonempty": 95,
+      "p95RequestMillis": 0.0921,
+      "maxRequestMillis": 0.1245
+    },
+    "thirdPerson": null,
+    "nativeCape": null,
+    "framePacing": null,
+    "errors": [],
+    "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795694742854",
+    "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795694742854\\process.log",
+    "passed": true,
+    "skinLayersRenderHooks": 3,
+    "adminToolsPassed": true,
+    "adminToolsUiPassed": true,
+    "screenshots": [
+      "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795694742854\\screenshots\\2026-11-26_13.06.11.png"
+    ]
+  },
+  "screenshotSha256": "191adf2aa33543ee74b7b2d4c5161ec622a1fb0e3acaf38736b657916803c33f"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "winter_snowglobe",
+    "label": "Snowglobe Express",
+    "hat": "Snowglobe Top Hat",
+    "pet": "Snowflake Penguin",
+    "primary": 9035775,
+    "secondary": 15203071,
+    "metal": 13162727,
+    "newYear": false
+  },
+  {
+    "id": "winter_nutcracker",
+    "label": "Yuletide Guard",
+    "hat": "Holly Guard Crown",
+    "pet": "Little Reindeer",
+    "primary": 12988997,
+    "secondary": 6666105,
+    "metal": 15056746,
+    "newYear": false
+  },
+  {
+    "id": "winter_gingerbread",
+    "label": "Gingerbread Dreams",
+    "hat": "Gingerbread Antlers",
+    "pet": "Cookie Sprite",
+    "primary": 12155205,
+    "secondary": 16772592,
+    "metal": 15444649,
+    "newYear": false
+  },
+  {
+    "id": "newyear_midnight",
+    "label": "Midnight Royale",
+    "hat": "Midnight Top Hat",
+    "pet": "Clockwork Bunny",
+    "primary": 15187813,
+    "secondary": 16773314,
+    "metal": 3355975,
+    "newYear": true
+  },
+  {
+    "id": "newyear_prism",
+    "label": "Prismatic Countdown",
+    "hat": "Prism Star Halo",
+    "pet": "Prism Dragon",
+    "primary": 11373567,
+    "secondary": 8712428,
+    "metal": 14674687,
+    "newYear": true
+  },
+  {
+    "id": "newyear_starlight",
+    "label": "Starlight Celebration",
+    "hat": "Comet Tiara",
+    "pet": "Comet Phoenix",
+    "primary": 15578790,
+    "secondary": 16772291,
+    "metal": 15330805,
+    "newYear": true
+  }
+]

@@ -1,0 +1,373 @@
+{
+    "formatVersion": 1,
+    "game": "minecraft",
+    "versionId": "1.0.0",
+    "name": "OneClient 1.8.9 Ornithe [Performance]",
+    "enabled": true,
+    "id": "performance-1.8.9-ornithe",
+    "category": "Performance",
+    "polyFormat": "1",
+    "updateUrl": "oneclient/generated/performance-1.8.9-ornithe.mrpack",
+    "javaVersionOverride": 25,
+    "files": [
+        {
+            "path": "mods/OneConfig-1.8.9-ornithe-1.6.2.jar",
+            "hashes": {
+                "sha1": "d5afb40fb01aeb90c68920388358eed89e9b4339",
+                "sha512": "8674c3e1948655a6753fb2ca8423c95a6968f8e8eb56f85fc3405be894917dddc6028a174fd89c148c31537dfb838ccb384ae38e81c5c4bc2bb00fb39ab608bd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "AibBIVmj",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/AibBIVmj/versions/zynF6Gxf/OneConfig-1.8.9-ornithe-1.6.2.jar"
+            ],
+            "fileSize": 15292216,
+            "overrides": {}
+        },
+        {
+            "path": "mods/Sarcio-1.2.0-beta.1.jar",
+            "hashes": {
+                "sha1": "8721cbd5a59592c0e63f9f38d159ba68e41d216d",
+                "sha512": "92b6830f4609745836880446c8e71ec223fb9f34f2a1acc6d5379d70050b01fc3b1f7f1e5b02d5df50d495d2bcc4a15e15a26373f48caab209d961cd3afe8a00"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "sarcio",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/Polyfrost/Sarcio/releases/download/v1.2.0-beta.1/Sarcio-1.2.0-beta.1.jar"
+            ],
+            "fileSize": 3197918,
+            "overrides": {}
+        },
+        {
+            "path": "mods/WindowsPriorityBoost-1.0.0.jar",
+            "hashes": {
+                "sha1": "1d069d8c141083ac762451ca48514fb3868a976c",
+                "sha512": "ff6d522295a0d80ead6dbce4d7d4823aa07c6e81110b4835e44f884849665d49f675e5a88f08e23b966e76bbd34cc56f5e54d2a66a2fd8fcdd512c880fa5d2d5"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "7ZoK90Xo",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/7ZoK90Xo/versions/ZKOItDNB/WindowsPriorityBoost-1.0.0.jar"
+            ],
+            "fileSize": 3130093,
+            "overrides": {}
+        },
+        {
+            "path": "mods/argentum-1.0.3-beta.1.jar",
+            "hashes": {
+                "sha1": "2776c1ff41a3842c585fd2f0c583538d36c1e99f",
+                "sha512": "2ab59d84608724028a46aef98189553599e00facab4488cf7f181bf4c537278c92285f90f1b6b345557707c26274df7532f2eb61918a425d26bb97419d072be1"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "QRMV06RW",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/Polyfrost/Argentum/releases/download/v1.0.3-beta.1/argentum-1.0.3-beta.1.jar"
+            ],
+            "fileSize": 1884843,
+            "overrides": {}
+        },
+        {
+            "path": "mods/argentum-extras-1.0.3-beta.1.jar",
+            "hashes": {
+                "sha1": "1997f2a707ceb560a4c947de9769a3a3d3bef119",
+                "sha512": "fa8b4947a7d7ffd99c01fa81bc1a81fbd474a11c49d862e0ef3651372d5558bd10a3194bf67c96c9b91054bed17dbb597c102d9ee3f883885fc5dd522561540c"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Tc8Lbsu7",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/Polyfrost/Argentum/releases/download/v1.0.3-beta.1/argentum-extras-1.0.3-beta.1.jar"
+            ],
+            "fileSize": 55878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/asynclogger-2.2.3+1.8.9-ornithe.jar",
+            "hashes": {
+                "sha1": "a6263dd3adf0da1f7db07218c4c0ca451493b1bd",
+                "sha512": "95a4cd70e945acced55aa2261640889594d5923720a888ca192fc4f2301f3626b1ab4f58c7a5014c6a0d83db653542209aea4086f7652049a70034b2678e4c6d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "zvNzKfGF",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/zvNzKfGF/versions/LQj9vOzN/asynclogger-2.2.3%2B1.8.9-ornithe.jar"
+            ],
+            "fileSize": 595329,
+            "overrides": {}
+        },
+        {
+            "path": "mods/cera-1.0.3-beta.1.jar",
+            "hashes": {
+                "sha1": "71eaa22cddcc8ae60ad0f531b30dee73cf9b4508",
+                "sha512": "28702ae2e921dbf2efd6dfea402168c7409e899b7a308709c0c6f39991b5974bc38e3849b130c5bd1daf764258e044fef033e7318aea006d72b6472c5a9dafff"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "z4ctq7MO",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/Polyfrost/Argentum/releases/download/v1.0.3-beta.1/cera-1.0.3-beta.1.jar"
+            ],
+            "fileSize": 1047104,
+            "overrides": {}
+        },
+        {
+            "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02-ornithe.jar",
+            "hashes": {
+                "sha1": "f38f49990310d7daf137d8952403c30d83f26530",
+                "sha512": "efee288e23a28034674bdb15297cf316b7fbb288b69a5fdf25f2c2b6f74d6a856979a8be7fa3767c16286d733521e63db055d33504174bdea088cffc8cb22d08"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "eHe8QhtD",
+            "enabled": true,
+            "hidden": true,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eHe8QhtD/versions/UT20wpS8/compose-bundle-2.1.0%2Bcompose.1.13.0-alpha02-ornithe.jar"
+            ],
+            "fileSize": 12066383,
+            "overrides": {}
+        },
+        {
+            "path": "mods/dynamic-fps-1.0.0.jar",
+            "hashes": {
+                "sha1": "4b7de672ca2ec46b8a8e20862dd635ae025702eb",
+                "sha512": "cdb102401ef2700d6df415a03a18dec98ea2100f3ed53a931c718d208b7e301e8dea148a20697c576929484c3eee0a42af19be85d9424da73d62ab326a60eead"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "rCItxJku",
+            "enabled": false,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/rCItxJku/versions/DpiAzkoT/dynamic-fps-1.0.0.jar"
+            ],
+            "fileSize": 196953,
+            "overrides": {}
+        },
+        {
+            "path": "mods/exploint-1.1.0+mc1.8.9.jar",
+            "hashes": {
+                "sha1": "6a2e3e80a10a6763d74ff9e1e914843b8b13ac0a",
+                "sha512": "0b373454ffd89c906e3f7882b331f310fcc14328910a4d0bad564fdfdcc427231750281133cf3ea70b0eff3d508b49555a20b7115fddeced418d17774066669f"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "mL0gJygK",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/mL0gJygK/versions/tJQcfbYI/exploint-1.1.0%2Bmc1.8.9.jar"
+            ],
+            "fileSize": 13087,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "hashes": {
+                "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+                "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "Ha28R6CL",
+            "enabled": true,
+            "hidden": true,
+            "type": "",
+            "downloads": [
+                "https://github.com/FabricMC/fabric-language-kotlin/releases/download/1.14.2%2Bkotlin.2.4.21/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+            ],
+            "fileSize": 8142878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/ornithe-standard-libraries-0.22.2.jar",
+            "hashes": {
+                "sha1": "a82b050cd50e118fb4f8579f8dc1d37d6f942dd9",
+                "sha512": "fb51948c30a15a4693fb8e511c4cd57007c5233b73652af3e884ff99ad0ba29658aa6d2814a3695d7093bfb4bb905351d20470bd311259640e9f1bdeea865725"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "EHGtwpJv",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/EHGtwpJv/versions/hZiJswqZ/ornithe-standard-libraries-0.22.2.jar"
+            ],
+            "fileSize": 5386281,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyplus-1.4.6+1.8.9.jar",
+            "hashes": {
+                "sha1": "6db3be27fb703ee6047159bb00a1af80cbf8b9a1",
+                "sha512": "619bf88fbada6ef7c8a3645cd2194e6def0c446594c86a9ed4a29a2f534aefbe5bdc7a78bb9cc216164133a7503e8e97bffdd32abcf92770406b7a1f79656dbd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Iw9mZi4a",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Iw9mZi4a/versions/Vji1BDXP/polyplus-1.4.6%2B1.8.9.jar"
+            ],
+            "fileSize": 57051121,
+            "overrides": {}
+        },
+        {
+            "path": "mods/pylon-0.2.7.jar",
+            "hashes": {
+                "sha1": "5a695acabc7a42d34fa3db4a779f01e61d781f8e",
+                "sha512": "367840a56e57e85323e613b9c6615a977d763ed9aefa7a7fbb1bbce01727faa0f43d3c6876ae97e4be3550269d436f85bf3e559e1375dd9fabe4bf62438090e3"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "wx17t6U9",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/wx17t6U9/versions/QPGKOis1/pylon-0.2.7.jar"
+            ],
+            "fileSize": 15311929,
+            "overrides": {}
+        },
+        {
+            "path": "mods/sciophobia-1.2.6+1.8.9-fabric.jar",
+            "hashes": {
+                "sha1": "b0dfe91fdba2179eb1985c4a92cd04bac16ae6b9",
+                "sha512": "57730f95280e671abfb4ca7696589cb79aaede6e2ed5ac3bd9c129a5bd78b7eb5f4a8ced2aaeae305ed0b2b8dacad6f702a7589860992e42b63e1710693a2ef7"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "UlfKEvQE",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/UlfKEvQE/versions/MhGkEwKe/sciophobia-1.2.6%2B1.8.9-fabric.jar"
+            ],
+            "fileSize": 26328,
+            "overrides": {
+                "icon": "https://cdn.modrinth.com/data/UlfKEvQE/49028eeb8085be1b8c8774dcef3025082c8d693f_96.webp",
+                "name": "Sciophobia",
+                "authors": [
+                    "Microcontrollers"
+                ],
+                "description": "Customize Minecraft's text shadow rendering globally"
+            }
+        },
+        {
+            "path": "mods/slipstream-1.8.9-0.1.0.jar",
+            "hashes": {
+                "sha1": "f4fc1592fff35640b87969b7457bf3d2b7e25ce6",
+                "sha512": "270d7c4cad3e05b63ec07cd766d17f9146981dc721b751d16e2b33bace22de240694a5247e4cc054b742d1d5bdab492459d7fe4855ff756edc028678d7b05200"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "slipstream",
+            "enabled": true,
+            "hidden": false,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/XDGYMuZ6/versions/7yvc7d4F/slipstream-1.8.9-0.1.0.jar"
+            ],
+            "fileSize": 194995,
+            "overrides": {}
+        },
+        {
+            "path": "mods/soundfix-1.2.0+mc1.8.9.jar",
+            "hashes": {
+                "sha1": "fb1217c0f8ecfae251cd40b38b02cd7c4679cc78",
+                "sha512": "ecd7165bfcf3f7c03d8f7480d6e012991777db6187096c23b4034fafbe98f8d1ece83671adacfa4d2e86a0e1ece07a7cb11f6f3f47123670149448acd7bc580d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "soundfix",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://github.com/saadndm/soundfix/releases/download/v1.2.0/soundfix-1.2.0%2Bmc1.8.9.jar"
+            ],
+            "fileSize": 95252,
+            "overrides": {
+                "icon": "https://raw.githubusercontent.com/saadndm/soundfix/ornithe/1.8.9/src/main/resources/assets/soundfix/icon.png",
+                "name": "SoundFix",
+                "authors": [
+                    "moehreag"
+                ],
+                "description": "Backports the entire new Sound System"
+            }
+        }
+    ],
+    "dependencies": {
+        "fabric-loader": "0.20.1",
+        "minecraft": "1.8.9"
+    }
+}
+

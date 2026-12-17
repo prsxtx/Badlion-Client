@@ -1,0 +1,48 @@
+{
+  "clientVersion": "0.1.23",
+  "revision": 21,
+  "signatureVerified": true,
+  "catalogSha256": "077f2c4f6ec179443389b11bc9f8f1adb9878ae19608616240a45dfeeb11fc77",
+  "assetCount": 38,
+  "mutedWorldTestsPassed": 7,
+  "defaultMinecraftGameFont": true,
+  "localPlayerProxyUuidCapeVerified": true,
+  "normalAndClothCapesVerified": true,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sha256": "b483622b852dc75101ea851f5cee9883d22746fbfdf969db3230e199749f28c4"
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sha256": "2bbf76ce23768f2924ef2eee71762c784ccfc92922385a3dc421abd8e5e1524c"
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sha256": "0b88527a40bdf26078a0f43d3ed2d3622e8c557abcf02674ded8f753b001b6d0"
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sha256": "ca1b80b2bee98f7f92bdbe60fbc080e2a573e52db726de2239b87f6bbdaf52c6"
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sha256": "57f1722351d8d4f15f0a27e2360097bee837a8121d3278471eaa13672eb6dadb"
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sha256": "2246648d4118a529b034a3081fb94621ed095fe8db1b471757e01280312d8da2"
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sha256": "a1914225928f238583450edb292afcabf99436402a7e69e8d99c2c8330ec972a"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        " ": 1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/user_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue100"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/insider_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/mod_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/srmod_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue103"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/admin_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue104"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/twitch_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue105"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/youtube_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue106"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/beta_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue107"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/owner_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue108"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/vip_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue109"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "adin:ranks/insiderplus_nametag.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue10a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+package org.polyfrost.evergreenhud.client.hud.direction
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateOf
+import org.polyfrost.compose.composables.PolyBox
+import org.polyfrost.compose.composables.PolyCanvas
+import org.polyfrost.compose.composables.PolyMcText
+import org.polyfrost.compose.composables.PolyModifier
+import org.polyfrost.compose.composables.PolyText
+import org.polyfrost.compose.composables.absoluteAt
+import org.polyfrost.compose.composables.align
+import org.polyfrost.compose.composables.clip
+import org.polyfrost.compose.composables.size
+import org.polyfrost.compose.layout.PolyAlign
+import org.polyfrost.compose.render.PolyColor
+import org.polyfrost.evergreenhud.client.utils.Facing
+import org.polyfrost.evergreenhud.client.utils.applyCase
+import org.polyfrost.evergreenhud.client.utils.cameraYaw
+import org.polyfrost.evergreenhud.client.utils.copy
+import org.polyfrost.oneconfig.api.config.v1.annotations.Color
+import org.polyfrost.oneconfig.api.config.v1.annotations.Slider
+import org.polyfrost.oneconfig.api.config.v1.annotations.Switch
+import org.polyfrost.oneconfig.api.hud.v1.Font
+import org.polyfrost.oneconfig.api.hud.v1.Hud
+import org.polyfrost.oneconfig.api.platform.v1.Platform
+import kotlin.math.abs
+import kotlin.math.roundToInt
+
+private const val FONT = 8f
+
+private const val LINE = 10f
+
+private const val LABEL = 24f
+
+private const val TICK_INTERVAL = 15
+
+private const val TICK_STRIP = 0.3f
+
+private const val MINOR_TICK = 0.5f
+
+private const val FADE_START = 0.55f
+
+private const val PREVIEW_BEARING = 22.5f
+
+private const val BEARING_STEP_PIXELS = 0.5f
+
+private const val DEFAULT_WIDTH = 140f
+
+private const val DEFAULT_HEIGHT = 24f
+
+class DirectionHud : Hud(
+    id = "direction.json",
+    title = "Direction",
+    category = Category.PLAYER,
+) {
+    @Slider(
+        title = "Field of View",
+        description = "How many degrees of the compass are visible at once. Lower values scroll faster.",
+        min = 45F, max = 270F, step = 5F
+    )
+    var span = 120f
+
+    @Switch(title = "Show Intercardinals", description = "Show NE, SE, SW and NW alongside N, E, S and W.")
+    var showIntercardinals = true
+
+    @Switch(title = "Show Ticks")
+    var showTicks = true
+
+    @Switch(title = "Show Heading", description = "Show the exact bearing in degrees above the compass.")
+    var showHeading = false
+
+    @Switch(title = "Fade Edges", description = "Fade labels out as they reach the edge of the compass.")
+    var fadeEdges = true
+
+    @Color(title = "Marker Color")
+    var markerColor = PolyColor(0xFFFF5555.toInt())
+
+    @Color(title = "Tick Color")
+    var tickColor = PolyColor(0xFFAAAAAA.toInt())
+
+    private data class View(
+        val bearing: Float,
+        val heading: Int,
+        val span: Float,
+        val showIntercardinals: Boolean,
+        val showTicks: Boolean,
+        val showHeading: Boolean,
+        val fadeEdges: Boolean,
+    )
+
+    private var view = mutableStateOf(viewOf(PREVIEW_BEARING, PREVIEW_BEARING))
+
+    private var _staticW = mutableStateOf(DEFAULT_WIDTH)
+    override var staticW: Float get() = _staticW.value; set(v) { _staticW.value = v }
+
+    private var _staticH = mutableStateOf(DEFAULT_HEIGHT)
+    override var staticH: Float get() = _staticH.value; set(v) { _staticH.value = v }
+
+    override fun setup() {
+        super.setup()
+        staticWidth = true
+        tree?.getProp("staticW")?.addMetadata("default", DEFAULT_WIDTH)
+        tree?.getProp("staticH")?.addMetadata("default", DEFAULT_HEIGHT)
+    }
+
+    private val compassWidth: Float get() = if (staticWidth) scaledWidth else DEFAULT_WIDTH
+
+    private val compassHeight: Float get() = if (staticWidth) scaledHeight else DEFAULT_HEIGHT
+
+    override fun minimumSize(): Pair<Float, Float> = 32f to 12f
+
+    override fun defaultPosition(): Pair<Float, Float> = 0f to 0f
+
+    override fun canMergeBackground(): Boolean = true
+
+    override fun update(): Boolean {
+        val exact = (if (isReal) cameraYaw else null)?.let { Facing.bearingOf(it) }
+        val next = viewOf(exact?.let { snapBearing(it) } ?: view.value.bearing, exact ?: view.value.bearing)
+        if (next == view.value) return false
+        view.value = next
+        return true
+    }
+
+    private fun viewOf(bearing: Float, exactBearing: Float): View = View(
+        bearing,
+        if (showHeading) exactBearing.roundToInt() % 360 else 0,
+        span,
+        showIntercardinals,
+        showTicks,
+        showHeading,
+        fadeEdges,
+    )
+
+    private fun snapBearing(bearing: Float): Float {
+        val screenWidth = (compassWidth * effectiveScale * Platform.compatibility().options().guiScale).coerceAtLeast(1f)
+        val step = BEARING_STEP_PIXELS * span / screenWidth
+        return (bearing / step).roundToInt() * step
+    }
+
+    override fun clone(): Hud = (super.clone() as DirectionHud).apply {
+        view = mutableStateOf(this@DirectionHud.view.value)
+        _staticW = mutableStateOf(this@DirectionHud.staticW)
+        _staticH = mutableStateOf(this@DirectionHud.staticH)
+        markerColor = markerColor.copy()
+        tickColor = tickColor.copy()
+    }
+
+    @Composable
+    override fun Content() {
+        val modifier = hudBackground(PolyModifier.size(compassWidth, compassHeight))
+        PolyBox(modifier = modifier.clip(bgRadius)) {
+            Compass(view.value)
+        }
+    }
+
+    @Composable
+    private fun Compass(view: View) {
+        val bearing = view.bearing
+        val width = compassWidth
+        val fg = PolyColor(textColor, textChroma, textChromaSpeed)
+
+        val headingHeight = if (view.showHeading) LINE * textScale else 0f
+        val ribbonHeight = compassHeight - headingHeight
+        val tickStrip = if (view.showTicks) ribbonHeight * TICK_STRIP else 0f
+
+        if (view.showHeading) {
+            Label("${view.heading}°", fg, width, headingHeight, 0f, 0f)
+        }
+
+        Ticks(view, width, ribbonHeight, headingHeight, tickStrip)
+
+        val centreX = width / 2f
+        val pixelsPerDegree = width / view.span
+        val halfSpan = view.span / 2f
+        val labelWidth = LABEL * textScale
+
+        for (facing in Facing.entries) {
+            if (!view.showIntercardinals && !facing.isCardinal) continue
+
+            val delta = Facing.wrapDegrees(facing.bearing - bearing)
+            if (abs(delta) > halfSpan) continue
+
+            Label(
+                raw = facing.abbreviated,
+                color = fg.faded(delta, halfSpan, view.fadeEdges),
+                width = labelWidth,
+                height = ribbonHeight - tickStrip,
+                x = centreX + delta * pixelsPerDegree - labelWidth / 2f,
+                y = headingHeight,
+            )
+        }
+    }
+
+    @Composable
+    private fun Ticks(view: View, width: Float, height: Float, top: Float, tickStrip: Float) {
+        PolyCanvas(PolyModifier.size(width, height).absoluteAt(0f, top)) { x, y, w, h ->
+            val centreX = x + w / 2f
+            val bottom = y + h
+            val halfSpan = view.span / 2f
+            val pixelsPerDegree = w / view.span
+
+            if (view.showTicks) {
+                var heading = 0
+                while (heading < 360) {
+                    val delta = Facing.wrapDegrees(heading - view.bearing)
+                    if (abs(delta) <= halfSpan) {
+                        val tickHeight = if (heading % 45 == 0) tickStrip else tickStrip * MINOR_TICK
+                        val tickX = centreX + delta * pixelsPerDegree
+                        line(tickX, bottom - tickHeight, tickX, bottom, tickColor.faded(delta, halfSpan, view.fadeEdges), 1f)
+                    }
+                    heading += TICK_INTERVAL
+                }
+            }
+
+            line(centreX, y, centreX, bottom, markerColor, 1f)
+        }
+    }
+
+    @Composable
+    private fun Label(raw: String, color: PolyColor, width: Float, height: Float, x: Float, y: Float) {
+        val text = applyCase(raw)
+        PolyBox(modifier = PolyModifier.size(width, height).absoluteAt(x, y)) {
+            if (font == Font.Minecraft) {
+                PolyMcText(
+                    text,
+                    color = color,
+                    shadow = showShadow,
+                    scale = textScale,
+                    modifier = PolyModifier.align(PolyAlign.Center),
+                )
+            } else {
+                PolyText(
+                    text,
+                    color = color,
+                    fontSize = FONT * textScale,
+                    font = getPoppinsFontName(),
+                    shadow = showShadow,
+                    shadowColor = PolyColor(shadowColor, shadowChroma, shadowChromaSpeed),
+                    shadowOffset = shadowOffsetX,
+                    modifier = PolyModifier.align(PolyAlign.Center),
+                )
+            }
+        }
+    }
+
+    private fun PolyColor.faded(delta: Float, halfSpan: Float, fadeEdges: Boolean): PolyColor {
+        if (!fadeEdges || halfSpan <= 0f) return this
+        val distance = abs(delta) / halfSpan
+        if (distance <= FADE_START) return this
+
+        val factor = 1f - (distance - FADE_START) / (1f - FADE_START)
+        val alpha = (((rawArgb ushr 24) and 0xFF) * factor).roundToInt().coerceIn(0, 255)
+        return PolyColor((rawArgb and 0x00FFFFFF) or (alpha shl 24), chroma, chromaSpeed)
+    }
+}

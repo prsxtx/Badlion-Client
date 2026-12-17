@@ -1,0 +1,427 @@
+{
+  "clientVersion": "0.1.60",
+  "revision": 58,
+  "catalogSha256": "ceb5cefc264082dea6dfca65546eed70d3f69050a5af27d3391d5f51a5a7941a",
+  "signatureVerified": true,
+  "baselineVersion": "0.1.59",
+  "rollbackVersion": "0.1.55",
+  "published": true,
+  "verifiedAt": "2026-12-16T13:21:51.827748+01:00",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sourceVersion": "1.21.1",
+      "sourceProjects": 23,
+      "buildVersion": "0.1.59",
+      "artifactVersion": "0.1.59",
+      "artifact": "D:\\Badlion-Builds\\0.1.59\\Badlion-Client-1.21.1-fabric-0.1.59.jar",
+      "bytes": 514187659,
+      "sha256": "6ef811ddbe11e4742c8db690ee36fbbd37c6ba77b4b0b467d2b50361411f5332",
+      "sha1": "396a4b4a8cee7c375d6f7d513ef3b88f518e1ace",
+      "sha512": "8f9989fafd4aa860398efef2f14b14942fd447ae130062d68d4eb354450cc4822eebbce78d562f9836387bb77e9e9ef308f3a5088be971c06f7d37c89f8886ff",
+      "baselineVersion": "0.1.58",
+      "baselineSha256": "27255347066624baed6d59ad9507d0ef2b23fa1549221d1b54cb63613032cf4f",
+      "changedEntries": [
+        "fabric.mod.json",
+        "org/polyfrost/oneconfig/internal/ui/OneConfigInterfaceKt.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$commitDrop$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$6$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$6$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$7$2$1$4$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$7$2$1$4$2$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$dropFavorite$3$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$flat$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$15$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$16$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$17$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$2.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$3.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$4.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt.class",
+        "org/polyfrost/polyplus/client/gui/ComposableSingletons$PolyPlusMainMenuScreenKt.class",
+        "org/polyfrost/polyplus/client/gui/ModOrderToggle.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1$serverLoad$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1$worldLoad$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$3$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$2$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$3$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$4$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$5$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$positionProvider$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$lambda$13$$inlined$compareByDescending$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$lambda$13$$inlined$thenBy$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$HoverTooltip$positionProvider$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt.class"
+      ],
+      "artifactChecksPassed": true,
+      "sourceBuildVerified": true,
+      "catalogEntry": {
+        "path": "mods/Badlion-Client-1.21.1-fabric-0.1.59.jar",
+        "hashes": {
+          "sha1": "396a4b4a8cee7c375d6f7d513ef3b88f518e1ace",
+          "sha512": "8f9989fafd4aa860398efef2f14b14942fd447ae130062d68d4eb354450cc4822eebbce78d562f9836387bb77e9e9ef308f3a5088be971c06f7d37c89f8886ff"
+        },
+        "downloads": [
+          "https://169.58.79.130/badlion/files/6ef811ddbe11e4742c8db690ee36fbbd37c6ba77b4b0b467d2b50361411f5332/Badlion-Client-1.21.1-fabric-0.1.59.jar"
+        ],
+        "fileSize": 514187659
+      },
+      "nativeEvidence": {
+        "version": "1.21.1",
+        "run": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\menu-regression-D8XUGN",
+        "passed": true,
+        "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+        "sha256": "6ef811ddbe11e4742c8db690ee36fbbd37c6ba77b4b0b467d2b50361411f5332"
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sourceVersion": "1.21.10",
+      "sourceProjects": 23,
+      "buildVersion": "0.1.59",
+      "artifactVersion": "0.1.59",
+      "artifact": "D:\\Badlion-Builds\\0.1.59\\Badlion-Client-1.21.10-fabric-0.1.59.jar",
+      "bytes": 514448016,
+      "sha256": "e0244d9da90001b8cadec2fce70522c838ad7a7461e833b2c7e935376fccc591",
+      "sha1": "5f7316fe87446663d7c8299ecd25fbe72315a866",
+      "sha512": "383496cc1a32e978b666ffaf8a3c4fbb118b95d82647a987668feffd3b40b84d93527fd6d294a82ea7c10c3cf7af5d6e8fed1b613e770e558c3cc448df2a9b7e",
+      "baselineVersion": "0.1.58",
+      "baselineSha256": "ea3f2298cda2f33ec55dc9c574666c0ef6b92a60245ee56f677da15f14d36e4a",
+      "changedEntries": [
+        "fabric.mod.json",
+        "org/polyfrost/oneconfig/internal/ui/OneConfigInterfaceKt.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$commitDrop$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$6$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$6$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$7$2$1$4$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$7$2$1$4$2$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$dropFavorite$3$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$flat$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$15$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$16$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$17$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$2.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$3.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$4.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt.class",
+        "org/polyfrost/polyplus/client/gui/ComposableSingletons$PolyPlusMainMenuScreenKt.class",
+        "org/polyfrost/polyplus/client/gui/ModOrderToggle.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1$serverLoad$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1$worldLoad$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$3$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$2$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$3$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$4$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$5$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$positionProvider$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$lambda$13$$inlined$compareByDescending$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$lambda$13$$inlined$thenBy$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$HoverTooltip$positionProvider$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt.class"
+      ],
+      "artifactChecksPassed": true,
+      "sourceBuildVerified": true,
+      "catalogEntry": {
+        "path": "mods/Badlion-Client-1.21.10-fabric-0.1.59.jar",
+        "hashes": {
+          "sha1": "5f7316fe87446663d7c8299ecd25fbe72315a866",
+          "sha512": "383496cc1a32e978b666ffaf8a3c4fbb118b95d82647a987668feffd3b40b84d93527fd6d294a82ea7c10c3cf7af5d6e8fed1b613e770e558c3cc448df2a9b7e"
+        },
+        "downloads": [
+          "https://169.58.79.130/badlion/files/e0244d9da90001b8cadec2fce70522c838ad7a7461e833b2c7e935376fccc591/Badlion-Client-1.21.10-fabric-0.1.59.jar"
+        ],
+        "fileSize": 514448016
+      },
+      "nativeEvidence": {
+        "version": "1.21.10",
+        "run": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\menu-regression-E29ETt",
+        "passed": true,
+        "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+        "sha256": "e0244d9da90001b8cadec2fce70522c838ad7a7461e833b2c7e935376fccc591"
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sourceVersion": "1.21.11",
+      "sourceProjects": 24,
+      "buildVersion": "0.1.60",
+      "artifactVersion": "0.1.60",
+      "artifact": "D:\\Badlion-Builds\\0.1.60\\Badlion-Client-1.21.11-fabric-0.1.60.jar",
+      "bytes": 541147906,
+      "sha256": "bd1ce2be2c6d2d445715d7867d890e98facd64df8b9173cf8d24600fde21f943",
+      "sha1": "837db3f5c1283641b4b745004117899f26ead595",
+      "sha512": "bacf89d11a64c96018fe344c2ba953485a04655d48150b6367fee6574d5fd8fd990e85c5ca9e55f52bbef15a6038c3b1890e9f568b6dd6486b247feffb855ad9",
+      "baselineVersion": "0.1.59",
+      "baselineSha256": "d7faaa1d84257362ee2d4a5f5a039bb87b9b768dbd53e2e0051cbab74a6e2350",
+      "changedEntries": [
+        "fabric.mod.json",
+        "org/polyfrost/polyplus/mixin/compat/wwaypoints/MixinUiToast.class"
+      ],
+      "artifactChecksPassed": true,
+      "sourceBuildVerified": true,
+      "catalogEntry": {
+        "path": "mods/Badlion-Client-1.21.11-fabric-0.1.59.jar",
+        "hashes": {
+          "sha1": "5108df2f5401a4755790b03007cb4d77351ad951",
+          "sha512": "ee0e7bb14b6adb6149ed16660f820417dd8c62d447bd52e5111b3589e6ad431a7f0f78b99ddcb04fa3b7f768554d50244edafc5a211463f698f406432036676e"
+        },
+        "downloads": [
+          "https://169.58.79.130/badlion/files/d7faaa1d84257362ee2d4a5f5a039bb87b9b768dbd53e2e0051cbab74a6e2350/Badlion-Client-1.21.11-fabric-0.1.59.jar"
+        ],
+        "fileSize": 541147921
+      },
+      "nativeEvidence": {
+        "version": "1.21.11",
+        "run": "D:\\Badlion-Builds\\0.1.60\\runtime\\1.21.11\\waypoints",
+        "passed": true,
+        "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+        "sha256": "bd1ce2be2c6d2d445715d7867d890e98facd64df8b9173cf8d24600fde21f943",
+        "selectionSha256": "36545347c6eca9c65149ac3fb627c495052fdbc669f7a4aca87714f17274229f"
+      },
+      "url": "https://169.58.79.130/badlion/files/bd1ce2be2c6d2d445715d7867d890e98facd64df8b9173cf8d24600fde21f943/Badlion-Client-1.21.11-fabric-0.1.60.jar"
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sourceVersion": "1.8.9",
+      "sourceProjects": 35,
+      "buildVersion": "0.1.59",
+      "artifactVersion": "0.1.59",
+      "artifact": "D:\\Badlion-Builds\\0.1.59\\Badlion-Client-1.8.9-ornithe-0.1.59.jar",
+      "bytes": 529250439,
+      "sha256": "324d9a05754d56885fd8d20ac1179b8c9661d145da8480e6e769a749b07a41dc",
+      "sha1": "ece381aa04e58eee2bb25e1a60292864823e1bca",
+      "sha512": "34177c2945ed381539a6b783a08f06a4098f43fd9af3e0e5cd770a7a36c414c424ff53b66840ee1b3e03390fd7b956c8643cd6340e1d892b1f36807730972d59",
+      "baselineVersion": "0.1.58",
+      "baselineSha256": "2ea8495fd06c5ebb095ac07abbb1448b9e1dc99058d0b853b11fd73f97d44ebb",
+      "changedEntries": [
+        "fabric.mod.json",
+        "org/polyfrost/oneconfig/internal/ui/OneConfigInterfaceKt.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$commitDrop$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$6$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$6$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$7$2$1$4$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$7$2$1$4$2$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$dropFavorite$3$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$flat$1$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$15$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$16$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$17$0$$inlined$onDispose$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$1.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$2.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$3.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt$ModsGrid$lambda$19$1$0$$inlined$items$4.class",
+        "org/polyfrost/oneconfig/internal/ui/screens/ModsKt.class",
+        "org/polyfrost/polyplus/client/gui/ComposableSingletons$PolyPlusMainMenuScreenKt.class",
+        "org/polyfrost/polyplus/client/gui/ModOrderToggle.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1$serverLoad$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1$worldLoad$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$2$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen$compose$3$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreen.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$2$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$3$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$4$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$4$5$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$4$positionProvider$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$lambda$13$$inlined$compareByDescending$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$AccountPill$lambda$13$$inlined$thenBy$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt$HoverTooltip$positionProvider$1$1.class",
+        "org/polyfrost/polyplus/client/gui/PolyPlusMainMenuScreenKt.class"
+      ],
+      "artifactChecksPassed": true,
+      "sourceBuildVerified": true,
+      "catalogEntry": {
+        "path": "mods/Badlion-Client-1.8.9-ornithe-0.1.59.jar",
+        "hashes": {
+          "sha1": "ece381aa04e58eee2bb25e1a60292864823e1bca",
+          "sha512": "34177c2945ed381539a6b783a08f06a4098f43fd9af3e0e5cd770a7a36c414c424ff53b66840ee1b3e03390fd7b956c8643cd6340e1d892b1f36807730972d59"
+        },
+        "downloads": [
+          "https://169.58.79.130/badlion/files/324d9a05754d56885fd8d20ac1179b8c9661d145da8480e6e769a749b07a41dc/Badlion-Client-1.8.9-ornithe-0.1.59.jar"
+        ],
+        "fileSize": 529250439
+      },
+      "nativeEvidence": {
+        "version": "1.8.9",
+        "run": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\menu-regression-vEXJgo",
+        "passed": true,
+        "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+        "sha256": "324d9a05754d56885fd8d20ac1179b8c9661d145da8480e6e769a749b07a41dc"
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sourceVersion": "26.1",
+      "sourceProjects": 24,
+      "buildVersion": "0.1.60",
+      "artifactVersion": "0.1.60",
+      "artifact": "D:\\Badlion-Builds\\0.1.60\\Badlion-Client-26.1.2-fabric-0.1.60.jar",
+      "bytes": 547158671,
+      "sha256": "3fb6a28ea571651d01ffbbdfbe72e8373cd5ecc089c84f63d7f30b549a63b944",
+      "sha1": "274e52fd862c2417249603704b8ba98618969172",
+      "sha512": "55e1ef7faeed78e755be6f13f58e50de0b96fcf958685a3f48cd959a7fa903551a0947ecd6507762870c9ce13bb9674eab5cf4ed3ef388bc9c05edc31f6bc46d",
+      "baselineVersion": "0.1.59",
+      "baselineSha256": "8410cb2589555217023dffc7d5c110ce13d02bb4f12b8eb5dce6565c10e83bc8",
+      "changedEntries": [
+        "fabric.mod.json",
+        "org/polyfrost/polyplus/mixin/compat/wwaypoints/MixinUiToast.class"
+      ],
+      "artifactChecksPassed": true,
+      "sourceBuildVerified": true,
+      "catalogEntry": {
+        "path": "mods/Badlion-Client-26.1.2-fabric-0.1.59.jar",
+        "hashes": {
+          "sha1": "0e56436993d1770bcd3b93c547002754d4f8f79a",
+          "sha512": "4da486ba7bd6f5c0bd5e48fbdb15c98d0fe728571be20dacadb5218f9214e85353cbebbc2f81d3c9a9e56c78be5970d27028714ba1494fdc574262a78cf47a7c"
+        },
+        "downloads": [
+          "https://169.58.79.130/badlion/files/8410cb2589555217023dffc7d5c110ce13d02bb4f12b8eb5dce6565c10e83bc8/Badlion-Client-26.1.2-fabric-0.1.59.jar"
+        ],
+        "fileSize": 547158684
+      },
+      "nativeEvidence": {
+        "version": "26.1.2",
+        "run": "D:\\Badlion-Builds\\0.1.60\\runtime\\26.1.2\\waypoints",
+        "passed": true,
+        "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+        "sha256": "3fb6a28ea571651d01ffbbdfbe72e8373cd5ecc089c84f63d7f30b549a63b944",
+        "selectionSha256": "e4648cf734204d908a1b86760b8865cbac9f254ed5e0e7144449e7bffb73930f"
+      },
+      "url": "https://169.58.79.130/badlion/files/3fb6a28ea571651d01ffbbdfbe72e8373cd5ecc089c84f63d7f30b549a63b944/Badlion-Client-26.1.2-fabric-0.1.60.jar"
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sourceVersion": "26.2",
+      "sourceProjects": 24,
+      "buildVersion": "0.1.60",
+      "artifactVersion": "0.1.60",
+      "artifact": "D:\\Badlion-Builds\\0.1.60\\Badlion-Client-26.2-fabric-0.1.60.jar",
+      "bytes": 516039327,
+      "sha256": "98bb1946d1d8c459a022362fe1efff1328d4d2cdb1967cc305921ed0e17d2ef7",
+      "sha1": "b965a8b7dcc5e3c39da7513a39b7d9cb9bb9ded7",
+      "sha512": "6303a1911f64692b5353a9bd5b2ab5794d56a49ec85f247d4923de9c698607fb547b696b15a7976c0466b12003271edb017fb8539906d19833facd4adf1c11ac",
+      "baselineVersion": "0.1.59",
+      "baselineSha256": "b76b2232d2c674d4acf4a85fb6c59579463852be36f6b87e2031a6430240a09a",
+      "changedEntries": [
+        "fabric.mod.json",
+        "org/polyfrost/polyplus/mixin/compat/wwaypoints/MixinUiToast.class"
+      ],
+      "artifactChecksPassed": true,
+      "sourceBuildVerified": true,
+      "catalogEntry": {
+        "path": "mods/Badlion-Client-26.2-fabric-0.1.59.jar",
+        "hashes": {
+          "sha1": "2802f4f0aab5798b92e4f70639d6ad1b92b7b857",
+          "sha512": "c02e729eb12982de04186512fcf7068dc3503e62db936fd152b898faebe4f79016aed99f59df18ce5bd2ccfbdbf6676c2bb1783e2eb34144986d8ea2fc8891fc"
+        },
+        "downloads": [
+          "https://169.58.79.130/badlion/files/b76b2232d2c674d4acf4a85fb6c59579463852be36f6b87e2031a6430240a09a/Badlion-Client-26.2-fabric-0.1.59.jar"
+        ],
+        "fileSize": 516039332
+      },
+      "nativeEvidence": {
+        "version": "26.2",
+        "run": "D:\\Badlion-Builds\\0.1.60\\runtime\\26.2\\waypoints",
+        "passed": true,
+        "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+        "sha256": "98bb1946d1d8c459a022362fe1efff1328d4d2cdb1967cc305921ed0e17d2ef7",
+        "selectionSha256": "8011eeca64e4ba3ac4fd67c278f1e09f7c6f35d4e90b6c2a675316dd7b6507c2"
+      },
+      "url": "https://169.58.79.130/badlion/files/98bb1946d1d8c459a022362fe1efff1328d4d2cdb1967cc305921ed0e17d2ef7/Badlion-Client-26.2-fabric-0.1.60.jar"
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sourceVersion": "26.3",
+      "sourceProjects": 24,
+      "buildVersion": "0.1.60",
+      "artifactVersion": "0.1.60",
+      "artifact": "D:\\Badlion-Builds\\0.1.60\\Badlion-Client-26.3-fabric-0.1.60.jar",
+      "bytes": 515947332,
+      "sha256": "b1ff76deae6caccb0bd0166bac43eff4fe9a35aa936a6098d3848e2ef191f0a7",
+      "sha1": "7d78654c713192b83b3c990e1e04acad8923d899",
+      "sha512": "0ff8e6195f39ee88876c23292530a1dcab25eb6e92a06cf48daf0e6e4eedb6c762602703547999b5e9292ca5fe961fa0e150656e12d11cfd8c862364fa39bf2e",
+      "baselineVersion": "0.1.59",
+      "baselineSha256": "e38c2e6d430519866c283754c504a0717635153c5d1c068eb32308612324f805",
+      "changedEntries": [
+        "fabric.mod.json",
+        "org/polyfrost/polyplus/mixin/compat/wwaypoints/MixinUiToast.class",
+        "mixins.polydium.json",
+        "org/polyfrost/polydium/mixin/BadlionPolydiumMixinPlugin.class"
+      ],
+      "artifactChecksPassed": true,
+      "sourceBuildVerified": true,
+      "catalogEntry": {
+        "path": "mods/Badlion-Client-26.3-fabric-0.1.59.jar",
+        "hashes": {
+          "sha1": "112c4b65a2b1b664bb686cbcb62887077f825672",
+          "sha512": "fc8268d0bcc2e2c5e66dbee5e11f063cc84b8aef785d157a4ba930ba1c354f9fc384e58bf94eecf5a670888f56dd7db306b08d2e0d5dc7ab7a80107b2d95d497"
+        },
+        "downloads": [
+          "https://169.58.79.130/badlion/files/e38c2e6d430519866c283754c504a0717635153c5d1c068eb32308612324f805/Badlion-Client-26.3-fabric-0.1.59.jar"
+        ],
+        "fileSize": 515945412
+      },
+      "nativeEvidence": {
+        "version": "26.3",
+        "run": "D:\\Badlion-Builds\\0.1.60\\runtime\\26.3\\paired-fixed-f5",
+        "passed": true,
+        "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+        "sha256": "b1ff76deae6caccb0bd0166bac43eff4fe9a35aa936a6098d3848e2ef191f0a7",
+        "selectionSha256": "01d78680ee7a5e6a3d78c2b4c47ff015694ca0a0c02e78e68f7581d9529d21df"
+      },
+      "url": "https://169.58.79.130/badlion/files/b1ff76deae6caccb0bd0166bac43eff4fe9a35aa936a6098d3848e2ef191f0a7/Badlion-Client-26.3-fabric-0.1.60.jar"
+    }
+  ],
+  "correspondingSources": {
+    "path": "sources/Badlion-Client-0.1.60-sources-6a97fd70057deb01a13e34a493b195bcb84152ac0038794c54d67091a3841a02.zip",
+    "artifact": "D:\\Badlion-Builds\\0.1.60\\public\\sources\\Badlion-Client-0.1.60-sources-6a97fd70057deb01a13e34a493b195bcb84152ac0038794c54d67091a3841a02.zip",
+    "sha256": "6a97fd70057deb01a13e34a493b195bcb84152ac0038794c54d67091a3841a02",
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.60-sources-6a97fd70057deb01a13e34a493b195bcb84152ac0038794c54d67091a3841a02.zip",
+    "fullHttpsVerified": true
+  },
+  "previousModRevision": 57,
+  "graphicsProfile": "paired",
+  "shaderEvidence": {
+    "version": "26.3",
+    "run": "D:\\Badlion-Builds\\0.1.60\\runtime\\26.3\\paired-iris-fixed-f5-bsl",
+    "passed": true,
+    "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+    "sha256": "b1ff76deae6caccb0bd0166bac43eff4fe9a35aa936a6098d3848e2ef191f0a7",
+    "selectionSha256": "8eb712d94b8f1df05c21ee39ee432a891b0b7ba3df78be060a1d23c8a4e903dd"
+  },
+  "extendedEvidence": {
+    "complementary": {
+      "version": "26.3",
+      "run": "D:\\Badlion-Builds\\0.1.60\\runtime\\26.3\\paired-iris-fixed-f5",
+      "passed": true,
+      "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+      "sha256": "b1ff76deae6caccb0bd0166bac43eff4fe9a35aa936a6098d3848e2ef191f0a7",
+      "selectionSha256": "8eb712d94b8f1df05c21ee39ee432a891b0b7ba3df78be060a1d23c8a4e903dd"
+    },
+    "skyblock": {
+      "version": "26.3",
+      "run": "D:\\Badlion-Builds\\0.1.60\\runtime\\26.3\\paired-fixed-f5-skyblock",
+      "passed": true,
+      "result": "BADLION_VIDEO_LAYOUT_OK accounts+switch+mods+filters+world+cosmetics+close",
+      "sha256": "b1ff76deae6caccb0bd0166bac43eff4fe9a35aa936a6098d3848e2ef191f0a7",
+      "selectionSha256": "1d84c146fc59409eeae43d592a8eef2f1ac44ffd9aea8276e40d16cc22fa8863"
+    }
+  },
+  "bundlesHttpsVerified": 31
+}

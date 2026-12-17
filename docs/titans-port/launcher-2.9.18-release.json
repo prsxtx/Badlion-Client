@@ -1,0 +1,16 @@
+{
+  "launcherVersion": "2.9.18",
+  "installerSignatureVerified": true,
+  "builtBinarySha256": "0eed4ff11a83fbbb9cd2b379068ce3f283dc174bed47c93cce846a3c10935c89",
+  "installerSha256": "d653bc85b27e679e5ee05531fe48fd25d108e942baa52c54e2dbb93decf5c353",
+  "manifestSha256": "31ab67fc2ab8f5feed81b9a5cfb44d86d6a1e16bf51b92ddbc61ce2c2d36bd43",
+  "publicHttpsVerified": true,
+  "realMicrosoftAccountTested": false,
+  "optionsImport": {
+    "verifiedAdministratorsOnly": true,
+    "versionLocal": true,
+    "backsUpPreviousOptions": true,
+    "preservesGameEdits": true,
+    "tests": "oneclient-unified/build/logs/launcher-2.9.18-game-tests.log"
+  }
+}

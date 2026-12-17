@@ -1,0 +1,32 @@
+{
+  "net/hypixel/data/type/GameType.class": {
+    "preferred": "3a62b5cf8c2e8b793893e9a133c9a02599e5cf99c917b6ae00b460a4f9103642",
+    "equivalent": ["0377c861dd708c99ab00cd332b91134b7a95668d543915f60ec832f0fc78d56a"],
+    "reason": "Use OneConfig's explicit hypixel-data 0.2.0 over the older shaded data inside mod-api 1.0.1. javap confirms identical GameType fields and method descriptors."
+  },
+  "net/hypixel/data/rank/PlayerRank.class": {
+    "preferred": "ae8d5c5f1d1dd435400cb0af1a514fc1f3ab8631de84ee42423d2adc60289dd0",
+    "equivalent": ["fc6bd2fb5d33ae90804d174e3c1f7caf85777a3eb7a5f09cd268ae302700fe8b"],
+    "reason": "Align Hypixel data to the explicit 0.2.0 dependency. Its STAFF enum replaces GAME_MASTER; method descriptors remain unchanged. The merger additionally rejects compiled callers containing the removed GAME_MASTER reference."
+  },
+  "META-INF/maven/net.hypixel/hypixel-data/pom.properties": {
+    "preferred": "e15f3dfff58b8e4b317f51da4124181b3aaab569c7886bd83569b612ccbd96ac",
+    "equivalent": ["6d1cecdd55e3aba87ba41a60600d2cc857eef3a8cb645a502b6d1cdd2b8820a1"],
+    "reason": "Keep Maven metadata for the selected hypixel-data 0.2.0 implementation."
+  },
+  "META-INF/maven/net.hypixel/hypixel-data/pom.xml": {
+    "preferred": "1dabe92a7ba84fd49cd087938ca70770b92aa00a2d0443e2f3d98438f91c6f4a",
+    "equivalent": ["6304267338c5979a34ba30b9bc09934594a688da6f9250eb3755634bfb1d1a75"],
+    "reason": "Keep Maven metadata for the selected hypixel-data 0.2.0 implementation."
+  },
+  "net/kyori/adventure/platform/AudienceProvider.class": {
+    "preferred": "6153ffc2b1d82a7c905be64d9ba9f4832a63cc05a3568063beb6696935ab3504",
+    "equivalent": ["b28879af3c56325e470d8e4eadea3267a2bbb6295df7666692bb3e5fd7c5e434"],
+    "reason": "Adventure platform API 4.4.1 and platform-mod-shared 7.2.0 expose identical methods. javap -p -s -c confirms permission(Key) only differs in compiler string concatenation (StringBuilder versus invokedynamic). Retain the standalone API implementation."
+  },
+  "net/kyori/adventure/platform/AudienceProvider$Builder.class": {
+    "preferred": "a786c3c41bfa655cd52a8b9035483f89d6d9c0f1e6a68804ac95ab22e555dfa0",
+    "equivalent": ["6c24277efce772b363f8eb2d97517ff99a7f91cdd2981d52b5f1fd357f470934"],
+    "reason": "Adventure platform API 4.4.1 and platform-mod-shared 7.2.0 have identical generic signatures, methods and default-method instructions; constant-pool indices and compilation metadata differ. Verified with javap -p -s -c."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "launcherVersion": "2.9.19",
+  "rollbackLauncherVersion": "2.9.18",
+  "installerSignatureVerified": true,
+  "installerBinaryMatchesBuild": true,
+  "publicHttpsVerified": true,
+  "builtBinarySha256": "499da39999603e46b0b472da21f7144483038240a006518471d8944eb10ae396",
+  "installerSha256": "c0b127c62d5cb940b86125d78a869834e801390e0729b82f62d693686dafdbf5",
+  "manifestSha256": "696d8a26a706f2678d53d911bddbd80cfc42b16b57b98fc031e21e5dee806cd9",
+  "rankCount": 11,
+  "ranks": {
+    "user": "User",
+    "insider": "Insider",
+    "mod": "Mod",
+    "srmod": "SrMod",
+    "admin": "Admin",
+    "twitch": "Twitch",
+    "youtube": "YouTube",
+    "beta": "Beta",
+    "vip": "VIP",
+    "insiderplus": "Insider+",
+    "owner": "Owner"
+  },
+  "stableInsiderPlusId": "insiderplus",
+  "rankModelTestsPassed": true,
+  "rankBadgeRenderTestPassed": true,
+  "rankModelTests": 8,
+  "renderedBadgesIncludingCachedState": 12,
+  "rankBadgeScreenshot": "oneclient-unified\\build\\logs\\launcher-2.9.19-rank-badges.png",
+  "publicRankCatalogVerified": true,
+  "realMicrosoftAccountTested": false,
+  "tests": [
+    "oneclient-unified\\build\\logs\\launcher-2.9.19-rank-tests.log",
+    "oneclient-unified\\build\\logs\\launcher-2.9.19-ui-tests.log"
+  ],
+  "installedBinaryMatchesBuild": true,
+  "automaticUpdateInstalled": true,
+  "updatedLauncherWindowObserved": true
+}

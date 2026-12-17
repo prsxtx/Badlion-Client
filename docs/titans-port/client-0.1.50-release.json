@@ -1,0 +1,154 @@
+{
+  "clientVersion": "0.1.50",
+  "revision": 46,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "03894a0a9fa9b93a92858d6525214d9f3d8ba858bccc73569950a76bbd675a25",
+  "verifiedAt": "2026-11-26T20:54:44.525501+00:00",
+  "assetCount": 38,
+  "packCount": 31,
+  "rollbackVersion": "0.1.48",
+  "baselineVersion": "0.1.49",
+  "versions": [
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.50",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.8.9-ornithe-0.1.50.jar",
+      "sha256": "da6b6b1fe3a59761d964911cad331efe6df4e4c5eba169f14091ba29f651d135",
+      "nativeVisualScenes": 18,
+      "roleGatePassed": true,
+      "rendererClassesChanged": 2
+    },
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.50",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.1-fabric-0.1.50.jar",
+      "sha256": "3dac50cf54a38420d0a55d6f014f36472de074745e90bb7be9ef8c9bdbe8bded",
+      "nativeVisualScenes": 18,
+      "roleGatePassed": true,
+      "rendererClassesChanged": 1
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.50",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.10-fabric-0.1.50.jar",
+      "sha256": "e1b653b235d146b12f1aa247728425afc6ce5529c784a1a3773c5e195fa7faad",
+      "nativeVisualScenes": 18,
+      "roleGatePassed": true,
+      "rendererClassesChanged": 1
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.50",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.11-fabric-0.1.50.jar",
+      "sha256": "1af591841f734e7dc01c52d52a505b4cb91e3025c5c824bcadde19bb02e020fd",
+      "nativeVisualScenes": 18,
+      "roleGatePassed": true,
+      "rendererClassesChanged": 1
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.50",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.1.2-fabric-0.1.50.jar",
+      "sha256": "38219b1b90168aa93ede5d4e6e6e323a43e860d4be729cc0684c163a34253f7e",
+      "nativeVisualScenes": 18,
+      "roleGatePassed": true,
+      "rendererClassesChanged": 1
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.50",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.2-fabric-0.1.50.jar",
+      "sha256": "5bc1083951ba88021a10dad3799cbb087312ad4028a848cd87a3baf1a2e3599b",
+      "nativeVisualScenes": 18,
+      "roleGatePassed": true,
+      "rendererClassesChanged": 1
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.50",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.3-fabric-0.1.50.jar",
+      "sha256": "5ed306630f1f8dcab96970f3692a7eed8560321868825ebd224b5c3c7764eaa5",
+      "nativeVisualScenes": 18,
+      "roleGatePassed": true,
+      "rendererClassesChanged": 1
+    }
+  ],
+  "correspondingSources": {
+    "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\esp-crash\\sources\\Badlion-Client-0.1.50-sources-final.zip",
+    "files": 3071,
+    "size": 110033845,
+    "sha256": "a5028c457289f43b93a1d1bd2bdf3ce6c30862c38bc0448faef44422128ba036",
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.50-sources.zip",
+    "httpsVerified": true,
+    "canonicalVerification": {
+      "canonicalUrl": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.50-sources.zip",
+      "sha256": "a5028c457289f43b93a1d1bd2bdf3ce6c30862c38bc0448faef44422128ba036",
+      "httpsVerified": true,
+      "supersededUnpublishedDraft": "Badlion-Client-0.1.50-sources-draft-3babb8e875fe.zip",
+      "draftSha256": "3babb8e875fe4e0480f19c22067b509acc0e749cd1307e8e889e7bc4ec8cd2ba",
+      "priorCatalogSha256": "451e8a338ad5f62055039edbf716e57e8b380fe4bdfdf80b93f3482400618f8b",
+      "beforeNewCatalogActivation": true,
+      "verifiedAt": "2026-11-26T20:49:47.743914+00:00"
+    }
+  },
+  "nativeEvidence": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\esp-crash\\native-validation.json",
+  "nativeEvidenceSha256": "833f3cf2be81a4776f3c38b6507ad0aad3c1661e461c51cd57d54c1c9f809ff8",
+  "originalCrashEvidence": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\esp-crash\\crash-evidence.json",
+  "regressionControl": {
+    "passed": false,
+    "expectedFailure": true,
+    "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.49-regression-control-2-1795724288026",
+    "logSha256": "00d269b8976955709349955ea1d4664fc17c7ad3da441b72207081f6a76af178"
+  },
+  "worldScenes": 126,
+  "visualReview": {
+    "passed": true,
+    "legacyGlowVisible": true,
+    "legacyChamsVisible": true,
+    "modernGlowVisible": true,
+    "method": "Visual inspection of exact-hash native screenshots plus GPU distance-field pixel readback in the isolated test fixture",
+    "images": [
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.50-1795725267886\\screenshots\\native-view-05.png",
+        "sha256": "39934ace1b3bde28b912b5c363c063a51a0b0055a8d50ab2e6420a693e288d74"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.50-1795725267886\\screenshots\\native-view-14.png",
+        "sha256": "1fa48f3c4ced8e68d67345af4ea4e0c85cb4877f5d51bf1290451f6a70d508f5"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.50-1795724721122\\screenshots\\2026-11-26_21.26.13.png",
+        "sha256": "fbfff7dfa22aa69cbb981f06ec90c26b139a6b41f84f2184443a59dc207d9612"
+      }
+    ],
+    "minimumNativeModelsChecked": 42500,
+    "minimumEffectPassesChecked": 64000,
+    "glowFields": [
+      11585,
+      12975,
+      14196,
+      16835,
+      13834,
+      17539,
+      14436,
+      15761,
+      13825,
+      17000
+    ],
+    "readbackOnlyInTestFixture": true
+  },
+  "externalMultiplayerTested": false,
+  "limits": [
+    "Offline native rendering fixtures; authenticated external multiplayer was not exercised.",
+    "Only the renderer classes and version metadata changed; unrelated compressed entries are preserved from 0.1.49.",
+    "Frame pacing was not remeasured and no universal FPS guarantee is made."
+  ]
+}

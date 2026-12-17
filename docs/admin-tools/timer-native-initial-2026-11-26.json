@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-26",
+  "developmentOnly": true,
+  "published": false,
+  "scope": "Initial isolated native frame-loop proof on 26.3 only. Later TickBase integration requires new validation.",
+  "result": {
+    "minecraft": "26.3",
+    "version": "0.1.48-admin-tools-dev",
+    "baseline": false,
+    "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\admin-tools-port\\Badlion-Client-26.3-fabric-0.1.48-admin-tools-dev.jar",
+    "sha256": "a7b3df545ddb00d4d60850b6e1bb9608870292da16e373b79174044d659dc38c",
+    "audioMuted": true,
+    "isolated": true,
+    "authenticated": false,
+    "fontAtWorld": true,
+    "worldReady": true,
+    "rendererReady": true,
+    "homeMenuVerified": false,
+    "testedCape": null,
+    "proxyLocalUuid": false,
+    "accountSwitchPassed": true,
+    "fontPassed": true,
+    "visualSettingsPassed": true,
+    "clothBenchmark": {
+      "samples": 80,
+      "nonempty": 98,
+      "p95CapeRequestMillis": 0.1023,
+      "tabDraws": 386,
+      "legacyDraws": 0
+    },
+    "wingBenchmark": {
+      "samples": 80,
+      "nonempty": 93,
+      "p95RequestMillis": 0.1282,
+      "maxRequestMillis": 0.1517
+    },
+    "thirdPerson": null,
+    "nativeCape": null,
+    "framePacing": null,
+    "errors": [],
+    "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795648129672",
+    "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795648129672\\process.log",
+    "passed": true,
+    "skinLayersRenderHooks": 3,
+    "adminToolsPassed": true,
+    "autoToolPassed": true,
+    "triggerBotPassed": true,
+    "aimbotPassed": true,
+    "backtrackPassed": true,
+    "timerPassed": true,
+    "adminBindingsPassed": true
+  }
+}

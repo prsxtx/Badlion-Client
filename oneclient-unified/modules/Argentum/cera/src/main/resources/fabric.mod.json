@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "cera",
+  "name": "Cera",
+  "version": "${version}",
+  "environment": "client",
+  "description": "MCPatcher/OptiFine resource pack extensions",
+  "icon": {
+    "512": "assets/cera/textures/gui/512.png",
+    "64": "assets/cera/textures/gui/64.png"
+  },
+  "contact": {
+    "sources": "https://github.com/QuicksilverMC/argentum/tree/main/cera"
+  },
+  "authors": ["rdh"],
+  "entrypoints": {
+    "client": ["dev.rdh.cera.Cera"]
+  },
+  "accessWidener": "cera.classtweaker",
+  "mixins": ["mixins.cera.json"],
+  "depends": {
+    "argentum": "*",
+    "osl-core": "*",
+    "osl-lifecycle-events": "*",
+    "osl-resource-loader": "*"
+  }
+}

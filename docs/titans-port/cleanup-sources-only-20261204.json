@@ -1,0 +1,54 @@
+{
+  "completedAt": "2026-12-04T20:45:40.250031+01:00",
+  "workspace": "C:\\Users\\TX\\Desktop\\OneLauncher-main",
+  "layout": "sources-and-cache",
+  "beforeLogicalBytes": 106326249008,
+  "afterLogicalBytes": 8013144304,
+  "observedDiskFreeIncreaseCBytes": 54986739712,
+  "deletedTargets": 241470,
+  "emptyGeneratedDirectoriesRemoved": 42018,
+  "sourceFilesVerified": 45189,
+  "buildSourcesKept": 1392,
+  "runtimeClasspathFilesVerified": 315,
+  "minecraftVersions": 7,
+  "clientSourceProjects": 35,
+  "archive": "D:\\OneLauncher-Aufbewahrung\\20261204-194515",
+  "evidenceArchive": {
+    "archive": "D:\\OneLauncher-Aufbewahrung\\20261204-194515\\Testwelten-und-Nachweise.zip",
+    "sha256": "138c5d029837618e7ffbd349f95ef1aaea57e2faaa5ce04cac2dd770b304be96",
+    "entriesVerified": 195583,
+    "passed": true,
+    "planSha256": "7b1d3463cd5aebe294af0a1d8255663015df20a36d9ca268eefe7ce6ea2eff27",
+    "bytes": 8275005937
+  },
+  "gallery": {
+    "gallery": "D:\\OneLauncher-Aufbewahrung\\20261204-194515\\oneclient-unified\\build\\staff-cosmetics\\index.html",
+    "sha256": "852161b7646bf3b255898bcb29db940df37182aeedfdda14b320364be929b758",
+    "verified": true
+  },
+  "checks": {
+    "sevenMinecraftVersions": true,
+    "all35ProjectsPresent": true,
+    "gradleWrappersPresent": true,
+    "launcherSourcesPresent": true,
+    "cleanupWithoutErrors": true,
+    "releaseHashesVerified": true,
+    "galleryAvailable": true,
+    "referenceCachePresent": true,
+    "sizeMeasurementWithoutErrors": true
+  },
+  "errors": [],
+  "intentionalDocumentationUpdates": [
+    {
+      "path": "README.md",
+      "sha256": "56dfd5b1b9b9804b371926e7d4a918ba8ee24421df2956cac98d5098f3166871"
+    },
+    {
+      "path": "oneclient-unified/README.md",
+      "sha256": "cd575360d8e6339d9917a7cead82017ba34e7fd960a85eea5c2999b539a7dcd1"
+    }
+  ],
+  "limits": [
+    "Volume free-space differences can also reflect unrelated activity. Folder sizes count hard-linked file contents more than once."
+  ]
+}

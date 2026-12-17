@@ -1,0 +1,39 @@
+{
+  "clientVersion": "0.1.52",
+  "revision": 48,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "cbdccb9c6548b982d3694ff8453dab20dddc9aef40a019d800b10b17c7aa9362",
+  "verifiedHttpsFiles": 40,
+  "nativeVersions": 7,
+  "uiVersions": 2,
+  "adminModules": {
+    "allVersions": [
+      "Reach",
+      "No Hit Delay",
+      "Velocity",
+      "No Jump Delay"
+    ],
+    "legacyOnly": [
+      "Eagle",
+      "KeepSprint"
+    ],
+    "keybinds": true,
+    "noJumpDelayDefault": false
+  },
+  "nativeRoleJumpInputChecksPassed": true,
+  "legacyHitReductionPassed": true,
+  "renderingBytesPreservedFrom": "0.1.51",
+  "cleanup": {
+    "deletedTargets": 32,
+    "diskFreeIncreaseBytes": 660922368,
+    "errors": [],
+    "postcheckEmpty": true,
+    "retainedClientHashesVerified": true,
+    "retainedVersions": [
+      "0.1.52",
+      "0.1.48"
+    ]
+  },
+  "externalMultiplayerTested": false
+}

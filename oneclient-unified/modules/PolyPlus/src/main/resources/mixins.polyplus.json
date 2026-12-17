@@ -1,0 +1,241 @@
+{
+  "package": "org.polyfrost.polyplus.mixin",
+  "required": true,
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "conformVisibility": true,
+    "requireAnnotations": true
+  },
+  "minVersion": "0.8",
+  "plugin": "com.moulberry.mixinconstraints.ConstraintsMixinPlugin",
+  "client": [
+    "client.MixinClientFocus",
+    "client.MixinAbstractSelectionList",
+    "client.MixinChatComponent",
+    //? if > 1.8.9
+    "client.MixinChatListener",
+    "client.MixinChatScreen",
+    "client.MixinClientBrandRetriever",
+    //? if > 1.8.9
+    "client.MixinClientFontManager",
+    "client.MixinClientHandshakePacketListenerImpl",
+    //? if > 1.8.9
+    "client.MixinClientLanguage",
+    "client.MixinClientPacketListener",
+    "client.MixinConnectScreen",
+    //? if = 1.8.9
+    //"client.MixinControlsListWidget",
+    //? if = 1.8.9
+    //"client.MixinControlsOptionsScreen",
+    //? if > 1.8.9
+    "client.MixinCubeMap",
+    "client.MixinDisconnectedScreen",
+    "client.MixinEntityRenderer",
+    //? if < 1.21.10
+    //"client.cosmetics.MixinTitansItemRenderer",
+    //? if >= 1.21.10 {
+    "client.access.TitansItemStateAccessor",
+    "client.cosmetics.MixinTitansItemResolver",
+    //?}
+    "client.MixinFramerateLimitTracker",
+    //? if > 1.8.9
+    "client.MixinGameNarrator",
+    //? if = 1.8.9
+    //"client.MixinGameOptions",
+    "client.MixinGameRenderer",
+    "client.MixinGui",
+    //? if >= 1.21.11
+    "client.MixinGuiMessage",
+    "client.MixinIntegratedServer",
+    "client.MixinLocalCombatKnockback",
+    "client.MixinAdminCombatPackets",
+    "client.MixinAdminCombatAttack",
+    "client.MixinAdminFastBreak",
+    "client.MixinAdminFastBreakPackets",
+    "client.MixinAdminInventory",
+    //? if > 1.8.9
+    "client.MixinAdminMainHand",
+    "client.MixinAdminAutoTool",
+    "client.MixinAdminBedChunks",
+    //? if > 1.8.9
+    "client.MixinAdminSimulationEntity",
+    "client.MixinAdminSimulationLiving",
+    "client.MixinAdminSimulationLevel",
+    "client.MixinAdminSimulationClientLevel",
+    "client.MixinAdminTriggerInput",
+    "client.MixinAdminAttackKey",
+    //? if > 1.8.9
+    "client.MixinAdminAttackClock",
+    "client.MixinAdminServerTime",
+    "client.MixinAdminAimbotCamera",
+    "client.MixinAdminCameraAccess",
+    "client.MixinAdminTargetWorld",
+    "client.MixinAdminVisualWorld",
+    "client.MixinAdminVisualVisibility",
+    "client.MixinAdminTimerLoop",
+    "client.MixinAdminTimerDelta",
+    "client.MixinAdminTimerPlayer",
+    "client.MixinAdminModelOutline",
+    "client.MixinAdminModelReload",
+    "client.MixinAdminMovePacket",
+    "client.MixinAdminTeleportPacket",
+    "client.MixinAdminIncomingPackets",
+    "client.MixinAdminNavigationPackets",
+    "client.MixinAdminScaffoldInput",
+    "client.MixinAdminScaffoldSafeWalk",
+    "client.MixinAdminBlockPlacement",
+    "client.MixinAdminPrivateSteering",
+    "client.MixinAdminPrivateJump",
+    "client.MixinAdminTargetHud",
+    "client.MixinAdminAimbotMouse",
+    "client.MixinMinecraft",
+    "client.MixinMinecraftSystemReport",
+    "client.MixinMlgHud",
+    //? if > 1.8.9
+    "client.MixinMouseHandler",
+    "client.MixinJoinMultiplayerScreen",
+    //? if >= 26.3
+    "client.MixinWorldOptionsScreen",
+    //? if = 1.8.9
+    //"client.MixinInventoryMenuScreen",
+    "client.MixinInventoryBrand",
+    //? if = 1.8.9
+    //"client.MixinOptionsScreen",
+    "client.MixinOnlineServerEntry",
+    "client.MixinBacServerData",
+    "client.MixinBacStatusResponse",
+    "client.MixinGameMenuButton",
+    //? if > 1.8.9
+    "client.MixinPanorama",
+    //? if <26.3
+    //"client.MixinPauseScreen",
+    "client.MixinPlayerTabOverlay",
+    //? if = 1.8.9
+    //"client.MixinProgressRenderer",
+    "client.MixinRenderTarget",
+    //? if = 1.8.9 || = 1.21.1
+    //"client.MixinResourcePackSearch",
+    "client.MixinScreen",
+    "client.MixinServerSelectionList",
+    //? if > 1.8.9
+    "client.MixinTabButton",
+    "client.MixinTitleScreen",
+    //? if > 1.8.9
+    "client.access.CameraAccessor",
+    "client.access.ClientCommonPacketListenerAccessor",
+    "client.access.ClientHandshakePacketListenerAccessor",
+    "client.access.ClientPacketListenerAccessor",
+    "client.access.MinecraftAccessor",
+    //? if > 1.8.9
+    "client.access.AbstractSelectionListAccessor",
+    //? if > 1.8.9
+    "client.access.AbstractWidgetAccessor",
+    "client.access.OnlineServerEntryInvoker",
+    "client.access.ScreenAccessor",
+    //? if > 1.8.9
+    "client.access.SpriteIconButtonAccessor",
+    //? if > 1.8.9
+    "client.access.TooltipAccessor",
+    //? if > 1.8.9
+    "client.access.UserAccessor",
+    //? if <1.21.8
+    "client.cosmetics.EntityRenderDispatcherAccessor",
+    "client.cosmetics.LivingEntityRendererInvoker",
+    "client.cosmetics.MixinAbstractClientPlayer",
+    "client.cosmetics.MixinAvatarRenderer",
+    //? if >= 1.21.4
+    "client.cosmetics.MixinAvatarRenderState",
+    //? if = 1.8.9
+    //"client.cosmetics.MixinLivingEntityRenderer",
+    "client.cosmetics.MixinPlayerModel",
+    //? if > 1.8.9
+    "client.privacy.MixinAbstractSignEditScreen",
+    //? if > 1.8.9
+    "client.privacy.MixinClientLanguage",
+    //? if > 1.8.9
+    "client.privacy.MixinAnvilScreen",
+    //? if = 1.8.9
+    //"client.MixinEmojiTextRenderer",
+    //? if = 1.8.9
+    //"client.access.TitleScreenInvoker",
+    //? if = 1.8.9
+    //"client.access.GuiElementInvoker",
+    "client.network.MixinClientCommonPacketListenerImpl"
+  ],
+  "mixins": [
+    "MixinCrashReport",
+    //? if > 1.8.9
+    "MixinSystemReport",
+    //? if > 1.8.9
+    "client.access.HolderReferenceInvoker",
+    "client.access.MappedRegistryAccessor",
+    //? if > 1.8.9
+    "client.access.TranslatableContentsInvoker",
+    "client.network.MixinConnection",
+    "client.network.MixinServerConnectionListener",
+    "client.network.MixinServerGamePacketListenerImpl",
+    //? if = 1.8.9
+    //"compat.argentum.MixinArgentumOptionPages",
+    //? if = 1.8.9
+    //"compat.argentum.MixinTextBatcher",
+    //? if = 1.8.9
+    //"compat.pylon.MixinLegacyWindowClass",
+    //? if > 1.8.9
+    "compat.essential.MixinEssentialPartner",
+    //? if > 1.8.9
+    "compat.essential.MixinModalManager",
+    //? if > 1.8.9
+    "compat.essential.MixinPartnerModConfig",
+    //? if > 1.8.9
+    "compat.euphoria.MixinSodiumConsole",
+    //? if > 1.8.9
+    "compat.mountopacity.MixinEntityHook",
+    //? if = 1.8.9
+    //"compat.oneconfig.MixinComposeScreen",
+    "compat.oneconfig.MixinGlHost",
+    //? if > 1.8.9
+    "compat.oneconfig.MixinWWaypointsCompat",
+    //? if > 1.8.9
+    "compat.polytone.MixinPolytoneFabric",
+    //? if >= 26.2 {
+    "compat.rrls.MixinOverlayHelper",
+    "compat.rrls.MixinRrlsAbstractTexture",
+    //?}
+    //? if > 1.8.9
+    "compat.sodium.MixinSodiumConfigBuilder",
+    //? if = 26.3
+    "compat.sodium.MixinSodiumGlContext",
+    //? if > 1.8.9
+    "compat.voicechat.MixinClientManager",
+    //? if > 1.8.9
+    "compat.waveycapes.MixinCustomCapeRenderer",
+    //? if > 1.8.9
+    "compat.waveycapes.MixinCustomCapeRenderLayer",
+    //? if > 1.8.9
+    "compat.waveycapes.MixinPlayerWrapper",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinConfigStorage",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinEssentialSharingContextResolver",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinLocalPlayer",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinServerFeaturePolicy",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinServerPolicyFeedback",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinSharingLiveConnection",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinToggleSneakConfigScreen",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinToggleSneakService",
+    //? if > 1.8.9
+    "compat.wwaypoints.MixinUiToast",
+    //? if = 1.8.9
+    //"client.network.MixinPlayerManager",
+    "client.network.ServerCommonPacketListenerAccessor"
+  ]
+}

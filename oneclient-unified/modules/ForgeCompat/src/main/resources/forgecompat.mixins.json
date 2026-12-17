@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "package": "org.polyfrost.forgecompat.mixin",
+  "plugin": "org.polyfrost.forgecompat.TransformerPlugin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "ClientPlayNetworkHandlerMixin",
+    "ClientWorldMixin",
+    "ConnectionMixin",
+    "GameGuiMixin",
+    "GameRendererMixin",
+    "InventoryMenuScreenMixin",
+    "LivingEntityRendererMixin",
+    "MinecraftMixin",
+    "PlayerEntityMixin",
+    "PlayerRendererMixin",
+    "RenderTargetMixin",
+    "ScreenMixin",
+    "SoundEngineMixin",
+    "TransformTargetsMixin",
+    "WorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

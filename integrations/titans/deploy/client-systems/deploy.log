@@ -1,0 +1,172 @@
+service.tar.gz: OK
+time="2026-12-08T01:29:51+01:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+#0 building with "default" instance using docker driver
+
+#1 [cosmetics internal] load build definition from Dockerfile
+#1 transferring dockerfile: 875B 0.0s done
+#1 DONE 0.3s
+
+#2 [cosmetics internal] load metadata for docker.io/library/node:24-alpine
+#2 DONE 3.1s
+
+#3 [cosmetics internal] load .dockerignore
+#3 transferring context: 32B
+#3 transferring context: 118B 1.1s done
+#3 DONE 1.4s
+
+#4 [cosmetics internal] load build context
+#4 DONE 0.1s
+
+#5 [cosmetics 1/7] FROM docker.io/library/node:24-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54
+#5 resolve docker.io/library/node:24-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54
+#5 resolve docker.io/library/node:24-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54 1.4s done
+#5 DONE 1.5s
+
+#4 [cosmetics internal] load build context
+#4 transferring context: 211.82kB 0.2s done
+#4 DONE 1.0s
+
+#6 [cosmetics 3/7] COPY --chown=node:node staff-cosmetics.mjs ./
+#6 CACHED
+
+#7 [cosmetics 4/7] COPY --chown=node:node staff-art ./staff-art
+#7 CACHED
+
+#8 [cosmetics 5/7] COPY --chown=node:node package.json package-lock.json launcher-social.mjs cosmetic-activity.mjs client-systems.mjs server.mjs ranks.mjs friends.mjs sprays.mjs configs.mjs community.mjs holograms.mjs premium.mjs private-sync.mjs catalog.json config-schema.json config-templates.json seasonal.mjs seasonal.json ./
+#8 CACHED
+
+#9 [cosmetics 6/7] RUN npm ci --omit=dev --ignore-scripts
+#9 CACHED
+
+#10 [cosmetics 2/7] WORKDIR /app
+#10 CACHED
+
+#11 [cosmetics 7/7] RUN mkdir /app/data && chown node:node /app/data
+#11 CACHED
+
+#12 [cosmetics] exporting to image
+#12 exporting layers 0.0s done
+#12 exporting manifest sha256:5e8ca5b0ac5ababed83fafc11b6b60485248704f7f9bed4ed04250b73b47076c
+#12 exporting manifest sha256:5e8ca5b0ac5ababed83fafc11b6b60485248704f7f9bed4ed04250b73b47076c 0.3s done
+#12 exporting config sha256:66c2311ed0fa4c5eef510766f39c216d6d1548c0a73014fe1d9f5a1e91061cb9
+#12 exporting config sha256:66c2311ed0fa4c5eef510766f39c216d6d1548c0a73014fe1d9f5a1e91061cb9 0.2s done
+#12 exporting attestation manifest sha256:27c9ab8a7a675e141adf4e0304646f2bacc93b34cd5bbaec16dd45e696ca6eba
+#12 exporting attestation manifest sha256:27c9ab8a7a675e141adf4e0304646f2bacc93b34cd5bbaec16dd45e696ca6eba 5.5s done
+#12 exporting manifest list sha256:94b661e678bad315b0515e18e32e44f0f4cb65f546f42ec5a3a55799a2187b1c
+#12 exporting manifest list sha256:94b661e678bad315b0515e18e32e44f0f4cb65f546f42ec5a3a55799a2187b1c 3.4s done
+#12 naming to docker.io/library/adin-cosmetics-cosmetics:latest
+#12 naming to docker.io/library/adin-cosmetics-cosmetics:latest 0.6s done
+#12 unpacking to docker.io/library/adin-cosmetics-cosmetics:latest
+#12 unpacking to docker.io/library/adin-cosmetics-cosmetics:latest 1.0s done
+#12 DONE 12.8s
+
+#13 [cosmetics] resolving provenance for metadata file
+#13 DONE 0.5s
+ cosmetics  Built
+✔ catalog history is durable, deduplicated and detached from caller objects (2585.637718ms)
+✔ default rights, per-module revocation, owner rights and stale updates (18.476232ms)
+✔ rollouts are deterministic, can be disabled completely and survive restart (794.676538ms)
+✔ concurrent changes serialize; only one matching revision wins (23.716697ms)
+✔ issue privacy, secret redaction, reproduction data and release linkage (21.271584ms)
+✔ verified reviews, one per account, bounded text and private report moderation persist (677.596314ms)
+✔ service heartbeat expires and leader leaving deletes the temporary workspace (2.679378ms)
+✔ friend-only invitations require consent, private data stays hidden until acceptance, edits use revisions and parties expire (5.198476ms)
+✔ community upload is discoverable and loadable by another player, with verified attribution (5474.298279ms)
+✔ private configs cannot be listed, read, changed, deleted or inspected through history by another account (2884.231478ms)
+✔ cloud version conflicts, history restore, privacy changes and deletion (180.48995ms)
+✔ official templates cannot be impersonated, overwritten or deleted by users (769.858569ms)
+✔ strict schema excludes arbitrary settings, text fields, personal module toggles, secrets, paths and incompatible versions (3112.297303ms)
+✔ config pagination, tags, sorting and request bounds (58.899828ms)
+✔ config persistence, restart, secret stripping and rollback on storage failure (1652.614525ms)
+✔ per-account write rate and cloud quotas are enforced (496.783347ms)
+✔ emote start and stop wake only subscribed players while heartbeat updates stay silent (430.197299ms)
+✔ cancellation, late subscriptions and service restart recover without replaying expired actions (95.681453ms)
+✔ friendship requires recipient acceptance, supports rejection, cancellation and removal (302.426712ms)
+✔ presence is hidden by default, friends-only, explicit opt-in, expires and recovers (3.288463ms)
+✔ blocking removes links and pending requests; self and forged identities are rejected (2.361221ms)
+✔ atomic social persistence preserves opt-in but never keeps online status after restart (460.544787ms)
+✔ renamed verified accounts keep UUID links and names are no longer aliases (157.062908ms)
+✔ authenticated friend routes bind the actor to the bearer identity and wing updates remain compatible (11156.380148ms)
+✔ shared Java/service corpus accepts multistop gradients and per-letter HEX without counting markup (506.112428ms)
+✔ shared Java/service corpus rejects malformed, nested, oversized and obfuscated holograms (9.856064ms)
+✔ container build copies every relative runtime module imported by the service (43.55866ms)
+✔ launcher chat requires a verified Minecraft proof, rejects replay and preserves the existing health service (5140.98966ms)
+✔ mutual friends exchange persistent DMs, idempotent messages and authenticated live edits without leaking to a third account (13253.291836ms)
+✔ groups enforce consent through mutual friends, transfer ownership on leave and stop history and live access immediately (226.226806ms)
+✔ friend request ownership, blocks, private presence and invalid bounds are enforced (524.225593ms)
+✔ history and membership survive restart while tokens do not, and corrupt storage is preserved (4480.205604ms)
+✔ party invitations require acceptance, keep a separate chat and remain compatible with the launcher controls (407.467983ms)
+✔ new catalog emotes can be invited while unknown group clips remain rejected (18.747945ms)
+✔ free appearance remains validated and private actions retain entitlement checks (8.106269ms)
+✔ owned designs, seasonal claims, tickets, gifts, decline refunds and double-spend protection (16.76027ms)
+✔ loans require ownership and consent, expire and cannot be lent again (2.949111ms)
+✔ private cloud histories, folders, cards, sharing and beta preferences persist without cross-account access (983.004358ms)
+✔ group emotes, duo/photo invitations, team outfits and polls require explicit consent (5.773027ms)
+✔ pet progress counts observed time, not caller-provided time or offline elapsed time (1.611714ms)
+✔ every configured rank can be granted, persisted, expired and reset (197.512871ms)
+✔ Berlin New Year opens exactly at local midnight and stays available afterwards (660.278858ms)
+✔ pre-release reads remove every future visual without changing saved preferences (29.971981ms)
+✔ client controls require administrator auth and issue reports stay with their owner (7297.587755ms)
+✔ private sync authenticates the owner, verifies bytes and rejects stale revisions (5996.371298ms)
+✔ complete sets and bounded pet styling roundtrip while legacy profiles remain supported (538.133037ms)
+✔ private staff capes and shields enforce viewer and wearer roles with immediate server revocation (6529.493066ms)
+✔ new ranks have distinct grants, and beta downloads check the live rank (1462.95418ms)
+✔ cosmetic activity delivers short actions independently from wardrobe refreshes (145.210681ms)
+✔ actual HTTP service blocks future profiles and sprays, then unlocks without restarting (939.723276ms)
+✔ all ten Atelier collections and all ten emotes roundtrip between verified Minecraft users (3002.9571ms)
+✔ inline hologram formats are shared by regular verified accounts (1828.636164ms)
+✔ premium HTTP protects private actions while verified accounts can publish any released cosmetic (129.815611ms)
+✔ holograms normalize colors and persist across rank expiry until explicitly cleared (57.710076ms)
+✔ community HTTP routes authenticate accounts and reserve report/verification actions for administrators (501.567853ms)
+✔ account state is bound to the verified session without publishing or leaking another identity (695.827155ms)
+✔ account state immediately reflects rank expiry and separately granted premium time (303.624439ms)
+✔ public health/catalog and two independent Minecraft identities exchange selections (78.799742ms)
+✔ unauthenticated, forged, mismatched and replayed authentication are rejected (30.623423ms)
+✔ authentication cannot write or delete another UUID supplied in a request body (151.58782ms)
+✔ strict allowlist, ranges, JSON, UUIDs and batch bounds (96.089699ms)
+✔ challenge expiry, upstream identity failures and session expiry (257.91298ms)
+✔ inactive mod profiles disappear after two minutes (122.707747ms)
+✔ atomic persistence, concurrent updates, restart and no tokens in storage (5203.002988ms)
+✔ corrupt storage is not silently overwritten and failed saves roll back (38.690206ms)
+✔ rate limit cannot be bypassed with a forged proxy header by default (15.017192ms)
+✔ ranks require the separate administrator key and cannot be forged by cosmetic clients (184.252987ms)
+✔ temporary ranks expire to user, permanent ranks persist, and absent mod users have no badge (361.849572ms)
+✔ rank validation, separate atomic persistence and restart do not expose administrator keys (51.661842ms)
+✔ failed rank persistence preserves the previous grant and queued concurrent grants survive restart (24.638901ms)
+✔ wardrobe v4 shares hats, buddies, colors, material-specific items and bounded emote ages (4614.212519ms)
+✔ two accounts, server/dimension isolation, visible players, radius and exact 30 second expiry (427.456112ms)
+✔ invalid art/coordinates, out-of-reach surfaces and bounded storage (297.77234ms)
+✔ HTTP requires verified sessions and lets regular accounts use all 42 wings and 91 sprays (16513.978804ms)
+ℹ tests 74
+ℹ suites 0
+ℹ pass 74
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 60410.309022
+ Container adin-cosmetics-cosmetics-1  Recreate
+ Container adin-cosmetics-cosmetics-1  Recreated
+ Container adin-cosmetics-cosmetics-1  Starting
+ Container adin-cosmetics-cosmetics-1  Started
+{"level":"info","ts":1796690059.4047582,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+{"level":"warn","ts":1796690059.407579,"logger":"caddyfile","msg":"Unnecessary header_up X-Forwarded-For: the reverse proxy's default behavior is to pass headers to the upstream"}
+{"level":"info","ts":1796690059.4159963,"msg":"adapted config to JSON","adapter":"caddyfile"}
+{"level":"warn","ts":1796690059.4193385,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/etc/caddy/Caddyfile","line":27}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:8080
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+    errno: -111,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 8080
+  }
+}
+
+Node.js v24.23.0
+READY - Cosmetics service v20. Rollback: bash /root/badlion-before-client-systems-Cnj1KmUy/rollback.sh

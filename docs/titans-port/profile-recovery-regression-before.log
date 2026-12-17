@@ -1,0 +1,139 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Configuration on demand is an incubating feature.
+Calculating task graph as no cached configuration is available for tasks: :modules:config-impl:j21Tests --tests org.polyfrost.oneconfig.api.config.v1.ProfileManagerTest.restoresDeletedProfileWithoutResettingLiveOrArchivedCompatSettings
+Running Stonecutter 0.9.8
+creating version catalogue common263
+creating version catalogue fabric263
+creating version catalogue common262
+creating version catalogue fabric262
+creating version catalogue common261
+creating version catalogue fabric261
+creating version catalogue common12111
+creating version catalogue fabric12111
+creating version catalogue common12110
+creating version catalogue fabric12110
+creating version catalogue common1218
+creating version catalogue fabric1218
+creating version catalogue common1215
+creating version catalogue fabric1215
+creating version catalogue common1214
+creating version catalogue fabric1214
+creating version catalogue common1211
+creating version catalogue fabric1211
+creating version catalogue common189
+creating version catalogue ornithe189
+> Task :buildSrc:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:processResources UP-TO-DATE
+> Task :buildSrc:compileKotlin
+> Task :buildSrc:compileJava NO-SOURCE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+> Task :modules:config:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:utils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:config-impl:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:events:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:mod-toggles:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:mod-toggles:compileKotlin NO-SOURCE
+> Task :modules:mod-toggles:compileJava UP-TO-DATE
+> Task :modules:notifications:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:notifications:compileSkiaStubKotlin NO-SOURCE
+> Task :modules:notifications:compileSkiaStubJava UP-TO-DATE
+> Task :modules:notifications:processSkiaStubResources NO-SOURCE
+> Task :modules:notifications:skiaStubClasses UP-TO-DATE
+> Task :modules:poly-compose:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:utils:compileKotlin
+> Task :modules:utils:compileJava UP-TO-DATE
+> Task :modules:poly-compose:compileKotlin
+> Task :modules:events:compileKotlin
+> Task :modules:config:compileKotlin
+> Task :modules:config:compileJava UP-TO-DATE
+> Task :modules:events:compileJava UP-TO-DATE
+> Task :modules:poly-compose:compileJava NO-SOURCE
+> Task :modules:config:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:config:checkKotlinAbi
+> Task :modules:ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:events:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:events:checkKotlinAbi
+> Task :modules:mod-toggles:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:mod-toggles:checkKotlinAbi
+> Task :modules:poly-compose:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:poly-compose:checkKotlinAbi
+> Task :modules:utils:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:utils:checkKotlinAbi
+> Task :modules:config-impl:processResources NO-SOURCE
+> Task :modules:config:processResources NO-SOURCE
+> Task :modules:config:classes UP-TO-DATE
+> Task :modules:config:jar UP-TO-DATE
+> Task :modules:config-impl:processJ21TestsResources UP-TO-DATE
+> Task :modules:config-impl:processTestResources UP-TO-DATE
+> Task :modules:events:processResources NO-SOURCE
+> Task :modules:events:classes UP-TO-DATE
+> Task :modules:events:jar UP-TO-DATE
+> Task :modules:mod-toggles:processResources NO-SOURCE
+> Task :modules:mod-toggles:classes UP-TO-DATE
+> Task :modules:mod-toggles:jar UP-TO-DATE
+> Task :modules:notifications:processResources NO-SOURCE
+> Task :modules:poly-compose:processResources NO-SOURCE
+> Task :modules:poly-compose:classes UP-TO-DATE
+> Task :modules:poly-compose:jar UP-TO-DATE
+> Task :modules:ui:processResources UP-TO-DATE
+> Task :modules:utils:processResources NO-SOURCE
+> Task :modules:utils:classes UP-TO-DATE
+> Task :modules:utils:jar UP-TO-DATE
+> Task :modules:notifications:compileKotlin
+> Task :modules:notifications:compileJava NO-SOURCE
+> Task :modules:notifications:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:notifications:checkKotlinAbi
+> Task :modules:notifications:classes UP-TO-DATE
+> Task :modules:notifications:jar UP-TO-DATE
+> Task :modules:ui:compileKotlin
+> Task :modules:ui:compileJava UP-TO-DATE
+> Task :modules:ui:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:ui:checkKotlinAbi
+> Task :modules:ui:classes UP-TO-DATE
+> Task :modules:ui:jar UP-TO-DATE
+> Task :modules:config-impl:compileKotlin
+> Task :modules:config-impl:compileJava UP-TO-DATE
+> Task :modules:config-impl:classes UP-TO-DATE
+> Task :modules:config-impl:jar UP-TO-DATE
+> Task :modules:config-impl:compileTestKotlin
+> Task :modules:config-impl:compileJ21TestsKotlin
+> Task :modules:config-impl:compileTestJava
+> Task :modules:config-impl:compileJ21TestsJava
+> Task :modules:config-impl:j21TestsClasses
+> Task :modules:config-impl:testClasses
+> Task :modules:config-impl:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:config-impl:checkKotlinAbi
+
+> Task :modules:config-impl:j21Tests
+
+ProfileManagerTest > restoresDeletedProfileWithoutResettingLiveOrArchivedCompatSettings() FAILED
+    org.opentest4j.AssertionFailedError at ProfileManagerTest.java:115
+
+1 test completed, 1 failed
+
+> Task :modules:config-impl:j21Tests FAILED
+
+
+[Incubating] Problems report is available at: file:///C:/Users/TX/Desktop/OneLauncher-main/oneclient-unified/modules/OneConfig/build/reports/problems/problems-report.html
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':modules:config-impl:j21Tests'.
+> There were failing tests. See the report at: file:///C:/Users/TX/Desktop/OneLauncher-main/oneclient-unified/modules/OneConfig/modules/config-impl/build/reports/tests/j21Tests/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 39s
+50 actionable tasks: 21 executed, 29 up-to-date
+Configuration cache entry stored.

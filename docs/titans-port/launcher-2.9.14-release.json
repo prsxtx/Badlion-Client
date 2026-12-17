@@ -1,0 +1,19 @@
+{
+  "launcherVersion": "2.9.14",
+  "stage": "active",
+  "installerSignatureVerified": true,
+  "installerSha256": "c60e298bf2c7fdafb93a10a1073c1b4a08106643f4fd297770b17a1538bb59ec",
+  "manifestSha256": "922e3698d2f0ab3bdb20da5f288f9644f8c39fcd64fef297f0cc98b9968acf37",
+  "localInstallationVerified": true,
+  "localBinarySha256": "68fa8a92ef3fc639369c3a222652959793da8cf2b14cb6aec12d68616bb10389",
+  "targetedPrivacyTestsPassed": 4,
+  "sameAccountTwoComputersVerified": true,
+  "localModHudFilesExcludedFromUpload": true,
+  "legacyCloudProfilesCannotOverwriteLocalSettings": true,
+  "legacySnapshotsCleanedWhenRetrieved": true,
+  "vanillaOptionsSyncRetained": true,
+  "clientCatalogChanged": false,
+  "clientVersion": "0.1.16",
+  "testLog": "oneclient-unified/build/logs/local-profiles-privacy-2.9.14.log",
+  "scope": "Automatic launcher cloud synchronization. Local files and explicit manual exports are preserved."
+}

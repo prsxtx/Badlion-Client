@@ -1,0 +1,32 @@
+{
+  "serviceVersion": 18,
+  "cosmeticActivity": true,
+  "archiveSha256": "ca437988ed8bd32a9a8710632e98625ba8bde5adb385a1d66f04eed9b4e622f6",
+  "health": {
+    "service": "titans-cosmetics",
+    "version": 18,
+    "capabilities": [
+      "sprays",
+      "wings",
+      "wardrobe",
+      "emotes",
+      "configs",
+      "sets",
+      "petStyle",
+      "community",
+      "parties",
+      "holograms",
+      "premium",
+      "inlineHolograms",
+      "atelierCollection",
+      "seasonalCosmetics",
+      "accountState",
+      "freeCosmetics",
+      "cosmeticSizes",
+      "privateSync",
+      "hatPositions",
+      "launcherChat",
+      "cosmeticActivity"
+    ]
+  }
+}

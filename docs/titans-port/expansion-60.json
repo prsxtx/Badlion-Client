@@ -1,0 +1,668 @@
+{
+  "format": 1,
+  "requested": 60,
+  "published": true,
+  "baselineClient": "0.1.55",
+  "baselineLauncher": "2.9.19",
+  "statusMeaning": {
+    "existing_review": "Existing implementation included in the published release; acceptance remains limited to the documented tests.",
+    "implementation": "Changed in source and published in client 0.1.56 / launcher 2.9.20. End-to-end acceptance remains limited to the documented tests.",
+    "pending": "Required implementation remains",
+    "deferred_by_user": "Explicitly deferred by the user; shown as work in progress and excluded from this release acceptance."
+  },
+  "items": [
+    {
+      "id": "I01",
+      "title": "F5-Renderzeiten messen und Ruckler beheben",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/ClientPerformance.kt"
+      ],
+      "remaining": "Final release matches the frame-tested rendering code byte for byte. One fixed local 26.2 world passed; other hardware, multiplayer and all cosmetic combinations are not covered."
+    },
+    {
+      "id": "I02",
+      "title": "Entfernungsabhängige Cosmetic-Details",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansQuality.kt"
+      ]
+    },
+    {
+      "id": "I03",
+      "title": "Sichtbare Vorschauen zuerst laden",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGrid.kt"
+      ]
+    },
+    {
+      "id": "I04",
+      "title": "Bestätigte Equip-Rückmeldung",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansService.kt"
+      ],
+      "remaining": "Native offline Golden Alpha Equip interaction and persistent selection passed. Authenticated live-service equip confirmation remains untested."
+    },
+    {
+      "id": "I05",
+      "title": "Scrollposition je Kategorie merken",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/TitansCosmeticGrid.kt"
+      ],
+      "remaining": "Native 26.2 category/filter restoration and compact navigation passed. Other targets passed isolated startup only."
+    },
+    {
+      "id": "I06",
+      "title": "Cosmetics nach Name, Neuheit und Besitz sortieren",
+      "status": "implementation",
+      "remaining": "Newness means first seen on this client; no global release dates are fabricated. Native acceptance remains",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/TitansWardrobe.kt"
+      ]
+    },
+    {
+      "id": "I07",
+      "title": "Suchfilter beim Wiederöffnen behalten",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/PolyPlusCosmeticsConfig.kt"
+      ],
+      "remaining": "Native 26.2 saved-filter/category reopen passed. Final sources built and started on all seven targets; release 0.1.56 is published."
+    },
+    {
+      "id": "I08",
+      "title": "Keybind-Konflikte anzeigen",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/components/settings/KeybindConflicts.kt"
+      ]
+    },
+    {
+      "id": "I09",
+      "title": "Zoom über alle Versionen vereinheitlichen",
+      "status": "existing_review",
+      "evidence": [
+        "integrations/titans/zoom-compat"
+      ]
+    },
+    {
+      "id": "I10",
+      "title": "Mod-Einstellungen durchsuchen",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/SearchCorpus.kt"
+      ]
+    },
+    {
+      "id": "I11",
+      "title": "GUI-Skalierung und kleine Bildschirme",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/TitansWardrobe.kt"
+      ],
+      "remaining": "Native 26.2 compact selection/preview navigation passed at 960x540. Final sources built and started on all seven targets; release 0.1.56 is published."
+    },
+    {
+      "id": "I12",
+      "title": "Erklärende Tooltips",
+      "status": "existing_review"
+    },
+    {
+      "id": "I13",
+      "title": "Kontrast aktiver, gesperrter und deaktivierter Optionen",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/WardrobeCommon.kt"
+      ],
+      "remaining": "Selected button semantics implemented; contrast acceptance for locked/disabled options remains"
+    },
+    {
+      "id": "I14",
+      "title": "Downloadgeschwindigkeit, Restgröße und Restzeit",
+      "status": "existing_review",
+      "evidence": [
+        "packages/oneclient_app/src/components/progress_track.rs"
+      ]
+    },
+    {
+      "id": "I15",
+      "title": "Downloads fortsetzen",
+      "status": "existing_review",
+      "evidence": [
+        "packages/oneclient_net/src/download.rs"
+      ]
+    },
+    {
+      "id": "I16",
+      "title": "Spätes Laden und kürzere Startzeit",
+      "status": "implementation",
+      "evidence": [
+        "packages/oneclient_core/src/state.rs"
+      ],
+      "remaining": "Version metadata overlaps disk recovery; speculative artwork delayed. Measure cold/warm startup before claiming a speedup"
+    },
+    {
+      "id": "I17",
+      "title": "Aussagekräftige Crashmeldungen",
+      "status": "existing_review",
+      "evidence": [
+        "packages/oneclient_core/src/game/diagnosis.rs"
+      ]
+    },
+    {
+      "id": "I18",
+      "title": "Speicherverbrauch aufschlüsseln",
+      "status": "existing_review",
+      "evidence": [
+        "packages/oneclient_core/src/storage.rs"
+      ]
+    },
+    {
+      "id": "I19",
+      "title": "Resourcepacks auch nach Beschreibung suchen",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/java/org/polyfrost/polyplus/mixin/client/MixinResourcePackSearch.java"
+      ],
+      "remaining": "Legacy and 1.21.1 descriptions included; modern native search already covers descriptions. PackedPacks/native description fixtures remain"
+    },
+    {
+      "id": "I20",
+      "title": "Einzelne Mods zurücksetzen",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/OneConfig/modules/config-impl/src/main/java/org/polyfrost/oneconfig/api/config/v1/Config.java"
+      ]
+    },
+    {
+      "id": "F01",
+      "title": "Cosmetics-Outfits",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/cosmetics/LookLibrary.java"
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "Drehbare 3D-Vorschau",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt"
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Zwei Cosmetics vergleichen",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/CosmeticComparison.kt"
+      ],
+      "remaining": "Native 26.2 A/B pages, two avatars and return navigation pass; live multi-account acceptance remains."
+    },
+    {
+      "id": "F04",
+      "title": "Skin-Garderobe",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/outfits/SkinLibrary.kt"
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "Serverabhängige Profile, Outfits und Resourcepacks",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/ServerProfiles.kt"
+      ],
+      "remaining": "Native join/leave/account change, profile and resource-pack restoration tests remain"
+    },
+    {
+      "id": "F06",
+      "title": "Fotomodus",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/TitansPhotoStudio.kt"
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "Screenshot-Editor: Zuschneiden, Beschriften, Verdecken",
+      "status": "implementation",
+      "evidence": [
+        "packages/oneclient_app/src/components/screenshot_editor.rs"
+      ]
+    },
+    {
+      "id": "F08",
+      "title": "Performance-Overlay mit Framezeiten, CPU, GPU und RAM",
+      "status": "implementation",
+      "remaining": "Optional HUD and page implemented. GPU reports native frame timing when active; total device load and legacy GPU timing are unavailable",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/PerformanceHud.kt"
+      ]
+    },
+    {
+      "id": "F09",
+      "title": "Vergleichbarer Benchmark-Modus",
+      "status": "implementation",
+      "remaining": "Fixed 60-second avatar orbit with 5-second warmup. Same outfit/version/resolution/background world required; this is a preview benchmark, not a world traversal",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/BenchmarkScene.kt"
+      ]
+    },
+    {
+      "id": "F10",
+      "title": "Ping-Verlauf",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/ClientJournal.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/JournalScreen.kt"
+      ],
+      "remaining": "Bounded history and chart implemented; journal page composes natively. Multiplayer ping/history acceptance remains."
+    },
+    {
+      "id": "F11",
+      "title": "Sitzungsstatistik",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/ClientJournal.kt"
+      ],
+      "remaining": "Session time/deaths/approximate sampled distance implemented; native acceptance remains"
+    },
+    {
+      "id": "F12",
+      "title": "Server-Notizen",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/JournalScreen.kt"
+      ],
+      "remaining": "Local account/server-scoped notes implemented; native save/account-isolation acceptance remains"
+    },
+    {
+      "id": "F13",
+      "title": "Wegpunkte",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/client/waypoints/LocalWaypoints.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/Waypoints.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/JournalScreen.kt"
+      ],
+      "remaining": "Local account/server/dimension-scoped waypoints and nearest-point HUD implemented. Modern/legacy serialization and ownership tests pass; all seven clients start. Native multiplayer position/save/remove acceptance remains."
+    },
+    {
+      "id": "F14",
+      "title": "Virtuelle Tastatur mit Modul-Keybinds",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/KeyboardMapScreen.kt"
+      ],
+      "remaining": "Binding map implemented; native conflict/modifier acceptance remains"
+    },
+    {
+      "id": "F15",
+      "title": "Fokusmodus",
+      "status": "implementation",
+      "evidence": [
+        "packages/oneclient_app/src/components/toasts.rs",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/ClientFocus.kt"
+      ],
+      "remaining": "Launcher and client focus filters implemented. Native 26.2 test preserves error notifications and informational history; launcher interaction acceptance remains."
+    },
+    {
+      "id": "F16",
+      "title": "Priorisierte pausierbare Download-Warteschlange",
+      "status": "implementation",
+      "evidence": [
+        "packages/oneclient_net/src/download_queue.rs"
+      ],
+      "remaining": "Queue priority/cancellation and real HTTP pause/resume tests pass. Native launcher UI and pauses longer than transport timeouts remain to verify."
+    },
+    {
+      "id": "F17",
+      "title": "Ausgewählter Profil-Export",
+      "status": "existing_review",
+      "evidence": [
+        "packages/oneclient_core/src/sync"
+      ]
+    },
+    {
+      "id": "F18",
+      "title": "Controller-Profile",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/ControllerInput.kt"
+      ],
+      "remaining": "Windows XInput, two presets and custom buttons implemented. Hardware acceptance and full legacy menu navigation remain"
+    },
+    {
+      "id": "F19",
+      "title": "Rang-Vorschau",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/RankPreviewScreen.kt"
+      ],
+      "remaining": "All rank resources previewed; native 26.2 page acceptance passes."
+    },
+    {
+      "id": "F20",
+      "title": "Kompatibilitätsprüfung vor dem Start",
+      "status": "implementation",
+      "remaining": "Full dependency scan passes the seven verified releases with their runtime dependencies. Launch uses fast archive/ID checks and defers unresolved nested constraints to the loader",
+      "evidence": [
+        "packages/oneclient_core/src/game/preflight.rs"
+      ]
+    },
+    {
+      "id": "S01",
+      "title": "Gemeinsame Versionsadapter",
+      "status": "existing_review",
+      "evidence": [
+        "oneclient-unified/config/versions.json",
+        "oneclient-unified/modules/PolyPlus/stonecutter.gradle.kts"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Automatische versionsübergreifende Testmatrix",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/tools/run-runtime-test.mjs",
+        "oneclient-unified/tools/check-expansion-matrix.mjs",
+        "oneclient-unified/tools/check-expansion-ui.mjs"
+      ],
+      "remaining": "Current candidate passes isolated startup in all seven targets. Detailed native page/pointer acceptance ran on 26.2; authenticated multiplayer remains untested."
+    },
+    {
+      "id": "S03",
+      "title": "Gestaffelte Updates",
+      "status": "implementation",
+      "evidence": [
+        "integrations/titans/src/service/cosmetics/client-systems.mjs",
+        "packages/oneclient_core/src/game/beta.rs",
+        "oneclient-unified/tools/badlion-update.mjs",
+        "oneclient-unified/test/release-resilience.test.mjs"
+      ],
+      "remaining": "Signed beta artifact cohorts and publisher configuration tested. Do not activate staged artifact feeds until the cohort-capable launcher is deployed; public stable channel remains unchanged."
+    },
+    {
+      "id": "S04",
+      "title": "Geprüfte Rückfallversion bei Startfehlern anbieten",
+      "status": "implementation",
+      "evidence": [
+        "packages/oneclient_core/src/recovery.rs",
+        "packages/oneclient_app/src/recovery.rs",
+        "packages/oneclient_core/src/game/rollback.rs",
+        "packages/oneclient_app/src/view/app/settings/launcher.rs",
+        "packages/oneclient_app/src/components/crash_dialog/mod.rs",
+        "oneclient-unified/tools/prepare-reviewed-rollback.mjs"
+      ],
+      "remaining": "Reviewed 0.1.55 rollback catalog is published and its public signature and seven targets are verified. Native launcher rollback selection/launch remains untested."
+    },
+    {
+      "id": "S05",
+      "title": "Clientseitige Delta-Updates",
+      "status": "implementation",
+      "remaining": "All seven final delta sidecars reconstructed their exact target bytes, were published and fully HTTPS verified. Launcher 2.9.20 is published. Native launcher update interaction remains untested.",
+      "evidence": [
+        "packages/oneclient_net/src/delta.rs",
+        "packages/oneclient_content/src/packages/store/download.rs",
+        "oneclient-unified/tools/build-client-delta.py"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Gemeinsamer inhaltsadressierter Datenspeicher",
+      "status": "existing_review",
+      "evidence": [
+        "packages/oneclient_content/src/packages"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Cache mit Größenlimit und Schutz aktiver Abhängigkeiten",
+      "status": "implementation",
+      "remaining": "Cache scope/escape/recent-file and atomic linked-reference tests pass. Native quota/eviction acceptance remains; linked or recent files may exceed the soft budget.",
+      "evidence": [
+        "packages/oneclient_content/src/packages/store/gc.rs"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Priorisierte Asset-Warteschlange",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/cosmetics/AsyncRenderCache.java"
+      ],
+      "remaining": "Priority/queue bound/cancellation tests and a local final-byte-equivalent 26.2 frame comparison passed. Multiplayer asset-load acceptance remains untested."
+    },
+    {
+      "id": "S09",
+      "title": "Cosmetic-Änderungen an betroffene Clients verteilen",
+      "status": "existing_review",
+      "evidence": [
+        "integrations/titans/src/service/cosmetics/cosmetic-activity.mjs"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Automatisch erzeugte Modell-Detailstufen",
+      "status": "implementation",
+      "remaining": "36 hat/shield tiers are packaged; real geometry parser checks pass and 27 reduce geometry. Nearby/local avatars retain full detail. Local 26.2 frame comparison passed; distant-avatar visual acceptance remains untested.",
+      "evidence": [
+        "oneclient-unified/tools/generate-model-lods.py",
+        "oneclient-unified/runtime/src/test/java/org/badlion/titans/ModelLodTest.java"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Einzelrechte je Admin-Modul",
+      "status": "implementation",
+      "evidence": [
+        "integrations/titans/src/service/cosmetics/client-systems.mjs",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/ClientPolicy.java"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Protokoll für Rang-, Rechte- und Katalogänderungen",
+      "status": "implementation",
+      "remaining": "Rank, rights and catalog histories persist. Catalog deduplication/restart test passed; admin operation review remains",
+      "evidence": [
+        "integrations/titans/src/service/cosmetics/client-systems.mjs"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Optionale Profil-Synchronisierung mit Konfliktauflösung",
+      "status": "implementation",
+      "evidence": [
+        "integrations/titans/src/service/cosmetics/private-sync.mjs",
+        "packages/oneclient_core/src/sync/local_profiles.rs",
+        "packages/oneclient_core/tests/cloud_sync.rs"
+      ],
+      "remaining": "Opt-in supported mod/HUD profiles and receiver filtering implemented. Five managed-profile integration tests pass, including three-computer opt-in/opt-out and conflicts. Two legacy custom-modpack tests require a verified-admin fixture and were explicitly excluded from the managed run; full earlier run retained its failures."
+    },
+    {
+      "id": "S14",
+      "title": "Einstellungs-Migrationen",
+      "status": "existing_review",
+      "evidence": [
+        "packages/oneclient_core/src/settings/launcher.rs"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Modul-Abhängigkeiten und Konflikte vor Aktivierung prüfen",
+      "status": "implementation",
+      "evidence": [
+        "packages/oneclient_content/src/packages/dependents.rs"
+      ],
+      "remaining": "Required/transitive dependencies, cycles, optional dependencies and bidirectional conflicts tested before manual activation. Full launcher app check passes; native interaction acceptance remains."
+    },
+    {
+      "id": "S16",
+      "title": "Dokumentierte Erweiterungs-API",
+      "status": "implementation",
+      "evidence": [
+        "oneclient-unified/modules/OneConfig/modules/ui/src/main/kotlin/org/polyfrost/oneconfig/api/ui/v1/page/OneConfigPages.kt",
+        "docs/titans-port/extension-api.md"
+      ],
+      "remaining": "Existing OneConfig page/adaptation APIs documented with source/build/native-validation contracts. No stable third-party binary-compatibility promise."
+    },
+    {
+      "id": "S17",
+      "title": "Replay-Beweissystem auf eigenen Servern",
+      "status": "deferred_by_user",
+      "remaining": "Replay-System: Momentan noch in Arbeit. User explicitly deferred installation and availability for this release on 2026-12-08. Prototype sources/tests are retained; no active replay/automatic ban/webhook claim.",
+      "evidence": [
+        "integrations/badlion-anticheat/paper/src/main/java/org/badlion/anticheat/paper/EvidenceRecorder.java"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Support-Pakete ohne Zugangsdaten",
+      "status": "implementation",
+      "evidence": [
+        "packages/oneclient_core/src/support.rs"
+      ],
+      "remaining": "Bounded local export and credential-redaction tests passed; native file-dialog acceptance remains"
+    },
+    {
+      "id": "S19",
+      "title": "Einzelne Neuerungen aus der Ferne abschalten",
+      "status": "implementation",
+      "evidence": [
+        "integrations/titans/src/service/cosmetics/client-systems.mjs",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/features/ClientPolicies.kt"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "Fehlermeldungen mit Build und Reproduktionsschritten",
+      "status": "implementation",
+      "evidence": [
+        "integrations/titans/src/service/cosmetics/client-systems.mjs",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/SupportScreen.kt"
+      ],
+      "remaining": "Native 26.2 form composes with the final build ID. Service 20 is deployed and protected routes are checked. Authenticated live issue submission remains untested."
+    }
+  ],
+  "updated": "2026-12-08",
+  "validation": {
+    "clientSourceBuilds": "Final PolyPlus source, including compact layout and Replay work-in-progress status, passed all seven targets. PolySprint remains built for all seven targets.",
+    "launcherCheck": "Final app check including delta, profile receiver filtering and activation checks passed.",
+    "serviceTests": {
+      "passed": 74,
+      "failed": 0,
+      "scope": "Local source and actual deployed Node 24 container"
+    },
+    "fullPreflightReleaseMatrix": {
+      "passed": 7,
+      "failed": 0
+    },
+    "replayPluginTests": "Shared protocol, Velocity verification and Paper evidence/storage tests passed",
+    "nativeUi": {
+      "minecraft": "26.2",
+      "passed": true,
+      "report": "D:\\OneLauncher-Aufbewahrung\\20261208-033346\\oneclient-unified\\build\\expansion60-release\\native-validation.json",
+      "authenticated": false,
+      "scope": "Offline 26.2: real pointer clicks, focus behavior, benchmark lifecycle, A/B comparison, saved filter/category restoration and compact selection/preview navigation.",
+      "sha256": "751c68e050bb4a21dc5ca1226aadcc04446605b9ae7445d520f98baf59237459"
+    },
+    "published": true,
+    "nativeStartup": {
+      "passed": 7,
+      "failed": 0,
+      "report": "D:\\OneLauncher-Aufbewahrung\\20261208-033346\\oneclient-unified\\build\\expansion60-release\\runtime-matrix.json",
+      "scope": "All seven exact artifacts passed isolated offline startup and renderer readiness."
+    },
+    "runtimeTests": {
+      "modernGson": "passed",
+      "legacyGson": "passed",
+      "generatedModelTiers": 36,
+      "reducedGeometries": 27
+    },
+    "delta": {
+      "httpTestsPassed": 6,
+      "realCandidateMinecraft": "26.2",
+      "reusedBytes": 507815135,
+      "downloadBytes": 6823847,
+      "planBytes": 30559,
+      "reconstructionVerified": true,
+      "published": true
+    },
+    "managedSync": {
+      "passed": 5,
+      "failed": 0,
+      "legacyCustomModpackTestsExcluded": 2,
+      "reason": "Require a currently verified administrator for importing custom instances",
+      "report": "oneclient-unified/.cache/maintenance/features-cloud-sync-managed-tests.log"
+    },
+    "frameComparison": {
+      "report": "D:\\OneLauncher-Aufbewahrung\\20261208-033346\\oneclient-unified\\build\\expansion60\\frame-comparison.json",
+      "minecraft": "26.2",
+      "warmupSeconds": 60,
+      "candidateF5p95Ms": 5.503,
+      "candidateF5p99Ms": 5.927,
+      "candidateMeasuredFramesOver50ms": 0,
+      "scope": "Single local integrated world, fixed player position/angle, physical input blocked in probe instance, five bundled cosmetics, 1280x720, 240 FPS cap; 60 seconds warmup, first 3 seconds of each phase and screenshot capture intervals excluded; not a multiplayer guarantee"
+    },
+    "serviceDeployment": {
+      "version": 20,
+      "published": true,
+      "report": "docs/titans-port/service-20-verification.json",
+      "scope": "74 container tests, external TLS/health, three session-protected routes, two proxy-blocked internal admin routes; private images remain absent from public catalog"
+    },
+    "publicRelease": {
+      "passed": true,
+      "clientVersion": "0.1.56",
+      "revision": 52,
+      "signedCatalogVerified": true,
+      "sevenPublicJarChecksMatched": true,
+      "httpsVerifiedFiles": 48,
+      "launcherVersion": "2.9.20",
+      "launcherManifestMatchesVerifiedRelease": true,
+      "serviceVersion": 20,
+      "rollbackVersion": "0.1.55",
+      "rollbackSignatureVerified": true,
+      "deltaSidecarsVerified": 7,
+      "replayStatus": "Momentan noch in Arbeit",
+      "verifiedAt": "2026-12-08T02:30:07.158599+00:00"
+    },
+    "cleanup": {
+      "archive": "D:\\OneLauncher-Aufbewahrung\\20261208-033346",
+      "deletedTargets": 23001,
+      "diskFreeIncreaseBytes": 33807114240,
+      "sourceFilesVerified": 45630,
+      "buildSourceFilesRetained": 1395,
+      "runtimeDependenciesVerified": 315,
+      "retainedClientVersions": [
+        "0.1.56",
+        "0.1.55"
+      ],
+      "retainedReleaseHashesVerified": true,
+      "errors": [],
+      "completedAt": "2026-12-08T03:38:39.5835914+01:00",
+      "archivedReleaseEvidenceVerified": true,
+      "freedGiB": 31.49
+    }
+  },
+  "targetClient": "0.1.56",
+  "targetLauncher": "2.9.20",
+  "release": {
+    "client": "0.1.56",
+    "launcher": "2.9.20",
+    "revision": 52,
+    "verifiedAt": "2026-12-08T02:29:11.584726+00:00",
+    "replay": "Momentan noch in Arbeit",
+    "limits": [
+      "All seven exact artifacts passed isolated offline startup and renderer readiness.",
+      "Native pointer/menu acceptance ran on 26.2, including compact view, saved filter, A/B comparison, focus and benchmark lifecycle.",
+      "A fixed local 26.2 F5 experiment passed; authenticated multiplayer, all hardware/controllers and all feature combinations are not covered.",
+      "Replay-System: Momentan noch in Arbeit. It is not installed or available in this release."
+    ]
+  }
+}

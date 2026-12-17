@@ -1,0 +1,30 @@
+    Blocking waiting for file lock on build directory
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `polyio` (lib) generated 1 warning
+   Compiling oneclient_net v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net)
+   Compiling oneclient_app v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app)
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-bd928b27b599be63.dll.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-bd928b27b599be63.dll.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_macro` (lib) generated 1 warning
+   Compiling oneclient_auth v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_auth)
+   Compiling oneclient_content v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content)
+   Compiling oneclient_polyplus v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus)
+   Compiling oneclient_cluster v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_cluster)
+   Compiling oneclient_java v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_java)
+   Compiling oneclient_mc v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_mc)
+   Compiling oneclient_core v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core)
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\badlion_launcher.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\badlion_launcher.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_app` (bin "badlion_launcher") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 6m 13s

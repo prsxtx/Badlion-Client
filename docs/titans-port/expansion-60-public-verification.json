@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "clientVersion": "0.1.56",
+  "revision": 52,
+  "signedCatalogVerified": true,
+  "sevenPublicJarChecksMatched": true,
+  "httpsVerifiedFiles": 48,
+  "launcherVersion": "2.9.20",
+  "launcherManifestMatchesVerifiedRelease": true,
+  "serviceVersion": 20,
+  "rollbackVersion": "0.1.55",
+  "rollbackSignatureVerified": true,
+  "deltaSidecarsVerified": 7,
+  "replayStatus": "Momentan noch in Arbeit",
+  "verifiedAt": "2026-12-08T02:30:07.158599+00:00"
+}

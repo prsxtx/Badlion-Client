@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-25",
+  "developmentOnly": true,
+  "published": false,
+  "scope": "Isolated offline native UI. Manual image review confirms the Admin Tools sidebar entry, Backtrack card, expanded settings, binding actions and range/delay fields. Role rejection/revocation is covered by the native authorization fixtures. This does not claim every form control was clicked or external multiplayer validation.",
+  "result": {
+    "minecraft": "26.3",
+    "version": "0.1.48-admin-tools-dev",
+    "baseline": false,
+    "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\admin-tools-port\\Badlion-Client-26.3-fabric-0.1.48-admin-tools-dev.jar",
+    "sha256": "76a7767c43b166e3485f07d65729b9bff5739e75a1e1e74a4ca8324797bb6584",
+    "audioMuted": true,
+    "isolated": true,
+    "authenticated": false,
+    "fontAtWorld": true,
+    "worldReady": true,
+    "rendererReady": true,
+    "homeMenuVerified": false,
+    "testedCape": null,
+    "proxyLocalUuid": false,
+    "accountSwitchPassed": true,
+    "fontPassed": true,
+    "visualSettingsPassed": true,
+    "clothBenchmark": null,
+    "wingBenchmark": {
+      "samples": 80,
+      "nonempty": 93,
+      "p95RequestMillis": 0.1411,
+      "maxRequestMillis": 0.3877
+    },
+    "thirdPerson": null,
+    "nativeCape": null,
+    "framePacing": null,
+    "errors": [],
+    "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795628329594",
+    "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795628329594\\process.log",
+    "passed": true,
+    "skinLayersRenderHooks": 3,
+    "adminToolsPassed": true,
+    "adminToolsUiPassed": true,
+    "screenshots": [
+      "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795628329594\\screenshots\\2026-11-25_18.39.22.png"
+    ]
+  }
+}

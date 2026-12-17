@@ -1,0 +1,847 @@
+{
+  "format": 1,
+  "shields": [
+    {
+      "id": "solar_lion",
+      "label": "Solar Lion",
+      "source": "1",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/solar_lion/000.png",
+        "adin:textures/shield/collections/solar_lion/001.png",
+        "adin:textures/shield/collections/solar_lion/002.png",
+        "adin:textures/shield/collections/solar_lion/003.png",
+        "adin:textures/shield/collections/solar_lion/004.png",
+        "adin:textures/shield/collections/solar_lion/005.png",
+        "adin:textures/shield/collections/solar_lion/006.png",
+        "adin:textures/shield/collections/solar_lion/007.png"
+      ]
+    },
+    {
+      "id": "iron_revenant",
+      "label": "Iron Revenant",
+      "source": "2",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/iron_revenant/000.png",
+        "adin:textures/shield/collections/iron_revenant/001.png",
+        "adin:textures/shield/collections/iron_revenant/002.png"
+      ]
+    },
+    {
+      "id": "crimson_crusader",
+      "label": "Crimson Crusader",
+      "source": "3",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/crimson_crusader/000.png",
+        "adin:textures/shield/collections/crimson_crusader/001.png",
+        "adin:textures/shield/collections/crimson_crusader/002.png",
+        "adin:textures/shield/collections/crimson_crusader/003.png",
+        "adin:textures/shield/collections/crimson_crusader/004.png",
+        "adin:textures/shield/collections/crimson_crusader/005.png",
+        "adin:textures/shield/collections/crimson_crusader/006.png",
+        "adin:textures/shield/collections/crimson_crusader/007.png",
+        "adin:textures/shield/collections/crimson_crusader/008.png",
+        "adin:textures/shield/collections/crimson_crusader/009.png",
+        "adin:textures/shield/collections/crimson_crusader/010.png",
+        "adin:textures/shield/collections/crimson_crusader/011.png",
+        "adin:textures/shield/collections/crimson_crusader/012.png"
+      ]
+    },
+    {
+      "id": "winter_greetings",
+      "label": "Winter Greetings",
+      "source": "4",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/winter_greetings/000.png",
+        "adin:textures/shield/collections/winter_greetings/001.png",
+        "adin:textures/shield/collections/winter_greetings/002.png",
+        "adin:textures/shield/collections/winter_greetings/003.png",
+        "adin:textures/shield/collections/winter_greetings/004.png",
+        "adin:textures/shield/collections/winter_greetings/005.png"
+      ]
+    },
+    {
+      "id": "frost_wishes",
+      "label": "Frost Wishes",
+      "source": "5",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/frost_wishes/000.png",
+        "adin:textures/shield/collections/frost_wishes/001.png",
+        "adin:textures/shield/collections/frost_wishes/002.png",
+        "adin:textures/shield/collections/frost_wishes/003.png",
+        "adin:textures/shield/collections/frost_wishes/004.png",
+        "adin:textures/shield/collections/frost_wishes/005.png"
+      ]
+    },
+    {
+      "id": "winter_stag",
+      "label": "Winter Stag",
+      "source": "6",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/winter_stag/000.png",
+        "adin:textures/shield/collections/winter_stag/001.png",
+        "adin:textures/shield/collections/winter_stag/002.png",
+        "adin:textures/shield/collections/winter_stag/003.png",
+        "adin:textures/shield/collections/winter_stag/004.png"
+      ]
+    },
+    {
+      "id": "violet_eclipse",
+      "label": "Violet Eclipse",
+      "source": "7",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/violet_eclipse/000.png",
+        "adin:textures/shield/collections/violet_eclipse/001.png",
+        "adin:textures/shield/collections/violet_eclipse/002.png",
+        "adin:textures/shield/collections/violet_eclipse/003.png",
+        "adin:textures/shield/collections/violet_eclipse/004.png",
+        "adin:textures/shield/collections/violet_eclipse/005.png",
+        "adin:textures/shield/collections/violet_eclipse/006.png",
+        "adin:textures/shield/collections/violet_eclipse/007.png",
+        "adin:textures/shield/collections/violet_eclipse/008.png",
+        "adin:textures/shield/collections/violet_eclipse/009.png",
+        "adin:textures/shield/collections/violet_eclipse/010.png",
+        "adin:textures/shield/collections/violet_eclipse/011.png",
+        "adin:textures/shield/collections/violet_eclipse/012.png",
+        "adin:textures/shield/collections/violet_eclipse/013.png",
+        "adin:textures/shield/collections/violet_eclipse/014.png",
+        "adin:textures/shield/collections/violet_eclipse/015.png",
+        "adin:textures/shield/collections/violet_eclipse/016.png",
+        "adin:textures/shield/collections/violet_eclipse/017.png",
+        "adin:textures/shield/collections/violet_eclipse/018.png",
+        "adin:textures/shield/collections/violet_eclipse/019.png",
+        "adin:textures/shield/collections/violet_eclipse/020.png",
+        "adin:textures/shield/collections/violet_eclipse/021.png"
+      ]
+    },
+    {
+      "id": "fortune_crest",
+      "label": "Fortune Crest",
+      "source": "shield_8.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/fortune_crest/000.png"
+      ]
+    },
+    {
+      "id": "rose_hearts",
+      "label": "Rose Hearts",
+      "source": "shield_9.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/rose_hearts/000.png"
+      ]
+    },
+    {
+      "id": "emerald_luck",
+      "label": "Emerald Luck",
+      "source": "shield_10.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/emerald_luck/000.png"
+      ]
+    },
+    {
+      "id": "moon_rabbit",
+      "label": "Moon Rabbit",
+      "source": "11",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/moon_rabbit/000.png",
+        "adin:textures/shield/collections/moon_rabbit/001.png",
+        "adin:textures/shield/collections/moon_rabbit/002.png",
+        "adin:textures/shield/collections/moon_rabbit/003.png",
+        "adin:textures/shield/collections/moon_rabbit/004.png",
+        "adin:textures/shield/collections/moon_rabbit/005.png",
+        "adin:textures/shield/collections/moon_rabbit/006.png",
+        "adin:textures/shield/collections/moon_rabbit/007.png"
+      ]
+    },
+    {
+      "id": "liberty_star",
+      "label": "Liberty Star",
+      "source": "shield_12.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/liberty_star/000.png"
+      ]
+    },
+    {
+      "id": "prism_heart",
+      "label": "Prism Heart",
+      "source": "13",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/prism_heart/000.png",
+        "adin:textures/shield/collections/prism_heart/001.png",
+        "adin:textures/shield/collections/prism_heart/002.png",
+        "adin:textures/shield/collections/prism_heart/003.png",
+        "adin:textures/shield/collections/prism_heart/004.png",
+        "adin:textures/shield/collections/prism_heart/005.png"
+      ]
+    },
+    {
+      "id": "sunset_grove",
+      "label": "Sunset Grove",
+      "source": "14",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/sunset_grove/000.png",
+        "adin:textures/shield/collections/sunset_grove/001.png",
+        "adin:textures/shield/collections/sunset_grove/002.png",
+        "adin:textures/shield/collections/sunset_grove/003.png",
+        "adin:textures/shield/collections/sunset_grove/004.png",
+        "adin:textures/shield/collections/sunset_grove/005.png",
+        "adin:textures/shield/collections/sunset_grove/006.png",
+        "adin:textures/shield/collections/sunset_grove/007.png",
+        "adin:textures/shield/collections/sunset_grove/008.png"
+      ]
+    },
+    {
+      "id": "island_bloom",
+      "label": "Island Bloom",
+      "source": "shield_15.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/island_bloom/000.png"
+      ]
+    },
+    {
+      "id": "arcane_tome",
+      "label": "Arcane Tome",
+      "source": "16",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/arcane_tome/000.png",
+        "adin:textures/shield/collections/arcane_tome/001.png",
+        "adin:textures/shield/collections/arcane_tome/002.png",
+        "adin:textures/shield/collections/arcane_tome/003.png",
+        "adin:textures/shield/collections/arcane_tome/004.png",
+        "adin:textures/shield/collections/arcane_tome/005.png",
+        "adin:textures/shield/collections/arcane_tome/006.png",
+        "adin:textures/shield/collections/arcane_tome/007.png",
+        "adin:textures/shield/collections/arcane_tome/008.png",
+        "adin:textures/shield/collections/arcane_tome/009.png"
+      ]
+    },
+    {
+      "id": "iron_sentinel",
+      "label": "Iron Sentinel",
+      "source": "shield_17.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/iron_sentinel/000.png"
+      ]
+    },
+    {
+      "id": "golden_oktober",
+      "label": "Golden Oktober",
+      "source": "18",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/golden_oktober/000.png",
+        "adin:textures/shield/collections/golden_oktober/001.png",
+        "adin:textures/shield/collections/golden_oktober/002.png",
+        "adin:textures/shield/collections/golden_oktober/003.png"
+      ]
+    },
+    {
+      "id": "alpine_heart",
+      "label": "Alpine Heart",
+      "source": "shield_19.png",
+      "model": "heart",
+      "textureWidth": 1024,
+      "textureHeight": 525,
+      "frames": [
+        "adin:textures/shield/collections/alpine_heart/000.png"
+      ]
+    },
+    {
+      "id": "pumpkin_reign",
+      "label": "Pumpkin Reign",
+      "source": "20",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/pumpkin_reign/000.png",
+        "adin:textures/shield/collections/pumpkin_reign/001.png",
+        "adin:textures/shield/collections/pumpkin_reign/002.png",
+        "adin:textures/shield/collections/pumpkin_reign/003.png",
+        "adin:textures/shield/collections/pumpkin_reign/004.png",
+        "adin:textures/shield/collections/pumpkin_reign/005.png"
+      ]
+    },
+    {
+      "id": "widow_web",
+      "label": "Widow Web",
+      "source": "21",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/widow_web/000.png",
+        "adin:textures/shield/collections/widow_web/001.png",
+        "adin:textures/shield/collections/widow_web/002.png",
+        "adin:textures/shield/collections/widow_web/003.png",
+        "adin:textures/shield/collections/widow_web/004.png",
+        "adin:textures/shield/collections/widow_web/005.png"
+      ]
+    },
+    {
+      "id": "wildwood_guardian",
+      "label": "Wildwood Guardian",
+      "source": "22",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/wildwood_guardian/000.png",
+        "adin:textures/shield/collections/wildwood_guardian/001.png",
+        "adin:textures/shield/collections/wildwood_guardian/002.png",
+        "adin:textures/shield/collections/wildwood_guardian/003.png",
+        "adin:textures/shield/collections/wildwood_guardian/004.png",
+        "adin:textures/shield/collections/wildwood_guardian/005.png",
+        "adin:textures/shield/collections/wildwood_guardian/006.png",
+        "adin:textures/shield/collections/wildwood_guardian/007.png",
+        "adin:textures/shield/collections/wildwood_guardian/008.png",
+        "adin:textures/shield/collections/wildwood_guardian/009.png",
+        "adin:textures/shield/collections/wildwood_guardian/010.png"
+      ]
+    },
+    {
+      "id": "obsidian_veil",
+      "label": "Obsidian Veil",
+      "source": "23",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/obsidian_veil/000.png",
+        "adin:textures/shield/collections/obsidian_veil/001.png",
+        "adin:textures/shield/collections/obsidian_veil/002.png",
+        "adin:textures/shield/collections/obsidian_veil/003.png",
+        "adin:textures/shield/collections/obsidian_veil/004.png",
+        "adin:textures/shield/collections/obsidian_veil/005.png",
+        "adin:textures/shield/collections/obsidian_veil/006.png",
+        "adin:textures/shield/collections/obsidian_veil/007.png",
+        "adin:textures/shield/collections/obsidian_veil/008.png"
+      ]
+    },
+    {
+      "id": "autumn_pie",
+      "label": "Autumn Pie",
+      "source": "shield_24.png",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/autumn_pie/000.png"
+      ]
+    },
+    {
+      "id": "candy_cane",
+      "label": "Candy Cane",
+      "source": "shield_25.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/candy_cane/000.png"
+      ]
+    },
+    {
+      "id": "glacial_crown",
+      "label": "Glacial Crown",
+      "source": "shield_26.png",
+      "model": "ice",
+      "textureWidth": 709,
+      "textureHeight": 1024,
+      "frames": [
+        "adin:textures/shield/collections/glacial_crown/000.png"
+      ]
+    },
+    {
+      "id": "azure_serpent",
+      "label": "Azure Serpent",
+      "source": "27",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/azure_serpent/000.png",
+        "adin:textures/shield/collections/azure_serpent/001.png",
+        "adin:textures/shield/collections/azure_serpent/002.png",
+        "adin:textures/shield/collections/azure_serpent/003.png",
+        "adin:textures/shield/collections/azure_serpent/004.png",
+        "adin:textures/shield/collections/azure_serpent/005.png",
+        "adin:textures/shield/collections/azure_serpent/006.png",
+        "adin:textures/shield/collections/azure_serpent/007.png",
+        "adin:textures/shield/collections/azure_serpent/008.png",
+        "adin:textures/shield/collections/azure_serpent/009.png"
+      ]
+    },
+    {
+      "id": "pixel_knight",
+      "label": "Pixel Knight",
+      "source": "28",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/pixel_knight/000.png",
+        "adin:textures/shield/collections/pixel_knight/001.png",
+        "adin:textures/shield/collections/pixel_knight/002.png",
+        "adin:textures/shield/collections/pixel_knight/003.png",
+        "adin:textures/shield/collections/pixel_knight/004.png"
+      ]
+    },
+    {
+      "id": "retro_champion",
+      "label": "Retro Champion",
+      "source": "29",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/retro_champion/000.png",
+        "adin:textures/shield/collections/retro_champion/001.png",
+        "adin:textures/shield/collections/retro_champion/002.png",
+        "adin:textures/shield/collections/retro_champion/003.png",
+        "adin:textures/shield/collections/retro_champion/004.png"
+      ]
+    },
+    {
+      "id": "ruby_heart",
+      "label": "Ruby Heart",
+      "source": "30",
+      "model": "heart",
+      "textureWidth": 1024,
+      "textureHeight": 525,
+      "frames": [
+        "adin:textures/shield/collections/ruby_heart/000.png",
+        "adin:textures/shield/collections/ruby_heart/001.png",
+        "adin:textures/shield/collections/ruby_heart/002.png",
+        "adin:textures/shield/collections/ruby_heart/003.png",
+        "adin:textures/shield/collections/ruby_heart/004.png",
+        "adin:textures/shield/collections/ruby_heart/005.png",
+        "adin:textures/shield/collections/ruby_heart/006.png",
+        "adin:textures/shield/collections/ruby_heart/007.png",
+        "adin:textures/shield/collections/ruby_heart/008.png",
+        "adin:textures/shield/collections/ruby_heart/009.png",
+        "adin:textures/shield/collections/ruby_heart/010.png",
+        "adin:textures/shield/collections/ruby_heart/011.png",
+        "adin:textures/shield/collections/ruby_heart/012.png"
+      ]
+    },
+    {
+      "id": "ember_spirit",
+      "label": "Ember Spirit",
+      "source": "31",
+      "model": "flame",
+      "textureWidth": 1024,
+      "textureHeight": 1024,
+      "frames": [
+        "adin:textures/shield/collections/ember_spirit/000.png",
+        "adin:textures/shield/collections/ember_spirit/001.png",
+        "adin:textures/shield/collections/ember_spirit/002.png",
+        "adin:textures/shield/collections/ember_spirit/003.png"
+      ]
+    },
+    {
+      "id": "azure_spirit",
+      "label": "Azure Spirit",
+      "source": "32",
+      "model": "flame",
+      "textureWidth": 1024,
+      "textureHeight": 1024,
+      "frames": [
+        "adin:textures/shield/collections/azure_spirit/000.png",
+        "adin:textures/shield/collections/azure_spirit/001.png",
+        "adin:textures/shield/collections/azure_spirit/002.png",
+        "adin:textures/shield/collections/azure_spirit/003.png"
+      ]
+    },
+    {
+      "id": "emerald_fortune",
+      "label": "Emerald Fortune",
+      "source": "33",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/emerald_fortune/000.png",
+        "adin:textures/shield/collections/emerald_fortune/001.png",
+        "adin:textures/shield/collections/emerald_fortune/002.png",
+        "adin:textures/shield/collections/emerald_fortune/003.png",
+        "adin:textures/shield/collections/emerald_fortune/004.png",
+        "adin:textures/shield/collections/emerald_fortune/005.png",
+        "adin:textures/shield/collections/emerald_fortune/006.png",
+        "adin:textures/shield/collections/emerald_fortune/007.png"
+      ]
+    },
+    {
+      "id": "sunflower_dawn",
+      "label": "Sunflower Dawn",
+      "source": "shield_34.png",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/sunflower_dawn/000.png"
+      ]
+    },
+    {
+      "id": "honey_hearth",
+      "label": "Honey Hearth",
+      "source": "shield_35.png",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/honey_hearth/000.png"
+      ]
+    },
+    {
+      "id": "painted_spring",
+      "label": "Painted Spring",
+      "source": "shield_36.png",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/painted_spring/000.png"
+      ]
+    },
+    {
+      "id": "ember_lion",
+      "label": "Ember Lion",
+      "source": "shield_37.png",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/ember_lion/000.png"
+      ]
+    },
+    {
+      "id": "silver_wings",
+      "label": "Silver Wings",
+      "source": "38",
+      "model": "bowtie",
+      "textureWidth": 1024,
+      "textureHeight": 418,
+      "frames": [
+        "adin:textures/shield/collections/silver_wings/000.png",
+        "adin:textures/shield/collections/silver_wings/001.png",
+        "adin:textures/shield/collections/silver_wings/002.png",
+        "adin:textures/shield/collections/silver_wings/003.png",
+        "adin:textures/shield/collections/silver_wings/004.png",
+        "adin:textures/shield/collections/silver_wings/005.png",
+        "adin:textures/shield/collections/silver_wings/006.png"
+      ]
+    },
+    {
+      "id": "lunar_inferno",
+      "label": "Lunar Inferno",
+      "source": "39",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/lunar_inferno/000.png",
+        "adin:textures/shield/collections/lunar_inferno/001.png",
+        "adin:textures/shield/collections/lunar_inferno/002.png",
+        "adin:textures/shield/collections/lunar_inferno/003.png",
+        "adin:textures/shield/collections/lunar_inferno/004.png",
+        "adin:textures/shield/collections/lunar_inferno/005.png",
+        "adin:textures/shield/collections/lunar_inferno/006.png",
+        "adin:textures/shield/collections/lunar_inferno/007.png"
+      ]
+    },
+    {
+      "id": "solar_orbit",
+      "label": "Solar Orbit",
+      "source": "40",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/solar_orbit/000.png",
+        "adin:textures/shield/collections/solar_orbit/001.png",
+        "adin:textures/shield/collections/solar_orbit/002.png",
+        "adin:textures/shield/collections/solar_orbit/003.png",
+        "adin:textures/shield/collections/solar_orbit/004.png",
+        "adin:textures/shield/collections/solar_orbit/005.png",
+        "adin:textures/shield/collections/solar_orbit/006.png",
+        "adin:textures/shield/collections/solar_orbit/007.png",
+        "adin:textures/shield/collections/solar_orbit/008.png",
+        "adin:textures/shield/collections/solar_orbit/009.png",
+        "adin:textures/shield/collections/solar_orbit/010.png",
+        "adin:textures/shield/collections/solar_orbit/011.png",
+        "adin:textures/shield/collections/solar_orbit/012.png",
+        "adin:textures/shield/collections/solar_orbit/013.png",
+        "adin:textures/shield/collections/solar_orbit/014.png"
+      ]
+    },
+    {
+      "id": "amethyst_dragon",
+      "label": "Amethyst Dragon",
+      "source": "shield_41.png",
+      "model": "dragon",
+      "textureWidth": 1024,
+      "textureHeight": 1024,
+      "frames": [
+        "adin:textures/shield/collections/amethyst_dragon/000.png"
+      ]
+    },
+    {
+      "id": "astral_sigil",
+      "label": "Astral Sigil",
+      "source": "42",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/astral_sigil/000.png",
+        "adin:textures/shield/collections/astral_sigil/001.png",
+        "adin:textures/shield/collections/astral_sigil/002.png",
+        "adin:textures/shield/collections/astral_sigil/003.png",
+        "adin:textures/shield/collections/astral_sigil/004.png",
+        "adin:textures/shield/collections/astral_sigil/005.png",
+        "adin:textures/shield/collections/astral_sigil/006.png",
+        "adin:textures/shield/collections/astral_sigil/007.png",
+        "adin:textures/shield/collections/astral_sigil/008.png",
+        "adin:textures/shield/collections/astral_sigil/009.png",
+        "adin:textures/shield/collections/astral_sigil/010.png",
+        "adin:textures/shield/collections/astral_sigil/011.png",
+        "adin:textures/shield/collections/astral_sigil/012.png"
+      ]
+    },
+    {
+      "id": "azure_nebula",
+      "label": "Azure Nebula",
+      "source": "43",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/azure_nebula/000.png",
+        "adin:textures/shield/collections/azure_nebula/001.png",
+        "adin:textures/shield/collections/azure_nebula/002.png",
+        "adin:textures/shield/collections/azure_nebula/003.png",
+        "adin:textures/shield/collections/azure_nebula/004.png",
+        "adin:textures/shield/collections/azure_nebula/005.png",
+        "adin:textures/shield/collections/azure_nebula/006.png",
+        "adin:textures/shield/collections/azure_nebula/007.png",
+        "adin:textures/shield/collections/azure_nebula/008.png",
+        "adin:textures/shield/collections/azure_nebula/009.png"
+      ]
+    },
+    {
+      "id": "rose_nebula",
+      "label": "Rose Nebula",
+      "source": "44",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/rose_nebula/000.png",
+        "adin:textures/shield/collections/rose_nebula/001.png",
+        "adin:textures/shield/collections/rose_nebula/002.png",
+        "adin:textures/shield/collections/rose_nebula/003.png",
+        "adin:textures/shield/collections/rose_nebula/004.png",
+        "adin:textures/shield/collections/rose_nebula/005.png",
+        "adin:textures/shield/collections/rose_nebula/006.png",
+        "adin:textures/shield/collections/rose_nebula/007.png",
+        "adin:textures/shield/collections/rose_nebula/008.png",
+        "adin:textures/shield/collections/rose_nebula/009.png"
+      ]
+    },
+    {
+      "id": "toxic_core",
+      "label": "Toxic Core",
+      "source": "45",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/toxic_core/000.png",
+        "adin:textures/shield/collections/toxic_core/001.png",
+        "adin:textures/shield/collections/toxic_core/002.png",
+        "adin:textures/shield/collections/toxic_core/003.png",
+        "adin:textures/shield/collections/toxic_core/004.png",
+        "adin:textures/shield/collections/toxic_core/005.png",
+        "adin:textures/shield/collections/toxic_core/006.png",
+        "adin:textures/shield/collections/toxic_core/007.png",
+        "adin:textures/shield/collections/toxic_core/008.png",
+        "adin:textures/shield/collections/toxic_core/009.png",
+        "adin:textures/shield/collections/toxic_core/010.png",
+        "adin:textures/shield/collections/toxic_core/011.png",
+        "adin:textures/shield/collections/toxic_core/012.png",
+        "adin:textures/shield/collections/toxic_core/013.png",
+        "adin:textures/shield/collections/toxic_core/014.png",
+        "adin:textures/shield/collections/toxic_core/015.png"
+      ]
+    },
+    {
+      "id": "summer_breeze",
+      "label": "Summer Breeze",
+      "source": "shield_46.png",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/summer_breeze/000.png"
+      ]
+    },
+    {
+      "id": "rainbow_heart",
+      "label": "Rainbow Heart",
+      "source": "47",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/rainbow_heart/000.png",
+        "adin:textures/shield/collections/rainbow_heart/001.png",
+        "adin:textures/shield/collections/rainbow_heart/002.png",
+        "adin:textures/shield/collections/rainbow_heart/003.png"
+      ]
+    },
+    {
+      "id": "golden_harvest",
+      "label": "Golden Harvest",
+      "source": "shield_48.png",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/golden_harvest/000.png"
+      ]
+    },
+    {
+      "id": "emerald_vanguard",
+      "label": "Emerald Vanguard",
+      "source": "49",
+      "model": "vanguard",
+      "textureWidth": 1024,
+      "textureHeight": 1024,
+      "frames": [
+        "adin:textures/shield/collections/emerald_vanguard/000.png",
+        "adin:textures/shield/collections/emerald_vanguard/001.png",
+        "adin:textures/shield/collections/emerald_vanguard/002.png",
+        "adin:textures/shield/collections/emerald_vanguard/003.png",
+        "adin:textures/shield/collections/emerald_vanguard/004.png",
+        "adin:textures/shield/collections/emerald_vanguard/005.png",
+        "adin:textures/shield/collections/emerald_vanguard/006.png",
+        "adin:textures/shield/collections/emerald_vanguard/007.png"
+      ]
+    },
+    {
+      "id": "skybound_medal",
+      "label": "Skybound Medal",
+      "source": "50",
+      "model": "round",
+      "textureWidth": 1024,
+      "textureHeight": 512,
+      "frames": [
+        "adin:textures/shield/collections/skybound_medal/000.png",
+        "adin:textures/shield/collections/skybound_medal/001.png",
+        "adin:textures/shield/collections/skybound_medal/002.png",
+        "adin:textures/shield/collections/skybound_medal/003.png",
+        "adin:textures/shield/collections/skybound_medal/004.png",
+        "adin:textures/shield/collections/skybound_medal/005.png",
+        "adin:textures/shield/collections/skybound_medal/006.png",
+        "adin:textures/shield/collections/skybound_medal/007.png",
+        "adin:textures/shield/collections/skybound_medal/008.png",
+        "adin:textures/shield/collections/skybound_medal/009.png",
+        "adin:textures/shield/collections/skybound_medal/010.png",
+        "adin:textures/shield/collections/skybound_medal/011.png"
+      ]
+    },
+    {
+      "id": "crimson_arc",
+      "label": "Crimson Arc",
+      "source": "51",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/crimson_arc/000.png",
+        "adin:textures/shield/collections/crimson_arc/001.png",
+        "adin:textures/shield/collections/crimson_arc/002.png",
+        "adin:textures/shield/collections/crimson_arc/003.png",
+        "adin:textures/shield/collections/crimson_arc/004.png",
+        "adin:textures/shield/collections/crimson_arc/005.png",
+        "adin:textures/shield/collections/crimson_arc/006.png",
+        "adin:textures/shield/collections/crimson_arc/007.png",
+        "adin:textures/shield/collections/crimson_arc/008.png",
+        "adin:textures/shield/collections/crimson_arc/009.png",
+        "adin:textures/shield/collections/crimson_arc/010.png",
+        "adin:textures/shield/collections/crimson_arc/011.png",
+        "adin:textures/shield/collections/crimson_arc/012.png",
+        "adin:textures/shield/collections/crimson_arc/013.png",
+        "adin:textures/shield/collections/crimson_arc/014.png"
+      ]
+    },
+    {
+      "id": "winter_wonder",
+      "label": "Winter Wonder",
+      "source": "52",
+      "model": "classic",
+      "textureWidth": 1024,
+      "textureHeight": 578,
+      "frames": [
+        "adin:textures/shield/collections/winter_wonder/000.png",
+        "adin:textures/shield/collections/winter_wonder/001.png",
+        "adin:textures/shield/collections/winter_wonder/002.png",
+        "adin:textures/shield/collections/winter_wonder/003.png",
+        "adin:textures/shield/collections/winter_wonder/004.png",
+        "adin:textures/shield/collections/winter_wonder/005.png"
+      ]
+    }
+  ]
+}

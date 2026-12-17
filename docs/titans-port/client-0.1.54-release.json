@@ -1,0 +1,282 @@
+{
+  "clientVersion": "0.1.54",
+  "revision": 50,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "496915a4236805c0d06dff8a679a6aaa5458bbb81a9f123d881e905c7b4cdce1",
+  "verifiedAt": "2026-12-02T18:28:19.010604+00:00",
+  "assetCount": 38,
+  "packCount": 31,
+  "rollbackVersion": "0.1.48",
+  "baselineVersion": "0.1.53",
+  "versions": [
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.54",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.8.9-ornithe-0.1.54.jar",
+      "sha256": "e43f4ce9687de62edf518920ecba0d38550bd93728d4cd6d848ef50eb76655f3",
+      "packSearchPassed": true,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/resourcepack/ResourcePackSearch.class",
+        "org/polyfrost/polyplus/mixin/client/MixinResourcePackSearch.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.54",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.1-fabric-0.1.54.jar",
+      "sha256": "4adfc5fe06d6383d805b5a13aabece42f7d7a400f989b54cdac14a89ab47cec9",
+      "packSearchPassed": true,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/resourcepack/ResourcePackSearch.class",
+        "org/polyfrost/polyplus/mixin/client/MixinResourcePackSearch.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.10-fabric-0.1.53.jar",
+      "sha256": "419a0bd34a2f6d9e3a170fa832aa3bdec86100e242ecc416020e95d4e61af194",
+      "packSearchPassed": true,
+      "changedClasses": []
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.11-fabric-0.1.53.jar",
+      "sha256": "da3be4189f9fb21acad31443d43d2d4d2a19d81b02e22c03f7be79cfaccb8062",
+      "packSearchPassed": true,
+      "changedClasses": []
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.1.2-fabric-0.1.53.jar",
+      "sha256": "48971867a11f938929b2fa7cd5b1f3fdc81021e8b3d0715b4976a44b1ae2b412",
+      "packSearchPassed": true,
+      "changedClasses": []
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.2-fabric-0.1.53.jar",
+      "sha256": "015c9bf7de0706f04ab4c5d1553b2a80319c035a55336f21b65cd132dcdc2cf3",
+      "packSearchPassed": true,
+      "changedClasses": []
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.3-fabric-0.1.53.jar",
+      "sha256": "958a882228955387581259730a6d6ab4bee899d1d34cf062465fd44a536283dc",
+      "packSearchPassed": true,
+      "changedClasses": []
+    }
+  ],
+  "correspondingSources": {
+    "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\resourcepack-search\\sources\\Badlion-Client-0.1.54-sources.zip",
+    "files": 3162,
+    "size": 117329743,
+    "sha256": "e7a15865be977f72b753828ab94ba72ff24403e7b6264b7182fb056361790f69",
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.54-sources.zip",
+    "httpsVerified": true,
+    "canonicalVerification": {
+      "canonicalUrl": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.54-sources.zip",
+      "sha256": "e7a15865be977f72b753828ab94ba72ff24403e7b6264b7182fb056361790f69",
+      "httpsVerified": true
+    }
+  },
+  "nativeEvidence": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\resourcepack-search\\native-validation.json",
+  "nativeEvidenceSha256": "5b28161a26c5f78990990cfc92a49ab0eab1f1963d266d015e969be9aaca13bd",
+  "packMenuChecks": 8,
+  "legacyFallback": {
+    "minecraft": "1.8.9",
+    "version": "0.1.54-final",
+    "baseline": false,
+    "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\resourcepack-search\\Badlion-Client-1.8.9-ornithe-0.1.54.jar",
+    "sha256": "e43f4ce9687de62edf518920ecba0d38550bd93728d4cd6d848ef50eb76655f3",
+    "audioMuted": true,
+    "isolated": true,
+    "authenticated": false,
+    "fontAtWorld": true,
+    "worldReady": true,
+    "rendererReady": true,
+    "homeMenuVerified": false,
+    "testedCape": null,
+    "proxyLocalUuid": false,
+    "accountSwitchPassed": true,
+    "fontPassed": true,
+    "visualSettingsPassed": true,
+    "clothBenchmark": null,
+    "wingBenchmark": {
+      "samples": 80,
+      "nonempty": 96,
+      "p95RequestMillis": 0.2118,
+      "maxRequestMillis": 0.2344
+    },
+    "thirdPerson": null,
+    "nativeCape": null,
+    "framePacing": null,
+    "errors": [],
+    "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531",
+    "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531\\process.log",
+    "passed": true,
+    "skinLayersRenderHooks": 2,
+    "adminToolsPassed": true,
+    "resourcePackSearchPassed": true,
+    "screenshots": [
+      "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531\\screenshots\\native-view-01.png",
+      "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531\\screenshots\\native-view-02.png",
+      "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531\\screenshots\\native-view-03.png"
+    ]
+  },
+  "visualReview": {
+    "passed": true,
+    "reviewedAt": "2026-12-02T19:17:04.634041+01:00",
+    "images": [
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-packed-1796235327642\\screenshots\\native-view-01.png",
+        "sha256": "0168ff997523f5bc1086b77f688d97f06515d6f1dcd5ffb35050b2013d376e96",
+        "minecraft": "1.8.9"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-packed-1796235327642\\screenshots\\native-view-02.png",
+        "sha256": "c16b5b1cddae55bd47b39573f738de0e2e5f541a46c317e16d8a92b0e03cb09e",
+        "minecraft": "1.8.9"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-packed-1796235327642\\screenshots\\native-view-03.png",
+        "sha256": "c7c248549da679fca5b710f6a641a8e8fec346f8c36c40a58419281153253826",
+        "minecraft": "1.8.9"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.54-1796234939314\\screenshots\\2026-12-02_19.10.08.png",
+        "sha256": "a4f31800af84d00272749fc0716a3aba87b51c8e84acb841ab02e69778647596",
+        "minecraft": "1.21.1"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.54-1796234939314\\screenshots\\2026-12-02_19.10.09.png",
+        "sha256": "5b798a2be25d07ab03c9c8a00ff61018361872d7281fd1c2f114a5b3903b8a24",
+        "minecraft": "1.21.1"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.54-1796234939314\\screenshots\\2026-12-02_19.10.09_2.png",
+        "sha256": "2adc19a560a78cbe9b65c5b6c6d132ff12ca8aa8bc40f478155d664e976d716f",
+        "minecraft": "1.21.1"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.54-1796234993948\\screenshots\\2026-12-02_19.10.59.png",
+        "sha256": "fb6626d118504936dc5848f41a8472c92c61dc7d8c016e4ae25dc86af1023b33",
+        "minecraft": "1.21.10"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.54-1796234993948\\screenshots\\2026-12-02_19.10.59_2.png",
+        "sha256": "196f608280aa12e15f9887501d640b726d4b9960ecf04d2ceddd63515bcbb44f",
+        "minecraft": "1.21.10"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.54-1796234993948\\screenshots\\2026-12-02_19.11.00.png",
+        "sha256": "5a88b52f1322f7914296217cca44d82f5466966f53de2c537fb4fa17e53b2d45",
+        "minecraft": "1.21.10"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.54-1796235156561\\screenshots\\2026-12-02_19.13.47.png",
+        "sha256": "9c26e4647fc2aac38d1c2d112dfa2eeadfd04ebe85ff481a20357ced0eacc405",
+        "minecraft": "1.21.11"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.54-1796235156561\\screenshots\\2026-12-02_19.13.47_2.png",
+        "sha256": "8fb03e5d07796865f3e259f78966f1ad3d45d3e7afb0e9e3e352541241946f0e",
+        "minecraft": "1.21.11"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.54-1796235156561\\screenshots\\2026-12-02_19.13.48.png",
+        "sha256": "4f1e45b4deee56ecfcee78a010c76c21be29a8d3e0d69816a2e0f2e1239a7424",
+        "minecraft": "1.21.11"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.54-1796235156575\\screenshots\\2026-12-02_19.13.27.png",
+        "sha256": "42268aa42f69aba20f0d31b2051c3fbe0485a2286c189ba5d9a2f74e93bc12fc",
+        "minecraft": "26.1.2"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.54-1796235156575\\screenshots\\2026-12-02_19.13.27_2.png",
+        "sha256": "0d2dcd22f51cd9099904eea05aadf937db70709d47c3840a39a6cf4d42319701",
+        "minecraft": "26.1.2"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.54-1796235156575\\screenshots\\2026-12-02_19.13.28.png",
+        "sha256": "b7a24679e1fe111e9b56480123d3d792ae854f14166d28c6f9eadfc7e349e2fe",
+        "minecraft": "26.1.2"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.54-1796235213240\\screenshots\\2026-12-02_19.14.37.png",
+        "sha256": "31381e86ca68c1a223383f3c7784665331f1ead7cf025fe4769af541081e369a",
+        "minecraft": "26.2"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.54-1796235213240\\screenshots\\2026-12-02_19.14.38.png",
+        "sha256": "69af3ee23e1fbc7744d9e4957bf5480dcc182bb1510be808fbed55620dfe803a",
+        "minecraft": "26.2"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.54-1796235213240\\screenshots\\2026-12-02_19.14.38_2.png",
+        "sha256": "65aaa3b0fca9c69381f55642184af7478c459242f798788378ca0c92d802c229",
+        "minecraft": "26.2"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.54-1796235233268\\screenshots\\2026-12-02_19.14.54.png",
+        "sha256": "497f6772ababc70fa32f75fb9f76fad1ee12005a79ee807bcb63fa689eac528d",
+        "minecraft": "26.3"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.54-1796235233268\\screenshots\\2026-12-02_19.14.54_2.png",
+        "sha256": "cb47e6e8753ecc8f189a98d12f9d6ff9d1b8f86c62dc89acdc67a6780ae6c6c0",
+        "minecraft": "26.3"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.54-1796235233268\\screenshots\\2026-12-02_19.14.55.png",
+        "sha256": "7b1a8343a54b2568c7bac9233051e4c2afaba80d539eb58d6ce8250b2d9f850f",
+        "minecraft": "26.3"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531\\screenshots\\native-view-01.png",
+        "sha256": "e64b3c82ed2d9ddfc36d50b28a0852ff33df3b3fdb728a56576a816fc2e0e177",
+        "minecraft": "1.8.9 original"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531\\screenshots\\native-view-02.png",
+        "sha256": "61037c7f0be00b5771868181178ce110aab7f7a1e6769fb0580f19cf3984b623",
+        "minecraft": "1.8.9 original"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.54-final-1796235268531\\screenshots\\native-view-03.png",
+        "sha256": "b7a5a214957e3148dd3edff61108721fa0111e90939684199a15b1524e53f59c",
+        "minecraft": "1.8.9 original"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\resourcepack-search\\menu-review.jpg",
+        "sha256": "0a338a938d9992bb591041c0354f71dd595838c6ae82d5f579ebf8036c1f084f"
+      }
+    ],
+    "observations": [
+      "Search fields and matching Beta pack are visible in every version.",
+      "The legacy original menu retains two separate columns below the search field.",
+      "Filtering shows no unavailable rows; clearing restores the pack list.",
+      "Equipped pack state is checked against the underlying native selection model."
+    ]
+  },
+  "externalMultiplayerTested": false,
+  "limits": [
+    "Isolated offline resource pack menus; real account settings were not changed.",
+    "Five modern versions retain their existing verified 0.1.53 client artifacts and native search.",
+    "Rendering and cosmetic classes retain their verified 0.1.53 bytes."
+  ]
+}

@@ -1,0 +1,84 @@
+LiquidBounce 0.43.0 (Nextgen)
+Copyright (c) 2015 - 2026 CCBlueX
+https://github.com/CCBlueX/LiquidBounce
+License: GNU General Public License, version 3 or later. See COPYING.
+
+Adapted code: ModuleFastBreak and its AbortAnother / Grim-2.3.48 mode;
+ModuleAutoTool options and tool selection; SilentHotbar state transitions;
+anchored hotbar inventory swaps, inventory constraints and enchanted tool scoring.
+TriggerBot/CrosshairAttacker, weapon and target filters, item/critical timing,
+server cooldown accounting, and Toggle/Hold/Smart binding transitions.
+Linear, Sigmoid and Interpolation angle-smoothing algorithms.
+Aimbot target ordering, perspective hitbox geometry, ray tracing, point
+processors, camera interpolation and mouse-preserving native hooks.
+TargetRenderer's eight appearances, height modes, animation curves and
+heart state; native render adapters and tessellation of the analytic heart
+boundary for compatibility with the legacy renderer. Marker1, Marker2 and
+Ghost textures are copied without modification into assets/polyplus/textures/admin/.
+CurveUtil retains its upstream interpolation with the package and Tagged
+interface adapted to the host configuration model.
+Backtrack selection, timing, incoming packet tracking and Blink ESP modes.
+Adaptations include a bounded connection/listener/world-scoped queue, native
+packet replay, shared wireframe/box geometry, independent model render states,
+and private legacy model outline buffers with resource-reload cleanup.
+TickBase Timer/HoldFirst/BurstFirst, Advantage prediction and Visuals; Timer
+balance, priority requests, frame holds and bursts. Coroutine waits are adapted
+to explicit game-tick stages. Forecast/PositionExtrapolation and remote-input
+inference are adapted to the native simulation for the seven supported versions.
+TpAura engagement, native route search/transport, Batches/Burst/Instant,
+Return/Stay, complete private rotation options, route rendering and the 26.3
+position-packet separator. Original combat model parameters are included;
+the fixed 6/128/64/32/2 model uses an independent Float32 CPU evaluator instead
+of DJL/PyTorch native binaries. Independent reference inference tests cover
+both models. Native block/collision queries use budgeted main-thread slices
+rather than the upstream asynchronous terrain snapshots for legacy safety.
+Scaffold Normal/Expand/GodBridge/Breezily; normal face factories, prediction,
+block selection, SameY, tower modes, safe-walk, movement, sprint, eagle/telly,
+blink, timing and placement display. Its native inputs, collisions, item
+placement contexts, silent selection and shared timer are mapped per version.
+Original face and linear geometry algorithms retain their GPL headers.
+Optional integrations with modules outside these eight are not bundled.
+Unchanged algorithms with a package rename: ClickPlan, ClickTiming,
+ConstantClickTiming, HumanClickTiming. Original ClickPlan tests are retained
+with JUnit Jupiter imports in the test source set.
+Changes: PolyPlus configuration and sidebar, live Admin/Owner authorization,
+and Minecraft version-specific mappings and lifecycle hooks.
+
+The corresponding port sources are in:
+org/polyfrost/polyplus/client/admin/AdminFastBreak.kt
+org/polyfrost/polyplus/mixin/client/MixinAdminFastBreak.java
+org/polyfrost/polyplus/mixin/client/MixinAdminFastBreakPackets.java
+org/polyfrost/polyplus/client/admin/AdminAutoTool.kt
+org/polyfrost/polyplus/client/admin/AutoToolSettings.kt
+org/polyfrost/polyplus/client/admin/inventory/
+org/polyfrost/polyplus/client/admin/clicking/
+org/polyfrost/polyplus/client/admin/aiming/
+org/polyfrost/polyplus/client/admin/combat/
+org/polyfrost/polyplus/client/admin/input/
+org/polyfrost/polyplus/client/admin/AdminBacktrack.kt
+org/polyfrost/polyplus/client/admin/backtrack/
+org/polyfrost/polyplus/client/admin/AdminTickBase.kt
+org/polyfrost/polyplus/client/admin/tickbase/
+org/polyfrost/polyplus/client/admin/timing/
+org/polyfrost/polyplus/client/admin/tpaura/
+org/polyfrost/polyplus/client/admin/AdminTpAura.kt
+org/polyfrost/polyplus/client/admin/AdminScaffold.kt
+org/polyfrost/polyplus/client/admin/scaffold/
+
+Native movement simulation is adapted from Minecraft Agent:
+Copyright (c) 2026 CCBlueX; GNU GPL version 3 or later (same COPYING).
+https://github.com/CCBlueX/Minecraft-Agent
+Source revision: 0abf69ac35157f33348310326017f4e3fea6b95f
+Adaptations: native mappings for seven supported versions, copied inventory
+stacks, mixin field access, isolated world/effect/packet scope, legacy movement.
+Corresponding port sources: org/polyfrost/polyplus/client/admin/simulation/
+and org/polyfrost/polyplus/mixin/client/MixinAdminSimulation*.
+
+No original author endorsement is implied. Corresponding sources and build
+instructions accompany the client release; see THIRD-PARTY-SOURCES.txt.
+
+Chams and ESP adaptations: ModuleChams, ModuleESP and Box/2D/Legacy2D/Glow,
+original distance-field/style fragment shaders, visual target/color settings.
+Native GPU model capture, texture compositing and cross-version render adapters
+are in org/polyfrost/polyplus/client/admin/visual; raw effect shader resources
+are in assets/polyplus/shaders/adminvisuals. No CPU framebuffer readback is used.

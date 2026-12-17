@@ -1,0 +1,81 @@
+{
+  "serviceVersion": 20,
+  "published": true,
+  "verifiedAt": "2026-12-08T00:38:06.215026+00:00",
+  "archiveSha256": "fedbb4f4701bb72126c3ed636269028f77a1b45dc3c07bdd4d25c5a8baef316c",
+  "snapshotId": "5bfa03f49f124a11ba046e18aebc7a1f",
+  "health": {
+    "service": "titans-cosmetics",
+    "version": 20,
+    "capabilities": [
+      "sprays",
+      "wings",
+      "wardrobe",
+      "emotes",
+      "configs",
+      "sets",
+      "petStyle",
+      "community",
+      "parties",
+      "holograms",
+      "premium",
+      "inlineHolograms",
+      "atelierCollection",
+      "seasonalCosmetics",
+      "accountState",
+      "freeCosmetics",
+      "cosmeticSizes",
+      "privateSync",
+      "hatPositions",
+      "launcherChat",
+      "cosmeticActivity",
+      "staffCosmetics",
+      "clientPolicy",
+      "supportIssues",
+      "controlAudit"
+    ]
+  },
+  "runtimeTestsPassed": 74,
+  "publicTlsVerification": true,
+  "authorizationChecks": [
+    {
+      "route": "/v1/client-policy",
+      "method": "GET",
+      "status": 401,
+      "cacheControl": "no-store",
+      "scope": "Verified Minecraft session required"
+    },
+    {
+      "route": "/v1/issues",
+      "method": "GET",
+      "status": 401,
+      "cacheControl": "no-store",
+      "scope": "Verified Minecraft session required"
+    },
+    {
+      "route": "/v1/admin/client-systems",
+      "method": "GET",
+      "status": 404,
+      "cacheControl": null,
+      "scope": "Proxy blocks public admin-key routes; available only internally"
+    },
+    {
+      "route": "/v1/admin/issues",
+      "method": "GET",
+      "status": 404,
+      "cacheControl": null,
+      "scope": "Proxy blocks public admin-key routes; available only internally"
+    },
+    {
+      "route": "/v1/staff-cosmetics",
+      "method": "POST",
+      "status": 401,
+      "cacheControl": "no-store",
+      "scope": "Verified Minecraft session required"
+    }
+  ],
+  "internalAdminAuthenticationVerified": true,
+  "publicCatalogExcludesPrivateIds": true,
+  "publicCatalogSha256": "5a9a7f6b2e7005cc78ed6c069454afb3bfee1ac7501cd97d1d7ddab552931119",
+  "clientReleasePublished": false
+}

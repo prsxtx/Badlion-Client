@@ -1,0 +1,385 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { mkdtemp, readFile, writeFile, mkdir } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { once } from 'node:events';
+import { createService } from '../server.mjs';
+import { createRanks } from '../ranks.mjs';
+import { cleanHologram } from '../holograms.mjs';
+import { cleanConfig } from '../configs.mjs';
+import {NEW_YEAR_RELEASE} from '../seasonal.mjs';
+
+const A = '11111111-1111-4111-8111-111111111111', B = '22222222-2222-4222-8222-222222222222';
+const selection = { cape: 'collection/neon_skyline', shield: 'ruby_heart', shieldSize: 125 };
+const publicSelection = value => ({ ...value, rank: 'user', rankExpiresAt: null });
+
+test('private sync authenticates the owner, verifies bytes and rejects stale revisions', async t => {
+  const directory = await mkdtemp(join(tmpdir(), 'badlion-sync-'));
+  const f = await fixture(t, { file: join(directory, 'profiles.json') });
+  const alice = (await f.login()).body.token;
+  const bob = (await f.login(B, 'AdinBob')).body.token;
+  const route = '/v1/private-sync';
+  const first = Buffer.from('test profile settings');
+  const authorization = token => ({ Authorization: `Bearer ${token}` });
+  const upload = (path, method, payload, revision) => fetch(f.endpoint + path, {
+    method,
+    headers: {
+      ...authorization(alice),
+      'Content-Type': 'application/octet-stream',
+      'X-Badlion-Sync': Buffer.from(JSON.stringify({ meta: { format: 1, kind: 'one_client', name: 'Badlion 1.8.9', mc_version: '1.8.9', mc_loader: 'Ornithe', size: payload.length, sha512: createHash('sha512').update(payload).digest('hex') }, device: 'Test device' })).toString('base64url'),
+      ...(revision ? { 'If-Match': `"r${revision}"` } : {}),
+    },
+    body: payload,
+  });
+  assert.equal((await fetch(f.endpoint + route)).status, 401);
+  const created = await upload(route, 'POST', first);
+  assert.equal(created.status, 201);
+  const record = await created.json();
+  const path = `${route}/${record.id}`;
+  assert.equal(record.revision, 1);
+  assert.deepEqual(await (await fetch(f.endpoint + route, { headers: authorization(bob) })).json(), []);
+  assert.equal((await fetch(f.endpoint + path + '/payload', { headers: authorization(bob) })).status, 404);
+  assert.equal((await upload(route, 'POST', first)).status, 409);
+  const revised = Buffer.from('updated profile settings');
+  assert.equal((await upload(path, 'PUT', revised, 1)).status, 200);
+  assert.equal((await upload(path, 'PUT', first, 1)).status, 412);
+  const restored = await fetch(f.endpoint + path + '/payload', { headers: authorization(alice) });
+  assert.equal(await restored.text(), revised.toString());
+});
+
+test('complete sets and bounded pet styling roundtrip while legacy profiles remain supported',async t=>{
+  const f=await fixture(t);const alice=await f.login();await f.login(B,'AdinBob');
+  const style={petSize:150,petOffset:30,petHeight:-20,petAnimations:false,capeColor:0xAABBCC,shieldColor:0xDDEEFF,petColor:0};
+  for(const [set,companion] of [['aurora','aurora_owl'],['netherforge','lava_slime'],['starfall','star_robot'],['sakura','sakura_axolotl']]){
+    const profile={cape:`collection/titans_${set}`,shield:`titans_${set}`,shieldSize:100,wardrobe:{companion,style}};
+    assert.equal((await f.request('/v1/profile',profile,alice.body.token,'PUT')).status,200);
+    const read=(await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A];
+    assert.equal(read.cape,profile.cape);assert.equal(read.shield,profile.shield);assert.equal(read.wardrobe.companion,companion);assert.deepEqual(read.wardrobe.style,style);
+  }
+  for(const invalid of [null,[],{petSize:49},{petSize:151},{petOffset:-1},{petOffset:31},{petHeight:-21},{petHeight:21},{petAnimations:'true'},{capeColor:-1},{shieldColor:16777216},{petColor:1.5},{petSize:'100'}]){
+    assert.equal((await f.request('/v1/profile',{...selection,wardrobe:{style:invalid}},alice.body.token,'PUT')).status,422);
+  }
+  assert.equal((await f.request('/v1/profile',{...selection,wardrobe:{style:{}}},alice.body.token,'PUT')).status,200);
+  const defaults=(await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A].wardrobe.style;
+  assert.deepEqual(defaults,{petSize:100,petOffset:0,petHeight:0,petAnimations:true,capeColor:0xFFFFFF,shieldColor:0xFFFFFF,petColor:0xFFFFFF});
+  assert.equal((await f.request('/v1/profile',selection,alice.body.token,'PUT')).status,200);
+  assert.deepEqual((await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A],publicSelection(selection));
+});
+const ADMIN_KEY = 'a-secret-test-key-with-at-least-32-characters', ACTOR = '123456789012345678';
+
+test('actual HTTP service blocks future profiles and sprays, then unlocks without restarting',async t=>{
+ let clock=NEW_YEAR_RELEASE-1;const f=await fixture(t,{now:()=>clock,adminKey:ADMIN_KEY}),alice=await f.login(),bob=await f.login(B,'AdinBob');
+ const put=p=>f.request('/v1/profile',{...selection,...p},alice.body.token,'PUT');
+ const variants=[{cape:'collection/titans_newyear_midnight'},{shield:'titans_newyear_prism'},{wings:'festive_newyear_starlight'},{wardrobe:{hat:'festive_newyear_midnight'}},{wardrobe:{companion:'festive_newyear_prism_pet'}}];
+ for(const p of variants)assert.equal((await put(p)).status,403);
+ assert.equal((await put({cape:'collection/titans_winter_snowglobe'})).status,200);
+ const catalog=await f.request('/v1/catalog',undefined,undefined,'GET');assert.equal(catalog.body.seasonal.unlocked.length,3);
+ const request={scope:'a'.repeat(64),dimension:'minecraft:overworld',x:0,y:64,z:0,visible:[B],place:{nonce:'44444444-4444-4444-8444-444444444444',design:'festive_newyear_midnight',bx:0,by:64,bz:1,face:2,cx:.5,cy:.5,cz:0,size:.75,rotation:0}};
+ assert.equal((await f.request('/v1/sprays',request,alice.body.token)).status,403);
+ clock=NEW_YEAR_RELEASE;
+ for(const p of variants)assert.equal((await put(p)).status,200);
+ const read=await f.request('/v1/profiles',{uuids:[A]},bob.body.token);assert.equal(read.body.seasonal.unlocked.length,6);assert.equal(read.body.profiles[A].wardrobe.companion,'festive_newyear_prism_pet');
+ assert.equal((await f.request('/v1/sprays',request,alice.body.token)).status,200);
+ const shared=await f.request('/v1/sprays',{...request,place:undefined,visible:[A]},bob.body.token);assert.equal(shared.body.sprays[0].design,'festive_newyear_midnight');
+ clock=NEW_YEAR_RELEASE-1;const hidden=(await f.request('/v1/profiles',{uuids:[A]},bob.body.token)).body.profiles[A];assert.equal(hidden.wardrobe.companion,null);
+ clock=NEW_YEAR_RELEASE;assert.equal((await f.request('/v1/profiles',{uuids:[A]},bob.body.token)).body.profiles[A].wardrobe.companion,'festive_newyear_prism_pet');
+});
+
+test('all ten Atelier collections and all ten emotes roundtrip between verified Minecraft users',async t=>{
+  const f=await fixture(t),alice=await f.login(),bob=await f.login(B,'AdinBob');
+  const themes=JSON.parse(await readFile(new URL('../../../main/resources/assets/adin/cosmetics/atelier.json',import.meta.url),'utf8'));
+  const clips=['heart_hands','dab','air_guitar','robot','tai_chi','victory','shrug','shiver','conductor','star_pose'];
+  assert.equal(themes.length,10);
+  for(const [i,theme] of themes.entries()){
+    const id=theme.id,look={cape:'collection/titans_'+id,shield:'titans_'+id,shieldSize:100,wings:'atelier_'+id,wardrobe:{hat:'atelier_'+id,companion:'atelier_'+id+'_pet',sword:'atelier_'+id+'_sword',bow:'atelier_'+id+'_bow',emote:clips[i],emoteNonce:i+1,emoteAge:0}};
+    assert.equal((await f.request('/v1/profile',look,alice.body.token,'PUT')).status,200,id);
+    const read=(await f.request('/v1/profiles',{uuids:[A]},bob.body.token)).body.profiles[A];
+    for(const field of ['hat','companion','sword','bow','emote'])assert.equal(read.wardrobe[field],look.wardrobe[field]);
+    assert.equal(read.cape,look.cape);assert.equal(read.shield,look.shield);assert.equal(read.wings,look.wings);
+    // Added choices retain the existing text enum fields in cloud configurations.
+    const schema=JSON.parse(await readFile(new URL('../config-schema.json',import.meta.url),'utf8'));
+    assert(schema.customItems.settings.includes('sword')&&schema.customItems.settings.includes('bow'));
+    assert.equal(schema.customItems.types.sword,'EnumSetting');assert.equal(schema.customItems.types.bow,'EnumSetting');
+    const config={format:1,version:2,minecraft:'26.2',parts:['COSMETICS'],modules:{customItems:{enabled:true,settings:{sword:theme.label+' Blade',bow:theme.label+' Bow'}}}};
+    assert.deepEqual(cleanConfig(config,schema).modules.customItems.settings,config.modules.customItems.settings);
+  }
+});
+
+test('inline hologram formats are shared by regular verified accounts',async t=>{
+  const f=await fixture(t,{adminKey:ADMIN_KEY}),alice=await f.login(),bob=await f.login(B,'AdinBob');
+  const corpus=JSON.parse(await readFile(new URL('../../../gametest/resources/hologram-markup.json',import.meta.url),'utf8'));
+  const put=raw=>f.request('/v1/profile',{...selection,hologram:raw},alice.body.token,'PUT');
+  for(const c of corpus.valid){
+    assert.equal((await put(c.raw)).status,200,c.raw);
+    assert.equal((await f.request('/v1/profiles',{uuids:[A]},bob.body.token)).body.profiles[A].hologram,cleanHologram(c.raw));
+  }
+  for(const bad of corpus.invalid)assert.equal((await put(bad)).status,422,bad);
+});
+
+test('premium HTTP protects private actions while verified accounts can publish any released cosmetic',async t=>{
+  const f=await fixture(t,{adminKey:ADMIN_KEY});const alice=await f.login(),bob=await f.login(B,'AdinBob');
+  assert.equal((await f.request('/v1/premium',{action:'dashboard'})).status,401);
+  assert.equal((await f.request('/v1/admin/premium',{action:'grant',uuid:A,item:'royal'},alice.body.token)).status,401);
+  const state={hologramEffect:'gradient',primary:0xFFD369,secondary:0x76D7FF,secondPet:'fox',petName:'Ember',petStage:999,entitled:true};
+  assert.equal((await f.request('/v1/profile',{...selection,premium:state,hologram:'&6Team'},alice.body.token,'PUT')).status,200);
+  let profile=(await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A];assert.equal(profile.premium.petStage,1);assert.equal(profile.premiumEligible,true);assert.equal(profile.premiumValidForMillis,30000);assert.equal(profile.premium.secondPet,'fox');
+  assert.equal((await f.request('/v1/profile',{cape:'collection/titans_royal',wings:'titans_royal',premium:state},alice.body.token,'PUT')).status,200);
+  assert.equal((await f.request('/v1/premium',{action:'shareOutfit',name:'Royal',value:{cape:'collection/titans_royal',premium:state}},alice.body.token)).status,403);
+  await f.request('/v1/admin/rank',{uuid:A,name:'AdinAlice',rank:'insider',actor:ACTOR},ADMIN_KEY,'PUT');
+  const shared=await f.request('/v1/premium',{action:'shareOutfit',name:'Royal',value:{cape:'collection/titans_royal',premium:state}},alice.body.token);assert.equal(shared.status,200);
+  const read=await f.request('/v1/premium',{action:'readShare',code:shared.body.code},bob.body.token);assert.equal(read.status,200);assert.equal(read.body.value.premium.petStage,undefined);
+  assert.equal((await f.request('/v1/premium',{action:'backupSave',label:'unsafe',value:{config:{token:'secret'},outfits:[]}},alice.body.token)).status,422);
+  await f.request('/v1/admin/rank',{uuid:A,name:'AdinAlice',rank:'user',actor:ACTOR},ADMIN_KEY,'PUT');
+  profile=(await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A];assert.equal(profile.rank,'user');assert.equal(profile.premium.secondPet,'fox');assert.equal(profile.premiumEligible,true);assert.equal(profile.cape,'collection/titans_royal');
+});
+test('holograms normalize colors and persist across rank expiry until explicitly cleared',async t=>{
+  let time=10000;const f=await fixture(t,{adminKey:ADMIN_KEY,now:()=>time}),alice=await f.login();
+  const put=value=>f.request('/v1/profile',{...selection,hologram:value},alice.body.token,'PUT');
+  const read=async()=>(await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A];
+  await f.request('/v1/admin/rank',{uuid:A,name:'AdinAlice',rank:'insider',durationSeconds:60,actor:ACTOR},ADMIN_KEY,'PUT');
+  assert.equal((await put('§6Hello &f♥')).status,200);assert.equal((await read()).hologram,'&6Hello &f♥');
+  for(const bad of ['a'.repeat(33),'&kSecret','bad\nline','x\u202Ename','\uE100fake',123])assert.equal((await put(bad)).status,422);
+  assert.equal((await put('&a'+'😀'.repeat(32))).status,200);
+  await f.request('/v1/profile',selection,alice.body.token,'PUT');assert.equal((await read()).hologram,'&a'+'😀'.repeat(32));
+  time+=61000;assert.equal((await read()).rank,'user');assert.equal((await read()).hologram,'&a'+'😀'.repeat(32));
+  assert.equal((await put(null)).status,200);assert.equal((await read()).hologram,null);
+});
+test('community HTTP routes authenticate accounts and reserve report/verification actions for administrators',async t=>{
+  const f=await fixture(t,{adminKey:ADMIN_KEY}),alice=await f.login();
+  const listing=await f.request('/v1/configs/list',{view:'public'}),code=listing.body.entries[0].code;
+  assert.equal((await f.request('/v1/community',{action:'reviews',code})).status,401);
+  assert.equal((await f.request('/v1/community',{action:'review',code,rating:4,comment:'Useful'},alice.body.token)).status,200);
+  const reviews=await f.request('/v1/community',{action:'reviews',code},alice.body.token);assert.equal(reviews.body.total,1);assert.equal(reviews.body.authorVerified,true);
+  assert.equal((await f.request('/v1/admin/community',{action:'reports'},alice.body.token)).status,401);
+  assert.equal((await f.request('/v1/admin/community',{action:'reports'},ADMIN_KEY)).status,200);
+  assert.equal((await f.request('/v1/admin/community',{action:'verify',uuid:A,verified:true,actor:ACTOR},ADMIN_KEY)).status,200);
+  const created=await f.request('/v1/community',{action:'createParty',name:'Friends'},alice.body.token);assert.equal(created.status,200);assert.equal(created.body.party.members[A],'AdinAlice');
+});
+async function fixture(t, options = {}) {
+  const verifySession = async name => name === 'AdinAlice' ? { id: A, name } : name === 'AdinBob' ? { id: B, name } : null;
+  const service = await createService({ file: null, friendFile: null, verifySession, ...options });
+  service.server.listen(0, '127.0.0.1'); await once(service.server, 'listening');
+  t.after(async () => { await new Promise(resolve => { service.server.close(resolve); service.server.closeIdleConnections(); }); await service.flush(); });
+  const endpoint = `http://127.0.0.1:${service.server.address().port}`;
+  async function request(path, body, token, method = 'POST', headers = {}) {
+    const response = await fetch(endpoint + path, { method, headers: { ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}), ...(token ? { Authorization: `Bearer ${token}` } : {}), ...headers }, body: body === undefined ? undefined : JSON.stringify(body) });
+    return { status: response.status, body: await response.json() };
+  }
+  async function login(id = A, name = 'AdinAlice') {
+    const challenge = await request('/v1/auth/challenge', { uuid: id, name }); assert.equal(challenge.status, 200);
+    assert.equal(challenge.body.serverId, createHash('sha1').update(`adin-cosmetics:v1:${challenge.body.challengeId}`).digest('hex'));
+    return request('/v1/auth/verify', { challengeId: challenge.body.challengeId });
+  }
+  return { ...service, request, login, endpoint };
+}
+
+test('account state is bound to the verified session without publishing or leaking another identity', async t => {
+  const f = await fixture(t, { adminKey: ADMIN_KEY });
+  const alice = await f.login(), bob = await f.login(B, 'AdinBob');
+  const get = token => f.request('/v1/account', undefined, token, 'GET');
+  assert.equal((await get()).status, 401);
+  assert.equal((await get(ADMIN_KEY)).status, 401);
+  const first = await get(alice.body.token);
+  assert.equal(first.status, 200);
+  assert.equal(first.body.uuid, A); assert.equal(first.body.name, 'AdinAlice');
+  assert.equal(first.body.rank, 'user'); assert.equal(first.body.rankExpiresAt, null);
+  assert.deepEqual(first.body.premium, { eligible: false, passUntil: 0, expiresAt: 0 });
+  assert.equal(first.body.validForSeconds, 30);
+  await f.request('/v1/admin/rank', { uuid: A, name: 'AdinAlice', rank: 'admin', actor: ACTOR }, ADMIN_KEY, 'PUT');
+  assert.equal((await get(alice.body.token)).body.rank, 'admin');
+  assert.equal((await get(alice.body.token)).body.premium.eligible, true);
+  assert.equal((await get(alice.body.token)).body.premium.expiresAt, null);
+  assert.equal((await get(bob.body.token)).body.rank, 'user');
+  assert.equal((await f.request('/v1/account?uuid=' + A, undefined, bob.body.token, 'GET')).status, 404);
+  assert.deepEqual((await f.request('/v1/profiles', { uuids: [A, B] })).body.profiles, {});
+  assert.equal(JSON.stringify(first.body).includes(alice.body.token), false);
+});
+
+test('account state immediately reflects rank expiry and separately granted premium time', async t => {
+  let clock = Date.now();
+  const f = await fixture(t, { adminKey: ADMIN_KEY, now: () => clock });
+  const alice = await f.login();
+  const get = () => f.request('/v1/account', undefined, alice.body.token, 'GET');
+  await f.request('/v1/admin/rank', { uuid: A, name: 'AdinAlice', rank: 'insider', durationSeconds: 60, actor: ACTOR }, ADMIN_KEY, 'PUT');
+  const granted = (await get()).body;
+  assert.equal(granted.rankExpiresAt, clock + 60_000); assert.equal(granted.premium.eligible, true);
+  assert.equal(granted.premium.expiresAt, clock + 60_000);
+  clock += 60_001;
+  const expired = (await get()).body;
+  assert.equal(expired.rank, 'user'); assert.equal(expired.premium.eligible, false);
+  await f.request('/v1/admin/premium', { action: 'grant', uuid: A, item: 'premium_30d' }, ADMIN_KEY);
+  const pass = (await get()).body;
+  assert.equal(pass.rank, 'user'); assert.equal(pass.premium.eligible, true);
+  assert.equal(pass.premium.passUntil, clock + 30 * 86_400_000);
+  assert.equal(pass.premium.expiresAt, pass.premium.passUntil);
+  clock = pass.premium.passUntil;
+  const newLogin = await f.login();
+  assert.equal((await f.request('/v1/account', undefined, newLogin.body.token, 'GET')).body.premium.eligible, false);
+});
+
+test('public health/catalog and two independent Minecraft identities exchange selections', async t => {
+  const f = await fixture(t);
+  assert.equal((await f.request('/health', undefined, undefined, 'GET')).status, 200);
+  const catalog = await f.request('/v1/catalog', undefined, undefined, 'GET');
+  assert.equal(catalog.body.capes.length, 60); assert.equal(catalog.body.shields.length, 76);
+  const alice = await f.login(), bob = await f.login(B, 'AdinBob');
+  assert.equal(alice.status, 200); assert.equal(bob.status, 200);
+  assert.equal((await f.request('/v1/profile', selection, alice.body.token, 'PUT')).status, 200);
+  const bobSelection = { cape: 'adin_animated', shield: 'solar_lion', shieldSize: 100 };
+  assert.equal((await f.request('/v1/profile', bobSelection, bob.body.token, 'PUT')).status, 200);
+  const read = await f.request('/v1/profiles', { uuids: [A, B] });
+  assert.deepEqual(read.body.profiles[A], publicSelection(selection)); assert.deepEqual(read.body.profiles[B], publicSelection(bobSelection));
+  assert.equal((await f.request('/v1/profile', undefined, alice.body.token, 'DELETE')).status, 200);
+  const deleted = await f.request('/v1/profiles', { uuids: [A, B] });
+  assert.equal(deleted.body.profiles[A], undefined); assert.deepEqual(deleted.body.profiles[B], publicSelection(bobSelection));
+});
+test('unauthenticated, forged, mismatched and replayed authentication are rejected', async t => {
+  const f = await fixture(t);
+  assert.equal((await f.request('/v1/profile', selection, undefined, 'PUT')).status, 401);
+  assert.equal((await f.request('/v1/profile', selection, 'x'.repeat(43), 'PUT')).status, 401);
+  assert.equal((await f.login(B, 'AdinAlice')).status, 401);
+  assert.equal((await f.login(A, 'NoAccount')).status, 401);
+  const challenge = await f.request('/v1/auth/challenge', { uuid: A, name: 'AdinAlice' });
+  const proof = { challengeId: challenge.body.challengeId };
+  const results = await Promise.all([f.request('/v1/auth/verify', proof), f.request('/v1/auth/verify', proof)]);
+  assert.deepEqual(results.map(r => r.status).sort(), [200, 401]);
+});
+test('authentication cannot write or delete another UUID supplied in a request body', async t => {
+  const f = await fixture(t), login = await f.login();
+  assert.equal((await f.request('/v1/profile', { ...selection, uuid: B }, login.body.token, 'PUT')).status, 200);
+  const read = await f.request('/v1/profiles', { uuids: [A, B] });
+  assert.deepEqual(read.body.profiles[A], publicSelection(selection)); assert.equal(read.body.profiles[B], undefined);
+});
+test('strict allowlist, ranges, JSON, UUIDs and batch bounds', async t => {
+  const f = await fixture(t), login = await f.login();
+  for (const bad of [{ ...selection, cape: 'file/C:/private.png' }, { ...selection, shield: 'https://example.org/image' }, { ...selection, shieldSize: 151 }, { ...selection, shieldSize: '100' }, { ...selection, shieldSize: 100.5 }]) assert.equal((await f.request('/v1/profile', bad, login.body.token, 'PUT')).status, 422);
+  assert.equal((await f.request('/v1/profiles', { uuids: Array(129).fill(A) })).status, 400);
+  assert.equal((await f.request('/v1/profiles', { uuids: ['invalid'] })).status, 400);
+  assert.equal((await f.request('/v1/auth/challenge', { uuid: A, name: 'invalid name' })).status, 400);
+  assert.equal((await fetch(f.endpoint + '/v1/profiles', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{bad' })).status, 400);
+  assert.equal((await f.request('/v1/profiles', { uuids: [A], extra: 'x'.repeat(17_000) })).status, 413);
+});
+test('challenge expiry, upstream identity failures and session expiry', async t => {
+  let time = Date.now(); const f = await fixture(t, { now: () => time });
+  const challenge = await f.request('/v1/auth/challenge', { uuid: A, name: 'AdinAlice' });
+  time += 60_001; assert.equal((await f.request('/v1/auth/verify', { challengeId: challenge.body.challengeId })).status, 401);
+  const login = await f.login(); time += 6 * 60 * 60 * 1000 + 1;
+  assert.equal((await f.request('/v1/profile', selection, login.body.token, 'PUT')).status, 401);
+  const unavailable = await fixture(t, { verifySession: async () => { throw new Error('secret must not be returned'); } });
+  const bad = await unavailable.login(); assert.equal(bad.status, 503); assert.equal(JSON.stringify(bad.body).includes('secret'), false);
+});
+test('inactive mod profiles disappear after two minutes', async t => {
+  let time = Date.now(); const f = await fixture(t, { now: () => time }), login = await f.login();
+  await f.request('/v1/profile', selection, login.body.token, 'PUT');
+  time += 120_001; assert.deepEqual((await f.request('/v1/profiles', { uuids: [A] })).body.profiles, {});
+  await f.request('/v1/profile', selection, login.body.token, 'PUT');
+  assert.deepEqual((await f.request('/v1/profiles', { uuids: [A] })).body.profiles[A], publicSelection(selection));
+});
+test('atomic persistence, concurrent updates, restart and no tokens in storage', async t => {
+  const directory = await mkdtemp(join(tmpdir(), 'adin-cosmetics-test-'));
+  const file = join(directory, 'profiles.json'), f = await fixture(t, { file }), login = await f.login();
+  const writes = Array.from({ length: 8 }, (_, i) => f.request('/v1/profile', { ...selection, shieldSize: 100 + i }, login.body.token, 'PUT'));
+  assert.equal((await Promise.all(writes)).every(r => r.status === 200), true); await f.flush();
+  const raw = await readFile(file, 'utf8'); assert.equal(raw.includes(login.body.token), false);
+  const reopened = await fixture(t, { file });
+  const recovered = (await reopened.request('/v1/profiles', { uuids: [A] })).body.profiles[A];
+  assert.deepEqual(recovered, publicSelection(JSON.parse(raw).profiles.map(({ cape, shield, shieldSize }) => ({ cape, shield, shieldSize }))[0]));
+  assert.equal((await reopened.request('/v1/profile', selection, login.body.token, 'PUT')).status, 401);
+});
+test('corrupt storage is not silently overwritten and failed saves roll back', async t => {
+  const directory = await mkdtemp(join(tmpdir(), 'adin-cosmetics-test-')), file = join(directory, 'bad.json');
+  await writeFile(file, 'not json'); await assert.rejects(createService({ file }));
+  assert.equal(await readFile(file, 'utf8'), 'not json');
+  const blocked = join(directory, 'blocked', 'profiles.json');
+  const f = await fixture(t, { file: blocked }), login = await f.login();
+  await writeFile(join(directory, 'blocked'), 'not a directory');
+  assert.equal((await f.request('/v1/profile', selection, login.body.token, 'PUT')).status, 503);
+  assert.deepEqual((await f.request('/v1/profiles', { uuids: [A] })).body.profiles, {});
+});
+test('rate limit cannot be bypassed with a forged proxy header by default', async t => {
+  const f = await fixture(t, { rateLimit: 2 });
+  assert.equal((await f.request('/health', undefined, undefined, 'GET')).status, 200);
+  assert.equal((await f.request('/health', undefined, undefined, 'GET')).status, 200);
+  assert.equal((await f.request('/health', undefined, undefined, 'GET', { 'X-Forwarded-For': '192.0.2.1' })).status, 429);
+});
+
+test('ranks require the separate administrator key and cannot be forged by cosmetic clients', async t => {
+  const f = await fixture(t, { adminKey: ADMIN_KEY }), login = await f.login();
+  const grant = { uuid: A, name: 'AdinAlice', rank: 'admin', durationSeconds: null, actor: ACTOR };
+  for (const token of [undefined, 'incorrect', login.body.token]) assert.equal((await f.request('/v1/admin/rank', grant, token, 'PUT')).status, 401);
+  await f.request('/v1/profile', { ...selection, rank: 'admin', rankExpiresAt: null }, login.body.token, 'PUT');
+  assert.equal((await f.request('/v1/profiles', { uuids: [A] })).body.profiles[A].rank, 'user');
+  assert.equal((await f.request('/v1/admin/rank', grant, ADMIN_KEY, 'PUT')).status, 200);
+  await f.request('/v1/profile', { ...selection, rank: 'user' }, login.body.token, 'PUT');
+  assert.equal((await f.request('/v1/profiles', { uuids: [A] })).body.profiles[A].rank, 'admin');
+});
+
+test('temporary ranks expire to user, permanent ranks persist, and absent mod users have no badge', async t => {
+  let time = Date.now(); const f = await fixture(t, { adminKey: ADMIN_KEY, now: () => time }), login = await f.login();
+  const assign = rank => f.request('/v1/admin/rank', { uuid: A, name: 'AdinAlice', rank, durationSeconds: rank === 'insider' ? 60 : null, actor: ACTOR }, ADMIN_KEY, 'PUT');
+  await assign('insider');
+  assert.deepEqual((await f.request('/v1/profiles', { uuids: [A] })).body.profiles, {});
+  await f.request('/v1/profile', selection, login.body.token, 'PUT');
+  let value = (await f.request('/v1/profiles', { uuids: [A] })).body.profiles[A];
+  assert.equal(value.rank, 'insider'); assert.equal(value.rankExpiresAt, time + 60_000);
+  time += 60_001; assert.equal((await f.request('/v1/profiles', { uuids: [A] })).body.profiles[A].rank, 'user');
+  await assign('admin'); time += 30_000;
+  assert.equal((await f.request('/v1/profiles', { uuids: [A] })).body.profiles[A].rank, 'admin');
+  await assign('user'); assert.equal((await f.request('/v1/profiles', { uuids: [A] })).body.profiles[A].rank, 'user');
+});
+
+test('rank validation, separate atomic persistence and restart do not expose administrator keys', async t => {
+  const directory = await mkdtemp(join(tmpdir(), 'titans-ranks-test-')), rankFile = join(directory, 'ranks.json');
+  const f = await fixture(t, { adminKey: ADMIN_KEY, rankFile });
+  const grant = { uuid: A, name: 'AdinAlice', rank: 'youtube', durationSeconds: null, actor: ACTOR };
+  for (const bad of [{ ...grant, rank: 'owner' }, { ...grant, durationSeconds: -1 }, { ...grant, durationSeconds: 60.5 }, { ...grant, durationSeconds: 1e99 }, { ...grant, actor: 'fake' }, { ...grant, name: '../x' }, { ...grant, rank: 'user', durationSeconds: 60 }]) assert.ok((await f.request('/v1/admin/rank', bad, ADMIN_KEY, 'PUT')).status >= 400);
+  assert.equal((await f.request('/v1/admin/rank', grant, ADMIN_KEY, 'PUT')).status, 200);
+  const body = await readFile(rankFile, 'utf8'); assert.equal(body.includes(ADMIN_KEY), false);
+  const restored = await createRanks({ file: rankFile }); assert.equal(restored.get(A).rank, 'youtube');
+  await assert.rejects(createRanks({ file: rankFile, now: () => 0 }).then(async store => { await store.assign({ ...grant, uuid: 'not a uuid' }); }));
+  const corrupt = join(directory, 'corrupt.json'); await writeFile(corrupt, 'invalid'); await assert.rejects(createRanks({ file: corrupt })); assert.equal(await readFile(corrupt, 'utf8'), 'invalid');
+});
+
+test('failed rank persistence preserves the previous grant and queued concurrent grants survive restart', async t => {
+  const directory = await mkdtemp(join(tmpdir(), 'titans-rank-write-test-')), rankFile = join(directory, 'ranks.json');
+  const store = await createRanks({ file: rankFile });
+  const grant = { uuid: A, name: 'AdinAlice', rank: 'insider', actor: ACTOR };
+  await store.assign(grant);
+  // An unrelated directory at the temporary-file path makes this save fail, even when run as root.
+  await mkdir(rankFile + '.tmp');
+  await assert.rejects(store.assign({ ...grant, rank: 'admin' }));
+  assert.equal(store.get(A).rank, 'insider');
+  assert.equal((await createRanks({ file: rankFile })).get(A).rank, 'insider');
+  const concurrentFile = join(directory, 'concurrent.json'), concurrent = await createRanks({ file: concurrentFile });
+  await Promise.all([concurrent.assign({ ...grant, rank: 'mod' }), concurrent.assign({ ...grant, uuid: B, name: 'AdinBob', rank: 'youtube' })]);
+  const restored = await createRanks({ file: concurrentFile });
+  assert.equal(restored.get(A).rank, 'mod'); assert.equal(restored.get(B).rank, 'youtube');
+});
+
+
+test('wardrobe v4 shares hats, buddies, colors, material-specific items and bounded emote ages',async t=>{
+ let time=100000;const f=await fixture(t,{now:()=>time}),alice=await f.login();
+ const appearance={hat:'headwear_1',companion:'dragon',sword:'ice_sword',bow:'ice_bow',hatColor:0x35BBDD,wingsColor:0xAABBCC,itemColor:0xFFFFFF,leftShoulder:false,emote:'wave',emoteNonce:123456,emoteAge:100};
+ const value={...selection,wings:'frostwing',wingsSize:100,wingsSpeed:100,wardrobe:appearance};
+ assert.equal((await f.request('/v1/profile',value,alice.body.token,'PUT')).status,200);
+ let read=await f.request('/v1/profiles',{uuids:[A]});assert.deepEqual(read.body.profiles[A].wardrobe,appearance);
+ const sizes={'hat:headwear_1':125,'hat:headwear_2':80};
+ assert.equal((await f.request('/v1/profile',{...value,sizes},alice.body.token,'PUT')).status,200);
+ assert.deepEqual((await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A].sizes,sizes);
+ const hatPositions = {headwear_1:{x:2,y:4,z:-1},headwear_2:{x:0,y:-3,z:0}};
+ assert.equal((await f.request('/v1/profile',{...value,sizes,hatPositions},alice.body.token,'PUT')).status,200);
+ assert.deepEqual((await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A].hatPositions,hatPositions);
+ for(const invalid of [{headwear_1:{x:17}},{headwear_1:{y:1.5}},{unknown:{x:0}},[]]) {
+   assert.equal((await f.request('/v1/profile',{...value,hatPositions:invalid},alice.body.token,'PUT')).status,422);
+ }
+ assert.equal((await f.request('/v1/profile',{...value,sizes:{'hat:headwear_1':151}},alice.body.token,'PUT')).status,422);
+ time+=1200;read=await f.request('/v1/profiles',{uuids:[A]});assert.equal(read.body.profiles[A].wardrobe.emoteAge,1300);
+ time+=6000;read=await f.request('/v1/profiles',{uuids:[A]});assert.equal(read.body.profiles[A].wardrobe.emoteAge,6000);
+ for(const invalid of [{hat:'file:///secret'},{companion:'unknown'},{sword:'ice_bow'},{hatColor:-1},{wingsColor:16777216},{itemColor:1.1},{leftShoulder:'true'},{emote:'inject'},{emoteAge:6001},{emoteNonce:9007199254740992}])assert.equal((await f.request('/v1/profile',{...value,wardrobe:{...appearance,...invalid}},alice.body.token,'PUT')).status,422);
+ const health=await f.request('/health',undefined,undefined,'GET');assert.equal(health.body.version,17);assert(health.body.capabilities.includes('launcherChat'));assert(health.body.capabilities.includes('wardrobe'));assert(health.body.capabilities.includes('community'));assert(health.body.capabilities.includes('inlineHolograms'));assert(health.body.capabilities.includes('accountState'));assert(health.body.capabilities.includes('freeCosmetics'));assert(health.body.capabilities.includes('hatPositions'));
+ // The old six-field client still reads the same profile and can publish a legacy profile afterwards.
+ assert.equal((await f.request('/v1/profile',selection,alice.body.token,'PUT')).status,200);
+ assert.deepEqual((await f.request('/v1/profiles',{uuids:[A]})).body.profiles[A],publicSelection(selection));
+});

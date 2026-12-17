@@ -1,0 +1,15 @@
+{
+  "1.8.9": {
+    "component": {
+      "id": "overflowanimations",
+      "version": "5.1.5"
+    },
+    "overrides": {
+      "betterhurtcam": {
+        "-breaks": {
+          "overflowanimations": "*"
+        }
+      }
+    }
+  }
+}

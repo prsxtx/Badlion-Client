@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.rdh.argentum.extras.mixin",
+  "plugin": "dev.rdh.argentum.extras.ArgentumExtrasMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractArmorLayerMixin", "AbstractLeavesBlockMixin", "AnvilScreenMixin", "DebugOverlayMixin",
+    "EntityRendererMixin", "GameGuiMixin", "TextRendererMixin",
+    "FastBlockRendererMixin", "GameRendererMixin", "LivingEntityRendererMixin", "MobRendererMixin",
+    "ParticleManagerMixin", "WorldRendererMixin"
+  ],
+  "mixinextras": {
+    "minVersion": "0.5.1"
+  },
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

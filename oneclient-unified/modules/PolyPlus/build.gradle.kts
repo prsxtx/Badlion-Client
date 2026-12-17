@@ -1,0 +1,527 @@
+@file:Suppress("UnstableApiUsage")
+
+import dev.detekt.gradle.Detekt
+import com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar
+import dev.kikugie.loomx.LoomCompatDependencyExtension
+import dev.kikugie.loomx.LoomCompatProjectExtension
+import dev.kikugie.stonecutter.build.StonecutterBuildExtension
+import net.fabricmc.loom.api.LoomGradleExtensionAPI
+import net.ltgt.gradle.errorprone.errorprone
+import net.ornithemc.ploceus.api.PloceusGradleExtensionApi
+import org.gradle.api.tasks.testing.logging.TestExceptionFormat
+import org.gradle.kotlin.dsl.getByName
+import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
+import org.jetbrains.kotlin.gradle.dsl.KotlinJvmExtension
+
+plugins {
+    java
+    kotlin("jvm")
+    kotlin("plugin.compose")
+    kotlin("plugin.serialization")
+    id("com.gradleup.shadow")
+    id("dev.kikugie.loom-back-compat")
+    id("net.fabricmc.fabric-loom-remap") version "1.17-SNAPSHOT" apply false
+    id("ploceus") version "1.17.4" apply false
+    id("me.modmuss50.mod-publish-plugin")
+    id("dev.detekt") version "2.0.0-alpha.6"
+    id("net.ltgt.errorprone") version "5.1.1"
+}
+
+shadow {
+    addShadowJarToAssembleLifecycle = false
+}
+
+val stonecutter = extensions.getByName("stonecutter") as StonecutterBuildExtension
+val loomx = extensions.getByType<LoomCompatProjectExtension>()
+val mcVersion = stonecutter.current.version
+val isOrnithe = mcVersion == "1.8.9"
+val loader = if (isOrnithe) "ornithe" else "fabric"
+val ploceus = if (isOrnithe) {
+    pluginManager.apply("net.fabricmc.fabric-loom-remap")
+    pluginManager.apply("ploceus")
+
+    configurations.configureEach {
+        exclude(group = "org.lwjgl.lwjgl")
+    }
+
+    extensions.getByType<PloceusGradleExtensionApi>().apply {
+        setIntermediaryGeneration(2)
+    }
+} else {
+    null
+}
+
+run {
+    val (version, loader) = stonecutter.current.project.split("-", limit = 2)
+    stonecutter.properties.tags(version, loader)
+}
+
+fun optionalProperty(vararg names: String): String? =
+    names.firstNotNullOfOrNull { name -> findProperty(name)?.toString()?.takeIf { it.isNotBlank() } }
+
+val minecraftPredicate = property("mod.mc_compat") as String
+
+stonecutter constants {
+    put("sodium", optionalProperty("deps.sodium") != null)
+    put("wwaypoints", optionalProperty("deps.wwaypoints") != null)
+}
+
+val fabricLoaderVersion = property("deps.fabric_loader") as String
+val fabricLanguageKotlinVersion = property("deps.fabric_language_kotlin") as String
+val kotlinVersion = property("deps.kotlin") as String
+val ktorVersion = property("deps.ktor") as String
+val sentryVersion = property("deps.sentry") as String
+val mixinExtrasVersion = property("deps.mixin_extras") as String
+val mixinSquaredVersion = property("deps.mixin_squared") as String
+val junitVersion = property("deps.junit") as String
+
+val ktorModules = listOf(
+    "io.ktor:ktor-client-core",
+    "io.ktor:ktor-client-cio",
+    "io.ktor:ktor-client-content-negotiation",
+    "io.ktor:ktor-serialization-kotlinx-json"
+).map { "$it:$ktorVersion" }
+
+val flkProvidedModules = setOf(
+    "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm",
+    "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm",
+    "org.jetbrains.kotlinx:kotlinx-serialization-cbor-jvm",
+    "org.jetbrains.kotlinx:kotlinx-io-core-jvm",
+    "org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm",
+)
+
+group = property("mod.group") as String
+version = "${property("mod.version")}+${stonecutter.current.version}"
+base.archivesName = property("mod.id") as String
+val oneconfigVersion = property("deps.oneconfig") as String
+
+repositories {
+    fun strictMaven(url: String, alias: String, vararg groups: String) = exclusiveContent {
+        forRepository { maven(url) { name = alias } }
+        filter { groups.forEach(::includeGroup) }
+    }
+
+    mavenLocal()
+    mavenCentral()
+    google()
+    maven("https://repo.polyfrost.org/releases")
+    maven("https://repo.polyfrost.org/snapshots")
+    maven("https://redirector.kotlinlang.org/maven/compose-dev") {
+        content { includeGroupAndSubgroups("org.jetbrains") }
+    }
+    maven("https://maven.cloverclient.com/releases")
+    maven("https://jitpack.io") {
+        content { includeGroupAndSubgroups("com.github") }
+    }
+    maven("https://maven.fabricmc.net/") {
+        content { includeGroupAndSubgroups("net.fabricmc") }
+    }
+    maven("https://central.sonatype.com/repository/maven-snapshots") {
+        content { includeGroup("net.kyori") }
+    }
+    strictMaven("https://maven.terraformersmc.com/releases/", "TerraformersMC", "com.terraformersmc")
+    strictMaven("https://api.modrinth.com/maven", "Modrinth", "maven.modrinth")
+    strictMaven("https://www.cursemaven.com", "CurseForge", "curse.maven")
+    strictMaven("https://maven.bawnorton.com/releases", "Bawnorton", "com.github.bawnorton.mixinsquared")
+    strictMaven("https://maven.maxhenkel.de/repository/public", "MaxHenkel", "de.maxhenkel.voicechat")
+    strictMaven("https://maven.taumc.org/releases", "TauMC", "org.embeddedt.celeritas")
+}
+
+val flkProvidedVersions: Map<String, String> = run {
+    configurations.detachedConfiguration(
+        dependencies.create("net.fabricmc:fabric-language-kotlin:$fabricLanguageKotlinVersion"),
+    ).resolvedConfiguration.resolvedArtifacts
+        .map { it.moduleVersion.id }
+        .filter { "${it.group}:${it.name}" in flkProvidedModules }
+        .associate { "${it.group}:${it.name}" to it.version }
+        .also { resolved ->
+            val missing = flkProvidedModules - resolved.keys
+            check(missing.isEmpty()) {
+                "fabric-language-kotlin $fabricLanguageKotlinVersion no longer ships $missing; " +
+                        "drop them from flkProvidedModules so they get bundled again"
+            }
+        }
+}
+
+val flkCoroutinesVersion: String = configurations.detachedConfiguration(
+    dependencies.create("net.fabricmc:fabric-language-kotlin:$fabricLanguageKotlinVersion"),
+).resolvedConfiguration.resolvedArtifacts
+    .map { it.moduleVersion.id }
+    .single { it.group == "org.jetbrains.kotlinx" && it.name == "kotlinx-coroutines-core-jvm" }
+    .version
+
+configurations.all {
+    resolutionStrategy.eachDependency {
+        flkProvidedVersions["${requested.group}:${requested.name}"]?.let { useVersion(it) }
+        // OneConfig 1.2.0 for 26.2 declares a snapshot that Sonatype has since purged; the
+        // release build targets the same game range. PolyPlus never touches this API directly.
+        if (requested.group == "net.kyori" && requested.name == "adventure-platform-fabric" && requested.version == "7.0.0-SNAPSHOT") {
+            useVersion("7.0.0")
+        }
+    }
+}
+
+if (isOrnithe) {
+    sourceSets.main {
+        val excluded = listOf(
+            "**/client/network/p2p/P2PVoicechatPlugin.kt",
+            "**/mixin/client/MixinGameNarrator.java",
+            "**/mixin/client/access/HolderReferenceInvoker.java",
+            "**/mixin/client/MixinGuiMessage.java",
+            "**/client/network/p2p/EosVoicechat*.kt",
+            "**/mixin/compat/animatium/**",
+            "**/mixin/compat/essential/**",
+            "**/mixin/compat/euphoria/**",
+            "**/mixin/compat/mountopacity/**",
+            "**/mixin/compat/polytone/**",
+            "**/mixin/compat/rrls/**",
+            "**/mixin/compat/sodium/**",
+            "**/mixin/compat/voicechat/**",
+            "**/mixin/compat/waveycapes/**",
+            "**/mixin/compat/wwaypoints/**",
+        )
+        java.exclude(excluded)
+        kotlin.exclude(excluded)
+    }
+}
+
+val javaVersion = when {
+    isOrnithe || stonecutter.current.parsed >= "26.1" -> 25
+    else -> 21
+}
+
+configure<KotlinJvmExtension> {
+    jvmToolchain(javaVersion)
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.toVersion(javaVersion)
+    targetCompatibility = JavaVersion.toVersion(javaVersion)
+
+    toolchain {
+        vendor = JvmVendorSpec.ADOPTIUM
+        languageVersion = JavaLanguageVersion.of(javaVersion)
+    }
+}
+
+val loomExt = extensions.getByName<LoomGradleExtensionAPI>("loom")
+
+val sentryRelocatedPackage = "org.polyfrost.polyplus.libs.sentry"
+
+val sentryShade: Configuration by configurations.creating {
+    isCanBeConsumed = false
+    isCanBeResolved = true
+    isTransitive = false // io.sentry:sentry has zero runtime dependencies
+}
+
+val relocateSentry = tasks.register<ShadowJar>("relocateSentry") {
+    group = "build"
+    description = "Relocates io.sentry into $sentryRelocatedPackage"
+
+    configurations = listOf(sentryShade)
+    relocate("io.sentry", sentryRelocatedPackage)
+
+    exclude(
+        "META-INF/native-image/**",
+        "META-INF/INDEX.LIST",
+        "META-INF/*.SF",
+        "META-INF/*.DSA",
+        "META-INF/*.RSA",
+        "module-info.class",
+    )
+
+    archiveBaseName = "sentry-relocated"
+    archiveVersion = ""
+    archiveClassifier = ""
+    destinationDirectory = layout.buildDirectory.dir("relocated")
+
+    isPreserveFileTimestamps = false
+    isReproducibleFileOrder = true
+}
+
+val ktorRelocatedPackage = "org.polyfrost.polyplus.libs.ktor"
+val coroutinesRelocatedPackage = "org.polyfrost.polyplus.libs.coroutines"
+
+val ktorShade: Configuration by configurations.creating {
+    isCanBeConsumed = false
+    isCanBeResolved = true
+    exclude(group = "org.jetbrains.kotlin")
+    exclude(group = "org.slf4j")
+    for (module in flkProvidedModules) {
+        val (group, name) = module.split(":")
+        exclude(group = group, module = name)
+    }
+}
+
+// Ktor gets its own coroutines copy because another mod can ship an older, unrelocated
+// kotlinx.coroutines that wins over FLK's. PolyPlus code keeps FLK's coroutines so it can
+// still hand flows and scopes to Compose.
+val relocateKtor = tasks.register<ShadowJar>("relocateKtor") {
+    group = "build"
+    description = "Relocates io.ktor into $ktorRelocatedPackage and its kotlinx.coroutines into $coroutinesRelocatedPackage"
+
+    configurations = listOf(ktorShade)
+    relocate("io.ktor", ktorRelocatedPackage)
+    relocate("kotlinx.coroutines", coroutinesRelocatedPackage)
+    relocate("_COROUTINE", "$coroutinesRelocatedPackage._COROUTINE")
+    mergeServiceFiles()
+
+    exclude(
+        "META-INF/versions/9/module-info.class",
+        "META-INF/INDEX.LIST",
+        "META-INF/*.SF",
+        "META-INF/*.DSA",
+        "META-INF/*.RSA",
+        "META-INF/com.android.tools/**",
+        "META-INF/proguard/**",
+        "DebugProbesKt.bin",
+        "org/intellij/**",
+        "org/jetbrains/annotations/**",
+        "module-info.class",
+    )
+
+    archiveBaseName = "ktor-relocated"
+    archiveVersion = ""
+    archiveClassifier = ""
+    destinationDirectory = layout.buildDirectory.dir("relocated")
+
+    isPreserveFileTimestamps = false
+    isReproducibleFileOrder = true
+}
+
+tasks.jar {
+    for (relocated in listOf(relocateSentry, relocateKtor)) {
+        from(zipTree(relocated.flatMap { it.archiveFile })) {
+            exclude("META-INF/MANIFEST.MF")
+        }
+    }
+}
+
+dependencies {
+    // Pinned source and checksum are retained in docs/admin-tools/minecraft-agent-source.json.
+    implementation(files(rootProject.file("../../../integrations/liquidbounce/minecraft-agent/common/build/libs/minecraft-agent-common-1.0.0-SNAPSHOT.jar")))
+    minecraft("com.mojang:minecraft:$mcVersion")
+
+    if (isOrnithe) {
+        mappings(ploceus!!.layeredMappings {
+            mappings("net.ornithemc:feather-gen2:$mcVersion+build.${property("feather_build")}:v2") {
+                containsUnpick()
+            }
+            mappings(rootProject.file("mappings/feather-overrides.tiny"))
+        })
+        testCompileOnly("net.ornithemc.osl-gen2:entrypoints:${property("deps.osl_entrypoints")}")
+        modImplementation("net.ornithemc.osl-gen2:core:${property("deps.osl_core")}")
+        modImplementation("net.ornithemc.osl-gen2:keybinds:${property("deps.osl_keybinds")}")
+        include(implementation("org.joml:joml:1.10.8")!!)
+        compileOnly("org.embeddedt.celeritas:celeritas-common:2.5.0-pre.1") { isTransitive = false }
+    } else {
+        dependencies.extensions.getByType<LoomCompatDependencyExtension>().applyMojangMappings()
+    }
+
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:$kotlinVersion")
+    annotationProcessor("io.github.llamalad7:mixinextras-common:$mixinExtrasVersion")
+    "com.github.bawnorton.mixinsquared:mixinsquared-fabric:$mixinSquaredVersion".let {
+        annotationProcessor(it)
+        implementation(include(it)!!)
+    }
+
+    if (!isOrnithe) {
+        modImplementation("net.fabricmc.fabric-api:fabric-api:${property("deps.fabric_api")}")
+        modCompileOnly("de.maxhenkel.voicechat:voicechat-api:2.6.20") { isTransitive = false }
+        val polydium = "org.polyfrost:polydium:${property("deps.polydium")}+$mcVersion"
+        include(polydium)
+        modCompileOnly(polydium) { isTransitive = false }
+    }
+    modImplementation("net.fabricmc:fabric-loader:$fabricLoaderVersion")
+    // This is a library, not a traditional mod. It must not use modRuntimeOnly,
+    // or it does not get properly loaded into the test environment on 1.21.x.
+    runtimeOnly("net.fabricmc:fabric-language-kotlin:$fabricLanguageKotlinVersion")
+
+    optionalProperty("deps.sodium")?.let {
+        modCompileOnly("maven.modrinth:sodium:$it") { isTransitive = false }
+    }
+
+    optionalProperty("deps.wwaypoints")?.let {
+        modCompileOnly("maven.modrinth:wwaypoints:$it") { isTransitive = false }
+    }
+
+    compileOnly("maven.modrinth:debugify:26.2.0.0") { isTransitive = false }
+
+    compileOnly("com.nikoverflow:exploit-preventer-api:1.0.0")
+
+    modImplementation("org.polyfrost.oneconfig:$mcVersion-$loader:$oneconfigVersion") {
+        // Loom strips the nested Kotlin jars from a remapped copy, so the plain copy above must stay the only candidate
+        exclude(group = "net.fabricmc", module = "fabric-language-kotlin")
+    }
+    for (module in listOf(
+        "commands",
+        "config",
+        "config-impl",
+        "hud",
+        "notifications",
+        "poly-compose",
+        "utils",
+        "internal",
+        "ui",
+        "events"
+    )) {
+        implementation("org.polyfrost.oneconfig:$module:$oneconfigVersion")
+    }
+
+    sentryShade("io.sentry:sentry:$sentryVersion")
+    implementation(files(relocateSentry.flatMap { it.archiveFile }))
+    for (module in ktorModules) ktorShade(module)
+    implementation(files(relocateKtor.flatMap { it.archiveFile }))
+    compileOnly("org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:$flkCoroutinesVersion")
+    for ((module, version) in flkProvidedVersions) {
+        compileOnly("$module:$version")
+        testCompileOnly("$module:$version")
+    }
+
+    implementation(include("gg.sona:eos:2.2.0")!!)
+
+    implementation(include("com.moulberry:mixinconstraints:1.1.0")!!)
+
+    testImplementation("org.junit.jupiter:junit-jupiter:$junitVersion")
+    testImplementation("net.fabricmc:fabric-loader-junit:$fabricLoaderVersion")
+
+    errorprone("com.google.errorprone:error_prone_core:${property("deps.errorprone")}")
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.errorprone {
+        disableAllChecks = true
+        error("UnnecessarilyFullyQualified")
+    }
+}
+
+// the enabled Detekt rules need type resolution, which only the per-compilation tasks have
+tasks.named<Detekt>("detekt") {
+    enabled = false
+    dependsOn(tasks.withType<Detekt>().matching { it.name != "detekt" && !it.name.endsWith("SourceSet") })
+}
+
+val modId = property("mod.id") as String
+loomExt.mixin {
+    defaultRefmapName.set("mixins.$modId.refmap.json")
+}
+
+loomExt.decompilerOptions.named("vineflower") {
+    options.put("mark-corresponding-synthetics", "1") // Adds names to lambdas - useful for mixins
+}
+
+val modOutputGroup = sourceSets.main.get().output
+    .let { files(it.classesDirs, it.resourcesDir) }
+    .joinToString(File.pathSeparator) { it.absolutePath }
+
+loomExt.runs.configureEach {
+    ideConfigGenerated(true)
+    // Shares the run directory between modern versions; 1.8.9 rewrites options.txt in a format they can't read
+    runDir(if (isOrnithe) "../../run/ornithe" else "../../run")
+    vmArg("-Dpolyplus.badge.debug=true")
+    vmArg("-Dfabric.classPathGroups=$modOutputGroup")
+}
+loomExt.runs.named("client") {
+    client()
+    if (isOrnithe && System.getProperty("os.name").startsWith("Mac")) vmArg("-XstartOnFirstThread")
+}
+
+tasks.test {
+    useJUnitPlatform()
+    systemProperty("fabric.classPathGroups", modOutputGroup)
+    testLogging {
+        showStackTraces = true
+        exceptionFormat = TestExceptionFormat.FULL
+    }
+}
+
+tasks.withType<ProcessResources>().configureEach {
+    val modName = project.property("mod.name") as String
+    val modVersion = project.property("mod.version") as String
+    inputs.property("modId", modId)
+    inputs.property("modName", modName)
+    inputs.property("modVersion", modVersion)
+    inputs.property("minorMcVersion", minecraftPredicate)
+    inputs.property("oneconfigVersion", oneconfigVersion)
+    filesMatching("fabric.mod.json") {
+        if (isOrnithe) filter { line ->
+            line.replace("\"fabric-api\": \"*\"", "\"osl-keybinds\": \"*\"").replace("\"java\": \">=21\"", "\"java\": \">=25\"")
+        }
+        expand(
+            mapOf(
+                "mod_id" to modId,
+                "mod_name" to modName,
+                "mod_version" to modVersion,
+                "mod_description" to "Various expansions for the OneClient 'modpack'",
+                "minor_mc_version" to minecraftPredicate,
+                "oneconfig_version" to oneconfigVersion,
+            ),
+        )
+    }
+    filesMatching("mixins.*.json") {
+        expand("id" to modId)
+    }
+}
+
+tasks.matching { it.name == "createMinecraftArtifacts" }.configureEach {
+    dependsOn("stonecutterGenerate")
+}
+
+tasks.register<Copy>("buildAndCollect") {
+    group = "build"
+    description = "Builds mod jars and copies results to `build/libs/{mod version}/`"
+
+    inputs.property("version", project.property("mod.version"))
+    from(loomx.modJar.flatMap { it.archiveFile }, loomx.modSourcesJar.flatMap { it.archiveFile })
+    into(rootProject.layout.buildDirectory.dir("libs/${project.property("mod.version")}"))
+}
+
+val modVersion = property("mod.version") as String
+
+// these intentionally support multiple different properties, do not remove
+val modrinthId = optionalProperty("oneconfig.publish.modrinth", "publish.modrinth")
+val modrinthToken = optionalProperty("oneconfig.publish.modrinth.token", "publish.modrinth.token", "modrinth.token")
+val curseforgeId = optionalProperty("oneconfig.publish.curseforge", "publish.curseforge")
+val curseforgeToken = optionalProperty("oneconfig.publish.curseforge.token", "publish.curseforge.token", "curseforge.token")
+
+val minecraftVersion = (property("mod.mc_releases") as String).split(",").map { it.trim() }
+val changelogs = rootProject.file("CHANGELOG.md").takeIf { it.exists() }?.readText() ?: "No changelog provided."
+
+publishMods {
+    file = loomx.modJar.flatMap { it.archiveFile }
+
+    displayName = modVersion
+    version = "v$modVersion"
+    changelog = changelogs
+    type = STABLE
+
+    modLoaders.add(loader)
+
+    dryRun = modrinthId == null || modrinthToken == null || (curseforgeId != null && curseforgeToken == null)
+
+    if (modrinthId != null) {
+        modrinth {
+            projectId = modrinthId
+            accessToken = modrinthToken.orEmpty()
+
+            minecraftVersions.addAll(minecraftVersion)
+
+            requires("oneconfig")
+            requires("fabric-language-kotlin")
+        }
+    }
+
+    if (curseforgeId != null && !isOrnithe) {
+        curseforge {
+            projectId = curseforgeId
+            accessToken = curseforgeToken.orEmpty()
+
+            minecraftVersions.addAll(minecraftVersion)
+            client = true
+
+            requires("oneconfig")
+            requires("fabric-language-kotlin")
+        }
+    }
+}

@@ -1,0 +1,14 @@
+name: BadlionAntiCheat
+version: '0.4.0-rc.2'
+main: org.badlion.anticheat.paper.BadlionVerification
+api-version: '1.21'
+softdepend: [LuckPerms]
+description: Displays Badlion verification received from a trusted Velocity proxy.
+commands:
+  bacreview:
+    description: Shows recent local BAC observations for review.
+    permission: badlion.anticheat.review
+    usage: "/bacreview [UUID] | /bacreview save <UUID>"
+permissions:
+  badlion.anticheat.review:
+    default: op

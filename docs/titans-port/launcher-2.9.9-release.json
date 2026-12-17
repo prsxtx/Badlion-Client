@@ -1,0 +1,18 @@
+{
+  "launcherVersion": "2.9.9",
+  "manifestUrl": "https://169.58.79.130/badlion/launcher.json",
+  "manifestSha256": "7c5b02017eb9a415af10c911b0e340481b07c9e829aaa66f5db7524455b5684b",
+  "installerUrl": "https://169.58.79.130/badlion/launcher/2.9.9/badlion_launcher_2.9.9_x64-setup.exe",
+  "installerBytes": 24005997,
+  "installerSha256": "74cb2c77dcf513e921e1fc7bf8c61b26ec57ebda1fdcba2c01899806bd952eaa",
+  "signatureVerified": true,
+  "httpsManifestAndInstallerVerified": true,
+  "targetedTestsPassed": 9,
+  "restrictions": [
+    "API",
+    "Storage",
+    "Developer options"
+  ],
+  "modVisibility": "Windows Hidden attribute; local files remain accessible and copyable",
+  "legacyClientRelease": "client-0.1.12-release.json"
+}

@@ -1,0 +1,17 @@
+{
+  "clientVersion": "0.1.49",
+  "published": true,
+  "cleanupPassed": true,
+  "removedWorkspaceTargets": 232,
+  "removedStagingDirectories": 6,
+  "freedBytes": 22970880000,
+  "retainedVersions": [
+    "0.1.49",
+    "0.1.48"
+  ],
+  "runtimeDependenciesVerified": 315,
+  "worldFixturesRetained": 23,
+  "screenshotEvidenceRetained": 132,
+  "sourceArchiveHashVerified": true,
+  "remainingCleanupTargets": 0
+}

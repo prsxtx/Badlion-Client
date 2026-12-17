@@ -1,0 +1,17 @@
+{
+  "commands": {
+    "rang": "1562429279336136804",
+    "titans": "1567719245381501110",
+    "premium": "1567858053196423260"
+  },
+  "rankChoices": {
+    "user": "User",
+    "insider": "Insider",
+    "mod": "Mod",
+    "srmod": "SrMod",
+    "admin": "Admin",
+    "twitch": "Twitch",
+    "youtube": "YouTube"
+  },
+  "verified": true
+}

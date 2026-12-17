@@ -1,0 +1,125 @@
+embeddium.options.added_by_mod_string=Added by mod: %s
+sodium.option_impact.low=Low
+sodium.option_impact.medium=Medium
+sodium.option_impact.high=High
+sodium.option_impact.varies=Varies
+sodium.options.performance_impact_string=Performance Impact: %s
+sodium.options.buttons.undo=Undo
+sodium.options.buttons.apply=Apply
+
+argentum.options.pages.general=General
+argentum.options.pages.quality=Quality
+argentum.options.pages.performance=Performance
+argentum.options.pages.advanced=Advanced
+
+minecraft.render_distance.tooltip=The render distance controls how far away terrain will be rendered. Shorter distances mean that less terrain will be rendered improving frame rates.
+minecraft.brightness.tooltip=Controls the brightness (gamma) of the game.
+options.chunks=%s Chunks
+
+minecraft.gui_scale.tooltip=Sets the maximum scale factor to be used for the user interface. If 'auto' is used then the largest scale factor will always be used.
+minecraft.fullscreen.tooltip=If enabled the game will display in full-screen (if supported).
+argentum.fullscreen_mode.name=Fullscreen Mode
+argentum.fullscreen_mode.tooltip=Borderless: All input methods are expected to work in this fullscreen mode, but adaptive sync (Nvidia G-Sync, AMD FreeSync) will not work. Exclusive: This fullscreen mode might prevent some input methods from working, but adaptive sync (Nvidia G-Sync, AMD FreeSync) should work.
+argentum.fullscreen_resolution.name=Resolution
+argentum.fullscreen_resolution.tooltip=The resolution and refresh rate used by exclusive fullscreen. 'Desktop' uses the display's current mode.
+minecraft.max_frame_rate.tooltip=Controls the maximum frame rate. VSync synchronizes frames to the display's refresh rate for smoother presentation but may add input latency. A fixed limit can reduce power usage and system load.
+minecraft.vsync.tooltip=If enabled the game will synchronize frame rendering to the display's refresh rate. This can reduce screen tearing but may add input latency.
+options.framerate=%s fps
+
+minecraft.view_bobbing.tooltip=If enabled the player's view will sway and bob when moving around. Players who experience motion sickness while playing can benefit from disabling this.
+
+minecraft.graphics_mode.tooltip=Controls the quality of graphics rendering. 'Fast' disables many visual effects for improved performance, while 'Fancy' enables all visual effects for the best appearance.
+minecraft.anaglyph.tooltip=Renders red/cyan stereoscopic output.
+minecraft.alternate_blocks.tooltip=Varies block models and rotations based on their position.
+
+minecraft.clouds.tooltip=Controls the presence of rendered clouds in the sky. Default follows the resource pack's preference when supported, otherwise the Graphics setting.
+argentum.options.value.default=Default
+minecraft.particles.tooltip=Controls the maximum number of particles which can be present on screen at any one time.
+minecraft.smooth_lighting.tooltip=Controls whether blocks will be smoothly lit and shaded. This slightly increases the amount of time needed to re-build a chunk but doesn't affect frame rates.
+argentum.fog_shape.name=Fog Shape
+argentum.fog_shape.tooltip=Controls the shape of fog in the world.
+minecraft.biome_blend.name=Biome Blend
+minecraft.biome_blend.tooltip=Controls the range which biomes will be sampled for block colorization. Higher values greatly increase the amount of time it takes to build chunks for diminishing improvements in quality.
+sodium.options.biome_blend.value=%s blocks
+celeritas.chunk_fade_in_duration.name=Chunk Fade-In Duration
+celeritas.chunk_fade_in_duration.value=%s ms
+celeritas.chunk_fade_in_duration.tooltip=Controls how long it takes for newly loaded chunks to fully appear. Longer durations create a smoother transition between unloaded and loaded chunks, reducing visual popping, but may make distant terrain appear to 'fade in' more slowly.
+minecraft.entity_shadows.tooltip=If enabled basic shadows will be rendered beneath mobs and other entities.
+minecraft.mipmap_levels.tooltip=Controls the number of mipmaps which will be used for block model textures. Higher values provide better rendering of blocks in the distance but may adversely affect performance with many animated textures.
+
+celeritas.chunk_update_threads.name=Chunk Update Threads
+celeritas.chunk_update_threads.tooltip=Specifies the number of threads to use for chunk building. Using more threads can speed up chunk loading and update speed but may negatively impact frame times.
+celeritas.defer_chunk_updates.name=Always Defer Chunk Updates
+celeritas.defer_chunk_updates.tooltip=If enabled rendering will never wait for chunk updates to finish even if they are important. This can greatly improve frame rates in some scenarios but it may create significant visual lag in the world.
+celeritas.async_graph_search.name=Async Occlusion Culling
+celeritas.async_graph_search.tooltip=Performs occlusion/frustum culling asynchronously, up to one frame behind the current camera position. This can improve frametimes, particularly at higher render distances, but at the cost of chunks popping into view if the camera is turned too aggressively.
+
+celeritas.block_face_culling.name=Use Block Face Culling
+celeritas.block_face_culling.tooltip=If enabled only the sides of blocks which are facing the camera will be submitted for rendering. This can eliminate a large number of block faces very early in the rendering process saving memory bandwidth and time on the GPU. Some resource packs may have issues with this option so try disabling it if you're seeing holes in blocks.
+celeritas.raster_occlusion_culling.name=Rasterized Occlusion Culling
+celeritas.raster_occlusion_culling.tooltip=Rasterizes nearby terrain into a small software coverage buffer and uses it to skip chunks hidden behind solid terrain, such as a valley behind a hill. This can substantially reduce the amount of terrain drawn, but costs extra CPU time each frame, so it helps most when the GPU is the bottleneck.
+celeritas.fog_occlusion.name=Use Fog Occlusion
+celeritas.fog_occlusion.tooltip=If enabled chunks which are determined to be fully hidden by fog effects will not be rendered helping to improve performance. The improvement can be more dramatic when fog effects are heavier (such as while underwater) but it may cause undesirable visual artifacts between the sky and fog in some scenarios.
+celeritas.entity_culling.name=Use Entity Culling
+celeritas.entity_culling.tooltip=If enabled entities determined not to be in any visible chunks will be skipped during rendering. This can help improve performance by avoiding the rendering of entities located underground or behind walls.
+argentum.entity_occlusion_interval.name=Entity Occlusion Interval
+argentum.entity_occlusion_interval.tooltip=Specifies the minimum delay between visibility checks for each entity. Lower values can cull hidden entities sooner but increase CPU and GPU overhead, while higher values reduce overhead at the cost of entities remaining visible longer after moving behind walls.
+argentum.gui_item_atlas.name=Cache Item Icons
+argentum.gui_item_atlas.tooltip=Renders each inventory and hotbar item icon into a shared texture once per tick and reuses it, instead of rebuilding the item model every frame.
+argentum.direct_rendering.name=Direct Rendering
+argentum.direct_rendering.tooltip=Draws straight to the window instead of to an offscreen image that is then copied to it, which can greatly improve performance on integrated graphics. The offscreen image is still used while effects need it, such as spectator mob views and outlines. Some mods that draw their own screen effects may not work with this enabled.
+argentum.particle_culling.name=Particle Culling
+argentum.particle_culling.tooltip=If enabled particles outside the camera frustum or hidden behind terrain will be skipped during rendering. This can improve performance in particle-heavy scenes, but may cause particles to disappear unexpectedly with some mods.
+
+argentum.entity_instancing.name=Entity Instancing
+argentum.entity_instancing.tooltip=If enabled compatible entity models will be batched into instanced draw calls. This can significantly improve performance when many similar entities are visible, but may cause rendering issues with mods that use unusual entity renderers.
+argentum.bake_block_entities.name=Bake Block Entities
+argentum.bake_block_entities.tooltip=When enabled, closed chests, skulls and player heads, signs, banner poles, item frames and most items or maps in them are built into the terrain mesh instead of being drawn every frame. Disable this if mods' changes to those models aren't visible.
+argentum.name_tag_batching.name=Fast Name Tags
+argentum.name_tag_batching.tooltip=When enabled, name tags are drawn together in a few draw calls after all entities instead of one at a time, and their text is positioned on the GPU when supported. Requires Font Batching. Disable this if a mod's name tag changes look wrong.
+celeritas.animate_only_visible_textures.name=Animate Only Visible Textures
+celeritas.animate_only_visible_textures.tooltip=If enabled only animated textures determined to be visible will be updated. This can provide a significant boost to frame rates on some hardware especially with heavier resource packs. If you experience issues with some textures not being animated try disabling this option.
+argentum.font_batching.name=Font Batching
+argentum.font_batching.tooltip=If enabled text rendering will be batched into fewer draw calls, improving performance when rendering large amounts of text.
+celeritas.translucent_face_sorting.name=Translucent Face Sorting
+celeritas.translucent_face_sorting.tooltip=If enabled translucent effects from surfaces such as stained glass and water will be applied correctly.
+celeritas.use_faster_clouds.name=Use Faster Clouds
+celeritas.use_faster_clouds.tooltip=When enabled, Argentum replaces vanilla cloud rendering with a less glitchy and potentially faster implementation. Disable this if mods' cloud customizations aren't visible.
+argentum.faster_end_portals.name=Use Faster End Portals
+argentum.faster_end_portals.tooltip=Renders end portals in a more efficient manner. Disable this if a portal customization is not visible.
+argentum.faster_weather.name=Use Faster Weather
+argentum.faster_weather.tooltip=When enabled, rain and snow are drawn with one instanced draw call each, and their world data is sampled once per tick instead of every frame. Disable this if mods' rain or snow customizations aren't visible.
+argentum.safe_chunk_edges.name=Safe Chunk Edges
+argentum.safe_chunk_edges.tooltip=If enabled chunks will wait for their neighbors before building edge geometry. This prevents temporary gaps and incorrect lighting at chunk borders, but reduces the effective server view distance by one chunk. Disable this on low-view-distance servers if the lost terrain matters, or if you see unexplainable missing chunks.
+celeritas.render_pass_optimization.name=Use Render Pass Optimization
+celeritas.render_pass_optimization.tooltip=If enabled block faces with fully opaque textures are moved into the solid render pass, which skips alpha testing and lets the GPU reject hidden fragments earlier. Disable this if a resource pack causes faces to render in the wrong order.
+celeritas.compact_vertex_format.name=Use Compact Vertex Format
+celeritas.compact_vertex_format.tooltip=If enabled a more compact vertex format will be used for rendering chunks. This can reduce graphics memory usage and bandwidth requirements significantly especially for integrated graphics cards but can cause z-fighting with some resource packs due to how it reduces the precision of position and texture coordinate attributes.
+argentum.greedy_render_thread.name=Greedy Render Thread
+argentum.greedy_render_thread.tooltip=If enabled, the render thread does not yield to other threads every frame, increasing framerate but possibly causing stuttering on some systems.
+
+celeritas.cpu_render_ahead_limit.name=CPU Render-Ahead Limit
+celeritas.cpu_render_ahead_limit.tooltip=Specifies the maximum number of frames the CPU can be waiting on the GPU to finish rendering. Very low or high values may create frame rate instability.
+celeritas.cpu_render_ahead_limit.value=%s frame(s)
+
+argentum.check_gl_errors.name=OpenGL Error Checks
+argentum.check_gl_errors.tooltip=Checks for OpenGL errors during the game loop. Useful for debugging, but slower.
+
+argentum.gui.restart_required.title=Restart Required
+argentum.gui.restart_required.message=Some of the options you changed will only take effect after restarting the game.
+argentum.gui.restart_required.skip=Skip For Now
+
+argentum.options.value.shadows_only=Shadows Only
+argentum.options.value.everything=Everything
+argentum.options.value.auto=Auto
+argentum.options.value.vsync=VSync
+argentum.options.value.fps=%s fps
+argentum.options.value.threads=%s threads
+argentum.options.value.milliseconds=%s ms
+argentum.options.value.spherical=Spherical
+argentum.options.value.cylindrical=Cylindrical
+argentum.options.value.planar=Planar
+argentum.options.value.borderless=Borderless
+argentum.options.value.exclusive=Exclusive
+argentum.options.value.desktop=Desktop
+argentum.options.value.display_mode=%sx%s@%sHz

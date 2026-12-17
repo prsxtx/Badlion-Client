@@ -1,0 +1,8 @@
+{
+  "profile": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\launcher-ui-tests\\1794370353004",
+  "fixtureOnly": true,
+  "containsRealAccounts": false,
+  "networkEntitlementsVerified": false,
+  "purpose": "Normal launcher UI: seven rank icons, cached/unconfirmed presentation, account switch, expiry, offline state",
+  "created": "2026-11-11T04:12:33.009Z"
+}

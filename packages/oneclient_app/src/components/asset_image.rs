@@ -1,0 +1,59 @@
+use freya::elements::image::{AspectRatio, ImageCover, ImageHandle, image};
+use freya::prelude::*;
+
+use super::local_image::decode;
+use crate::AppAssets;
+
+#[derive(PartialEq)]
+pub struct AssetImage {
+    path: &'static str,
+    size: f32,
+    wide: bool,
+}
+
+impl AssetImage {
+    pub fn new(path: &'static str, size: f32) -> Self {
+        Self {
+            path,
+            size,
+            wide: false,
+        }
+    }
+
+    pub fn wide(mut self) -> Self {
+        self.wide = true;
+        self
+    }
+}
+
+impl Component for AssetImage {
+    fn render(&self) -> impl IntoElement {
+        let path = self.path;
+        let size = self.size;
+
+        let handle: Option<ImageHandle> =
+            use_hook(move || AppAssets::get_bytes(path).as_ref().and_then(decode));
+
+        rect()
+            .key(path)
+            .width(if self.wide {
+                Size::fill()
+            } else {
+                Size::px(size)
+            })
+            .height(Size::px(size))
+            .center()
+            .maybe_child(handle.map(|handle| {
+                image(handle)
+                    .width(Size::fill())
+                    .height(Size::fill())
+                    .aspect_ratio(if self.wide {
+                        AspectRatio::Max
+                    } else {
+                        AspectRatio::Min
+                    })
+                    .image_cover(ImageCover::Center)
+                    .into_element()
+            }))
+    }
+}

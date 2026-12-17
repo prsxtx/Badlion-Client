@@ -1,0 +1,181 @@
+{
+  "clientVersion": "0.1.19",
+  "revision": 17,
+  "signatureVerified": true,
+  "catalogSha256": "0140570b6f63cb602d4daf30b06a129f6d8c30ef8ba55db495130e49284a1625",
+  "assetCount": 38,
+  "mutedWorldTestsPassed": 7,
+  "nativeTabImageRenderingVerified": true,
+  "proxyTabUuidResolutionVerified": true,
+  "accountPreferencesBoundToMinecraftUuid": true,
+  "boundedCosmeticsPreparation": true,
+  "distanceBasedCosmetics": true,
+  "boundedTextureUploads": true,
+  "eventBasedEmotes": true,
+  "activityServiceVersion": 18,
+  "activityPublicCheck": {
+    "serviceVersion": 18,
+    "publicHttpsVerified": true,
+    "waitedMillis": 25064,
+    "emptySubscriptionVerified": true,
+    "productionProfilesModified": false
+  },
+  "activityLongPollSeconds": 25,
+  "uuidAppearanceCache": true,
+  "cacheMaxEntries": 512,
+  "cacheTtlSeconds": 120,
+  "profileRefreshSeconds": 30,
+  "requestsBasedOnPlayerList": true,
+  "thirdPersonRenderVerified": true,
+  "capeQuads": 48,
+  "performanceScope": "Measured geometry submitted for an animated cape in an isolated third-person scene. No online PvP or overall FPS claim.",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "8bebe630aba77a07fca922eb791aa521cd20bd8ea8bde7ca8819086e90689768",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.2119,
+        "tabDraws": 2752,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 99,
+        "p95RequestMillis": 0.1642,
+        "maxRequestMillis": 0.2194
+      },
+      "thirdPerson": {
+        "liveDraws": 1369,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "2d7ee8f3bd55e79ad4c64137987a08f00cd17b548126da50819b5fdf5f451bbb",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 99,
+        "p95CapeRequestMillis": 0.2628,
+        "tabDraws": 920,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 96,
+        "p95RequestMillis": 0.1364,
+        "maxRequestMillis": 0.2537
+      },
+      "thirdPerson": {
+        "liveDraws": 458,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "4928cc3d0560385e7b2c8f432fc7b7cf640d8cc2ff09c152e4790d05af97fd3d",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.1381,
+        "tabDraws": 2032,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 97,
+        "p95RequestMillis": 0.1426,
+        "maxRequestMillis": 0.1734
+      },
+      "thirdPerson": {
+        "liveDraws": 1015,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "e94555ef3a32ac5daf6b9fc2371cb9fde48369ca18f343f4b135e749befc7a1f",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.0989,
+        "tabDraws": 5508,
+        "legacyDraws": 5508
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 98,
+        "p95RequestMillis": 0.1293,
+        "maxRequestMillis": 0.1327
+      },
+      "thirdPerson": {
+        "liveDraws": 2752,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "cc22c2283bfc7b1773e3bbe4200aa975f686f54b688b557da50f83387cdccf66",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.2107,
+        "tabDraws": 1042,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 97,
+        "p95RequestMillis": 0.1458,
+        "maxRequestMillis": 2.5292
+      },
+      "thirdPerson": {
+        "liveDraws": 519,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "0c6612ef3ea2b08e386693306bb68ef4f04fd9fac141a613d3535bd441403955",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 99,
+        "p95CapeRequestMillis": 0.1453,
+        "tabDraws": 1092,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 95,
+        "p95RequestMillis": 0.1554,
+        "maxRequestMillis": 0.247
+      },
+      "thirdPerson": {
+        "liveDraws": 542,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "d3aab17f2573d759b734856f15e9ae1aff1a768840bc06da06122f140737d9ea",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.1424,
+        "tabDraws": 1896,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 96,
+        "p95RequestMillis": 0.1557,
+        "maxRequestMillis": 0.2236
+      },
+      "thirdPerson": {
+        "liveDraws": 946,
+        "capeQuads": 48
+      }
+    }
+  ]
+}

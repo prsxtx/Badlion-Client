@@ -1,0 +1,78 @@
+{
+  "valid": [
+    {
+      "raw": "<gradient:#ff98d8:#ff89ca:#FF66B3:#FFFFFF:#ffb7d0:#f4006f>lTitans Owner and Founder</gradient>",
+      "normalized": "<gradient:#ff98d8:#ff89ca:#ff66b3:#ffffff:#ffb7d0:#f4006f>lTitans Owner and Founder</gradient>",
+      "visible": "lTitans Owner and Founder",
+      "first": 16750808,
+      "last": 15990895
+    },
+    {
+      "raw": "&#FF98D8l&#FF95D5T&#FF92D2i&#FF8FD0t&#FF8CCDa&#FF89CAn&#FF82C5s &#FF74BCO&#FF6DB8w&#FF66B3n&#FF8CC6e&#FFB3D9r &#FFFFFFa&#FFF1F6n&#FFE2ECd &#FFC5D9F&#FFB7D0o&#FD92BDu&#FB6EA9n&#F84996d&#F62582e&#F4006Fr",
+      "normalized": "&#ff98d8l&#ff95d5T&#ff92d2i&#ff8fd0t&#ff8ccda&#ff89can&#ff82c5s &#ff74bcO&#ff6db8w&#ff66b3n&#ff8cc6e&#ffb3d9r &#ffffffa&#fff1f6n&#ffe2ecd &#ffc5d9F&#ffb7d0o&#fd92bdu&#fb6ea9n&#f84996d&#f62582e&#f4006fr",
+      "visible": "lTitans Owner and Founder",
+      "first": 16750808,
+      "last": 15990895
+    },
+    {
+      "raw": "<gradient:#ff0000:#00ff00:#0000ff>&lA😀Z</gradient>",
+      "visible": "A😀Z",
+      "first": 16711680,
+      "last": 255,
+      "middle": 65280,
+      "bold": true,
+      "normalized": "<gradient:#ff0000:#00ff00:#0000ff>&lA😀Z</gradient>"
+    },
+    {
+      "raw": "<gradient:#ff0000:#00ff00>X</gradient>",
+      "visible": "X",
+      "first": 16711680,
+      "last": 16711680,
+      "normalized": "<gradient:#ff0000:#00ff00>X</gradient>"
+    },
+    {
+      "raw": "&#123456&lHello&r!",
+      "visible": "Hello!",
+      "first": 1193046,
+      "last": 16777215,
+      "normalized": "&#123456&lHello&r!"
+    },
+    {
+      "raw": "<gradient:#ff0000:#00ff00>A</gradient><gradient:#123456:#abcdef>Z</gradient>",
+      "visible": "AZ",
+      "first": 16711680,
+      "last": 1193046,
+      "normalized": "<gradient:#ff0000:#00ff00>A</gradient><gradient:#123456:#abcdef>Z</gradient>"
+    },
+    {
+      "raw": "&6A<gradient:#ff0000:#00ff00>B</gradient>C",
+      "visible": "ABC",
+      "first": 16755200,
+      "last": 16755200,
+      "normalized": "&6A<gradient:#ff0000:#00ff00>B</gradient>C"
+    },
+    {
+      "raw": "&#123456😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+      "visible": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+      "first": 1193046,
+      "last": 1193046,
+      "normalized": "&#123456😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+    }
+  ],
+  "invalid": [
+    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "&#12345",
+    "&#GG0000A",
+    "<gradient:#ff0000>Hi</gradient>",
+    "<gradient:#ff0000:#00ff00>Hi",
+    "</gradient>Hi",
+    "<gradient:#ff0000:#00ff00><gradient:#ff0000:#00ff00>X</gradient></gradient>",
+    "<gradient:#000000:#111111:#222222:#333333:#444444:#555555:#666666:#777777:#888888>X</gradient>",
+    "<gradient:#ff0000:#00ff00>&kSecret</gradient>",
+    "line\nline",
+    "x‮name",
+    "<gradient:#ff0000:#00ff00>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</gradient>",
+    "&#123456xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ]
+}

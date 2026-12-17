@@ -1,0 +1,11 @@
+{
+  "endpoint": "https://169.58.79.130",
+  "protocol": 1,
+  "accountStateServiceVersion": 13,
+  "challengePrefix": "adin-cosmetics:v1:",
+  "accountPath": "v1/account",
+  "httpTimeoutSeconds": 8,
+  "rankConfirmationSeconds": 30,
+  "profileTtlSeconds": 120,
+  "sprayTtlSeconds": 30
+}

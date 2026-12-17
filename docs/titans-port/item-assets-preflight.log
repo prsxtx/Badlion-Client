@@ -1,0 +1,3 @@
+Hinweis: runtime\src\test\java\org\badlion\titans\TitansAssetsTest.java verwendet oder �berschreibt eine veraltete API.
+Hinweis: Wiederholen Sie die Kompilierung mit -Xlint:deprecation, um Details zu erhalten.
+Verified 508 catalog entries, 1422 PNG frames, 221 models, 122912 triangles, 113 item states, 92 pet poses, 126 wing frames, 120 canonical cape frames, 76 shield designs; selection authority/outfit/import round trip passed

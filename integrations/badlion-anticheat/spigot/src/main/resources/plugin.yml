@@ -1,0 +1,5 @@
+name: BadlionAntiCheat
+version: '0.4.0-rc.2'
+main: org.badlion.anticheat.spigot.BadlionVerification
+softdepend: [LuckPerms]
+description: Receives verified Badlion sessions from Velocity on Spigot 1.8.8.

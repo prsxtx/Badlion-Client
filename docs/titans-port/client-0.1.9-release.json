@@ -1,0 +1,76 @@
+{
+  "verifiedAt": "2026-11-13T00:42:01.987553+00:00",
+  "catalog": "https://169.58.79.130/badlion/mods.json",
+  "revision": 7,
+  "clientVersion": "0.1.9",
+  "signatureVerified": true,
+  "catalogSha256": "4e0a24d7e20942605da2870a967f969a967221be6764e9c6c613777ac25e24cd",
+  "bundleCount": 31,
+  "assetCount": 38,
+  "assetUploadAndHttpsHashesVerified": true,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "2d8308b50ae0a1066cba804026bfa6542d9ff9ce41987f131729784c097b44b8",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "b9d7fec7827d3262b97ef464d3e70bf3f34874cae4b93f5c60000ab0e34e2fa0",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "1242633bab5a08d78571a259164c049bd0ab6f5f55a8b9ce730137ad5aeed872",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "e077cf1033fd61ab17b204624e9fc18d947c419d7eee3ccaf1cca70683cc682c",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "825f2d6888570b682dcb8b374b3ccca22620ce28389d5258577f3ec377d85e3a",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "45876551e1990fb83e807b4343c580387fea3b42643ff2da035e59f10408e042",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "324aa112f42f642c6aaac44abde784651445fd553fe0782e9f1c68bd797a9306",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true
+    }
+  ],
+  "authenticatedMultiplayerVerified": false,
+  "earlierBuildUiChecks": {
+    "shieldInWorldObserved": [
+      "1.8.9",
+      "26.3"
+    ],
+    "shieldStudioIdleRunSneakBlockObserved": [
+      "1.21.1"
+    ],
+    "hatPositionAdjustResetSwitchAndSaveObserved": [
+      "1.8.9"
+    ],
+    "hatPositionControlsObserved": [
+      "26.3"
+    ],
+    "transparentShieldAvatarExportVerified": [
+      "1.21.1"
+    ]
+  },
+  "serviceVersion": 16,
+  "hatPositionsCapabilityVerified": true
+}

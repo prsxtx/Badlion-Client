@@ -1,0 +1,36 @@
+{
+  "launcherVersion": "2.9.17",
+  "installerSignatureVerified": true,
+  "builtBinarySha256": "9a104adfa37febad5059ab701551aecd32e02c29e5b33546403a31fbb2f08a6c",
+  "installerSha256": "0b75b60bdf51a96cc61d32bf1bdfd3e095db8659820127b6957e340bf9ae39ce",
+  "manifestSha256": "ffc1064982cd4922caf8fc8987a83763f668950da1986c9997d9ab4063c51e05",
+  "publicHttpsVerified": true,
+  "authenticationFlow": "Microsoft system browser, with existing device-code fallback.",
+  "realMicrosoftAccountTested": false,
+  "sativaLocalToggle": "Badlion 1.8.9, verified administrators only, file-preserving enable/disable, search and filters.",
+  "sativaCoreTests": "oneclient-unified/build/logs/sativa-launcher-core-tests.log",
+  "sativaUiTests": "oneclient-unified/build/logs/sativa-launcher-ui-tests.log",
+  "sativaUiRenderingVerified": true,
+  "localModManagement": "Verified administrators only; isolated per Minecraft version and excluded from managed cloud snapshots.",
+  "sativaConfiguration": {
+    "rangeEnabled": true,
+    "configuredRange": 4.5,
+    "mode": "All Items",
+    "comboMode": false,
+    "appliesOnGameRestart": true,
+    "serverHitAcceptanceTested": false,
+    "backupDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\sativa-config-backup-20261116-154037",
+    "nativeProof": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\logs\\sativa-range-1.8.9-0.1.27.json",
+    "files": {
+      "Modules.txt": {
+        "beforeSha256": "6987c32b3301f02216616765ea1091ada3f885bb9f4cb147be69ea893d75d85c",
+        "afterSha256": "9ddcccaeb90d62d8069338880641b08fb86d384fb7c5787d181811c30aee821a"
+      },
+      "Values.txt": {
+        "beforeSha256": "5cb36c0f69ad69d9b25fe8e61ee1b4672dca81997e65d6fa170ef0ca584eb47c",
+        "afterSha256": "2d5eeaebe718a9add2665b6bdac7c2a8cba9af2221b08347e1e0c5b43ea9cb87"
+      }
+    }
+  },
+  "workspaceCleanup": "oneclient-unified/build/logs/workspace-cleanup-20261116-154204-result.json"
+}

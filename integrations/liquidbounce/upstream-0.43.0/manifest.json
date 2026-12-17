@@ -1,0 +1,644 @@
+{
+  "upstreamVersion": "0.43.0",
+  "edition": "nextgen",
+  "license": "GPL-3.0-or-later",
+  "status": "upstream-reference-not-runtime",
+  "files": [
+    {
+      "path": "gradle/libs.versions.toml",
+      "sha256": "93299e8d9baeb0b8089836a1e95c738c38457a996d90d0887196ef824866c72b"
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "1991f596c92f442381640cc19c7cd0d06a54de7ca5fb1b8d037dc69cc2cd2a8d"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "8fd0001fcac6de9332296fface5ae465d17980707d49a2791fcd75f622aafa56"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/deeplearn/data/CombatSample.kt",
+      "sha256": "bdfbfbffafaf504c6592da75095c900e1b7bf52d1ff0afc80833b3caa02530a8"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/deeplearn/models/ModelWrapper.kt",
+      "sha256": "a9ce13c86a5e1c227abb9a2c58ef27dd57893feebb90493c627b9d9356700ec5"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/autoclicker/CrosshairAttacker.kt",
+      "sha256": "026b5160debf9b18454c38f8fa6b09e9fcddfae919c002270afc1402d17c605a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/autoclicker/ModuleTriggerBot.kt",
+      "sha256": "575ad7ee4f8f9aef23e16114f592150a37667a7a2867aefc949ea9657b8c08ca"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/backtrack/ModuleBacktrack.kt",
+      "sha256": "38c369f3c86d57871fd93272a6ec57bc4ae04394f04827800328189cd3abfef2"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/ModuleAimbot.kt",
+      "sha256": "9daca746f462744f12db731e0720e1f3aa913eb3ebe981ff9467c6392ca7ca8a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/ModuleTickBase.kt",
+      "sha256": "d901f14711caab5acaae882c0abab14217f04137c25f3bed52c40b61a07e5b46"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/TickBaseVisuals.kt",
+      "sha256": "832c730691826834673f13a90dd3ff910cd403f99e291f25635c2345faeffcdb"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/combat/tpaura/ModuleTpAura.kt",
+      "sha256": "88a840ae5e8f7f3faa4636a9c5db850ebfa85e07d0fb3308c3ca63f51576bc97"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/movement/ModuleSafeWalk.kt",
+      "sha256": "4163040ac1e7165702aa930246bfe717c6877c8b2c3e9956c559ae1ddb46c29b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/modes/Esp2DMode.kt",
+      "sha256": "3b7c5f0801b5ca46080c32f8c2672e1793d4d6efbea78f47822cdeb886ec9c51"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/modes/EspBoxMode.kt",
+      "sha256": "894fb6dac6944a8d51ce44ce87384754beea9486c9a6eacfda98824e131c8f3d"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/modes/EspGlowMode.kt",
+      "sha256": "a5639a5908daace6a8bc30fe921611ff075b7cc8af929db594b9300eae77f035"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/modes/EspLegacy2DMode.kt",
+      "sha256": "2865c7b9158dfa5db9ab774c86516699e0fe0132887d4f68ccfdb503b622610e"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/modes/EspMode.kt",
+      "sha256": "710fbec88ecd1e20f7dba5bd434a5bd340473c00ee6ce6203ee2324842d92588"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/modes/EspOutlineMode.kt",
+      "sha256": "d336aa1760a589eac03fe410b24c6165342007f5445806736cd14c003ebf29d8"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/esp/ModuleESP.kt",
+      "sha256": "3129a21c8d3df1c91078b910edc616a0f42b3c7165874d516c75f6846d4c604a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleChams.kt",
+      "sha256": "f311e85a01fb1fa677991e5f8079806c225ffbc616575e10c83c45fc0b9baca1"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/ModuleAutoTool.kt",
+      "sha256": "3230916a0a9ca5011decc2c90ae7372cdf6195acaf97f5d4cd0fb90be171879a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/ModuleFastBreak.kt",
+      "sha256": "a255e6b732e186539272583362b4a4b04d857d0bc2fc0f439b21423ac473b19f"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldAccelerationFeature.kt",
+      "sha256": "61640b7adfbb38b5164ab01c40b21bd15162835ae0baa7f04467e4d876810367"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldAutoBlockFeature.kt",
+      "sha256": "cbbcdae539be656b91001a873dc70d65aacf6c8a361f882317b2aa9bf158cb4a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldBlinkFeature.kt",
+      "sha256": "0a9a43074db5745e2c3b7249001e6c189f02dd4b157edaccb8be1748464e2368"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldCeilingFeature.kt",
+      "sha256": "caf02a2898ecb222a573c67b58ffddbd67c4d502d501c0c385c62798d5ae4f93"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldHeadHitterFeature.kt",
+      "sha256": "6466e0b5e79f8444657c58444a57d6c03ee44e7b06f5e15faf2e61175f0e10cb"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldJumpStrafe.kt",
+      "sha256": "44670da445ae4411551dd5f73137885aa34e9d44c75feae4dd94b4cdd5725399"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldLedgeFeature.kt",
+      "sha256": "4f8cf32c80a0fff25b3cdda13abed66d3ac771d8a4d535ec19e1788a1fb95c3d"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldMovementPrediction.kt",
+      "sha256": "c310be7d0893331c5a1f44e21eff8e87d294dbe7ac4312301d7332b2101e9faa"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldSpeedLimiterFeature.kt",
+      "sha256": "7bd334e8ae02fbcac6f6bcd8c88caa1ceb68ebdf197d86940a57ad80b63db7de"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldSprintControlFeature.kt",
+      "sha256": "749dabb31f639f3d3bf0c755356cb6c54419a71993e11fba14c067447ce2a1dd"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/features/ScaffoldStrafeFeature.kt",
+      "sha256": "ab2b22add5a3bc93f5ef681c16755b142f262d9c7f2422da6bab249cb0317996"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/ModuleScaffold.kt",
+      "sha256": "a0cc6eb38d7c49a80e648491f2c4c4cd8fb0017d8281601a8630bdae0ba0c0c7"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/ScaffoldBlockItemSelection.kt",
+      "sha256": "1280a89e8ea9dbeaa37f7f7bb710e5e56d9c7167d60acf51d3c33a35c71559b6"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/ScaffoldMovementPlanner.kt",
+      "sha256": "2c4de58ccbff70573fcc9c8e97ba22442132b424bf2e5583bb3d95f903a87ab5"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/normal/ScaffoldDownFeature.kt",
+      "sha256": "69f0422cc5e8a33df9791c5931e66dfa5329145e975471ed18cb3f7388bc9bb7"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/normal/ScaffoldEagleFeature.kt",
+      "sha256": "100a68e67b29d98a5ec3b2779dd22317fe5a8beb794fc3e30498c5633351a8b2"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/normal/ScaffoldStabilizeMovementFeature.kt",
+      "sha256": "bb7794fbe57b6e48be9d2c0906da2910d1e68ac53b42b9c845de45aba195ab59"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/normal/ScaffoldTellyFeature.kt",
+      "sha256": "88cf395f174a84a68531e6e27a7c1e7f9a871bfae8837612cbb35f12c6f9a3cb"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/ScaffoldBreezilyTechnique.kt",
+      "sha256": "259d867eba2b516c4e3674964e8e355dd676c5544dcd38f19ee3d8ab46d1749e"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/ScaffoldClutchTechnique.kt",
+      "sha256": "107192cee0c6d4a76f067f3f0fb847a680811e52da2466a03e939a9cf8f8f62a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/ScaffoldExpandTechnique.kt",
+      "sha256": "1c9afe717176ad31f4bf27dc32201d564956712b321c270cee37ee9948b849bf"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/ScaffoldGodBridgeTechnique.kt",
+      "sha256": "0ec4fd267d5c8c88792a67f66c3d1daa0e90d9911d99242f6221cdefcf0f062e"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/ScaffoldNormalTechnique.kt",
+      "sha256": "f27ac8aa8e3dfa018ace1fc5a92c5c9cc2e904f15d4920cf1c0eb133248c3452"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/techniques/ScaffoldTechnique.kt",
+      "sha256": "c1a1c38fad72f95f9f35bab5c2608fb07a3010ad64aef2faaecffb3a6cb8f4ee"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/tower/ScaffoldTower.kt",
+      "sha256": "6120a2535e8251f0685a55f18bdad98da881f77933889df87f46e0151fb17924"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/tower/ScaffoldTowerHypixel.kt",
+      "sha256": "fd9c0f2cbd18a4b76dc3e325e5bde901ecce956e6c253bed285dd72c4e30e5a7"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/tower/ScaffoldTowerKarhu.kt",
+      "sha256": "c2625aa9c1f418b92c2700d1625913f02f8a82d4f5630d3ec72b00597be0d99d"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/tower/ScaffoldTowerMotion.kt",
+      "sha256": "d5418239a72b2d899fa1126f870796891ba38d3b4b86501c6915fc3447c20413"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/tower/ScaffoldTowerNone.kt",
+      "sha256": "8cb8dca09ba6c02da0e14e02f7b74abc1cdc5dc5dc1eecf4dbd2a91517791584"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/tower/ScaffoldTowerPulldown.kt",
+      "sha256": "78509c504756300567769c46f9a1de4c1cd4a1c138d9dd71d43698f9ec2cba13"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/features/module/modules/world/scaffold/tower/ScaffoldTowerVulcan.kt",
+      "sha256": "d23b292f5e74a1b89183a113b25a919387b897363f1956d530953304bbbe2a51"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/render/effect/OutlineGlow.kt",
+      "sha256": "dd421a72d2b7027ccc0f63cb632b22e8e5a76d566d4e185a68f1cae1c56b9ef8"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/render/effect/ShaderStyle.kt",
+      "sha256": "3744025885e7288c44fa3b37e291437472d80272dc44d87ec9bd4954c266b02d"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/render/effect/StyleChain.kt",
+      "sha256": "228d78226fbfa0c6adad0acd2cc4cfb16102bd29800be677906fb1f62e964c8c"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/render/RenderConfigurables.kt",
+      "sha256": "f429d70ff2b59ad59d50e6cbf46d7f742a6ccd0a0ddb7f14097cc325a5266065"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/data/Rotation.kt",
+      "sha256": "5fd36dbd0cd8f4805bcedd51634f6ecf498831751c9bd36dfe20d40b605e9de0"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/data/RotationDelta.kt",
+      "sha256": "333891c9e6a1a1967c1b0e7eb56960ea0c995031d2c5567f1ddff44331fa5745"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/data/RotationWithVector.kt",
+      "sha256": "b47ec1cd7de8157224cb5b0fd6be75bc79b9b2325b213ca0062f4ada3e17dcaa"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/MovementCorrection.kt",
+      "sha256": "ac23ae668252bab31151b45d6b889e4b6498598149678f0a9ca065a723f9d7e7"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/AngleSmooth.kt",
+      "sha256": "853299eaaa3ae5faa6538583bc0f897cd8ae340e972dd7b5cdd7fcb932e6d15b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/FactorAngleSmooth.kt",
+      "sha256": "d054f14080ed5a5623b2f927bb46144d3fdcfe332850b2166eafa41882e9a7b9"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/impl/AccelerationAngleSmooth.kt",
+      "sha256": "41cf2fc54d3ed500f7dceaa3a0882b6c455be093d093b5d4ea6deaa70eee5b82"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/impl/AiAngleSmooth.kt",
+      "sha256": "b275bc5e71c523a02924e36e16da693c39a682d4b9c7b27eb439a6ba6279deb7"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/impl/InterpolationAngleSmooth.kt",
+      "sha256": "02509f36bace9a35bfadc230e3e17033bb1f9cd990a9d33a58e1bd0d4bb7fedb"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/impl/LinearAngleSmooth.kt",
+      "sha256": "3647f366a65b37a51e1e3d54c6ce60f792afebe1f45beec19e3e8fe494a32f3a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/impl/SigmoidAngleSmooth.kt",
+      "sha256": "7487308fab253d9e89faff02a25a611573d5c178f4d657dd9195a5764e79f3e9"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/anglesmooth/NoneAngleSmooth.kt",
+      "sha256": "18ca226c2705d3e9b9cbf2a8bb0b9fe7e7beef39a9589411514ca1df61f67508"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/FailRotationProcessor.kt",
+      "sha256": "65f663f89907a971b483863b24ea28b32c0ab5b8ed76b50be1f4edae763c375b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/RotationProcessor.kt",
+      "sha256": "80c15e63a90ef3b0dd0f641b16960c72cefa95381954b41eab953195704c09fa"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/features/processors/ShortStopRotationProcessor.kt",
+      "sha256": "7355f705ff83e96dec395576c92f03f239d87b55798290c96940b7a037701d0a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/exempts/ExemptBestHitVector.kt",
+      "sha256": "386b2f1faba89f9f519b8353804cb68e75706c14d5fa1a1bdfd541db886010e8"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/exempts/ExemptBoxPart.kt",
+      "sha256": "86d543fbc502dc130063c1e598531e614a82ea87fa0fe4e77c8475b69c84da15"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/exempts/ExemptContext.kt",
+      "sha256": "1cbdd0de3a75a36293f5b2d4882e8e3ee6cf1b0cb73ef5d2e3b7e1d0fd0ceba1"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/exempts/ExemptPoint.kt",
+      "sha256": "6e9bf5597ed279734229ff7dd739bedd56179372b95a573cbcaa0d401a4931e8"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/features/PointProcessor.kt",
+      "sha256": "4dc89055a3cc8e9c30ceeacd89680d68ed09317bca097c456b7444ba1e31804f"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/features/PointProcessorDelay.kt",
+      "sha256": "368cf731872a705943f8f47cf6793341c0d690be5523a9ee3f47d0fb522a4060"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/features/PointProcessorGaussian.kt",
+      "sha256": "f86958555a7aecd875794a0565dc1d13e9d1b01f5d33ec2210d93d106c478b68"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/features/PointProcessorLazy.kt",
+      "sha256": "c0c7889b256fbe561b0cb52b3e51a6833d759ab48cf3277d662f9b3d9fe0ba06"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/PointInsideBox.kt",
+      "sha256": "28cb7f96e9e9d6db82e2c8998fb6cf74474762447e2bec707a3ef2c4f067733c"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/point/PointTracker.kt",
+      "sha256": "7f217221ab2bcb4c638dcf46bb50dee6c41cb69b383b97b066d37bbfb65c6420"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/PostRotationExecutor.kt",
+      "sha256": "1fdc72c9c27304c2e0a9bb90ac1fdfa30516a342cdc3816a07101b33a1eabb4b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/preference/LeastDifferencePreference.kt",
+      "sha256": "162543a3f2278bd877bf4d86030eeef51b89ad0aefaeb6159e9eb7b7f03e6ad4"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/preference/RotationPreference.kt",
+      "sha256": "a796928179293599554904796314df50feedbafea93efed21ae8e3ba5685cc94"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/projectiles/CydhranianProjectileAngleCalculator.kt",
+      "sha256": "3964595dc63b9db3e43a4ea22832cd66648a4170928a2b7925c950836e6ba258"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/projectiles/PolynomialProjectileAngleCalculator.kt",
+      "sha256": "1f78d99482e43a0ecce1cdb68d5a114b79f4f9cf204d6d97310d4d06fe9fd02b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/projectiles/ProjectileAngleCalculator.kt",
+      "sha256": "f22be41ee596da861ee0539d6b4c04e74534677756c7446be13c0dd846ec568f"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/projectiles/ProjectileTargetPointFinder.kt",
+      "sha256": "81afe5d35585b8b5a30e8e99888e05b8ad5ff7356cb8e737a4de5723e8ebf438"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/projectiles/SituationalProjectileAngleCalculator.kt",
+      "sha256": "d223850a3a86af5f8872f3ee9785b04e4564a93c46d6868bc49e670ed90937e7"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/RotationManager.kt",
+      "sha256": "196858cf32b9ab32d9f6456117a7ab160216327efe180d521094644dbe251835"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/RotationModes.kt",
+      "sha256": "69b121f15ff3fcbb79e6ecb8e382826f274178ddc24a6ffa1c1fd6102da46d47"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/RotationsValueGroup.kt",
+      "sha256": "4552fedf01856b6ca40d6760cf046a071ec0e0d77f367e74705259746ae51b0b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/RotationTarget.kt",
+      "sha256": "b1bdc4c0a6f3e833883376891e5cf89671d7ff5995e621714be829960fb468a9"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/utils/PointFinding.kt",
+      "sha256": "c1e89267aee621fc8d6ec9e3e54a5a203666c95f9d86be65b471a9d598e0d16f"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/utils/RotationFinding.kt",
+      "sha256": "bf54f64b28bfe19fb0b475cc33a4addc1fb64259b28cd763748e6df32d4812c7"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/aiming/utils/RotationUtil.kt",
+      "sha256": "dc2a2c5ba3341b787e258016b3e54677352d32bdda82b6c216e8380116d08cc4"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/block/SwingMode.kt",
+      "sha256": "784e0e4e372a4683fd4447c17b497529349584ea8d29622bd5e314e76a402a1e"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/block/targetfinding/BlockPosOffsets.kt",
+      "sha256": "fef30d7c32317a28c8fba28976e94920c1ce40c365f4be53e24eab15f3aef9f0"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/block/targetfinding/FaceTargetPositionFactory.kt",
+      "sha256": "d627448cd58c30f621ae2f68f74f873e5f6164a80669f03275a1107076ab4115"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/block/targetfinding/PlacementVerification.kt",
+      "sha256": "99186d3089ecacb7163e4242f74b587d2f4c184cf8fb2dc0922d9a144361b0d3"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/block/targetfinding/TargetFinding.kt",
+      "sha256": "ccebc0b40113c4aaa8ab4558319af6530a66976855806716c6522f6affcde509"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/clicking/Clicker.kt",
+      "sha256": "ad8114b9956b56db17a0ee0eaa63c3c1eee5bd3722b3aa259eef33146dcc6b1d"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/clicking/ClickPlan.kt",
+      "sha256": "9625bef1d3123a30bd60cfc5f359c09ae169db3f506fc59c70072838301bf100"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/clicking/ClickTechnique.kt",
+      "sha256": "7de2311a79b211998a71afe1bf81a92d36a2e27fbad2ec3f1c28c7ee6d2cda14"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/clicking/ClickTiming.kt",
+      "sha256": "3410aeb40e1b9a811692a2a639aabdae287be72eac021883a4e2d03032a0a41b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/clicking/ConstantClickTiming.kt",
+      "sha256": "76f189827a49b81142d06e3211d8dd914223a6cb1ce1acc5aa611d8f31f73630"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/clicking/HumanClickTiming.kt",
+      "sha256": "4c4aa7122ecbb035f5d613753a64a8392649874359528ceb249b781e22a94cb0"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/clicking/ItemCooldown.kt",
+      "sha256": "ebe092f2ffa570eb9946d415d88b20862204ef0b446e0769499cc70c8d359947"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/client/RequestHandler.kt",
+      "sha256": "08578caa4c2158747ff9f73cbc944ec96b5a3ebfb32b290b108eeab9387268ab"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/client/SilentHotbar.kt",
+      "sha256": "4f74fb4f9cdae7537942d38be53798896f836312d3243baaa9594e8f0cdc2442"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/client/Timer.kt",
+      "sha256": "dd4cdbebbd4bc53ec035e095d379f60ac22016042e323020e8e9d2ff3789a86f"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/combat/TargetTracker.kt",
+      "sha256": "d1126a52305da07237d0c2d7518d311311ed5ed5706a750c5fc9785030a8e4fd"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/inventory/AnchoredHotbarSwapController.kt",
+      "sha256": "ac91ea1b2097acbce3ea27819630f82842906ca71c211f99190718370c52e788"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/inventory/InventoryUtils.kt",
+      "sha256": "8d3c1b080da365b9ff9c0dac3eac1a419f26afbf4bc2288243aeb436a6a9bc73"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/inventory/InventoryValueGroups.kt",
+      "sha256": "181017fb1d859c8006b9a0fe781cf5f02295424d0d090b3085b0ed5bf959c59b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/inventory/ItemSlot.kt",
+      "sha256": "b4bf08c7317326a319ec0f96173a5c37e131419eba67a01059444264299b65c6"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/inventory/Slots.kt",
+      "sha256": "5c73ac04eb43a9d4cd87fa5857760492fcf1e5035f6094778a3e0b52f7982fdf"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/AlignedFace.kt",
+      "sha256": "29dc752c04cf73485c7c1d763c759bbff5292eedff3d6029e485de18c1c96362"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/GridSampling.kt",
+      "sha256": "cc9099890366f0965a18ee2ec9ff5fec652e3ca4b39d82bccf88c645624b5985"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/Line.kt",
+      "sha256": "5b7b8b224b65b6c27f183cadc9b57230838b89e0165fb7b36a5936effeaafa97"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/LinearGeometry3.kt",
+      "sha256": "73567b6d643947fdbcd1685d69c4ff08e1ac06f0db045a15f0310ab26ee8d8f3"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/LineSegment.kt",
+      "sha256": "093a256366ac31f2b43c18fc7990e22f19d762df902353413c24f02614b40464"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/NormalizedPlane.kt",
+      "sha256": "780a28e68c3768a8e125d7667302a6398e25f5fd985a9f5e2fdf9fe4881297e3"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/PlaneSection.kt",
+      "sha256": "f35472650f212d09a5ea896f9ce35f1b3bfd41d5368a9dda248a5366b10a07a6"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/math/geometry/Ray.kt",
+      "sha256": "b10ac0d0924652edf1f26bce87fe209bc64143b1e49ea91d39037bf851480cbe"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/navigation/LocalPlayerBody.kt",
+      "sha256": "81bd946533e4e0275f04a12178478eba5154a5f26d9888d27887865d35153d6b"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/navigation/NavigationBaseValueGroup.kt",
+      "sha256": "a60dccbe13ac1e5ea0debbf89223fe816563946b58a37b44e618e93211370210"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/navigation/Navigator.kt",
+      "sha256": "5a398e564154dc27ae1510d47c5ca183fbb3bbd20b565cc5c65ad88494271516"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/navigation/Settings.kt",
+      "sha256": "77bf71e1fc32ac956d68451637704517dd70c69df229e0efdca885cc2f3f804f"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/navigation/teleport/StepsValueGroup.kt",
+      "sha256": "9f182c85f50737ac8a3d14fabf37eb57839988db09cf0bb9e02852c1a5ffb74a"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/navigation/teleport/TeleportManager.kt",
+      "sha256": "0bbee6c5afeaa415b1c49d316489a1101be7773b3bd5721fa5c54ce165f76abc"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/navigation/terrain/Terrain.kt",
+      "sha256": "b5a8038f62c371a44118a1da135c1b574cfa0c753d931a8ddb3ae8d4ddf58b1e"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/network/PositionPacketSeparator.kt",
+      "sha256": "6f9b96c8b59d2092d203eea7ac50e92e86c4ffbc577ca1d743f1ce7957b90964"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/render/placement/BlockCuller.kt",
+      "sha256": "d1d18851cffd4f8a655a6d6eaf80b5165cb684bdc9c85bf299edd5694d3c6705"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/render/placement/PlacementRenderer.kt",
+      "sha256": "8fab6e7e979c1e47d590857d7ca21851b5654a5bc187d26b632284b556f936b4"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/render/placement/PlacementRenderHandler.kt",
+      "sha256": "f26fe400def1843e7e9432960f72b4938cb8af8a19a8018b17f1ec548abdc99e"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/render/route/JumpRenderer.kt",
+      "sha256": "537e0489eb520ed7714bad9c47f0bb803ccccfc881110dc8341a8857208e7cc8"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/render/route/RouteEvents.kt",
+      "sha256": "4ef4917ee5054c517421f1cfc14e5f6120af26271f90c8060fbcc804e461b6f1"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/render/route/RouteRenderer.kt",
+      "sha256": "7348970207fcf52d035fccd5f0e93973f663f99e56446ec0736edbc516959675"
+    },
+    {
+      "path": "src/main/kotlin/net/ccbluex/liquidbounce/utils/render/route/RouteView.kt",
+      "sha256": "46204965473b26e914ddaaabbe7071b87325e3595533a44fac006f0b57660b64"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/models/19kc8kp.params",
+      "sha256": "998bb8f69e6a44412490f3d1c86fe531d49e2544993e3de9292bb9a66209788f"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/models/21kc11kp.params",
+      "sha256": "196435b740eec9ea5e0519b99101d6e9391ce03f00b2440048fa2fc208ceb693"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/chams.frag",
+      "sha256": "71a6ee1e95be7a8237c8cbb89a9520b755d3e1199a1fdb0950d5923b926eb724"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/combine.frag",
+      "sha256": "e06781fa774a17f020b74d5c6929bd6044a8d9901c43073fd601fb840add82dd"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/effect.glsl",
+      "sha256": "533220f99d6ef7cccd275ca9e86dbb547f68cdcbec5ca9de23e1eca74ea0c731"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/field_columns.frag",
+      "sha256": "860685476f77d6a177c5402f672812debdd459dba52ae718dc4faed6f4deae08"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/field_rows.frag",
+      "sha256": "f8c55f60515eb362c36b28e4ba5e253eec7344f4b7cfeac8bf18ab408a0d1614"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/mask.frag",
+      "sha256": "40d362e79421fd3335bbe2149824045cf6ac91cd31428a59118d264737b9afac"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/aura.frag",
+      "sha256": "f28fd1c1de6c8806c920963322eb47344c362758dfb8a10471d9884c7c0a526b"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/chromatic.frag",
+      "sha256": "82310e73ed01f2eaeb551bdc31fb04838c01dbf467b095e0c4620d471373c97c"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/halftone.frag",
+      "sha256": "c839d439c31a806023633c34fb192b90d004a7006ef5e07c8d8f03258825a1c9"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/hologram.frag",
+      "sha256": "4eb71c6cdb0f3691e00dc046475c04c9c3f18d9cee27557716f3d2b86e0c0ee5"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/neon.frag",
+      "sha256": "db884d89572bad44408fe2c55bd5c029dedc9177ebbd5513a326b7ceffb80bd9"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/outline.frag",
+      "sha256": "11ef3a2162b4445d3bb12f1b0f5b5e8971a0051caeb20ef583c180534dab862f"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/rainbow.frag",
+      "sha256": "167c1a9c856f92c623477e0e899d88d36d88e4d430db97494f680ea6bb0ba924"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/ripple.frag",
+      "sha256": "494e19f077602f6eae42c465efa7536f7f127a4dd6b1f5d954263ce3e0064f87"
+    },
+    {
+      "path": "src/main/resources/resources/liquidbounce/shaders/effect/styles/smooth.frag",
+      "sha256": "6791de11f85f38dcb299af8b3fb60e951d324fd6ad135cf8a5d89dfd00b2aab0"
+    }
+  ]
+}

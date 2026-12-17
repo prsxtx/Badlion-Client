@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "ranks": [
+    {
+      "id": "user",
+      "name": "User",
+      "color": "FBB303",
+      "texture": "assets/adin/textures/ranks/user_nametag.png"
+    },
+    {
+      "id": "insider",
+      "name": "Insider",
+      "color": "BFC7D5",
+      "texture": "assets/adin/textures/ranks/insider_nametag.png"
+    },
+    {
+      "id": "mod",
+      "name": "Mod",
+      "color": "46A9FE",
+      "texture": "assets/adin/textures/ranks/mod_nametag.png"
+    },
+    {
+      "id": "srmod",
+      "name": "SrMod",
+      "color": "A900A9",
+      "texture": "assets/adin/textures/ranks/srmod_nametag.png"
+    },
+    {
+      "id": "admin",
+      "name": "Admin",
+      "color": "FE4646",
+      "texture": "assets/adin/textures/ranks/admin_nametag.png"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "color": "673AB7",
+      "texture": "assets/adin/textures/ranks/twitch_nametag.png"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "color": "FF0000",
+      "texture": "assets/adin/textures/ranks/youtube_nametag.png"
+    },
+    {
+      "id": "beta",
+      "name": "Beta",
+      "color": "9CE52F",
+      "texture": "assets/adin/textures/ranks/beta_nametag.png"
+    },
+    {
+      "id": "owner",
+      "name": "Owner",
+      "color": "E72045",
+      "texture": "assets/adin/textures/ranks/owner_nametag.png"
+    },
+    {
+      "id": "vip",
+      "name": "VIP",
+      "color": "D64EF5",
+      "texture": "assets/adin/textures/ranks/vip_nametag.png"
+    },
+    {
+      "id": "insiderplus",
+      "name": "Insider+",
+      "color": "FFCA39",
+      "texture": "assets/adin/textures/ranks/insiderplus_nametag.png"
+    }
+  ],
+  "defaultRank": "user"
+}

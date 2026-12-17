@@ -1,0 +1,15 @@
+{
+  "launcherVersion": "2.9.10",
+  "stage": "active",
+  "chatServiceActive": true,
+  "discordApplicationId": "1570732629475729488",
+  "discordApplicationUsedOnlyForRpc": true,
+  "discordArtworkAcknowledged": true,
+  "installerSignatureVerified": true,
+  "installerSha256": "a125065f795892745be8e134cc102fc973ec0185fa9a01ed0e5c6113a28dce3f",
+  "manifestSha256": "df432a233b320ec20b6654fd279ce81f63e26c6da12ea93d3e0f71cb0ff743d1",
+  "targetedTestsPassed": 116,
+  "minecraftRpcRuntimeTestsPassed": 7,
+  "legacyChatHistoryImported": false,
+  "archivedTestCopies": "D:/BadlionBuildArchive/2026-11-13-rpc-test-copies"
+}

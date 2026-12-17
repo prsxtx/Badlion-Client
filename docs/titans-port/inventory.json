@@ -1,0 +1,3066 @@
+{
+  "generated": "2026-11-10T03:13:36.136Z",
+  "reference": "C:/Users/TX/Desktop/adin-0.1",
+  "targets": [
+    "1.21.1",
+    "1.21.10",
+    "1.21.11",
+    "1.8.9",
+    "26.1.2",
+    "26.2",
+    "26.3"
+  ],
+  "features": [
+    {
+      "id": "3.1",
+      "section": 3,
+      "feature": "FPS-Anzeige.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/FpsHud.kt",
+        "oneclient-unified/modules/Dynamic-FPS/src/main/java/net/lostluma/dynamic_fps/impl/fabric/config/DynamicFPSConfig.java",
+        "oneclient-unified/modules/Dynamic-FPS/src/main/java/net/lostluma/dynamic_fps/impl/fabric/DynamicFPSClientInitializer.java",
+        "oneclient-unified/modules/Dynamic-FPS/src/main/java/net/lostluma/dynamic_fps/impl/fabric/DynamicFPSMod.java",
+        "oneclient-unified/modules/Dynamic-FPS/src/main/java/net/lostluma/dynamic_fps/impl/fabric/mixin/DebugEntryFpsMixin.java",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/MainMenuFpsSampler.java",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/Mixin_MainMenuFpsUncap.java",
+        "oneclient-unified/modules/OneConfig/modules/events/src/main/java/org/polyfrost/oneconfig/api/event/v1/events/MainMenuFpsEvent.java"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing HUD implementation reviewed and retained; normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.2",
+      "section": 3,
+      "feature": "Echte Server-Ping-Anzeige.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PingHud.kt",
+        "oneclient-unified/modules/Dynamic-FPS/src/main/java/net/lostluma/dynamic_fps/impl/fabric/util/KeyMappingHandler.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_ClientPacketListener_ForcePingSample.java",
+        "oneclient-unified/modules/ForgeCompat/src/main/java/org/polyfrost/forgecompat/Mappings.java",
+        "oneclient-unified/modules/OneConfig/buildSrc/src/main/kotlin/gg/essential/gradle/util/relocate/KotlinClassMetadataRemappingAnnotationVisitor.kt",
+        "oneclient-unified/modules/OneConfig/buildSrc/src/main/kotlin/gg/essential/gradle/util/relocate/KotlinMetadataRemappingClassVisitor.kt",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/keybind/KeyMappingAccessor.java",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/keybind/KeyMappingCategoryAccessor.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/mixin/accessor/KeyMappingAccessor.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/Ping.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing HUD implementation reviewed and retained; normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.3",
+      "section": 3,
+      "feature": "Watermark mit Logo, Benutzername und Minecraft-Skin-Kopf.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/WatermarkHud.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/CustomImageHud.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerHeadHud.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/Watermark.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Integrated into existing EvergreenHUD/editor; all seven source builds pass, normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.4",
+      "section": 3,
+      "feature": "Koordinaten einschließlich Nether-/Overworld-Umrechnung.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PositionHud.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/util/HudCoordinates.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing HUD implementation reviewed and retained; normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.5",
+      "section": 3,
+      "feature": "Bewegungsgeschwindigkeit.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/SpeedHud.kt"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing HUD implementation reviewed and retained; normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.6",
+      "section": 3,
+      "feature": "Trankeffekte mit Restlaufzeit.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/potion/PotionEffectsHud.kt"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing HUD implementation reviewed and retained; normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.7",
+      "section": 3,
+      "feature": "Haltbarkeit gehaltener Gegenstände und einzelner Rüstungsteile.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/ArmorHud.kt",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/compat/armorhud/Mixin_ArmorHudWidgetShown.java",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/kotlin/org/polyfrost/oneconfig/internal/compat/ArmorHudCompat.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/DurabilityHud.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing HUD implementation reviewed and retained; normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.8",
+      "section": 3,
+      "feature": "Block- und Himmelslicht.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/LightHud.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/entity/EntityLightLevelMixin.java",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/mem/alloc/entity/EntityLightLevelMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/LightLevel.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Integrated into existing EvergreenHUD/editor; all seven source builds pass, normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.9",
+      "section": 3,
+      "feature": "Warnungen bei knappen Vorräten und vollem Inventar.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/ItemCounterHud.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/InventoryHud.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/SupplyReminder.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing Item Counter now has configurable low-supply indicators/transition notifications; Inventory HUD warns on a full 36-slot main inventory. Optional and no test-client sound enabled."
+    },
+    {
+      "id": "3.10",
+      "section": 3,
+      "feature": "Sammelziele mit Fortschrittsanzeige.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/ItemCounterHud.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/SessionGoal.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Integrated into existing EvergreenHUD/editor; all seven source builds pass, normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.11",
+      "section": 3,
+      "feature": "Anzeige aktivierter Module und Tastenkürzel.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/EnabledModulesHud.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/KeybindList.java",
+        "src/client/java/dev/koifih/client/module/impl/hud/ModuleList.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Integrated into existing EvergreenHUD/editor; all seven source builds pass, normal visual/game acceptance remains open."
+    },
+    {
+      "id": "3.12",
+      "section": 3,
+      "feature": "Benachrichtigungen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/OneConfig/modules/notifications/src/main/kotlin/org/polyfrost/oneconfig/api/notifications/v1/Notifications.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/components/NotificationsCenter.kt",
+        "oneclient-unified/modules/OneConfig/modules/notifications/src/main/kotlin/org/polyfrost/oneconfig/api/notifications/v1/Notification.kt",
+        "oneclient-unified/modules/OneConfig/modules/notifications/src/main/kotlin/org/polyfrost/oneconfig/api/notifications/v1/NotificationsManager.kt",
+        "oneclient-unified/modules/OneConfig/modules/notifications/src/main/kotlin/org/polyfrost/oneconfig/api/notifications/v1/NotificationsRenderer.kt",
+        "oneclient-unified/modules/OneConfig/modules/notifications/src/main/kotlin/org/polyfrost/oneconfig/api/notifications/v1/NotificationTheme.kt",
+        "oneclient-unified/modules/OneConfig/modules/notifications/src/main/kotlin/org/polyfrost/oneconfig/api/notifications/v1/NotificationToasts.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/network/eos/EosNotificationHandle.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/Notifications.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing OneConfig notification system reused, including new supply/goal notices. UI acceptance remains open."
+    },
+    {
+      "id": "3.13",
+      "section": 3,
+      "feature": "Verschiebbaren HUD-Editor mit Ausrichtungshilfen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/hud/screens/HudDesignStudio.kt",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/compose/impls/HudEditorUIScreen.kt",
+        "oneclient-unified/modules/OneConfig/modules/hud/src/main/java/org/polyfrost/oneconfig/api/hud/v1/events/HudEditorToggleEvent.java",
+        "oneclient-unified/modules/OneConfig/modules/hud/src/main/kotlin/org/polyfrost/oneconfig/api/hud/v1/HudManager.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/ui/HudEditor.java"
+      ],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Existing drag snapper, alignment guides and HUD editor retained; normal UI acceptance remains open."
+    },
+    {
+      "id": "3.14",
+      "section": 3,
+      "feature": "HUD-Layouts für verschiedene Auflösungen und GUI-Skalierungen.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "oneclient-unified/modules/OneConfig/modules/hud/src/main/kotlin/org/polyfrost/oneconfig/api/hud/v1/HudManager.kt",
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatSearch.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/java/org/polyfrost/oneconfig/internal/ThemeConfig.java",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/api/ui/v1/internal/OneConfigUISearchBridgeImpl.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/navigation/graph/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/SearchResultsScreen.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/DefaultSearchProvider.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/HudLayouts.java",
+        "src/client/java/dev/koifih/client/module/impl/hud/HudProfiles.java",
+        "src/client/java/dev/koifih/client/module/impl/player/ContainerSearch.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/ClickGui.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/CollectionSearch.java",
+        "src/client/java/dev/koifih/client/ui/Theme.java",
+        "src/client/java/dev/koifih/client/ui/UiScale.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Existing reference-resolution geometry, GUI-scale handling and profile-local HUD trees found and reviewed. Separate resolution/scale layout workflows still require completion and UI acceptance."
+    },
+    {
+      "id": "4.1",
+      "section": 4,
+      "feature": "Animierte Capes und Cloth-Capes.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansCloth.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansCapes.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/CapeStyle.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/config/WaveyCapesConfig.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/sim/CapeSimulation.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/WaveyCapes.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/WaveyCapesEntrypoint.kt",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/compat/toggle/Mixin_Toggle_LegacyWaveyCapes.java",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/compat/toggle/Mixin_Toggle_WaveyCapes.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/model/MixinPlayerModel_CapeSneakPosition.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/SharedCapeState.java",
+        "src/client/java/dev/koifih/client/module/impl/render/Capes.java",
+        "src/client/java/dev/koifih/client/render/cape/CapeCatalog.java",
+        "src/client/java/dev/koifih/client/setting/CapeSetting.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/page/CapeCatalogPage.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Animated original/set capes plus original 8x12 cloth simulation integrated through existing attachment layers. All seven source builds pass; cape and cloth toggle observed in the muted 26.3 wardrobe, full movement/armor acceptance remains open."
+    },
+    {
+      "id": "4.2",
+      "section": 4,
+      "feature": "Einstellbare Cape-Animationsgeschwindigkeit.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansCapes.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/CapeStyle.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/config/WaveyCapesConfig.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/sim/CapeSimulation.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/WaveyCapes.kt",
+        "oneclient-unified/modules/LegacyWaveyCapes/src/main/kotlin/org/polyfrost/waveycapes/WaveyCapesEntrypoint.kt",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/compat/toggle/Mixin_Toggle_LegacyWaveyCapes.java",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/compat/toggle/Mixin_Toggle_WaveyCapes.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/model/MixinPlayerModel_CapeSneakPosition.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/SharedCapeState.java",
+        "src/client/java/dev/koifih/client/module/impl/render/Capes.java",
+        "src/client/java/dev/koifih/client/render/cape/CapeCatalog.java",
+        "src/client/java/dev/koifih/client/setting/CapeSetting.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/page/CapeCatalogPage.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Cape FPS control integrated; visual acceptance remains open."
+    },
+    {
+      "id": "4.3",
+      "section": 4,
+      "feature": "Animierte Shield-Designs.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansShields.kt",
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatSearch.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/java/org/polyfrost/oneconfig/internal/ThemeConfig.java",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/api/ui/v1/internal/OneConfigUISearchBridgeImpl.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/navigation/graph/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/SearchResultsScreen.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/DefaultSearchProvider.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/SearchCorpus.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/mixin/render/ArmShieldLayerMixin.java",
+        "src/client/java/dev/koifih/client/mixin/render/ShieldItemModelMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/combat/ShieldBreaker.java",
+        "src/client/java/dev/koifih/client/module/impl/player/ContainerSearch.java",
+        "src/client/java/dev/koifih/client/module/impl/render/Shields.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShield.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShieldState.java",
+        "src/client/java/dev/koifih/client/render/shield/ShieldCatalog.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "76 animated/static shield designs validated and integrated; visual acceptance remains open."
+    },
+    {
+      "id": "4.4",
+      "section": 4,
+      "feature": "Cosmetic-Shield am Arm bei leerer Hand.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansShields.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/assets/AttachedCosmeticParser.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/runtime/AttachedCosmetic.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/mixin/render/ArmShieldLayerMixin.java",
+        "src/client/java/dev/koifih/client/mixin/render/ShieldItemModelMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/combat/ShieldBreaker.java",
+        "src/client/java/dev/koifih/client/module/impl/render/Shields.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShield.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShieldState.java",
+        "src/client/java/dev/koifih/client/render/shield/ShieldCatalog.java",
+        "src/client/java/dev/koifih/client/render/shield/ShieldDesign.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Empty-offhand shield uses the existing cosmetic layer; Legacy has a visual-only arm attachment."
+    },
+    {
+      "id": "4.5",
+      "section": 4,
+      "feature": "Ausblenden des Cosmetic-Shields in der Ego-Perspektive.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansShields.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/assets/AttachedCosmeticParser.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/runtime/AttachedCosmetic.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/mixin/render/ArmShieldLayerMixin.java",
+        "src/client/java/dev/koifih/client/mixin/render/ShieldItemModelMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/combat/ShieldBreaker.java",
+        "src/client/java/dev/koifih/client/module/impl/render/Shields.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShield.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShieldState.java",
+        "src/client/java/dev/koifih/client/render/shield/ShieldCatalog.java",
+        "src/client/java/dev/koifih/client/render/shield/ShieldDesign.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "The cosmetic shield uses only the third-person player attachment layer and is inherently hidden in first person. Real held vanilla shields retain their native behavior; visual acceptance remains open."
+    },
+    {
+      "id": "4.6",
+      "section": 4,
+      "feature": "Animierte Flügel.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansProcedural.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/accessor/LivingEntity_SwingStateAccessor.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/firstperson/MixinLivingEntity_SwingSpeed.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/v1/entity/MixinLivingEntity_SwingState_FakeIt.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/util/duck/SwingStateExt.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/util/enums/DropSwingSetting.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/Wings.java",
+        "src/client/java/dev/koifih/client/render/cosmetic/AtelierWings.java",
+        "src/client/java/dev/koifih/client/render/cosmetic/SeasonalWings.java",
+        "src/client/java/dev/koifih/client/render/ImportedWings.java",
+        "src/client/java/dev/koifih/client/render/WingsRenderer.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "42 original procedural wing designs integrated through existing mesh pipeline."
+    },
+    {
+      "id": "4.7",
+      "section": 4,
+      "feature": "Hüte, Kronen, Hörner und weiterer Kopfschmuck.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansAttachments.kt",
+        "oneclient-unified/modules/Chatting/src/main/java/org/polyfrost/chatting/chat/ChatScreenshot.java",
+        "oneclient-unified/modules/Chatting/src/main/java/org/polyfrost/chatting/chat/ChatScreenshotModern.java",
+        "oneclient-unified/modules/Chatting/src/main/java/org/polyfrost/chatting/mixin/ChatScreenMixin.java",
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatScrolling.kt",
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatSearch.kt",
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatShortcuts.kt",
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/config/shortcut/ChatShortcutManagerScreen.kt",
+        "oneclient-unified/modules/ChatTweaks/src/main/java/org/polyfrost/chattweaks/mixins/ChatScreenMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/WardrobeCatalog.java",
+        "src/client/java/dev/koifih/client/mixin/input/ChatScreenMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/Hats.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/page/WardrobeCatalogPage.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Original OBJ headwear integrated with armor clearance."
+    },
+    {
+      "id": "4.8",
+      "section": 4,
+      "feature": "Animierte Schulterbegleiter.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansProcedural.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/PetDefinition.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/ShoulderBuddies.java",
+        "src/client/java/dev/koifih/client/premium/PremiumAppearance.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "23 original companion designs/animations integrated."
+    },
+    {
+      "id": "4.9",
+      "section": 4,
+      "feature": "Größen-, Seiten- und Positionseinstellungen für Begleiter.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansProcedural.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/PetDefinition.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/ShoulderBuddies.java",
+        "src/client/java/dev/koifih/client/premium/PremiumAppearance.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Size, side, height, offset and animation controls integrated."
+    },
+    {
+      "id": "4.10",
+      "section": 4,
+      "feature": "Cosmetic-Modelle für Schwerter und Bögen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansItems.kt",
+        "oneclient-unified/modules/Argentum/cera/src/main/java/dev/rdh/cera/modules/cit/CustomItems.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/CustomItems.java",
+        "src/client/java/dev/koifih/client/render/cosmetic/CosmeticItemRenderer.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Original sword/bow part selection, animated blades/bows and canonical grip/display geometry integrated through all native item adapters. 113 states and texture/model assets checked with both Gson versions. Source builds pass all seven targets; visual acceptance remains open."
+    },
+    {
+      "id": "4.11",
+      "section": 4,
+      "feature": "Korrekte Item-Darstellung in beiden Händen und im Inventar.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansItemRenderer.kt",
+        "oneclient-unified/modules/Argentum/cera/src/main/java/dev/rdh/cera/modules/cit/CustomItems.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/CustomItems.java",
+        "src/client/java/dev/koifih/client/render/cosmetic/CosmeticItemRenderer.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Native hand transforms and item identity/use/damage remain intact; owner binding, bow pull, materials and GUI display bounds are adapted per version. Private right/left-hand preview on supported versions; visual/cross-version acceptance remains open."
+    },
+    {
+      "id": "4.12",
+      "section": 4,
+      "feature": "Farbvarianten und gemeinsame Farbpaletten.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansProcedural.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/CosmeticSwatches.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticStyle.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/CosmeticColors.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Six validated cosmetic color controls and linked palette integrated. Service share codes remain tracked separately in 5.21."
+    },
+    {
+      "id": "4.13",
+      "section": 4,
+      "feature": "Emotes mit Auswahlrad.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansEmotes.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/model/MixinRemoteClientPlayerEntity_SmoothHeadYaw.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/EmoteWheelScreen.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/EmoteClient.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/EmoteWheelScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "18 shared clips integrated into the existing wheel, playback interruptions and pose hooks; visual/online acceptance remains open."
+    },
+    {
+      "id": "4.14",
+      "section": 4,
+      "feature": "Sprays mit Auswahlrad, Weltvorschau und Platzierung per Linksklick.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/SprayClient.java",
+        "src/client/java/dev/koifih/client/cosmetic/SpraySurface.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java",
+        "src/client/java/dev/koifih/client/ui/spray/SprayWheelScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "4.15",
+      "section": 4,
+      "feature": "Ablauf platzierter Sprays nach 30 Sekunden.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/SprayClient.java",
+        "src/client/java/dev/koifih/client/cosmetic/SpraySurface.java",
+        "src/client/java/dev/koifih/client/ui/spray/SprayWheelScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "4.16",
+      "section": 4,
+      "feature": "Cosmetic-Sets, Favoriten und Zufallsauswahl.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansService.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/outfits/OutfitLibrary.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticSets.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/RandomCosmetics.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/OutfitScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Set assets, favorites and random selection integrated; set selection workflow still needs completion."
+    },
+    {
+      "id": "4.17",
+      "section": 4,
+      "feature": "Gespeicherte Outfits und Outfit-Wechsel per Taste.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansOutfits.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansService.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/outfits/OutfitLibrary.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticSets.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/RandomCosmetics.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/OutfitScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Local named outfits, validated import/export, preview, undo and freely assignable next-outfit key integrated. Visual acceptance remains open."
+    },
+    {
+      "id": "4.18",
+      "section": 4,
+      "feature": "Weihnachts- und Silvester-Kollektionen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansService.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/SeasonalAccess.java",
+        "src/client/java/dev/koifih/client/cosmetic/SeasonalCollection.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Original collections integrated; New Year unlock IDs come from service seasonal catalog, never local time. Online seasonal UI acceptance remains open."
+    },
+    {
+      "id": "4.19",
+      "section": 4,
+      "feature": "Einstellbare Darstellungsqualität bei vielen sichtbaren Cosmetics.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansQuality.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticQuality.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/CosmeticPerformance.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Automatic/high/low quality, nearest-player distance/count budget and bounded animation rates integrated. Visual/performance acceptance remains open."
+    },
+    {
+      "id": "5.1",
+      "section": 5,
+      "feature": "user",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/Rank.java",
+        "integrations/titans/protocol/ranks.json"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Shared server-defined rank ID, original icon and color, bounded current authority and display-only offline cache."
+    },
+    {
+      "id": "5.2",
+      "section": 5,
+      "feature": "insider",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/Rank.java",
+        "integrations/titans/protocol/ranks.json"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Shared server-defined rank ID, original icon and color, bounded current authority and display-only offline cache."
+    },
+    {
+      "id": "5.3",
+      "section": 5,
+      "feature": "mod",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/Rank.java",
+        "integrations/titans/protocol/ranks.json"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Shared server-defined rank ID, original icon and color, bounded current authority and display-only offline cache."
+    },
+    {
+      "id": "5.4",
+      "section": 5,
+      "feature": "srmod",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/Rank.java",
+        "integrations/titans/protocol/ranks.json"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Shared server-defined rank ID, original icon and color, bounded current authority and display-only offline cache."
+    },
+    {
+      "id": "5.5",
+      "section": 5,
+      "feature": "admin",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/Rank.java",
+        "integrations/titans/protocol/ranks.json"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Shared server-defined rank ID, original icon and color, bounded current authority and display-only offline cache."
+    },
+    {
+      "id": "5.6",
+      "section": 5,
+      "feature": "twitch",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/Rank.java",
+        "integrations/titans/protocol/ranks.json"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Shared server-defined rank ID, original icon and color, bounded current authority and display-only offline cache."
+    },
+    {
+      "id": "5.7",
+      "section": 5,
+      "feature": "youtube",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/Rank.java",
+        "integrations/titans/protocol/ranks.json"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Shared server-defined rank ID, original icon and color, bounded current authority and display-only offline cache."
+    },
+    {
+      "id": "5.8",
+      "section": 5,
+      "feature": "Rang-Icons im normalen Nametag und in TAB.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansRankBadges.kt",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Original icons in existing TAB and nameplate hooks; Legacy inline glyph path, modern bitmap font. Visual game acceptance remains open."
+    },
+    {
+      "id": "5.9",
+      "section": 5,
+      "feature": "Eigenen normalen Nametag in der dritten Person.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansRankBadges.kt",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing PolyNametag own third-person nameplate path retained. Visual game acceptance remains open."
+    },
+    {
+      "id": "5.10",
+      "section": 5,
+      "feature": "Getrennte Einstellungen für Icon-Seite, Größe und Abstand in TAB und Nametag.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansRankBadges.kt",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Separate side, size and gap controls for TAB/nameplate. Visual game acceptance remains open."
+    },
+    {
+      "id": "5.11",
+      "section": 5,
+      "feature": "Hologramm-Nachrichten über dem Namen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansHolograms.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/cosmetics/HologramText.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/HologramState.java",
+        "src/client/java/dev/koifih/client/cosmetic/HologramText.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/Holograms.java",
+        "src/client/java/dev/koifih/client/premium/PremiumEffects.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/HologramScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Original restricted markup, HEX/multistop gradients/formats, four color effects, saved message templates through outfits, service premium gating and native label adapters. Original markup fixtures pass both Gson versions; all seven builds pass; visual/cross-version online acceptance remains open."
+    },
+    {
+      "id": "5.12",
+      "section": 5,
+      "feature": "HEX-Farben und mehrfarbige Gradients einschließlich der bereits unterstützten Textformate.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansHolograms.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/cosmetics/HologramText.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/HologramState.java",
+        "src/client/java/dev/koifih/client/cosmetic/HologramText.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/Holograms.java",
+        "src/client/java/dev/koifih/client/premium/PremiumEffects.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/HologramScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Original restricted markup, HEX/multistop gradients/formats, four color effects, saved message templates through outfits, service premium gating and native label adapters. Original markup fixtures pass both Gson versions; all seven builds pass; visual/cross-version online acceptance remains open."
+    },
+    {
+      "id": "5.13",
+      "section": 5,
+      "feature": "Hologramm-Effekte und gespeicherte Vorlagen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansHolograms.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/cosmetics/HologramText.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/cosmetic/HologramState.java",
+        "src/client/java/dev/koifih/client/cosmetic/HologramText.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/Holograms.java",
+        "src/client/java/dev/koifih/client/premium/PremiumEffects.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Original restricted markup, HEX/multistop gradients/formats, four color effects, saved message templates through outfits, service premium gating and native label adapters. Original markup fixtures pass both Gson versions; all seven builds pass; visual/cross-version online acceptance remains open."
+    },
+    {
+      "id": "5.14",
+      "section": 5,
+      "feature": "Partikelspuren, Fußspuren, Auren und Begrüßungseffekte.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/premium/PremiumEffects.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "5.15",
+      "section": 5,
+      "feature": "Shield-Effekte, Materialvarianten und Anhänger.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/assets/AttachedCosmeticParser.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/runtime/AttachedCosmetic.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/mixin/render/ArmShieldLayerMixin.java",
+        "src/client/java/dev/koifih/client/mixin/render/ShieldItemModelMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/combat/ShieldBreaker.java",
+        "src/client/java/dev/koifih/client/module/impl/render/Shields.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShield.java",
+        "src/client/java/dev/koifih/client/render/shield/ArmShieldState.java",
+        "src/client/java/dev/koifih/client/render/shield/ShieldCatalog.java",
+        "src/client/java/dev/koifih/client/render/shield/ShieldDesign.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "5.16",
+      "section": 5,
+      "feature": "Pet-Namen, zweiten Schulterbegleiter, Tricks und Entwicklung.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/PetDefinition.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/ShoulderBuddies.java",
+        "src/client/java/dev/koifih/client/premium/PremiumAppearance.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "5.17",
+      "section": 5,
+      "feature": "Gemeinsam gestartete Emotes mit Countdown.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/model/MixinRemoteClientPlayerEntity_SmoothHeadYaw.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/EmoteWheelScreen.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/EmoteClient.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/EmoteWheelScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "5.18",
+      "section": 5,
+      "feature": "Team-Outfits und Einladungen.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/outfits/OutfitLibrary.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/FriendsRepository.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/GroupsRepository.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticSets.java",
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/RandomCosmetics.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/OutfitScreen.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "5.19",
+      "section": 5,
+      "feature": "Verschenken und zeitweises Verleihen unterstützter Cosmetics.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "5.20",
+      "section": 5,
+      "feature": "Profilkarten, Wunschlisten und Premium-Abzeichen.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/premium/PremiumClient.java",
+        "src/client/java/dev/koifih/client/premium/PremiumTools.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "5.21",
+      "section": 5,
+      "feature": "Teilbare Outfit- und Farbpaletten-Codes.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/CosmeticSwatches.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/outfits/OutfitLibrary.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticSets.java",
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticStyle.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/CosmeticColors.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/RandomCosmetics.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/OutfitScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "6.1",
+      "section": 6,
+      "feature": "Rang-Icon und Rangname beim aktuell ausgewählten Minecraft-Account.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "packages/oneclient_polyplus/src/titans/mod.rs",
+        "docs/titans-port/launcher-build-3.log",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Launcher implementation passes Rust checks, offline-selection regression and EXE build. Isolated UI confirms original icons/readable colors/current-account marker; full switch/expiry/reconnect acceptance remains open."
+    },
+    {
+      "id": "6.2",
+      "section": 6,
+      "feature": "Rang-Anzeige in der Accountauswahl.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "packages/oneclient_polyplus/src/titans/mod.rs",
+        "docs/titans-port/launcher-build-3.log",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Launcher implementation passes Rust checks, offline-selection regression and EXE build. Isolated UI confirms original icons/readable colors/current-account marker; full switch/expiry/reconnect acceptance remains open."
+    },
+    {
+      "id": "6.3",
+      "section": 6,
+      "feature": "Rang und Premium-Status auf der Account-/Profilseite.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "packages/oneclient_polyplus/src/titans/mod.rs",
+        "docs/titans-port/launcher-build-3.log",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Launcher implementation passes Rust checks, offline-selection regression and EXE build. Isolated UI confirms original icons/readable colors/current-account marker; full switch/expiry/reconnect acceptance remains open."
+    },
+    {
+      "id": "6.4",
+      "section": 6,
+      "feature": "Rangdarstellung bei Freundes- oder Profilansichten, soweit diese vorhanden sind.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/FriendsRepository.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/GroupsRepository.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "6.5",
+      "section": 6,
+      "feature": "Anzeige einer befristeten Rangdauer beziehungsweise eines Ablaufdatums.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "packages/oneclient_polyplus/src/titans/mod.rs",
+        "docs/titans-port/launcher-build-3.log",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Launcher implementation passes Rust checks, offline-selection regression and EXE build. Isolated UI confirms original icons/readable colors/current-account marker; full switch/expiry/reconnect acceptance remains open."
+    },
+    {
+      "id": "6.6",
+      "section": 6,
+      "feature": "Passende Rangfarben und dieselben Icons wie im Spiel.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "packages/oneclient_polyplus/src/titans/mod.rs",
+        "docs/titans-port/launcher-build-3.log",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Launcher implementation passes Rust checks, offline-selection regression and EXE build. Isolated UI confirms original icons/readable colors/current-account marker; full switch/expiry/reconnect acceptance remains open."
+    },
+    {
+      "id": "6.7",
+      "section": 6,
+      "feature": "Aktualisierung nach Accountwechsel und nach einer Rangänderung.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "packages/oneclient_polyplus/src/titans/mod.rs",
+        "docs/titans-port/launcher-build-3.log",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/hud/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagClient.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/client/PolyNametagConfig.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/plugin/PolyNametagMixinPlugin.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagConstants.kt",
+        "oneclient-unified/modules/PolyNametag/src/main/kotlin/org/polyfrost/polynametag/PolyNametagEntrypoint.kt",
+        "oneclient-unified/modules/Sarcio/src/main/java/dev/rdh/sarcio/mixin/bugfix/gui/PlayerTabOverlayMixin.java",
+        "oneclient-unified/modules/VanillaHUD/src/main/java/org/polyfrost/vanillahud/mixin/editor/PlayerTabOverlayMixin.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/RankBadges.java",
+        "src/client/java/dev/koifih/client/cosmetic/RankInfo.java",
+        "src/client/java/dev/koifih/client/mixin/render/PlayerTabOverlayMixin.java",
+        "src/client/java/dev/koifih/client/module/impl/render/RankIcons.java"
+      ],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Launcher implementation passes Rust checks, offline-selection regression and EXE build. Isolated UI confirms original icons/readable colors/current-account marker; full switch/expiry/reconnect acceptance remains open."
+    },
+    {
+      "id": "6.8",
+      "section": 6,
+      "feature": "Verständlicher Lade-, Fehler- und Offlinezustand.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "packages/oneclient_polyplus/src/titans/mod.rs",
+        "docs/titans-port/launcher-build-3.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Launcher implementation passes Rust checks, offline-selection regression and EXE build. Isolated UI confirms original icons/readable colors/current-account marker; full switch/expiry/reconnect acceptance remains open."
+    },
+    {
+      "id": "7.1",
+      "section": 7,
+      "feature": "Identitätsprüfung.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/TitansApi.java",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/ServerAccount.java",
+        "docs/titans-port/integration-tests.log",
+        "docs/titans-port/game-login-coordination-tests.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Actual isolated service protocol verified with Gson 2.13.2 and 2.2.4; UUID-bound auth and bounded retries. Cross-language real OS lock tests pass in both directions; 18 game-login lifecycle tests pass. Real-account online acceptance remains open."
+    },
+    {
+      "id": "7.2",
+      "section": 7,
+      "feature": "Lesen und Veröffentlichen von Cosmetic-Profilen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/TitansApi.java",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/ServerAccount.java",
+        "docs/titans-port/integration-tests.log",
+        "docs/titans-port/game-login-coordination-tests.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Actual isolated service protocol verified with Gson 2.13.2 and 2.2.4; UUID-bound auth and bounded retries. Cross-language real OS lock tests pass in both directions; 18 game-login lifecycle tests pass. Real-account online acceptance remains open."
+    },
+    {
+      "id": "7.3",
+      "section": 7,
+      "feature": "Ränge einschließlich Ablaufzeit.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/TitansApi.java",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/ServerAccount.java",
+        "docs/titans-port/integration-tests.log",
+        "docs/titans-port/game-login-coordination-tests.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Actual isolated service protocol verified with Gson 2.13.2 and 2.2.4; UUID-bound auth and bounded retries. Cross-language real OS lock tests pass in both directions; 18 game-login lifecycle tests pass. Real-account online acceptance remains open."
+    },
+    {
+      "id": "7.4",
+      "section": 7,
+      "feature": "Freunde, Sprays, Emotes und Premium-Daten.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/TitansApi.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/model/MixinRemoteClientPlayerEntity_SmoothHeadYaw.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/EmoteWheelScreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/FriendsRepository.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/GroupsRepository.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/EmoteClient.java",
+        "src/client/java/dev/koifih/client/cosmetic/SprayClient.java",
+        "src/client/java/dev/koifih/client/cosmetic/SpraySurface.java",
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/EmoteWheelScreen.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java",
+        "src/client/java/dev/koifih/client/ui/spray/SprayWheelScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Common authenticated route adapters and original service exist; full game social/spray/community UI integration remains open."
+    },
+    {
+      "id": "7.5",
+      "section": 7,
+      "feature": "Community-Configs.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/TitansApi.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Common authenticated route adapters and original service exist; full game social/spray/community UI integration remains open."
+    },
+    {
+      "id": "7.6",
+      "section": 7,
+      "feature": "Saisonale Freischaltungen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/TitansApi.java",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/ServerAccount.java",
+        "docs/titans-port/integration-tests.log",
+        "docs/titans-port/game-login-coordination-tests.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Actual isolated service protocol verified with Gson 2.13.2 and 2.2.4; UUID-bound auth and bounded retries. Cross-language real OS lock tests pass in both directions; 18 game-login lifecycle tests pass. Real-account online acceptance remains open."
+    },
+    {
+      "id": "7.7",
+      "section": 7,
+      "feature": "Zeitlimits, begrenzte Wiederholungen und Backoff.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/TitansApi.java",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/ServerAccount.java",
+        "docs/titans-port/integration-tests.log",
+        "docs/titans-port/game-login-coordination-tests.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Actual isolated service protocol verified with Gson 2.13.2 and 2.2.4; UUID-bound auth and bounded retries. Cross-language real OS lock tests pass in both directions; 18 game-login lifecycle tests pass. Real-account online acceptance remains open."
+    },
+    {
+      "id": "8.1",
+      "section": 8,
+      "feature": "Gegenseitige Freundschaftsanfragen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansSocial.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/SocialState.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/TitansSocialPanel.kt",
+        "docs/titans-port/social-protocol-tests.log",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/FriendsRepository.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/GroupsRepository.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Titans provider integrated in existing Social window: mutual requests, opt-in presence, expiring groups and accepted invitations. Serialized account-bound service actor; actual isolated two-client HTTP exchange passes with both Gson versions. Normal authenticated game UI/online acceptance remains open."
+    },
+    {
+      "id": "8.2",
+      "section": 8,
+      "feature": "Freundesliste mit freiwilligem Online-Status.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansSocial.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/SocialState.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/TitansSocialPanel.kt",
+        "docs/titans-port/social-protocol-tests.log",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/FriendsRepository.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/GroupsRepository.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Titans provider integrated in existing Social window: mutual requests, opt-in presence, expiring groups and accepted invitations. Serialized account-bound service actor; actual isolated two-client HTTP exchange passes with both Gson versions. Normal authenticated game UI/online acceptance remains open."
+    },
+    {
+      "id": "8.3",
+      "section": 8,
+      "feature": "Temporäre Gruppen und Einladungen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansSocial.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/SocialState.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/TitansSocialPanel.kt",
+        "docs/titans-port/social-protocol-tests.log",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/FriendsRepository.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/GroupsRepository.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Titans provider integrated in existing Social window: mutual requests, opt-in presence, expiring groups and accepted invitations. Serialized account-bound service actor; actual isolated two-client HTTP exchange passes with both Gson versions. Normal authenticated game UI/online acceptance remains open."
+    },
+    {
+      "id": "8.4",
+      "section": 8,
+      "feature": "Ausdrückliches Teilen von Wegpunkten und Materiallisten.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansSocial.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/SocialState.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/FriendsRepository.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/social/GroupsRepository.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/module/impl/hud/WaypointCompass.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/module/impl/render/BuildPreview.java",
+        "src/client/java/dev/koifih/client/module/impl/render/NoteWaypoints.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java",
+        "src/client/java/dev/koifih/client/waypoint/DeathWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/WaypointNavigation.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Explicit multiplayer position sharing and preview-before-publish material lists/progress integrated in existing Social window. Actual service exchange passes both Gson versions. Local-world sharing, local waypoint navigation integration and authenticated game UI acceptance remain open."
+    },
+    {
+      "id": "8.5",
+      "section": 8,
+      "feature": "Profilkarten.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/premium/PremiumClient.java",
+        "src/client/java/dev/koifih/client/premium/PremiumTools.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.6",
+      "section": 8,
+      "feature": "Einstellbare Discord Rich Presence.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/misc/DiscordPresence.java",
+        "src/client/java/dev/koifih/client/presence/DiscordPresenceClient.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.7",
+      "section": 8,
+      "feature": "Erstellen, Speichern, Umbenennen und Duplizieren.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/OneConfig/modules/config-impl/src/main/java/org/polyfrost/oneconfig/api/config/v1/ConfigManager.java",
+        "docs/titans-port/profile-recovery-tests.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing OneConfig profile create/save/rename/duplicate lifecycle retained. All 38 ProfileManager regression tests plus eight adapter snapshot tests pass and all seven OneConfig builds pass. Normal UI acceptance remains open."
+    },
+    {
+      "id": "8.8",
+      "section": 8,
+      "feature": "Löschen und Wiederherstellen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/OneConfig/modules/config-impl/src/main/java/org/polyfrost/oneconfig/api/config/v1/ProfileTrash.java",
+        "docs/titans-port/profile-recovery-matrix-build.log",
+        "docs/titans-port/profile-recovery-regression-before.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Deleting now moves complete profile bytes to local recoverable storage; Deleted UI shows deletion time and restores icon/favorite/settings without overwriting existing names or resetting active/archived adapter settings. Actual restore regression failed before the correction and passes afterward. Three recovery, 38 lifecycle and eight adapter tests pass; all seven OneConfig builds pass. Normal UI acceptance remains open."
+    },
+    {
+      "id": "8.9",
+      "section": 8,
+      "feature": "JSON-Import und -Export.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "oneclient-unified/modules/OneConfig/modules/config-impl/src/main/java/org/polyfrost/oneconfig/api/config/v1/ConfigManager.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing lossless ZIP profile import/export retained. Requested JSON interchange, compatibility manifest and partial-apply preview remain open."
+    },
+    {
+      "id": "8.10",
+      "section": 8,
+      "feature": "Vorschau vor dem Anwenden.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.11",
+      "section": 8,
+      "feature": "Getrennte Übernahme von HUD, Farben, Cosmetics, Tasten und Moduleinstellungen.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.12",
+      "section": 8,
+      "feature": "Sicherheitsbackups und Rückgängigmachen eines Ladevorgangs.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.13",
+      "section": 8,
+      "feature": "Öffentliche Community-Bibliothek.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.14",
+      "section": 8,
+      "feature": "Hochladen, Aktualisieren und Teilen per Code.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.15",
+      "section": 8,
+      "feature": "Versionsverlauf.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.16",
+      "section": 8,
+      "feature": "Bewertungen, Kommentare und Meldungen.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.17",
+      "section": 8,
+      "feature": "Offizielle Vorlagen.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "8.18",
+      "section": 8,
+      "feature": "Vorhandene Premium-Cloudbackups.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/config/ConfigCodec.java",
+        "src/client/java/dev/koifih/client/config/ConfigStore.java",
+        "src/client/java/dev/koifih/client/config/OnlineConfigs.java",
+        "src/client/java/dev/koifih/client/ui/ConfigManagerScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.1",
+      "section": 9,
+      "feature": "Drehbare und zoombare Cosmetic-Vorschau.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/wardrobe/TitansWardrobe.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/CameraSettings.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing rotating/zooming player preview reused in Titans wardrobe; visual acceptance remains open."
+    },
+    {
+      "id": "9.2",
+      "section": 9,
+      "feature": "Vorschau bei Bewegung, Schleichen, Blocken und Emotes.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansEmotes.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/model/MixinRemoteClientPlayerEntity_SmoothHeadYaw.java",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/EmoteWheelScreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/EmoteClient.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/EmoteWheelScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": false,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Emote preview integrated; movement/crouch/block studio modes remain open."
+    },
+    {
+      "id": "9.3",
+      "section": 9,
+      "feature": "Rüstungsvorschau pro Ausrüstungsteil.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.4",
+      "section": 9,
+      "feature": "Pausieren und schrittweises Abspielen von Animationen.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PreviewTimeline.kt",
+        "oneclient-unified/runtime/src/main/java/org/badlion/titans/geometry/AnimationClock.java"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Local-only preview clock controls cape/shield frames, pets, wings and emotes. Pause/resume/50-ms steps/reset; deterministic clock test passes. Visual acceptance remains open."
+    },
+    {
+      "id": "9.5",
+      "section": 9,
+      "feature": "Cosmetic- und Fotostudio.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.6",
+      "section": 9,
+      "feature": "Vorschau neben einem Freund.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/friends/SocialClient.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java",
+        "src/client/java/dev/koifih/client/ui/FriendNetworkScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.7",
+      "section": 9,
+      "feature": "Posen, Rahmen und gespeicherte Kamerafahrten.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.8",
+      "section": 9,
+      "feature": "Transparenten Avatar-PNG-Export.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.9",
+      "section": 9,
+      "feature": "Copy-Button neben der Screenshot-Nachricht im Chat.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/screenshot/ScreenshotClipboard.java",
+        "src/client/java/dev/koifih/client/screenshot/ScreenshotMetadata.java",
+        "src/client/java/dev/koifih/client/ui/ScreenshotGallery.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.10",
+      "section": 9,
+      "feature": "Screenshot-Galerie mit Öffnen, Filtern und Kopieren.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/screenshot/ScreenshotClipboard.java",
+        "src/client/java/dev/koifih/client/screenshot/ScreenshotMetadata.java",
+        "src/client/java/dev/koifih/client/ui/ScreenshotGallery.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.11",
+      "section": 9,
+      "feature": "Optionale Zuordnung zu Server und Outfit.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/cosmetics/outfits/OutfitLibrary.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticSets.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/RandomCosmetics.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/OutfitScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.12",
+      "section": 9,
+      "feature": "Minecraft-Schrift für normalen Spieltext mit passender Symbol-/Emoji-Unterstützung.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/Argentum/cera/src/main/java/dev/rdh/cera/mixin/colors/TextRendererMixin.java",
+        "oneclient-unified/modules/Argentum/cera/src/main/java/dev/rdh/cera/mixin/shaders/TextRendererMixin.java",
+        "oneclient-unified/modules/Argentum/cera/src/main/java/dev/rdh/cera/mixin/TextRendererInvoker.java",
+        "oneclient-unified/modules/Argentum/cera/src/main/java/dev/rdh/cera/mixin/TextRendererMixin.java",
+        "oneclient-unified/modules/Argentum/extras/src/main/java/dev/rdh/argentum/extras/mixin/TextRendererMixin.java",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/impl/ext/TextRendererExtension.java",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/blockentity/baking/TextRendererMixin.java",
+        "oneclient-unified/modules/Argentum/src/main/java/dev/rdh/argentum/mixin/features/font/TextRendererMixin.java"
+      ],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.13",
+      "section": 9,
+      "feature": "Streamer-Modus und NameProtect.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/privacy/PrivacyGate.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/player/NameProtect.java",
+        "src/client/java/dev/koifih/client/premium/StreamerPrivacy.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "9.14",
+      "section": 9,
+      "feature": "Datenschutzoptionen für Online-Status, Screenshots und Discord Presence.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/privacy/PrivacyGate.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/misc/DiscordPresence.java",
+        "src/client/java/dev/koifih/client/module/impl/player/NameProtect.java",
+        "src/client/java/dev/koifih/client/premium/StreamerPrivacy.java",
+        "src/client/java/dev/koifih/client/presence/DiscordPresenceClient.java",
+        "src/client/java/dev/koifih/client/screenshot/ScreenshotClipboard.java",
+        "src/client/java/dev/koifih/client/screenshot/ScreenshotMetadata.java",
+        "src/client/java/dev/koifih/client/ui/ScreenshotGallery.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.1",
+      "section": 10,
+      "feature": "Eigene Wegpunkte mit Namen, Farbe, Symbol und Notiz.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/WaypointCompass.java",
+        "src/client/java/dev/koifih/client/module/impl/render/NoteWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/DeathWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/WaypointNavigation.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.2",
+      "section": 10,
+      "feature": "Todesorte mit Verlauf.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/WaypointCompass.java",
+        "src/client/java/dev/koifih/client/module/impl/render/NoteWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/DeathWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/WaypointNavigation.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.3",
+      "section": 10,
+      "feature": "Trennung nach Server, Account und Dimension.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/WaypointCompass.java",
+        "src/client/java/dev/koifih/client/module/impl/render/NoteWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/DeathWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/WaypointNavigation.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.4",
+      "section": 10,
+      "feature": "Wegpunkt-Kompass mit Entfernung und Höhenunterschied.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/hud/WaypointCompass.java",
+        "src/client/java/dev/koifih/client/module/impl/render/NoteWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/DeathWaypoints.java",
+        "src/client/java/dev/koifih/client/waypoint/WaypointNavigation.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.5",
+      "section": 10,
+      "feature": "Bauvorschau und Materiallisten.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/misc/FriendWorkspace.java",
+        "src/client/java/dev/koifih/client/module/impl/render/BuildPreview.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.6",
+      "section": 10,
+      "feature": "Modulmenü mit Suche, Favoriten und verständlichen Erklärungen.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatSearch.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/java/org/polyfrost/oneconfig/internal/ThemeConfig.java",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/api/ui/v1/internal/OneConfigUISearchBridgeImpl.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/navigation/graph/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/SearchResultsScreen.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/DefaultSearchProvider.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/SearchCorpus.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticSets.java",
+        "src/client/java/dev/koifih/client/module/impl/cosmetics/RandomCosmetics.java",
+        "src/client/java/dev/koifih/client/module/impl/player/ContainerSearch.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/ClickGui.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/CollectionSearch.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/OutfitScreen.java",
+        "src/client/java/dev/koifih/client/ui/Theme.java",
+        "src/client/java/dev/koifih/client/ui/UiScale.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.7",
+      "section": 10,
+      "feature": "Suchsynonyme.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatSearch.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/java/org/polyfrost/oneconfig/internal/ThemeConfig.java",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/api/ui/v1/internal/OneConfigUISearchBridgeImpl.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/navigation/graph/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/SearchResultsScreen.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/DefaultSearchProvider.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/SearchCorpus.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/player/ContainerSearch.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/ClickGui.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/CollectionSearch.java",
+        "src/client/java/dev/koifih/client/ui/Theme.java",
+        "src/client/java/dev/koifih/client/ui/UiScale.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.8",
+      "section": 10,
+      "feature": "Helles/dunkles Design, Akzentfarben und GUI-Skalierung.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/Chatting/src/main/kotlin/org/polyfrost/chatting/chat/ChatSearch.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/java/org/polyfrost/oneconfig/internal/ThemeConfig.java",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/api/ui/v1/internal/OneConfigUISearchBridgeImpl.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/navigation/graph/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/SearchResultsScreen.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/screens/Themes.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/DefaultSearchProvider.kt",
+        "oneclient-unified/modules/OneConfig/modules/internal/src/main/kotlin/org/polyfrost/oneconfig/internal/ui/search/SearchCorpus.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/player/ContainerSearch.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/ClickGui.java",
+        "src/client/java/dev/koifih/client/ui/clickgui/CollectionSearch.java",
+        "src/client/java/dev/koifih/client/ui/Theme.java",
+        "src/client/java/dev/koifih/client/ui/UiScale.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.9",
+      "section": 10,
+      "feature": "Zoom.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyZoom/src/main/java/org/polyfrost/polyzoom/PolyZoom.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/CameraSettings.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.10",
+      "section": 10,
+      "feature": "ViewModel-Einstellungen.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/GlintColorizer/src/main/java/org/polyfrost/glintcolorizer/mixin/compat/LegacyGlintMixin_OverflowAnimations.java",
+        "oneclient-unified/modules/OneConfig/minecraft/src/main/java/org/polyfrost/oneconfig/internal/mixin/compat/toggle/Mixin_Toggle_Viewmodel.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/config/OverflowAnimationsConfig.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/handler/command/OverflowAnimationsCommand.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/handler/networking/OverflowAnimationsNetworking.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/handler/OverflowAnimationsKeybinds.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/handler/rendering/pipeline/OverflowAnimationsPipelines.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/handler/rendering/pipeline/OverflowAnimationsRenderTypes.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/ViewModel.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.11",
+      "section": 10,
+      "feature": "Schlaganimationen und Item-Physik.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/util/enums/SwapSwingAnimationSetting.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/ItemPhysic.java",
+        "src/client/java/dev/koifih/client/module/impl/render/SwingAnimation.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.12",
+      "section": 10,
+      "feature": "Markierung des anvisierten Blocks.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/BlockOverlay.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.13",
+      "section": 10,
+      "feature": "Treffergeräusche und dekorative Partikel.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/entity/MixinEggEntity_SnowballParticles.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/legacy/hud/MixinClientWorld_VoidParticles.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/v1/entity/particles/MixinLivingEntity_Particles.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/v1/entity/projectiles/MixinThrownEgg_SnowballParticles.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/java/org/polyfrost/overflowanimations/mixins/v1/rendering/sky/the_void/MixinClientLevel_VoidParticles.java",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/handler/compatibility/OverflowParticlesCompat.kt",
+        "oneclient-unified/modules/OverflowAnimationsV2/src/main/kotlin/org/polyfrost/overflowanimations/util/enums/BlockHittingParticlesSetting.kt",
+        "oneclient-unified/modules/OverflowParticles/src/main/java/org/polyfrost/overflowparticles/mixin/client/Mixin_CancelBreakingParticles.java"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/combat/HitSound.java",
+        "src/client/java/dev/koifih/client/module/impl/render/Particles.java",
+        "src/client/java/dev/koifih/client/module/impl/render/WorldParticles.java",
+        "src/client/java/dev/koifih/client/rich/RichParticles.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.14",
+      "section": 10,
+      "feature": "Lokale Tageszeit- und Wetterdarstellung.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyTime/src/main/kotlin/org/polyfrost/polytime/client/PolyTimeClient.kt",
+        "oneclient-unified/modules/PolyTime/src/main/kotlin/org/polyfrost/polytime/client/PolyTimeConfig.kt",
+        "oneclient-unified/modules/PolyTime/src/main/kotlin/org/polyfrost/polytime/PolyTimeConstants.kt",
+        "oneclient-unified/modules/PolyTime/src/main/kotlin/org/polyfrost/polytime/PolyTimeEntrypoint.kt",
+        "oneclient-unified/modules/PolyWeather/src/main/kotlin/org/polyfrost/polyweather/client/PolyWeatherClient.kt",
+        "oneclient-unified/modules/PolyWeather/src/main/kotlin/org/polyfrost/polyweather/client/PolyWeatherConfig.kt",
+        "oneclient-unified/modules/PolyWeather/src/main/kotlin/org/polyfrost/polyweather/PolyWeatherConstants.kt",
+        "oneclient-unified/modules/PolyWeather/src/main/kotlin/org/polyfrost/polyweather/PolyWeatherEntrypoint.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/Ambience.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.15",
+      "section": 10,
+      "feature": "Chunk-Animationen bei unterstütztem Renderer.",
+      "inventoryStatus": "new_or_not_yet_located",
+      "targetEvidence": [],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/module/impl/render/ChunkAnimator.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.16",
+      "section": 10,
+      "feature": "Dienststatus, Diagnosevorschau und Berichtsexport.",
+      "inventoryStatus": "existing_foundation_requires_comparison",
+      "targetEvidence": [
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_LivingEntityRenderer_PlayerPreviewNameTag.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/java/org/polyfrost/evergreenhud/mixins/client/Mixin_PlayerPreviewPresent.java",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hooks/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/EvergreenHUD/src/main/kotlin/org/polyfrost/evergreenhud/client/hud/PlayerPreviewHud.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreview.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewOffscreen.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewRenderer.kt",
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/gui/preview/PlayerPreviewSource.kt"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticQuality.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/ClientTools.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/CosmeticStudioScreen.java",
+        "src/client/java/dev/koifih/client/ui/cosmetic/WardrobePreview.java",
+        "src/client/java/dev/koifih/client/ui/ReportScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Initial source index; filename matches are not a behavior or UI verification."
+    },
+    {
+      "id": "10.17",
+      "section": 10,
+      "feature": "Cosmetic-Asset-Prüfung.",
+      "inventoryStatus": "partial_implementation",
+      "targetEvidence": [
+        "docs/titans-port/integration-tests.log"
+      ],
+      "referenceEvidence": [
+        "src/client/java/dev/koifih/client/cosmetic/CosmeticQuality.java",
+        "src/client/java/dev/koifih/client/module/impl/misc/ClientTools.java",
+        "src/client/java/dev/koifih/client/ui/ReportScreen.java"
+      ],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Automated checks validate original catalog, PNGs, OBJ meshes, procedural geometry, animation samples and markup; requested normal asset diagnostics/export UI remains open."
+    },
+    {
+      "id": "10.18",
+      "section": 10,
+      "feature": "FreeLook as an individually configurable comfort feature.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/BehindYouV3/src/main/kotlin/org/polyfrost/behindyou/client/FreeLook.kt",
+        "docs/titans-port/freelook-matrix-build.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Camera-only held-key orbit integrated into existing BehindYou settings and version-specific camera/input hooks. Previous perspective restored; screens/death/world/player changes end orbit. When external FreeLook is present, its controls retain ownership. All seven builds pass; normal gameplay acceptance remains open."
+    },
+    {
+      "id": "10.19",
+      "section": 10,
+      "feature": "Fullbright as an individually configurable comfort feature.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyFullBright/src/main/java/org/polyfrost/fullbright/config/FullBrightConfig.java",
+        "docs/titans-port/fullbright-matrix-build.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing PolyFullBright reused. All seven source builds pass. Modern default is off, Legacy default/persisted settings retained. Normal UI and renderer acceptance remains open."
+    },
+    {
+      "id": "10.20",
+      "section": 10,
+      "feature": "AutoText as an individually configurable comfort feature.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/AutoText/src/main/kotlin/org/polyfrost/autotext/core/MacroExecutor.kt"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Existing AutoText retained with individual master switch/macros/keybinds, screen/connection guards, validated payloads and bounded user-triggered dispatch. Normal UI acceptance remains open."
+    },
+    {
+      "id": "10.21",
+      "section": 10,
+      "feature": "Shulker Preview as an individually configurable comfort feature.",
+      "inventoryStatus": "requires_implementation_review",
+      "targetEvidence": [],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Explicit final comfort paragraph of request.md; not captured by the initial bullet-only source index."
+    },
+    {
+      "id": "10.22",
+      "section": 10,
+      "feature": "Inventory Sort as an individually configurable comfort feature.",
+      "inventoryStatus": "requires_implementation_review",
+      "targetEvidence": [],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Explicit final comfort paragraph of request.md; not captured by the initial bullet-only source index."
+    },
+    {
+      "id": "10.23",
+      "section": 10,
+      "feature": "QuickDeposit as an individually configurable comfort feature.",
+      "inventoryStatus": "requires_implementation_review",
+      "targetEvidence": [],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Explicit final comfort paragraph of request.md; not captured by the initial bullet-only source index."
+    },
+    {
+      "id": "10.24",
+      "section": 10,
+      "feature": "ItemScroller as an individually configurable comfort feature.",
+      "inventoryStatus": "requires_implementation_review",
+      "targetEvidence": [],
+      "referenceEvidence": [],
+      "implemented": false,
+      "buildVerified": [],
+      "uiVerified": [],
+      "notes": "Explicit final comfort paragraph of request.md; not captured by the initial bullet-only source index."
+    },
+    {
+      "id": "10.25",
+      "section": 10,
+      "feature": "ToolGuard as an individually configurable comfort feature.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansComfort.kt",
+        "docs/titans-port/cloth-comfort-matrix-build.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Independent default-off ToolGuard blocks normal local attack/use on a nearly broken held item. No item movement or new packet actions. Existing Minecraft mixin extended; all seven builds pass, gameplay acceptance remains open."
+    },
+    {
+      "id": "10.26",
+      "section": 10,
+      "feature": "AutoRespawn as an individually configurable comfort feature.",
+      "inventoryStatus": "implemented_requires_ui_acceptance",
+      "targetEvidence": [
+        "oneclient-unified/modules/PolyPlus/src/main/kotlin/org/polyfrost/polyplus/client/titans/TitansComfort.kt",
+        "docs/titans-port/cloth-comfort-matrix-build.log"
+      ],
+      "referenceEvidence": [],
+      "implemented": true,
+      "buildVerified": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.8.9",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "uiVerified": [],
+      "notes": "Independent default-off delayed AutoRespawn invokes the normal respawn action once for the same player/death screen. Hardcore remains manual. All seven builds pass; gameplay acceptance remains open."
+    }
+  ],
+  "updated": "2026-11-12T03:28:00.000Z",
+  "statusMeaning": "implemented is a source implementation status; buildVerified and uiVerified are separate. No complete visual/cross-version online acceptance is claimed.",
+  "uiObservations": [
+    {
+      "minecraft": "26.3",
+      "sha256": "8d2d33e147e64f160b5fcca95bf4d0873fa109d17d756ee3c3778ffd12cbc1be",
+      "audioMuted": true,
+      "authenticated": false,
+      "runDirectory": "oneclient-unified/build/runtime-tests/26.3/runs/8d2d33e147e6-1794353337413",
+      "observed": [
+        "Main menu Badlion branding and supplied logo",
+        "Existing wardrobe Titans provider opened normally",
+        "Royal Crown 2 selected and displayed on the avatar",
+        "Golden Beta cape selected and displayed on avatar back",
+        "Cloth simulation toggle changed from off to on"
+      ],
+      "limitations": [
+        "No complete catalog, movement, armor, item or multiplayer acceptance",
+        "UI input stopped when the user pressed Escape",
+        "These observations do not verify the subsequently added Social/ProfileTrash/FreeLook UI"
+      ]
+    },
+    {
+      "minecraft": "1.8.9",
+      "clientVersion": "0.1.7",
+      "sha256": "bf8e9eabd59a6e2bcdfcf46b8195f8fbedb2d5f172794c6e9c201d47fd06e43f",
+      "audioMuted": true,
+      "authenticated": false,
+      "runDirectory": "oneclient-unified/build/runtime-tests/1.8.9/runs/brand-nametag-1794453240793",
+      "observed": [
+        "Cosmetics directly opens the Adin/Titans catalog without the previous collection selector",
+        "Catalog hats and selected headwear render in the existing avatar preview",
+        "High headwear fits completely after the preview headroom correction"
+      ],
+      "limitations": [
+        "No authenticated multiplayer or complete catalog acceptance",
+        "Per-cosmetic size serialization is tested; a size-button click was inconclusive",
+        "This is not a complete port of Adin sprays, premium world effects or photo studio"
+      ]
+    }
+  ]
+}

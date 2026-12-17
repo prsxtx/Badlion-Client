@@ -1,0 +1,71 @@
+{
+  "verifiedAt": "2026-11-13T05:35:10.759694+00:00",
+  "catalog": "https://169.58.79.130/badlion/mods.json",
+  "revision": 9,
+  "clientVersion": "0.1.11",
+  "signatureVerified": true,
+  "catalogSha256": "7172e639300ea2e18b1dd3b3e1e121f2d79dafcf7b6ef75f7d72283772b41323",
+  "bundleCount": 31,
+  "assetCount": 38,
+  "assetUploadAndHttpsHashesVerified": true,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "1ea733f9e711169332ad685c65bc756d548a4c9a3e5841dffc7ac0f67f5cecfe",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "c31241a4ee028eb8c63e0bcf299127b730f215d75a80f54cf2bf074423968aec",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "879d0d1607492b9afcf47c0bafc0c70fd4cfebc375da89764fbd3b8e7c718be4",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "10dca4ac946bf7539778cd2129812ec9416312ec878d280b42d2ca7138daf76a",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "316d83639cd1f12260cc0f0d4a576bca3fdd550578bbacfd70817c75d406ff57",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "1bf7bf53e1c146ffed6b12d08f97a810e5b928735e923493562dee50ccb660d3",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "6f4ededa6c761d07ec42b56af1f417b8bf9070a584ea97d9e4c38acd6f7c96e8",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    }
+  ],
+  "authenticatedMultiplayerVerified": false,
+  "legacyRankTexturesVerified": true,
+  "fixtureRankNametagAndTabObservedOn26.3": true,
+  "mlgApproachRegressionVerified": true,
+  "mlgWorldHudVerifiedOn26.3": true,
+  "mlgPhysicsCollisionTestsPassed": true,
+  "fpsBenchmarkPerformed": false,
+  "serviceVersion": 16,
+  "hatPositionsCapabilityVerified": true
+}

@@ -1,0 +1,10 @@
+{
+  "ranks.mjs": "61812ac2e418c5355ae5d0f7285e87688ca82e76cf7c2c54a8c9235552bfb72a",
+  "discord/bot.py": "1872364e9f80fce0ade509a9d777096aa4b17a973e693332755e36a2eb492ad9",
+  "discord/community_commands.py": "b3452c0af55aceb0be8dc0d14bfb705c751aaf12bd0886beff8839813a917753",
+  "discord/Dockerfile": "4f313d36df325cefd53f33e21189f3a945349e7a1bc485830546e2ebc67c3346",
+  "discord/premium_commands.py": "d0e093fb03551a35ceadee653047ed699b8d5363a3f14deb13e7b5d2ccbdd18f",
+  "discord/rank_command.py": "1359f01db9b5ce7428ab560fe207648e62ecd448962b3085d09b9bcf7a1ed5de",
+  "discord/rank_service.py": "00ea8d02e8fd1d6c238bb536f6da9e1e20d26500415313d19f74051ea2e33408",
+  "discord/requirements.txt": "a255f20c65a966acb3d95fbc978175624aee9c618f218fcc27cfea00649373a8"
+}

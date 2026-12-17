@@ -1,0 +1,54 @@
+{
+  "verifiedAt": "2026-11-12T03:36:53.474058+00:00",
+  "catalog": "https://169.58.79.130/badlion/mods.json",
+  "revision": 5,
+  "clientVersion": "0.1.7",
+  "signatureVerified": true,
+  "catalogSha256": "e448c600bfc054fff5751757f92e14083620db9b91bf27c8bbb9c404311bb085",
+  "bundleCount": 31,
+  "assetCount": 38,
+  "assetUploadAndHttpsHashesVerified": true,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "0224d8c41b8fee80cc4affcfc66df88b8451d79d56258b725a10c5055f290337",
+      "mutedRuntimeProbePassed": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "ed7473d7856f73e3b0b2d35690ff6783e5798f73cd98d7640f8a4321c158b2f6",
+      "mutedRuntimeProbePassed": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "e497a48aaf7bbee392739ab9b484b1071d1ff24889d028646a115f8708428c59",
+      "mutedRuntimeProbePassed": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "bf8e9eabd59a6e2bcdfcf46b8195f8fbedb2d5f172794c6e9c201d47fd06e43f",
+      "mutedRuntimeProbePassed": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "2de00f75153fa99499782cd07bfe3c963f6f295aa84260d4900acf88693ac419",
+      "mutedRuntimeProbePassed": true
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "e835ceff82165484b673ddb2bbfbc7c08dbd73c22a0d5214f094997fc65508f0",
+      "mutedRuntimeProbePassed": true
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "a32f19f1f5498be5283f560b5d3b3041d43ba8228b8534f213d5692822f16f20",
+      "mutedRuntimeProbePassed": true
+    }
+  ],
+  "authenticatedMultiplayerVerified": false,
+  "remainingAdinParity": [
+    "sprays",
+    "additional premium world effects",
+    "complete photo studio"
+  ]
+}

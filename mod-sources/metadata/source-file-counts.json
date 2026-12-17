@@ -1,0 +1,1036 @@
+[
+  {
+    "name": "DamageTint",
+    "category": "mods",
+    "tracked_files": 40,
+    "code_files": 21,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\DamageTint"
+  },
+  {
+    "name": "Hytils-Reborn",
+    "category": "mods",
+    "tracked_files": 171,
+    "code_files": 152,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\Hytils-Reborn"
+  },
+  {
+    "name": "REDACTION",
+    "category": "mods",
+    "tracked_files": 56,
+    "code_files": 33,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\REDACTION"
+  },
+  {
+    "name": "BehindYouV3",
+    "category": "mods",
+    "tracked_files": 43,
+    "code_files": 19,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\BehindYouV3"
+  },
+  {
+    "name": "CrashPatch",
+    "category": "mods",
+    "tracked_files": 86,
+    "code_files": 54,
+    "license_files": [
+      "LICENSE",
+      "src/main/resources/LICENSE-BETTERCRASHES",
+      "src/main/resources/LICENSE-NEC",
+      "src/main/resources/LICENSE-VANILLAFIX"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\CrashPatch"
+  },
+  {
+    "name": "VanillaHUD",
+    "category": "mods",
+    "tracked_files": 100,
+    "code_files": 75,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\VanillaHUD"
+  },
+  {
+    "name": "GlintColorizer",
+    "category": "mods",
+    "tracked_files": 35,
+    "code_files": 19,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\GlintColorizer"
+  },
+  {
+    "name": "Chatting",
+    "category": "mods",
+    "tracked_files": 96,
+    "code_files": 61,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\Chatting"
+  },
+  {
+    "name": "PolyTime",
+    "category": "mods",
+    "tracked_files": 40,
+    "code_files": 17,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyTime"
+  },
+  {
+    "name": "PolySprint",
+    "category": "mods",
+    "tracked_files": 51,
+    "code_files": 25,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolySprint"
+  },
+  {
+    "name": "PolyBlur",
+    "category": "mods",
+    "tracked_files": 108,
+    "code_files": 56,
+    "license_files": [
+      "LICENSE",
+      "src/main/resources/license/LICENSE-MonkeyBlur"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyBlur"
+  },
+  {
+    "name": "PolyWeather",
+    "category": "mods",
+    "tracked_files": 42,
+    "code_files": 23,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyWeather"
+  },
+  {
+    "name": "PolyPatcher",
+    "category": "mods",
+    "tracked_files": 482,
+    "code_files": 460,
+    "license_files": [
+      "LICENSE.md",
+      "src/main/resources/LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyPatcher"
+  },
+  {
+    "name": "Spice",
+    "category": "mods",
+    "tracked_files": 101,
+    "code_files": 82,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\Spice"
+  },
+  {
+    "name": "OverflowAnimationsV2",
+    "category": "mods",
+    "tracked_files": 506,
+    "code_files": 385,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\OverflowAnimationsV2"
+  },
+  {
+    "name": "PolyNametag",
+    "category": "mods",
+    "tracked_files": 47,
+    "code_files": 25,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyNametag"
+  },
+  {
+    "name": "EvergreenHUD",
+    "category": "mods",
+    "tracked_files": 145,
+    "code_files": 118,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\EvergreenHUD"
+  },
+  {
+    "name": "PolyHitbox",
+    "category": "mods",
+    "tracked_files": 54,
+    "code_files": 32,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyHitbox"
+  },
+  {
+    "name": "BlockOverlay",
+    "category": "mods",
+    "tracked_files": 20,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\BlockOverlay"
+  },
+  {
+    "name": "PolyCrosshair",
+    "category": "mods",
+    "tracked_files": 47,
+    "code_files": 25,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyCrosshair"
+  },
+  {
+    "name": "Legacy-Crafty-Crashes",
+    "category": "mods",
+    "tracked_files": 28,
+    "code_files": 17,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\Legacy-Crafty-Crashes"
+  },
+  {
+    "name": "OverflowParticles",
+    "category": "mods",
+    "tracked_files": 74,
+    "code_files": 52,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\OverflowParticles"
+  },
+  {
+    "name": "ColoredBedsDataModV1",
+    "category": "mods",
+    "tracked_files": 19,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE-TEMPLATE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\ColoredBedsDataModV1"
+  },
+  {
+    "name": "ColorSaturation",
+    "category": "mods",
+    "tracked_files": 47,
+    "code_files": 15,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\ColorSaturation"
+  },
+  {
+    "name": "OverlayTweaks",
+    "category": "mods",
+    "tracked_files": 21,
+    "code_files": 9,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\OverlayTweaks"
+  },
+  {
+    "name": "ScrollTweaks",
+    "category": "mods",
+    "tracked_files": 19,
+    "code_files": 6,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\ScrollTweaks"
+  },
+  {
+    "name": "ShakeTweaks",
+    "category": "mods",
+    "tracked_files": 18,
+    "code_files": 6,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\ShakeTweaks"
+  },
+  {
+    "name": "DroppedItemTweaks",
+    "category": "mods",
+    "tracked_files": 19,
+    "code_files": 6,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\DroppedItemTweaks"
+  },
+  {
+    "name": "MountOpacity",
+    "category": "mods",
+    "tracked_files": 22,
+    "code_files": 9,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\MountOpacity"
+  },
+  {
+    "name": "NumericalEnchantments",
+    "category": "mods",
+    "tracked_files": 20,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\NumericalEnchantments"
+  },
+  {
+    "name": "RenderTweaks",
+    "category": "mods",
+    "tracked_files": 20,
+    "code_files": 7,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\RenderTweaks"
+  },
+  {
+    "name": "ConfirmDisconnect",
+    "category": "mods",
+    "tracked_files": 22,
+    "code_files": 7,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\ConfirmDisconnect"
+  },
+  {
+    "name": "BetterScreens",
+    "category": "mods",
+    "tracked_files": 29,
+    "code_files": 16,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\BetterScreens"
+  },
+  {
+    "name": "FPSLimiter",
+    "category": "mods",
+    "tracked_files": 20,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\FPSLimiter"
+  },
+  {
+    "name": "LegacyTweaks",
+    "category": "mods",
+    "tracked_files": 25,
+    "code_files": 14,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\LegacyTweaks"
+  },
+  {
+    "name": "PolyFullBright",
+    "category": "mods",
+    "tracked_files": 25,
+    "code_files": 9,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyFullBright"
+  },
+  {
+    "name": "SoundTweaks",
+    "category": "mods",
+    "tracked_files": 29,
+    "code_files": 11,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\SoundTweaks"
+  },
+  {
+    "name": "PolyPlus",
+    "category": "mods",
+    "tracked_files": 598,
+    "code_files": 445,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyPlus"
+  },
+  {
+    "name": "WindowedFullscreen",
+    "category": "mods",
+    "tracked_files": 19,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\WindowedFullscreen"
+  },
+  {
+    "name": "ChatTweaks",
+    "category": "mods",
+    "tracked_files": 63,
+    "code_files": 40,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\ChatTweaks"
+  },
+  {
+    "name": "PackManager",
+    "category": "mods",
+    "tracked_files": 1,
+    "code_files": 0,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PackManager"
+  },
+  {
+    "name": "SmartSearch",
+    "category": "mods",
+    "tracked_files": 47,
+    "code_files": 32,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\SmartSearch"
+  },
+  {
+    "name": "PolyDebug",
+    "category": "mods",
+    "tracked_files": 66,
+    "code_files": 59,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyDebug"
+  },
+  {
+    "name": "PolyZoom",
+    "category": "mods",
+    "tracked_files": 20,
+    "code_files": 9,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyZoom"
+  },
+  {
+    "name": "LegacySkinLayers",
+    "category": "mods",
+    "tracked_files": 48,
+    "code_files": 34,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\LegacySkinLayers"
+  },
+  {
+    "name": "PolyReflex",
+    "category": "mods",
+    "tracked_files": 17,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\PolyReflex"
+  },
+  {
+    "name": "LegacyWaveyCapes",
+    "category": "mods",
+    "tracked_files": 38,
+    "code_files": 24,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\LegacyWaveyCapes"
+  },
+  {
+    "name": "Legacy-Starlight",
+    "category": "mods",
+    "tracked_files": 33,
+    "code_files": 22,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\Legacy-Starlight"
+  },
+  {
+    "name": "Polydium",
+    "category": "mods",
+    "tracked_files": 369,
+    "code_files": 350,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\Polydium"
+  },
+  {
+    "name": "AutoText",
+    "category": "mods",
+    "tracked_files": 42,
+    "code_files": 25,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\AutoText"
+  },
+  {
+    "name": "OneClient",
+    "category": "mods",
+    "tracked_files": 39,
+    "code_files": 12,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\OneClient"
+  },
+  {
+    "name": "ForgeCompat",
+    "category": "mods",
+    "tracked_files": 95,
+    "code_files": 84,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\ForgeCompat"
+  },
+  {
+    "name": "flashback-legacy",
+    "category": "mods",
+    "tracked_files": 219,
+    "code_files": 210,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\mods\\flashback-legacy"
+  },
+  {
+    "name": "OneConfigLoader",
+    "category": "libraries",
+    "tracked_files": 81,
+    "code_files": 60,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\OneConfigLoader"
+  },
+  {
+    "name": "PolyIO",
+    "category": "libraries",
+    "tracked_files": 26,
+    "code_files": 18,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\PolyIO"
+  },
+  {
+    "name": "JTokens",
+    "category": "libraries",
+    "tracked_files": 44,
+    "code_files": 32,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\JTokens"
+  },
+  {
+    "name": "UniversalCraft",
+    "category": "libraries",
+    "tracked_files": 114,
+    "code_files": 71,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\UniversalCraft"
+  },
+  {
+    "name": "lwjgl3-repacked",
+    "category": "libraries",
+    "tracked_files": 9,
+    "code_files": 2,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\lwjgl3-repacked"
+  },
+  {
+    "name": "isolated-lwjgl3-loader",
+    "category": "libraries",
+    "tracked_files": 20,
+    "code_files": 12,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\isolated-lwjgl3-loader"
+  },
+  {
+    "name": "ursa-minor",
+    "category": "libraries",
+    "tracked_files": 34,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\ursa-minor"
+  },
+  {
+    "name": "OneConfig",
+    "category": "libraries",
+    "tracked_files": 1222,
+    "code_files": 895,
+    "license_files": [
+      "LICENSE",
+      "modules/compose-bundle/LICENSE",
+      "modules/ui/src/main/resources/assets/oneconfig/fonts/unifont/LICENSE.txt"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\OneConfig"
+  },
+  {
+    "name": "pylon",
+    "category": "libraries",
+    "tracked_files": 107,
+    "code_files": 89,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\pylon"
+  },
+  {
+    "name": "plusrenderer",
+    "category": "libraries",
+    "tracked_files": 53,
+    "code_files": 23,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\plusrenderer"
+  },
+  {
+    "name": "Server-API",
+    "category": "libraries",
+    "tracked_files": 44,
+    "code_files": 33,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\Server-API"
+  },
+  {
+    "name": "SkyblockAPI",
+    "category": "libraries",
+    "tracked_files": 539,
+    "code_files": 502,
+    "license_files": [
+      "LICENSE.txt"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\SkyblockAPI"
+  },
+  {
+    "name": "PolyMixin",
+    "category": "libraries",
+    "tracked_files": 538,
+    "code_files": 432,
+    "license_files": [
+      "LICENSE.txt"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\PolyMixin"
+  },
+  {
+    "name": "Snapper",
+    "category": "maintained_forks",
+    "tracked_files": 76,
+    "code_files": 46,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\Snapper"
+  },
+  {
+    "name": "quick-pack",
+    "category": "maintained_forks",
+    "tracked_files": 56,
+    "code_files": 26,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\quick-pack"
+  },
+  {
+    "name": "sodium",
+    "category": "maintained_forks",
+    "tracked_files": 769,
+    "code_files": 666,
+    "license_files": [
+      "LICENSE.md",
+      "thirdparty/NOTICE.txt",
+      "thirdparty/licenses/LICENSE-APACHE-2.0.txt",
+      "thirdparty/licenses/LICENSE-MIT.txt",
+      "thirdparty/licenses/LICENSE-MPL2.txt"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\sodium"
+  },
+  {
+    "name": "skiko",
+    "category": "libraries",
+    "tracked_files": 980,
+    "code_files": 618,
+    "license_files": [
+      "LICENSE",
+      "NOTICE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\skiko"
+  },
+  {
+    "name": "Tooltip-Scroll-Fabric",
+    "category": "maintained_forks",
+    "tracked_files": 33,
+    "code_files": 11,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\Tooltip-Scroll-Fabric"
+  },
+  {
+    "name": "View-Model",
+    "category": "maintained_forks",
+    "tracked_files": 30,
+    "code_files": 5,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\View-Model"
+  },
+  {
+    "name": "betterhurtcam",
+    "category": "maintained_forks",
+    "tracked_files": 23,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\betterhurtcam"
+  },
+  {
+    "name": "Dynamic-FPS",
+    "category": "maintained_forks",
+    "tracked_files": 132,
+    "code_files": 46,
+    "license_files": [
+      "LICENSE",
+      "src/main/resources/assets/dynamic_fps/textures/battery/license.txt"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\Dynamic-FPS"
+  },
+  {
+    "name": "Blur",
+    "category": "maintained_forks",
+    "tracked_files": 27,
+    "code_files": 10,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\Blur"
+  },
+  {
+    "name": "Sarcio",
+    "category": "maintained_forks",
+    "tracked_files": 212,
+    "code_files": 184,
+    "license_files": [
+      "COPYING"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\Sarcio"
+  },
+  {
+    "name": "Argentum",
+    "category": "maintained_forks",
+    "tracked_files": 578,
+    "code_files": 412,
+    "license_files": [
+      "cera/src/main/resources/resourcepacks/default/NOTICE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\Argentum"
+  },
+  {
+    "name": "packed_packs",
+    "category": "maintained_forks",
+    "tracked_files": 72,
+    "code_files": 18,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\packed_packs"
+  },
+  {
+    "name": "Tabulous",
+    "category": "archived_mods",
+    "tracked_files": 22,
+    "code_files": 10,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\Tabulous"
+  },
+  {
+    "name": "spark",
+    "category": "maintained_forks",
+    "tracked_files": 389,
+    "code_files": 329,
+    "license_files": [
+      "LICENSE.txt",
+      "spark-api/LICENSE.txt"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\maintained_forks\\spark"
+  },
+  {
+    "name": "CrosshairV2",
+    "category": "archived_mods",
+    "tracked_files": 38,
+    "code_files": 13,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\CrosshairV2"
+  },
+  {
+    "name": "Canelex-KeyStrokes-Revamp",
+    "category": "archived_mods",
+    "tracked_files": 21,
+    "code_files": 10,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\Canelex-KeyStrokes-Revamp"
+  },
+  {
+    "name": "OverflowAnimations",
+    "category": "archived_mods",
+    "tracked_files": 40,
+    "code_files": 22,
+    "license_files": [
+      "COPYING",
+      "COPYING.LESSER"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\OverflowAnimations"
+  },
+  {
+    "name": "Easeify",
+    "category": "archived_mods",
+    "tracked_files": 43,
+    "code_files": 23,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\Easeify"
+  },
+  {
+    "name": "ColoredBedsDataMod",
+    "category": "archived_mods",
+    "tracked_files": 13,
+    "code_files": 5,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\ColoredBedsDataMod"
+  },
+  {
+    "name": "Keystrokes-Reborn",
+    "category": "archived_mods",
+    "tracked_files": 29,
+    "code_files": 16,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\Keystrokes-Reborn"
+  },
+  {
+    "name": "PolyZoomOld",
+    "category": "archived_mods",
+    "tracked_files": 23,
+    "code_files": 9,
+    "license_files": [
+      "LICENSE",
+      "LICENSE-TEMPLATE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\PolyZoomOld"
+  },
+  {
+    "name": "PolyPack",
+    "category": "archived_mods",
+    "tracked_files": 19,
+    "code_files": 7,
+    "license_files": [
+      "LICENSE-TEMPLATE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\PolyPack"
+  },
+  {
+    "name": "FOVTweaks",
+    "category": "archived_mods",
+    "tracked_files": 19,
+    "code_files": 7,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\FOVTweaks"
+  },
+  {
+    "name": "VintageFix",
+    "category": "archived_mods",
+    "tracked_files": 188,
+    "code_files": 168,
+    "license_files": [
+      "LICENSE",
+      "LICENSE.ferritecore"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_mods\\VintageFix"
+  },
+  {
+    "name": "Crashylizer",
+    "category": "archived_libraries",
+    "tracked_files": 23,
+    "code_files": 16,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_libraries\\Crashylizer"
+  },
+  {
+    "name": "OneConfig-Bootstrap",
+    "category": "archived_libraries",
+    "tracked_files": 12,
+    "code_files": 3,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_libraries\\OneConfig-Bootstrap"
+  },
+  {
+    "name": "OneConfigWrapper",
+    "category": "archived_libraries",
+    "tracked_files": 12,
+    "code_files": 2,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_libraries\\OneConfigWrapper"
+  },
+  {
+    "name": "interlaced",
+    "category": "archived_libraries",
+    "tracked_files": 85,
+    "code_files": 78,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_libraries\\interlaced"
+  },
+  {
+    "name": "keventbus-forge",
+    "category": "archived_libraries",
+    "tracked_files": 28,
+    "code_files": 17,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_libraries\\keventbus-forge"
+  },
+  {
+    "name": "Elementa",
+    "category": "archived_libraries",
+    "tracked_files": 288,
+    "code_files": 225,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_libraries\\Elementa"
+  },
+  {
+    "name": "polyfrost-gradle-toolkit",
+    "category": "build_tools",
+    "tracked_files": 36,
+    "code_files": 26,
+    "license_files": [
+      "LICENSE.md"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\build_tools\\polyfrost-gradle-toolkit"
+  },
+  {
+    "name": "OmniCore",
+    "category": "archived_libraries",
+    "tracked_files": 464,
+    "code_files": 419,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\archived_libraries\\OmniCore"
+  },
+  {
+    "name": "blossom",
+    "category": "build_tools",
+    "tracked_files": 19,
+    "code_files": 6,
+    "license_files": [
+      "license.txt",
+      "license_header.txt"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\build_tools\\blossom"
+  },
+  {
+    "name": "PolySigner",
+    "category": "build_tools",
+    "tracked_files": 10,
+    "code_files": 3,
+    "license_files": [],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\build_tools\\PolySigner"
+  },
+  {
+    "name": "OneConfigExampleMod",
+    "category": "examples",
+    "tracked_files": 22,
+    "code_files": 8,
+    "license_files": [
+      "LICENSE-TEMPLATE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\examples\\OneConfigExampleMod"
+  },
+  {
+    "name": "architectury-loom",
+    "category": "build_tools",
+    "tracked_files": 837,
+    "code_files": 464,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\build_tools\\architectury-loom"
+  },
+  {
+    "name": "ExamplePolyUIMod",
+    "category": "examples",
+    "tracked_files": 20,
+    "code_files": 9,
+    "license_files": [
+      "LICENSE-TEMPLATE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\examples\\ExamplePolyUIMod"
+  },
+  {
+    "name": "polyui-jvm",
+    "category": "libraries",
+    "tracked_files": 151,
+    "code_files": 86,
+    "license_files": [
+      "LICENSE"
+    ],
+    "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\mod-sources\\libraries\\polyui-jvm"
+  }
+]

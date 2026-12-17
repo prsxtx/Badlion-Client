@@ -1,0 +1,2230 @@
+{
+  "format": 1,
+  "designs": [
+    {
+      "id": "headwear_1",
+      "label": "Moonlit Tiara 1",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tiara.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/1/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_2",
+      "label": "Royal Crown 2",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_crown.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/2/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_3",
+      "label": "Winter Santa 3",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_santa.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/3/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_4",
+      "label": "Woodland Antlers 4",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_reindeer.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/4/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_5",
+      "label": "Snowbeard 5",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_santabeard.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/5/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_6",
+      "label": "Reindeernose 6",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_reindeernose.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/6/0.png",
+        "adin:textures/wardrobe/hats/6/1.png",
+        "adin:textures/wardrobe/hats/6/2.png",
+        "adin:textures/wardrobe/hats/6/3.png",
+        "adin:textures/wardrobe/hats/6/4.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_7",
+      "label": "Retro Night 7",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_2019_shades.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/7/0.png",
+        "adin:textures/wardrobe/hats/7/1.png",
+        "adin:textures/wardrobe/hats/7/2.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_8",
+      "label": "Retro Night 8",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_2019_shades.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/8/0.png",
+        "adin:textures/wardrobe/hats/8/1.png",
+        "adin:textures/wardrobe/hats/8/2.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_9",
+      "label": "Gentleman 9",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/9/0.png",
+        "adin:textures/wardrobe/hats/9/1.png",
+        "adin:textures/wardrobe/hats/9/2.png",
+        "adin:textures/wardrobe/hats/9/3.png",
+        "adin:textures/wardrobe/hats/9/4.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_10",
+      "label": "Cowboy 10",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_cowboy.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/10/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_11",
+      "label": "Celestial Halo 11",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_halo.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/11/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_12",
+      "label": "Tophat Tall 12",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat_tall.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/12/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_13",
+      "label": "Royal Crown 13",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_crown.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/13/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_14",
+      "label": "Moonlit Tiara 14",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tiara.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/14/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_15",
+      "label": "Petal Crown 15",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_flowers.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/15/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_16",
+      "label": "Street Cap 16",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_cap.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/16/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_17",
+      "label": "Stargazer 17",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_magic.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/17/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_18",
+      "label": "Artist 18",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_baret.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/18/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_19",
+      "label": "Night Shades 19",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_shades.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/19/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_20",
+      "label": "Clear Vision 20",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_glasses.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/20/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_21",
+      "label": "Gentleman 21",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/21/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_22",
+      "label": "Clear Vision 22",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_glasses.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/22/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_23",
+      "label": "Clear Vision 23",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_glasses.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/23/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_24",
+      "label": "Lucky Pot 24",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_goldpot.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/24/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_25",
+      "label": "Gentleman 25",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/25/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_26",
+      "label": "Shadow Bandana 26",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/26/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_27",
+      "label": "Shadow Bandana 27",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/27/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_28",
+      "label": "Shadow Bandana 28",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/28/0.png",
+        "adin:textures/wardrobe/hats/28/1.png",
+        "adin:textures/wardrobe/hats/28/2.png",
+        "adin:textures/wardrobe/hats/28/3.png",
+        "adin:textures/wardrobe/hats/28/4.png",
+        "adin:textures/wardrobe/hats/28/5.png",
+        "adin:textures/wardrobe/hats/28/6.png",
+        "adin:textures/wardrobe/hats/28/7.png",
+        "adin:textures/wardrobe/hats/28/8.png",
+        "adin:textures/wardrobe/hats/28/9.png",
+        "adin:textures/wardrobe/hats/28/10.png",
+        "adin:textures/wardrobe/hats/28/11.png",
+        "adin:textures/wardrobe/hats/28/12.png",
+        "adin:textures/wardrobe/hats/28/13.png",
+        "adin:textures/wardrobe/hats/28/14.png",
+        "adin:textures/wardrobe/hats/28/15.png",
+        "adin:textures/wardrobe/hats/28/16.png",
+        "adin:textures/wardrobe/hats/28/17.png",
+        "adin:textures/wardrobe/hats/28/18.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_29",
+      "label": "Shadow Bandana 29",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/29/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_30",
+      "label": "Shadow Bandana 30",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/30/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_31",
+      "label": "Shadow Bandana 31",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/31/0.png",
+        "adin:textures/wardrobe/hats/31/1.png",
+        "adin:textures/wardrobe/hats/31/2.png",
+        "adin:textures/wardrobe/hats/31/3.png",
+        "adin:textures/wardrobe/hats/31/4.png",
+        "adin:textures/wardrobe/hats/31/5.png",
+        "adin:textures/wardrobe/hats/31/6.png",
+        "adin:textures/wardrobe/hats/31/7.png",
+        "adin:textures/wardrobe/hats/31/8.png",
+        "adin:textures/wardrobe/hats/31/9.png",
+        "adin:textures/wardrobe/hats/31/10.png",
+        "adin:textures/wardrobe/hats/31/11.png",
+        "adin:textures/wardrobe/hats/31/12.png",
+        "adin:textures/wardrobe/hats/31/13.png",
+        "adin:textures/wardrobe/hats/31/14.png",
+        "adin:textures/wardrobe/hats/31/15.png",
+        "adin:textures/wardrobe/hats/31/16.png",
+        "adin:textures/wardrobe/hats/31/17.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_32",
+      "label": "Shadow Bandana 32",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/32/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_33",
+      "label": "Shadow Bandana 33",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/33/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_34",
+      "label": "Moon Bunny 34",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bunnyears.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/34/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_35",
+      "label": "Street Cap 35",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_cap.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/35/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_36",
+      "label": "B2L2 36",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_b2l2.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/36/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_37",
+      "label": "Ocean Sailor 37",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_sailor.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/37/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_38",
+      "label": "Sky Captain 38",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_captain.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/38/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_39",
+      "label": "Sky Captain 39",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_captain.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/39/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_40",
+      "label": "Ember Horns 40",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_devilhorns.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/40/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_41",
+      "label": "Clear Vision 41",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_glasses.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/41/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_42",
+      "label": "Night Shades 42",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_shades.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/42/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_43",
+      "label": "Tophat Tall 43",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat_tall.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/43/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_44",
+      "label": "Shadow Bandana 44",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/44/0.png",
+        "adin:textures/wardrobe/hats/44/1.png",
+        "adin:textures/wardrobe/hats/44/2.png",
+        "adin:textures/wardrobe/hats/44/3.png",
+        "adin:textures/wardrobe/hats/44/4.png",
+        "adin:textures/wardrobe/hats/44/5.png",
+        "adin:textures/wardrobe/hats/44/6.png",
+        "adin:textures/wardrobe/hats/44/7.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_45",
+      "label": "Tophat Tall 45",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat_tall.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/45/0.png",
+        "adin:textures/wardrobe/hats/45/1.png",
+        "adin:textures/wardrobe/hats/45/2.png",
+        "adin:textures/wardrobe/hats/45/3.png",
+        "adin:textures/wardrobe/hats/45/4.png",
+        "adin:textures/wardrobe/hats/45/5.png",
+        "adin:textures/wardrobe/hats/45/6.png",
+        "adin:textures/wardrobe/hats/45/7.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_46",
+      "label": "Hibiscus Bloom 46",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_flowersnew.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/46/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_47",
+      "label": "Shadow Bandana 47",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/47/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_48",
+      "label": "Shadow Bandana 48",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/48/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_49",
+      "label": "Shadow Bandana 49",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/49/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_50",
+      "label": "Shadow Bandana 50",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/50/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_51",
+      "label": "Andean Llama 51",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_llama.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/51/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_52",
+      "label": "Gentleman 52",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/52/0.png",
+        "adin:textures/wardrobe/hats/52/1.png",
+        "adin:textures/wardrobe/hats/52/2.png",
+        "adin:textures/wardrobe/hats/52/3.png",
+        "adin:textures/wardrobe/hats/52/4.png",
+        "adin:textures/wardrobe/hats/52/5.png",
+        "adin:textures/wardrobe/hats/52/6.png",
+        "adin:textures/wardrobe/hats/52/7.png",
+        "adin:textures/wardrobe/hats/52/8.png",
+        "adin:textures/wardrobe/hats/52/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_53",
+      "label": "Shadow Bandana 53",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/53/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_54",
+      "label": "Creeper 54",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_creeper.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/54/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_55",
+      "label": "Harvest Cheers 55",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_beerstein.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/55/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_56",
+      "label": "Alpine 56",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_oktoberfest.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/56/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_57",
+      "label": "Alpine 57",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_oktoberfest.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/57/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_58",
+      "label": "Alpine 58",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_oktoberfest.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/58/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_59",
+      "label": "Shadow Bandana 59",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/59/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_60",
+      "label": "Shadow Bandana 60",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/60/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_61",
+      "label": "Shadow Bandana 61",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/61/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_62",
+      "label": "Shadow Bandana 62",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/62/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_63",
+      "label": "Shadow Bandana 63",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/63/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_64",
+      "label": "Moon Bunny 64",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bunnyears.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/64/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_65",
+      "label": "Phantom Blade 65",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_knife.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/65/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_66",
+      "label": "Shadow Bandana 66",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/66/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_67",
+      "label": "Shadow Bandana 67",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/67/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_68",
+      "label": "Stargazer 68",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_magic.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/68/0.png",
+        "adin:textures/wardrobe/hats/68/1.png",
+        "adin:textures/wardrobe/hats/68/2.png",
+        "adin:textures/wardrobe/hats/68/3.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_69",
+      "label": "Shadow Bandana 69",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/69/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_70",
+      "label": "Shadow Bandana 70",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/70/0.png",
+        "adin:textures/wardrobe/hats/70/1.png",
+        "adin:textures/wardrobe/hats/70/2.png",
+        "adin:textures/wardrobe/hats/70/3.png",
+        "adin:textures/wardrobe/hats/70/4.png",
+        "adin:textures/wardrobe/hats/70/5.png",
+        "adin:textures/wardrobe/hats/70/6.png",
+        "adin:textures/wardrobe/hats/70/7.png",
+        "adin:textures/wardrobe/hats/70/8.png",
+        "adin:textures/wardrobe/hats/70/9.png",
+        "adin:textures/wardrobe/hats/70/10.png",
+        "adin:textures/wardrobe/hats/70/11.png",
+        "adin:textures/wardrobe/hats/70/12.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_71",
+      "label": "Bamboo Panda 71",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_panda.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/71/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_72",
+      "label": "Honeybee 72",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bee.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/72/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_73",
+      "label": "Ember Fox 73",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_fox.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/73/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_74",
+      "label": "Autumn Gobbler 74",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_turkey.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/74/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_75",
+      "label": "Shadow Bandana 75",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/75/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_76",
+      "label": "Gentleman 76",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/76/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_77",
+      "label": "Forest Elf 77",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_elf.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/77/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_78",
+      "label": "Sylvan Ears 78",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_elfears.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/78/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_79",
+      "label": "Santav2 79",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_santav2.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/79/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_80",
+      "label": "Ember Fox 80",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_fox.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/80/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_81",
+      "label": "Lei 81",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_lei.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/81/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_82",
+      "label": "Shadow Bandana 82",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/82/0.png",
+        "adin:textures/wardrobe/hats/82/1.png",
+        "adin:textures/wardrobe/hats/82/2.png",
+        "adin:textures/wardrobe/hats/82/3.png",
+        "adin:textures/wardrobe/hats/82/4.png",
+        "adin:textures/wardrobe/hats/82/5.png",
+        "adin:textures/wardrobe/hats/82/6.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_83",
+      "label": "Shadow Bandana 83",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/83/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_84",
+      "label": "2020 Shades 84",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_2020_shades.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/84/0.png",
+        "adin:textures/wardrobe/hats/84/1.png",
+        "adin:textures/wardrobe/hats/84/2.png",
+        "adin:textures/wardrobe/hats/84/3.png",
+        "adin:textures/wardrobe/hats/84/4.png",
+        "adin:textures/wardrobe/hats/84/5.png",
+        "adin:textures/wardrobe/hats/84/6.png",
+        "adin:textures/wardrobe/hats/84/7.png",
+        "adin:textures/wardrobe/hats/84/8.png",
+        "adin:textures/wardrobe/hats/84/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_85",
+      "label": "Celebration 85",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_party.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/85/0.png",
+        "adin:textures/wardrobe/hats/85/1.png",
+        "adin:textures/wardrobe/hats/85/2.png",
+        "adin:textures/wardrobe/hats/85/3.png",
+        "adin:textures/wardrobe/hats/85/4.png",
+        "adin:textures/wardrobe/hats/85/5.png",
+        "adin:textures/wardrobe/hats/85/6.png",
+        "adin:textures/wardrobe/hats/85/7.png",
+        "adin:textures/wardrobe/hats/85/8.png",
+        "adin:textures/wardrobe/hats/85/9.png",
+        "adin:textures/wardrobe/hats/85/10.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_86",
+      "label": "Gentleman 86",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/86/0.png",
+        "adin:textures/wardrobe/hats/86/1.png",
+        "adin:textures/wardrobe/hats/86/2.png",
+        "adin:textures/wardrobe/hats/86/3.png",
+        "adin:textures/wardrobe/hats/86/4.png",
+        "adin:textures/wardrobe/hats/86/5.png",
+        "adin:textures/wardrobe/hats/86/6.png",
+        "adin:textures/wardrobe/hats/86/7.png",
+        "adin:textures/wardrobe/hats/86/8.png",
+        "adin:textures/wardrobe/hats/86/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_87",
+      "label": "Shadow Bandana 87",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/87/0.png",
+        "adin:textures/wardrobe/hats/87/1.png",
+        "adin:textures/wardrobe/hats/87/2.png",
+        "adin:textures/wardrobe/hats/87/3.png",
+        "adin:textures/wardrobe/hats/87/4.png",
+        "adin:textures/wardrobe/hats/87/5.png",
+        "adin:textures/wardrobe/hats/87/6.png",
+        "adin:textures/wardrobe/hats/87/7.png",
+        "adin:textures/wardrobe/hats/87/8.png",
+        "adin:textures/wardrobe/hats/87/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_88",
+      "label": "2020 Shades 88",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_2020_shades.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/88/0.png",
+        "adin:textures/wardrobe/hats/88/1.png",
+        "adin:textures/wardrobe/hats/88/2.png",
+        "adin:textures/wardrobe/hats/88/3.png",
+        "adin:textures/wardrobe/hats/88/4.png",
+        "adin:textures/wardrobe/hats/88/5.png",
+        "adin:textures/wardrobe/hats/88/6.png",
+        "adin:textures/wardrobe/hats/88/7.png",
+        "adin:textures/wardrobe/hats/88/8.png",
+        "adin:textures/wardrobe/hats/88/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_89",
+      "label": "Shadow Bandana 89",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/89/0.png",
+        "adin:textures/wardrobe/hats/89/1.png",
+        "adin:textures/wardrobe/hats/89/2.png",
+        "adin:textures/wardrobe/hats/89/3.png",
+        "adin:textures/wardrobe/hats/89/4.png",
+        "adin:textures/wardrobe/hats/89/5.png",
+        "adin:textures/wardrobe/hats/89/6.png",
+        "adin:textures/wardrobe/hats/89/7.png",
+        "adin:textures/wardrobe/hats/89/8.png",
+        "adin:textures/wardrobe/hats/89/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_90",
+      "label": "Fire Chief 90",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_firefighter.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/90/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_91",
+      "label": "Cloud Koala 91",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_koala.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/91/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_92",
+      "label": "Shadow Bandana 92",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/92/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_93",
+      "label": "Gentleman 93",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/93/0.png",
+        "adin:textures/wardrobe/hats/93/1.png",
+        "adin:textures/wardrobe/hats/93/2.png",
+        "adin:textures/wardrobe/hats/93/3.png",
+        "adin:textures/wardrobe/hats/93/4.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_94",
+      "label": "Street Cap 94",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_cap.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/94/0.png",
+        "adin:textures/wardrobe/hats/94/1.png",
+        "adin:textures/wardrobe/hats/94/2.png",
+        "adin:textures/wardrobe/hats/94/3.png",
+        "adin:textures/wardrobe/hats/94/4.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_95",
+      "label": "Street Cap 95",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_cap.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/95/0.png",
+        "adin:textures/wardrobe/hats/95/1.png",
+        "adin:textures/wardrobe/hats/95/2.png",
+        "adin:textures/wardrobe/hats/95/3.png",
+        "adin:textures/wardrobe/hats/95/4.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_96",
+      "label": "Gentleman 96",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/96/0.png",
+        "adin:textures/wardrobe/hats/96/1.png",
+        "adin:textures/wardrobe/hats/96/2.png",
+        "adin:textures/wardrobe/hats/96/3.png",
+        "adin:textures/wardrobe/hats/96/4.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_97",
+      "label": "Jade Guardian 97",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_chinese.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/97/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_98",
+      "label": "Shadow Bandana 98",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/98/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_99",
+      "label": "Shadow Bandana 99",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/99/0.png",
+        "adin:textures/wardrobe/hats/99/1.png",
+        "adin:textures/wardrobe/hats/99/2.png",
+        "adin:textures/wardrobe/hats/99/3.png",
+        "adin:textures/wardrobe/hats/99/4.png",
+        "adin:textures/wardrobe/hats/99/5.png",
+        "adin:textures/wardrobe/hats/99/6.png",
+        "adin:textures/wardrobe/hats/99/7.png",
+        "adin:textures/wardrobe/hats/99/8.png",
+        "adin:textures/wardrobe/hats/99/9.png",
+        "adin:textures/wardrobe/hats/99/10.png",
+        "adin:textures/wardrobe/hats/99/11.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_100",
+      "label": "Shadow Bandana 100",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/100/0.png",
+        "adin:textures/wardrobe/hats/100/1.png",
+        "adin:textures/wardrobe/hats/100/2.png",
+        "adin:textures/wardrobe/hats/100/3.png",
+        "adin:textures/wardrobe/hats/100/4.png",
+        "adin:textures/wardrobe/hats/100/5.png",
+        "adin:textures/wardrobe/hats/100/6.png",
+        "adin:textures/wardrobe/hats/100/7.png",
+        "adin:textures/wardrobe/hats/100/8.png",
+        "adin:textures/wardrobe/hats/100/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_101",
+      "label": "Shadow Bandana 101",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/101/0.png",
+        "adin:textures/wardrobe/hats/101/1.png",
+        "adin:textures/wardrobe/hats/101/2.png",
+        "adin:textures/wardrobe/hats/101/3.png",
+        "adin:textures/wardrobe/hats/101/4.png",
+        "adin:textures/wardrobe/hats/101/5.png",
+        "adin:textures/wardrobe/hats/101/6.png",
+        "adin:textures/wardrobe/hats/101/7.png",
+        "adin:textures/wardrobe/hats/101/8.png",
+        "adin:textures/wardrobe/hats/101/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_102",
+      "label": "Leprechaunbeard 102",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_leprechaunbeard.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/102/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_103",
+      "label": "Shadow Bandana 103",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/103/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_104",
+      "label": "Shadow Bandana 104",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/104/0.png",
+        "adin:textures/wardrobe/hats/104/1.png",
+        "adin:textures/wardrobe/hats/104/2.png",
+        "adin:textures/wardrobe/hats/104/3.png",
+        "adin:textures/wardrobe/hats/104/4.png",
+        "adin:textures/wardrobe/hats/104/5.png",
+        "adin:textures/wardrobe/hats/104/6.png",
+        "adin:textures/wardrobe/hats/104/7.png",
+        "adin:textures/wardrobe/hats/104/8.png",
+        "adin:textures/wardrobe/hats/104/9.png",
+        "adin:textures/wardrobe/hats/104/10.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_105",
+      "label": "Shadow Bandana 105",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/105/0.png",
+        "adin:textures/wardrobe/hats/105/1.png",
+        "adin:textures/wardrobe/hats/105/2.png",
+        "adin:textures/wardrobe/hats/105/3.png",
+        "adin:textures/wardrobe/hats/105/4.png",
+        "adin:textures/wardrobe/hats/105/5.png",
+        "adin:textures/wardrobe/hats/105/6.png",
+        "adin:textures/wardrobe/hats/105/7.png",
+        "adin:textures/wardrobe/hats/105/8.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_106",
+      "label": "Shadow Bandana 106",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/106/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_107",
+      "label": "Moon Bunny 107",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bunnyears.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/107/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_108",
+      "label": "Cotton Puff 108",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bunnytail.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/108/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_109",
+      "label": "Cotton Puff 109",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bunnytail.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/109/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_110",
+      "label": "Spring Basket 110",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_eggbasket.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/110/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_111",
+      "label": "Shadow Bandana 111",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/111/0.png",
+        "adin:textures/wardrobe/hats/111/1.png",
+        "adin:textures/wardrobe/hats/111/2.png",
+        "adin:textures/wardrobe/hats/111/3.png",
+        "adin:textures/wardrobe/hats/111/4.png",
+        "adin:textures/wardrobe/hats/111/5.png",
+        "adin:textures/wardrobe/hats/111/6.png",
+        "adin:textures/wardrobe/hats/111/7.png",
+        "adin:textures/wardrobe/hats/111/8.png",
+        "adin:textures/wardrobe/hats/111/9.png",
+        "adin:textures/wardrobe/hats/111/10.png",
+        "adin:textures/wardrobe/hats/111/11.png",
+        "adin:textures/wardrobe/hats/111/12.png",
+        "adin:textures/wardrobe/hats/111/13.png",
+        "adin:textures/wardrobe/hats/111/14.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_112",
+      "label": "Royal Crown 112",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_crown.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/112/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_113",
+      "label": "Shadow Bandana 113",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/113/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_114",
+      "label": "Celebration 114",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_party.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/114/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_115",
+      "label": "Solar Lion 115",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_lion.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/115/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_116",
+      "label": "Astronaut 116",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_astronaut.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/116/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_117",
+      "label": "Shadow Bandana 117",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/117/0.png",
+        "adin:textures/wardrobe/hats/117/1.png",
+        "adin:textures/wardrobe/hats/117/2.png",
+        "adin:textures/wardrobe/hats/117/3.png",
+        "adin:textures/wardrobe/hats/117/4.png",
+        "adin:textures/wardrobe/hats/117/5.png",
+        "adin:textures/wardrobe/hats/117/6.png",
+        "adin:textures/wardrobe/hats/117/7.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_118",
+      "label": "Shadow Bandana 118",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/118/0.png",
+        "adin:textures/wardrobe/hats/118/1.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_119",
+      "label": "Sombrero 119",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_sombrero.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/119/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_120",
+      "label": "Shadow Bandana 120",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/120/0.png",
+        "adin:textures/wardrobe/hats/120/1.png",
+        "adin:textures/wardrobe/hats/120/2.png",
+        "adin:textures/wardrobe/hats/120/3.png",
+        "adin:textures/wardrobe/hats/120/4.png",
+        "adin:textures/wardrobe/hats/120/5.png",
+        "adin:textures/wardrobe/hats/120/6.png",
+        "adin:textures/wardrobe/hats/120/7.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_121",
+      "label": "Prism Jester 121",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_jester.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/121/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_122",
+      "label": "Sombrero 122",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_sombrero.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/122/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_123",
+      "label": "Dragon 123",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_dragon.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/123/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_124",
+      "label": "Shadow Bandana 124",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/124/0.png",
+        "adin:textures/wardrobe/hats/124/1.png",
+        "adin:textures/wardrobe/hats/124/2.png",
+        "adin:textures/wardrobe/hats/124/3.png",
+        "adin:textures/wardrobe/hats/124/4.png",
+        "adin:textures/wardrobe/hats/124/5.png",
+        "adin:textures/wardrobe/hats/124/6.png",
+        "adin:textures/wardrobe/hats/124/7.png",
+        "adin:textures/wardrobe/hats/124/8.png",
+        "adin:textures/wardrobe/hats/124/9.png",
+        "adin:textures/wardrobe/hats/124/10.png",
+        "adin:textures/wardrobe/hats/124/11.png",
+        "adin:textures/wardrobe/hats/124/12.png",
+        "adin:textures/wardrobe/hats/124/13.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_125",
+      "label": "Shadow Bandana 125",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/125/0.png",
+        "adin:textures/wardrobe/hats/125/1.png",
+        "adin:textures/wardrobe/hats/125/2.png",
+        "adin:textures/wardrobe/hats/125/3.png",
+        "adin:textures/wardrobe/hats/125/4.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_126",
+      "label": "Shadow Bandana 126",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/126/0.png",
+        "adin:textures/wardrobe/hats/126/1.png",
+        "adin:textures/wardrobe/hats/126/2.png",
+        "adin:textures/wardrobe/hats/126/3.png",
+        "adin:textures/wardrobe/hats/126/4.png",
+        "adin:textures/wardrobe/hats/126/5.png",
+        "adin:textures/wardrobe/hats/126/6.png",
+        "adin:textures/wardrobe/hats/126/7.png",
+        "adin:textures/wardrobe/hats/126/8.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_127",
+      "label": "Shadow Bandana 127",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/127/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_128",
+      "label": "Shadow Bandana 128",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/128/0.png",
+        "adin:textures/wardrobe/hats/128/1.png",
+        "adin:textures/wardrobe/hats/128/2.png",
+        "adin:textures/wardrobe/hats/128/3.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_129",
+      "label": "Shadow Bandana 129",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/129/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_130",
+      "label": "Tophat Tall 130",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_tophat_tall.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/130/0.png",
+        "adin:textures/wardrobe/hats/130/1.png",
+        "adin:textures/wardrobe/hats/130/2.png",
+        "adin:textures/wardrobe/hats/130/3.png",
+        "adin:textures/wardrobe/hats/130/4.png",
+        "adin:textures/wardrobe/hats/130/5.png",
+        "adin:textures/wardrobe/hats/130/6.png",
+        "adin:textures/wardrobe/hats/130/7.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_131",
+      "label": "Shadow Bandana 131",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/131/0.png",
+        "adin:textures/wardrobe/hats/131/1.png",
+        "adin:textures/wardrobe/hats/131/2.png",
+        "adin:textures/wardrobe/hats/131/3.png",
+        "adin:textures/wardrobe/hats/131/4.png",
+        "adin:textures/wardrobe/hats/131/5.png",
+        "adin:textures/wardrobe/hats/131/6.png",
+        "adin:textures/wardrobe/hats/131/7.png",
+        "adin:textures/wardrobe/hats/131/8.png",
+        "adin:textures/wardrobe/hats/131/9.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_132",
+      "label": "Shadow Bandana 132",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/132/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_133",
+      "label": "Street Mask 133",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_facemask.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/133/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_134",
+      "label": "Street Mask 134",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_facemask.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/134/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_135",
+      "label": "Spirit Mask 135",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_anbumask.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/135/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_136",
+      "label": "Spirit Mask 136",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_anbumask.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/136/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_137",
+      "label": "Shadow Bandana 137",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/137/0.png",
+        "adin:textures/wardrobe/hats/137/1.png",
+        "adin:textures/wardrobe/hats/137/2.png",
+        "adin:textures/wardrobe/hats/137/3.png",
+        "adin:textures/wardrobe/hats/137/4.png",
+        "adin:textures/wardrobe/hats/137/5.png",
+        "adin:textures/wardrobe/hats/137/6.png",
+        "adin:textures/wardrobe/hats/137/7.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_138",
+      "label": "Shadow Bandana 138",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/138/0.png",
+        "adin:textures/wardrobe/hats/138/1.png",
+        "adin:textures/wardrobe/hats/138/2.png",
+        "adin:textures/wardrobe/hats/138/3.png",
+        "adin:textures/wardrobe/hats/138/4.png",
+        "adin:textures/wardrobe/hats/138/5.png",
+        "adin:textures/wardrobe/hats/138/6.png",
+        "adin:textures/wardrobe/hats/138/7.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_139",
+      "label": "Shadow Bandana 139",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/139/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "headwear_140",
+      "label": "Starlight Crown 140",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_starcrown.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/140/0.png",
+        "adin:textures/wardrobe/hats/140/1.png",
+        "adin:textures/wardrobe/hats/140/2.png",
+        "adin:textures/wardrobe/hats/140/3.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_141",
+      "label": "Little Phantom 141",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_ghast.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/141/0.png"
+      ],
+      "fps": 8,
+      "tintable": true,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_142",
+      "label": "Ancient Friend 142",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_zombiepiglin.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/142/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_143",
+      "label": "Nether Friend 143",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_piglin.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/143/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_144",
+      "label": "Strider 144",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_strider.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/144/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "headwear_145",
+      "label": "Shadow Bandana 145",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/hat_bandana.obj",
+      "frames": [
+        "adin:textures/wardrobe/hats/145/0.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "body"
+    },
+    {
+      "id": "atelier_abyssal",
+      "label": "Kraken Tricorne",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_abyssal.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/abyssal/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_honeycourt",
+      "label": "Honey Monarch",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_honeycourt.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/honeycourt/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_paperdream",
+      "label": "Origami Fox Ears",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_paperdream.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/paperdream/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_stormcaller",
+      "label": "Thunder Horns",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_stormcaller.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/stormcaller/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_frostwarden",
+      "label": "Snow Owl Hood",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_frostwarden.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/frostwarden/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_emberphoenix",
+      "label": "Phoenix Crest",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_emberphoenix.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/emberphoenix/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_moonlotus",
+      "label": "Lunar Lotus Halo",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_moonlotus.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/moonlotus/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_clockwork",
+      "label": "Clockmaker Goggles",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_clockwork.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/clockwork/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_ghostlight",
+      "label": "Spirit Lantern",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_ghostlight.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/ghostlight/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "atelier_coralreef",
+      "label": "Pearl Coral Tiara",
+      "kind": "hat",
+      "model": "adin:models/wardrobe/hats/atelier_coralreef.obj",
+      "frames": [
+        "adin:textures/wardrobe/atelier/coralreef/palette.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "festive_winter_snowglobe",
+      "label": "Snowglobe Top Hat",
+      "model": "adin:models/wardrobe/hats/festive_winter_snowglobe.obj",
+      "frames": [
+        "adin:textures/wardrobe/seasonal/winter_snowglobe.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "festive_winter_nutcracker",
+      "label": "Holly Guard Crown",
+      "model": "adin:models/wardrobe/hats/festive_winter_nutcracker.obj",
+      "frames": [
+        "adin:textures/wardrobe/seasonal/winter_nutcracker.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "festive_winter_gingerbread",
+      "label": "Gingerbread Antlers",
+      "model": "adin:models/wardrobe/hats/festive_winter_gingerbread.obj",
+      "frames": [
+        "adin:textures/wardrobe/seasonal/winter_gingerbread.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "festive_newyear_midnight",
+      "label": "Midnight Top Hat",
+      "model": "adin:models/wardrobe/hats/festive_newyear_midnight.obj",
+      "frames": [
+        "adin:textures/wardrobe/seasonal/newyear_midnight.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "festive_newyear_prism",
+      "label": "Prism Star Halo",
+      "model": "adin:models/wardrobe/hats/festive_newyear_prism.obj",
+      "frames": [
+        "adin:textures/wardrobe/seasonal/newyear_prism.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    },
+    {
+      "id": "festive_newyear_starlight",
+      "label": "Comet Tiara",
+      "model": "adin:models/wardrobe/hats/festive_newyear_starlight.obj",
+      "frames": [
+        "adin:textures/wardrobe/seasonal/newyear_starlight.png"
+      ],
+      "fps": 8,
+      "tintable": false,
+      "anchor": "head"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+    "formatVersion": 1,
+    "game": "minecraft",
+    "versionId": "1.0.0",
+    "name": "OneClient 26.3 Fabric [HUD]",
+    "enabled": true,
+    "id": "hud-26.3-fabric",
+    "category": "HUD",
+    "polyFormat": "1",
+    "updateUrl": "oneclient/generated/hud-26.3-fabric.mrpack",
+    "files": [
+        {
+            "path": "mods/DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar",
+            "hashes": {
+                "sha1": "eca7889240793fca4479b784e8461b8493239b67",
+                "sha512": "eb5f2927f85ef91391544b8797b6bfd64cc7183bc9676e67709726951492d77e60e160f3932129ecda73a6aa22c1d8388e683f7b56e4747954b81ab22d4df66a"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Si9Uim4y",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Si9Uim4y/versions/A5X8OkYf/DetailArmorBarReconstructed-5.3.2-26.3-fabric.jar"
+            ],
+            "fileSize": 130087,
+            "overrides": {}
+        },
+        {
+            "path": "mods/EclipseUI-fabric-1.0.5-fabric-26.3.jar",
+            "hashes": {
+                "sha1": "1a1fb1dba40e50912684e0745e2363e4ca49d104",
+                "sha512": "8ef525fc4d3b652867dab2218e0bc431c506cd86aab03daf73aea2a190340d47458c053d1e81e35e4b885ff255443027d5c321381606d974d285a5cadadb59c0"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "99cGtHRy",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/99cGtHRy/versions/OzaItfKs/EclipseUI-fabric-1.0.5-fabric-26.3.jar"
+            ],
+            "fileSize": 1515518,
+            "overrides": {}
+        },
+        {
+            "path": "mods/OneConfig-26.3-fabric-1.6.2.jar",
+            "hashes": {
+                "sha1": "41f7ae9b6108ac0dc5fb57e5c51f85e4c998acda",
+                "sha512": "fb6c26bbfbf23f7f172cd0f1d9a1af7a1122a50162028266f82ab92328b56467bcf5457026804dd46a046add9b16bcb85680d16ad332146c9cc3eeb724c4749d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "AibBIVmj",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/AibBIVmj/versions/jwUujeSa/OneConfig-26.3-fabric-1.6.2.jar"
+            ],
+            "fileSize": 13823868,
+            "overrides": {}
+        },
+        {
+            "path": "mods/appleskin-fabric-mc26.3-3.0.10.jar",
+            "hashes": {
+                "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497",
+                "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "EsAfCjCV",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar"
+            ],
+            "fileSize": 180194,
+            "overrides": {}
+        },
+        {
+            "path": "mods/cloth-config-fabric-26.3.159.jar",
+            "hashes": {
+                "sha1": "9a5cce069380a2047250831dcb19f4ef1b15872d",
+                "sha512": "8924e19d41845096724fa10f3717bc51964a0edbbbcad0ff1e6c6187a398b08f356e49579a657c2dc44a7f92e3850771f3ca70bf8c1f654de60425163b91dbb1"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "9s6osm5g",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/9s6osm5g/versions/fg2uyxOW/cloth-config-fabric-26.3.159.jar"
+            ],
+            "fileSize": 1135009,
+            "overrides": {}
+        },
+        {
+            "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+            "hashes": {
+                "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+                "sha512": "6367dcf17f93cd664c95a7d1e9b16e4461726e342a6af8be207aa82ecbacfb213738efb856668d26f8332bcca0367fe08e57a575fc237340469ead9e9d4fc9dd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "eHe8QhtD",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eHe8QhtD/versions/bMhjbdhu/compose-bundle-2.1.0%2Bcompose.1.13.0-alpha02.jar"
+            ],
+            "fileSize": 12066946,
+            "overrides": {}
+        },
+        {
+            "path": "mods/evergreenhud-3.9.17+26.3.jar",
+            "hashes": {
+                "sha1": "4a959719e2e5615691a47cf3d09f79a125dec0b7",
+                "sha512": "c8687a643320cbdcb424dcd3fa2fb96203bc0ba4dfc43c9d7c7d097c859856af50324087a37970e742fd0852fc4a3d604068c78f6921d3deaa6625615b6708c2"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "1yIQcc2b",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/1yIQcc2b/versions/U7ozQSa7/evergreenhud-3.9.17%2B26.3.jar"
+            ],
+            "fileSize": 1110611,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-api-0.166.0+26.3.jar",
+            "hashes": {
+                "sha1": "7f16cfcd4ef3d225a21417907634957787b31a5f",
+                "sha512": "de0d1a502cfcfcc594e0338e91c2fcf92a1239d47904ac2c3c50980ee132c676dba6abd81cd9449cdb0383657683c286f5bfc5c1bc1609c6b13bd569d36351d2"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "P7dR8mSH",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/P7dR8mSH/versions/998R2rNP/fabric-api-0.166.0%2B26.3.jar"
+            ],
+            "fileSize": 1797522,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "hashes": {
+                "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+                "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "Ha28R6CL",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+            ],
+            "fileSize": 8142878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/midnightlib-fabric-1.10.0+26.3.jar",
+            "hashes": {
+                "sha1": "f0b01c55aa7ba045810286bd322927e07dc6a01d",
+                "sha512": "e9988e031aca82ea8f9171df706cd4307a4ccc66a133642ab20c2c65c241bc7aa506699d6d9901bc1305f0070e45c9dcd40e5e1f474e0ddf6092320ff4b6b517"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "codAaoxh",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/codAaoxh/versions/G9RaNHAC/midnightlib-fabric-1.10.0%2B26.3.jar"
+            ],
+            "fileSize": 65973,
+            "overrides": {}
+        },
+        {
+            "path": "mods/modmenu-21.0.0.jar",
+            "hashes": {
+                "sha1": "66ec40f1cd0c037ddca2b5fc6b4b976d479c18e8",
+                "sha512": "588c0c557963f4778572ee81bfafc190b332c26d5926c5fe7e3e1614dcf8e14f58e3bc80a97694521dd05907e9753a7c8575048ea769e4dbf40a3db74a4e2606"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "mOgUt4GM",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/mOgUt4GM/versions/kyy7dbrZ/modmenu-21.0.0.jar"
+            ],
+            "fileSize": 856779,
+            "overrides": {}
+        },
+        {
+            "path": "mods/placeholder-api-3.2.0+26.3.jar",
+            "hashes": {
+                "sha1": "4c455faa6333dbaef72cedbb91fe4a2a03176741",
+                "sha512": "eb2bb31e51068aad2581b7864ea7b11b1209ba1c2b27551cd5837d9b312b818b73bb47c06374b46b99b73401c62c6b6c115f702c55aed6afd467ad8ad6448de4"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "eXts2L7r",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar"
+            ],
+            "fileSize": 254959,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyplus-1.4.6+26.3.jar",
+            "hashes": {
+                "sha1": "db64e60664ce53dade3a3a4d87ecedd182e0ef62",
+                "sha512": "01cfca82bd2751b5380931a1228c79e3097292a04666f077c63a987698c44b8704ba2635117bf3d8f9165ab789bf0fab75382512243896bfa1fd1c7b46abbddd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Iw9mZi4a",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Iw9mZi4a/versions/o76C3FiE/polyplus-1.4.6%2B26.3.jar"
+            ],
+            "fileSize": 57144178,
+            "overrides": {}
+        },
+        {
+            "path": "mods/ukulib-fabric-2.2.1+26.3.jar",
+            "hashes": {
+                "sha1": "8a2fe6b71fef02315af4484b9d9f25a743e15c00",
+                "sha512": "dfbab76c1f42bc16f07d01a0a92a5bc480e70e2d80ed013f1ebf5885609c8b716b2c44830c992b1f74c710d1fa1e2153a54a84c7c94e83c63201bb6031bde10d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Y8uFrUil",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Y8uFrUil/versions/CzNkLp0r/ukulib-fabric-2.2.1%2B26.3.jar"
+            ],
+            "fileSize": 450742,
+            "overrides": {}
+        },
+        {
+            "path": "mods/ukus-armor-hud-fabric-0.14.0+mc26.3.jar",
+            "hashes": {
+                "sha1": "6abf9e3aadcd31f8330a249aa2dee8db575025c3",
+                "sha512": "fa7ec8789ed0977f94ab6ea25c00ee9cd7e9542824e5e1817b5ea0a8a5d575923b73611a72b3b3cffe310ac59e50fd9b3961ef6459485c310388716c3b307ffe"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "wF189hn9",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/wF189hn9/versions/URl1E7bP/ukus-armor-hud-fabric-0.14.0%2Bmc26.3.jar"
+            ],
+            "fileSize": 58151,
+            "overrides": {}
+        },
+        {
+            "path": "mods/vanillahud-3.5.10+26.3.jar",
+            "hashes": {
+                "sha1": "177c5acce97ef05a232442336d69323298c21351",
+                "sha512": "05142e9c3871b72267059cd4444258d0554592ea2672c3a2b0b30a7e7ab281cc3ed3d70cc1dc96996f952951311c35846cec59d1ae768f97c65c5f3ab258beb6"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "pWXJaKrX",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/pWXJaKrX/versions/45cUbgpB/vanillahud-3.5.10%2B26.3.jar"
+            ],
+            "fileSize": 252261,
+            "overrides": {}
+        },
+        {
+            "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+            "hashes": {
+                "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+                "sha512": "f3957028dd31cae78f08aee3e768f61bd12c4c8423257d357bc3c1a2172047c769d37901f99775c7ffff1e5ee794025dc72738b2869cab06f1c2811841d68b24"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "1eAoo2KR",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar"
+            ],
+            "fileSize": 1125377,
+            "overrides": {}
+        }
+    ],
+    "dependencies": {
+        "fabric-loader": "0.20.1",
+        "minecraft": "26.3"
+    }
+}
+

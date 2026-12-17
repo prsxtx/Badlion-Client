@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "smartsearch",
+  "version": "${version}",
+  "name": "SmartSearch",
+  "environment": "client",
+  "depends": {
+    "java": ">=21",
+    "oneconfigv1": ">=1.5.0"
+  },
+  "authors": [
+    "Polyfrost",
+    "DeDiamondPro"
+  ],
+  "entrypoints": {
+    "client": [
+      "org.polyfrost.smartsearch.entry.FabricEntryPoint"
+    ]
+  }
+}

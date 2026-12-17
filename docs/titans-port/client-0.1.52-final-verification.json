@@ -1,0 +1,13 @@
+{
+  "clientVersion": "0.1.52",
+  "published": true,
+  "signatureVerified": true,
+  "revision": 48,
+  "catalogSha256": "cbdccb9c6548b982d3694ff8453dab20dddc9aef40a019d800b10b17c7aa9362",
+  "nativeVersions": 7,
+  "uiVersions": 2,
+  "verifiedHttpsFiles": 40,
+  "sourcesHttpsVerified": true,
+  "rollbackVersion": "0.1.48",
+  "verifiedAt": "2026-11-28T11:40:47.226712+00:00"
+}

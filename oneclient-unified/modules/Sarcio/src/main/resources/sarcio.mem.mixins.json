@@ -1,0 +1,55 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.rdh.sarcio.mixin.mem",
+  "compatibilityLevel": "JAVA_8",
+  "plugin": "dev.rdh.sarcio.mixin.SarcioMixinPlugin",
+  "mixins": [
+    "alloc.util.BlockPosMixin",
+    "alloc.entity.EntityMixin",
+    "alloc.entity.TameableEntityMixin",
+    "alloc.util.DirectionMixin",
+    "alloc.util.DirectionPlaneMixin",
+    "alloc.util.NbtStringMixin",
+    "alloc.util.ItemStackMixin",
+    "alloc.world.GameRulesValueMixin",
+    "alloc.world.WorldLightingMixin",
+    "leak.world.RedstoneTorchBlockMixin",
+    "leak.enchantment.DamageWildcardMixin",
+    "leak.enchantment.EnchantmentHelperMixin",
+    "leak.enchantment.ProtectionWildcardMixin",
+    "leak.enchantment.ProtectionModifierMixin",
+    "leak.world.AnvilChunkStorageMixin",
+    "leak.network.MinecraftServerMixin",
+    "leak.world.NodeEvaluatorMixin",
+    "footprint.location_canon.IdentifierMixin",
+    "footprint.world.BlockStateImplMixin",
+    "footprint.world.ChunkNibbleStorageMixin",
+    "footprint.util.MathHelperMixin"
+  ],
+  "client": [
+    "alloc.entity.EntityLightLevelMixin",
+    "leak.network.NetHandlerPlayMixin",
+    "alloc.entity.EntityDisplayNameMixin",
+    "alloc.render.ParticleManagerMixin",
+    "alloc.render.TextRendererMixin",
+    "alloc.render.AbstractArmorLayerMixin",
+    "alloc.render.LivingEntityRendererMixin",
+    "alloc.render.EntityRendererMixin",
+    "alloc.world.WorldMixin",
+    "leak.MinecraftMixin",
+    "footprint.location_canon.IdentifierAccessor",
+    "footprint.location_canon.ModelIdentifierMixin",
+    "footprint.world.WorldChunkMixin",
+    "leak.textures.TextureManagerMixin",
+    "alloc.render.TextureUtilMixin",
+    "footprint.MinecraftMixin",
+    "leak.textures.HttpTextureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.1"
+  }
+}

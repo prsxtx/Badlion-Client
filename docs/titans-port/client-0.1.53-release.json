@@ -1,0 +1,580 @@
+{
+  "clientVersion": "0.1.53",
+  "revision": 49,
+  "published": true,
+  "signatureVerified": true,
+  "catalogSha256": "b4704939b4ded2c2d99358a57f4f6636ac713df892583f7cafba1a4cb8a5dac8",
+  "verifiedAt": "2026-11-29T20:04:41.360799+00:00",
+  "assetCount": 38,
+  "packCount": 31,
+  "rollbackVersion": "0.1.48",
+  "baselineVersion": "0.1.52",
+  "versions": [
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.8.9-ornithe-0.1.53.jar",
+      "sha256": "274329e8221cb4e7d59bcfccc902cbe775b8fd61014361c0743a96cd4c4dd6db",
+      "nativeVisualScenes": 18,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/admin/visual/NativeVisualRenderer.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$2.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$3.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$4.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGlState.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.1-fabric-0.1.53.jar",
+      "sha256": "243cc3cb9ded1865ea860719861d9bc1436f4e95c74a28167bf9d66b5e1e2a27",
+      "nativeVisualScenes": 18,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/admin/visual/NativeVisualRenderer.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$2.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$3.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$4.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGlState.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.10-fabric-0.1.53.jar",
+      "sha256": "419a0bd34a2f6d9e3a170fa832aa3bdec86100e242ecc416020e95d4e61af194",
+      "nativeVisualScenes": 18,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/admin/visual/NativeVisualRenderer.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$2.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$3.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$4.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGlState.class"
+      ]
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.11-fabric-0.1.53.jar",
+      "sha256": "da3be4189f9fb21acad31443d43d2d4d2a19d81b02e22c03f7be79cfaccb8062",
+      "nativeVisualScenes": 18,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/admin/visual/NativeVisualRenderer.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$2.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$3.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$4.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGlState.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGpu.class"
+      ]
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.1.2-fabric-0.1.53.jar",
+      "sha256": "48971867a11f938929b2fa7cd5b1f3fdc81021e8b3d0715b4976a44b1ae2b412",
+      "nativeVisualScenes": 18,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/admin/visual/NativeVisualRenderer.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$2.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$3.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$4.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGlState.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGpu.class"
+      ]
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.2-fabric-0.1.53.jar",
+      "sha256": "015c9bf7de0706f04ab4c5d1553b2a80319c035a55336f21b65cd132dcdc2cf3",
+      "nativeVisualScenes": 18,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/admin/visual/NativeVisualRenderer.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$2.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$3.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$4.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGlState.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGpu.class"
+      ]
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.53",
+      "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.3-fabric-0.1.53.jar",
+      "sha256": "958a882228955387581259730a6d6ab4bee899d1d34cf062465fd44a536283dc",
+      "nativeVisualScenes": 18,
+      "changedClasses": [
+        "org/polyfrost/polyplus/client/admin/visual/NativeVisualRenderer.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$2.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$3.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl$glow$4.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGl.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGlState.class",
+        "org/polyfrost/polyplus/client/admin/visual/VisualGpu.class"
+      ]
+    }
+  ],
+  "correspondingSources": {
+    "artifact": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\visual-overhead\\sources\\Badlion-Client-0.1.53-sources.zip",
+    "files": 3153,
+    "size": 117317223,
+    "sha256": "ba10e4e2605d8038f53b1416f89552aaaddb10cbf58d2965d623a0584c50fdbf",
+    "url": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.53-sources.zip",
+    "httpsVerified": true,
+    "canonicalVerification": {
+      "canonicalUrl": "https://169.58.79.130/badlion/sources/Badlion-Client-0.1.53-sources.zip",
+      "sha256": "ba10e4e2605d8038f53b1416f89552aaaddb10cbf58d2965d623a0584c50fdbf",
+      "httpsVerified": true
+    }
+  },
+  "nativeEvidence": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\visual-overhead\\native-validation.json",
+  "nativeEvidenceSha256": "8d261797d0c5ee63ff71d4e1cb0b308f22ae30dad654ad011ca881ba4bd842f1",
+  "worldScenes": 126,
+  "performanceComparison": {
+    "clientVersion": "0.1.53",
+    "baselineVersion": "0.1.52",
+    "improved": true,
+    "scene": {
+      "minecraft": "1.8.9",
+      "resolution": [
+        2560,
+        1440
+      ],
+      "players": 64,
+      "stepTicks": 300,
+      "warmupTicks": 120,
+      "concurrentGamesOrBuilds": false
+    },
+    "checks": [
+      {
+        "colorMode": "Static",
+        "mode": "GlowSmooth",
+        "baseline": {
+          "mode": "GlowSmooth",
+          "cpu": {
+            "samples": 629,
+            "p50Millis": 5.1334,
+            "p95Millis": 6.9567
+          },
+          "gpu": {
+            "samples": 629,
+            "p50Millis": 2.34576,
+            "p95Millis": 4.188672
+          },
+          "frame": {
+            "samples": 629,
+            "p50Millis": 7.9213,
+            "p95Millis": 30.728
+          }
+        },
+        "candidate": {
+          "mode": "GlowSmooth",
+          "cpu": {
+            "samples": 764,
+            "p50Millis": 2.3906,
+            "p95Millis": 3.6391
+          },
+          "gpu": {
+            "samples": 764,
+            "p50Millis": 0.306688,
+            "p95Millis": 0.471936
+          },
+          "frame": {
+            "samples": 764,
+            "p50Millis": 5.401,
+            "p95Millis": 32.4737
+          }
+        },
+        "cpuMedianReductionPercent": 53.43,
+        "gpuMedianReductionPercent": 86.93
+      },
+      {
+        "colorMode": "Static",
+        "mode": "ChamsNormal",
+        "baseline": {
+          "mode": "ChamsNormal",
+          "cpu": {
+            "samples": 676,
+            "p50Millis": 4.5515,
+            "p95Millis": 6.597
+          },
+          "gpu": {
+            "samples": 676,
+            "p50Millis": 1.597472,
+            "p95Millis": 2.219808
+          },
+          "frame": {
+            "samples": 676,
+            "p50Millis": 7.0612,
+            "p95Millis": 30.9274
+          }
+        },
+        "candidate": {
+          "mode": "ChamsNormal",
+          "cpu": {
+            "samples": 880,
+            "p50Millis": 2.2317,
+            "p95Millis": 3.2746
+          },
+          "gpu": {
+            "samples": 880,
+            "p50Millis": 0.202336,
+            "p95Millis": 0.388864
+          },
+          "frame": {
+            "samples": 880,
+            "p50Millis": 4.8114,
+            "p95Millis": 30.642
+          }
+        },
+        "cpuMedianReductionPercent": 50.97,
+        "gpuMedianReductionPercent": 87.33
+      },
+      {
+        "colorMode": "Static",
+        "mode": "Combined",
+        "baseline": {
+          "mode": "Combined",
+          "cpu": {
+            "samples": 594,
+            "p50Millis": 5.6142,
+            "p95Millis": 6.6691
+          },
+          "gpu": {
+            "samples": 594,
+            "p50Millis": 3.564064,
+            "p95Millis": 4.82272
+          },
+          "frame": {
+            "samples": 594,
+            "p50Millis": 8.7458,
+            "p95Millis": 30.4542
+          }
+        },
+        "candidate": {
+          "mode": "Combined",
+          "cpu": {
+            "samples": 824,
+            "p50Millis": 2.2747,
+            "p95Millis": 3.1377
+          },
+          "gpu": {
+            "samples": 824,
+            "p50Millis": 0.31552,
+            "p95Millis": 0.511872
+          },
+          "frame": {
+            "samples": 824,
+            "p50Millis": 5.1458,
+            "p95Millis": 30.6263
+          }
+        },
+        "cpuMedianReductionPercent": 59.48,
+        "gpuMedianReductionPercent": 91.15
+      },
+      {
+        "colorMode": "Distance",
+        "mode": "GlowSmooth",
+        "baseline": {
+          "mode": "GlowSmooth",
+          "cpu": {
+            "samples": 456,
+            "p50Millis": 5.6321,
+            "p95Millis": 8.4361
+          },
+          "gpu": {
+            "samples": 456,
+            "p50Millis": 2.68704,
+            "p95Millis": 5.187168
+          },
+          "frame": {
+            "samples": 456,
+            "p50Millis": 10.395,
+            "p95Millis": 39.9357
+          }
+        },
+        "candidate": {
+          "mode": "GlowSmooth",
+          "cpu": {
+            "samples": 510,
+            "p50Millis": 4.1612,
+            "p95Millis": 5.4861
+          },
+          "gpu": {
+            "samples": 510,
+            "p50Millis": 1.199776,
+            "p95Millis": 1.70528
+          },
+          "frame": {
+            "samples": 510,
+            "p50Millis": 7.5018,
+            "p95Millis": 37.4804
+          }
+        },
+        "cpuMedianReductionPercent": 26.12,
+        "gpuMedianReductionPercent": 55.35
+      },
+      {
+        "colorMode": "Distance",
+        "mode": "ChamsNormal",
+        "baseline": {
+          "mode": "ChamsNormal",
+          "cpu": {
+            "samples": 568,
+            "p50Millis": 4.7614,
+            "p95Millis": 6.5618
+          },
+          "gpu": {
+            "samples": 568,
+            "p50Millis": 1.554496,
+            "p95Millis": 2.181568
+          },
+          "frame": {
+            "samples": 568,
+            "p50Millis": 8.3552,
+            "p95Millis": 33.6824
+          }
+        },
+        "candidate": {
+          "mode": "ChamsNormal",
+          "cpu": {
+            "samples": 684,
+            "p50Millis": 2.2715,
+            "p95Millis": 3.4596
+          },
+          "gpu": {
+            "samples": 684,
+            "p50Millis": 0.20352,
+            "p95Millis": 0.224608
+          },
+          "frame": {
+            "samples": 684,
+            "p50Millis": 5.2156,
+            "p95Millis": 35.8264
+          }
+        },
+        "cpuMedianReductionPercent": 52.29,
+        "gpuMedianReductionPercent": 86.91
+      },
+      {
+        "colorMode": "Distance",
+        "mode": "Combined",
+        "baseline": {
+          "mode": "Combined",
+          "cpu": {
+            "samples": 479,
+            "p50Millis": 5.754,
+            "p95Millis": 8.1258
+          },
+          "gpu": {
+            "samples": 479,
+            "p50Millis": 3.730176,
+            "p95Millis": 5.560576
+          },
+          "frame": {
+            "samples": 479,
+            "p50Millis": 10.1248,
+            "p95Millis": 36.9871
+          }
+        },
+        "candidate": {
+          "mode": "Combined",
+          "cpu": {
+            "samples": 412,
+            "p50Millis": 4.5867,
+            "p95Millis": 6.6736
+          },
+          "gpu": {
+            "samples": 412,
+            "p50Millis": 1.458784,
+            "p95Millis": 3.11856
+          },
+          "frame": {
+            "samples": 412,
+            "p50Millis": 9.4336,
+            "p95Millis": 43.3082
+          }
+        },
+        "cpuMedianReductionPercent": 20.29,
+        "gpuMedianReductionPercent": 60.89
+      }
+    ],
+    "limits": [
+      "Owned offline fixture; results do not guarantee FPS on external servers.",
+      "OpenGL CPU/GPU timing; native version/style matrix is separate.",
+      "Whole-frame p95 spikes remain and did not consistently improve; effect-render CPU/GPU gains do not remove every frame spike."
+    ],
+    "wholeFrameMedianImprovedInAllScenes": true,
+    "wholeFrameP95ConsistentlyImproved": false
+  },
+  "visualReview": {
+    "passed": true,
+    "reviewedAt": "2026-11-29T20:17:26.086278+01:00",
+    "images": [
+      {
+        "minecraft": "1.8.9",
+        "mode": "GlowSmooth",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.53-1795979496227\\screenshots\\native-view-05.png",
+        "sha256": "15a59fad8c72c06567793e6d19356dfb5d5cf9cc9cab69cd784a0389f9ec9bb8"
+      },
+      {
+        "minecraft": "1.8.9",
+        "mode": "ChamsNormal",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.53-1795979496227\\screenshots\\native-view-14.png",
+        "sha256": "fcce8c85245b91b8face62d04e4bfd0d4303654c7b0d4a51789847555496dd7e"
+      },
+      {
+        "minecraft": "1.8.9",
+        "mode": "ChamsCover",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.53-1795979496227\\screenshots\\native-view-17.png",
+        "sha256": "5146bdf516c65b8122c1984a50619f82cbe6705d96194b3a27e416e535d15074"
+      },
+      {
+        "minecraft": "1.21.1",
+        "mode": "GlowSmooth",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.53-1795979496225\\screenshots\\2026-11-29_20.12.34.png",
+        "sha256": "96ad4c5c26a70ecca1f7260966324851cb515243bd44fc464c5dd6f26fd84c69"
+      },
+      {
+        "minecraft": "1.21.1",
+        "mode": "ChamsNormal",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.53-1795979496225\\screenshots\\2026-11-29_20.12.50.png",
+        "sha256": "73aabadc5d49ba49884ff84d9d177530e3a9b0822b7ad9779d2795e61ebc1bf7"
+      },
+      {
+        "minecraft": "1.21.1",
+        "mode": "ChamsCover",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.53-1795979496225\\screenshots\\2026-11-29_20.12.55.png",
+        "sha256": "a41a05326db1c4c289d4f45df484aa196ca1c61f4f1cfcc790ff4e9f7ef3c694"
+      },
+      {
+        "minecraft": "1.21.10",
+        "mode": "GlowSmooth",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.53-1795979562479\\screenshots\\2026-11-29_20.13.27.png",
+        "sha256": "f3e4916f32c07e1bc9d90368b707886c78aa659ff887e205b19e566a901c3f02"
+      },
+      {
+        "minecraft": "1.21.10",
+        "mode": "ChamsNormal",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.53-1795979562479\\screenshots\\2026-11-29_20.13.43.png",
+        "sha256": "cb6dd16fd8588ce045805a3db61bb23d40fac350ebaf388eb32c1ca8ea327eb8"
+      },
+      {
+        "minecraft": "1.21.10",
+        "mode": "ChamsCover",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.53-1795979562479\\screenshots\\2026-11-29_20.13.48.png",
+        "sha256": "6ec5d036dab43dedb7f17a0b90f9ca5c1966cf71161738777a17e26d1a135dec"
+      },
+      {
+        "minecraft": "1.21.11",
+        "mode": "GlowSmooth",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.53-1795979581302\\screenshots\\2026-11-29_20.13.58.png",
+        "sha256": "6be9d0c9ee546ea62c859becc691e83b1a77a4ed5a2993c5537a158b9e1da494"
+      },
+      {
+        "minecraft": "1.21.11",
+        "mode": "ChamsNormal",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.53-1795979581302\\screenshots\\2026-11-29_20.14.14.png",
+        "sha256": "0c9f2887ee000bff486543a67cacf5f5771be926e9dbca3dba360b39956a8e37"
+      },
+      {
+        "minecraft": "1.21.11",
+        "mode": "ChamsCover",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.53-1795979581302\\screenshots\\2026-11-29_20.14.20.png",
+        "sha256": "a2ebecafd713584b65bded5c0d7b46b899b290e89c96795a4a0df32dd2a690e8"
+      },
+      {
+        "minecraft": "26.1.2",
+        "mode": "GlowSmooth",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.53-1795979634816\\screenshots\\2026-11-29_20.14.34.png",
+        "sha256": "d11466fab11fcf4153428c7570b3bcda1117f6bb28a6a1ebae6ff4f07d698627"
+      },
+      {
+        "minecraft": "26.1.2",
+        "mode": "ChamsNormal",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.53-1795979634816\\screenshots\\2026-11-29_20.14.51.png",
+        "sha256": "8bafc1156281556ee1ba5e82d4643acfa8ffa6d2d45c050561609ea15623c70e"
+      },
+      {
+        "minecraft": "26.1.2",
+        "mode": "ChamsCover",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.53-1795979634816\\screenshots\\2026-11-29_20.14.56.png",
+        "sha256": "4ded7da505f06a7039bec9ec4b0115bd729f8fb72ba443ef584f7fb96d13bc38"
+      },
+      {
+        "minecraft": "26.2",
+        "mode": "GlowSmooth",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.53-1795979669694\\screenshots\\2026-11-29_20.15.09.png",
+        "sha256": "f811dd44ec5d6934b2a781ef0df96def9c7cb901a1c261be3277584f5a9aca28"
+      },
+      {
+        "minecraft": "26.2",
+        "mode": "ChamsNormal",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.53-1795979669694\\screenshots\\2026-11-29_20.15.25.png",
+        "sha256": "abc3b1b774f77b6ed69cc01f4b9f7eee644d8c85bbd93027a84d6eb10d60df8d"
+      },
+      {
+        "minecraft": "26.2",
+        "mode": "ChamsCover",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.53-1795979669694\\screenshots\\2026-11-29_20.15.30.png",
+        "sha256": "804a63d78059cbcc3bd1f0130a51513384096bde35455da7a2f82579b9618214"
+      },
+      {
+        "minecraft": "26.3",
+        "mode": "GlowSmooth",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.53-1795979704439\\screenshots\\2026-11-29_20.15.48.png",
+        "sha256": "364faec7d6ff1688800a497e74e10e240bbcc71547e629e78a043e239a417972"
+      },
+      {
+        "minecraft": "26.3",
+        "mode": "ChamsNormal",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.53-1795979704439\\screenshots\\2026-11-29_20.16.04.png",
+        "sha256": "d5be93314ae75bec4edee5ee269bb72d1bd039eaf36f39ac193f7516dcddd3ea"
+      },
+      {
+        "minecraft": "26.3",
+        "mode": "ChamsCover",
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.53-1795979704439\\screenshots\\2026-11-29_20.16.10.png",
+        "sha256": "d87b303973523e696f7b95d176ec283a0ffdc6ab74bbbda0706d07d7327178f5"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\visual-overhead\\visual-review-all.jpg",
+        "sha256": "208efb021de36046cf6358f79f733d9fffee21666bc9713abe1fe772010f0a84"
+      },
+      {
+        "path": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\visual-overhead\\visual-review-legacy-modern.jpg",
+        "sha256": "112a2a9a701022a6123692ec0a18eb1364812dc28f69e6b1022d776eef0dfed2"
+      }
+    ],
+    "observations": [
+      "Glow silhouettes and Chams are visible behind the opaque fixture wall on all seven versions.",
+      "Repeated and covered image mapping remain visible in the reviewed legacy/modern examples.",
+      "The older modern offline fixture also renders the same dark default models; comparison with 0.1.51 shows this is not introduced by batching.",
+      "All 18 style/authority checks pass per version; legacy shader/VAO and alpha guards pass."
+    ],
+    "limits": [
+      "Screenshots use synthetic offline avatars, not authenticated user skins."
+    ]
+  },
+  "externalMultiplayerTested": false,
+  "limits": [
+    "Owned offline scenes; external multiplayer FPS cannot be guaranteed.",
+    "OpenGL CPU/GPU performance measured on 1.8.9 at 2560x1440 with 64 targets and both static/distance colors.",
+    "Median whole-frame times improved in all measured modes; whole-frame p95 spikes remain and were not consistently reduced.",
+    "The Vulkan batching adapter compiles, but the native runtime matrix used OpenGL.",
+    "All seven versions pass the visual style/authority matrix; unrelated classes and assets retain 0.1.52 bytes."
+  ]
+}

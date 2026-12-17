@@ -1,0 +1,9 @@
+Corresponding sources for the LiquidBounce/Minecraft Agent adaptations
+Client release: 0.1.49
+https://169.58.79.130/badlion/sources/Badlion-Client-0.1.49-sources.zip
+
+LiquidBounce 0.43.0, Copyright (c) 2015-2026 CCBlueX, GPL-3.0-or-later.
+Minecraft Agent, Copyright (c) 2026 CCBlueX, GPL-3.0-or-later.
+See third-party/liquidbounce and third-party/minecraft-agent for licenses.
+The source archive contains adapters, original references, build scripts,
+pinned dependencies and the build instructions. No endorsement is implied.

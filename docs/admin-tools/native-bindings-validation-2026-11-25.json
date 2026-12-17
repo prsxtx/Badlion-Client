@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-25",
+  "developmentOnly": true,
+  "published": false,
+  "scope": "Native isolated offline fixtures; not external multiplayer or a frame-time guarantee",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "ce72e372127cdb7c741cd5e71122100a34b6f14c229cfc532657fab62368fc5f",
+      "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\tab-performance-0.1.48-admin-tools-dev-1795611534703",
+      "checks": {
+        "adminTools": true,
+        "autoTool": true,
+        "triggerBot": true,
+        "bindings": true
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "65dee74424ac725123ad26bf6f3ff7aa412ac5ede4b44b7078c7c9c66eb3dc97",
+      "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.10\\runs\\tab-performance-0.1.48-admin-tools-dev-1795612828424",
+      "checks": {
+        "adminTools": true,
+        "autoTool": true,
+        "triggerBot": true,
+        "bindings": true
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "9482cfa589b7f98f48452392ec72c521258a1c1b2c94c97d62d252f3e08cf6a8",
+      "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\tab-performance-0.1.48-admin-tools-dev-1795612898130",
+      "checks": {
+        "adminTools": true,
+        "autoTool": true,
+        "triggerBot": true,
+        "bindings": true
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "5a94fb48583dd0b6f773c2db1766fb751bd0f48f6f4889955ca7b11d9a3f6ff2",
+      "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.48-admin-tools-dev-1795613274978",
+      "checks": {
+        "adminTools": true,
+        "autoTool": true,
+        "triggerBot": true,
+        "bindings": true
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "9499dc4a8743f581bc7f98fb84005d694df702257a2b4e89d5c25055176fa159",
+      "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.1.2\\runs\\tab-performance-0.1.48-admin-tools-dev-1795612828439",
+      "checks": {
+        "adminTools": true,
+        "autoTool": true,
+        "triggerBot": true,
+        "bindings": true
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "66fb5060f98f18f2b2f407e4b104b082e8c28a4d60eed22173e204377c58a792",
+      "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.2\\runs\\tab-performance-0.1.48-admin-tools-dev-1795612898194",
+      "checks": {
+        "adminTools": true,
+        "autoTool": true,
+        "triggerBot": true,
+        "bindings": true
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "2f26b6b121ba90d2b25b5ead5aa9486548d92264a387de327da31dbf1a42b8f3",
+      "runDirectory": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\tab-performance-0.1.48-admin-tools-dev-1795613274978",
+      "checks": {
+        "adminTools": true,
+        "autoTool": true,
+        "triggerBot": true,
+        "bindings": true
+      }
+    }
+  ]
+}

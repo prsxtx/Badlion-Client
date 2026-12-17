@@ -1,0 +1,167 @@
+{
+  "clientVersion": "0.1.17",
+  "revision": 15,
+  "signatureVerified": true,
+  "catalogSha256": "a8ab5b9fb6a98b3209ac17e76c37896e5c1ee617e64990c0dab3363770559b06",
+  "assetCount": 38,
+  "mutedWorldTestsPassed": 7,
+  "nativeTabImageRenderingVerified": true,
+  "proxyTabUuidResolutionVerified": true,
+  "accountPreferencesBoundToMinecraftUuid": true,
+  "boundedCosmeticsPreparation": true,
+  "distanceBasedCosmetics": true,
+  "boundedTextureUploads": true,
+  "thirdPersonRenderVerified": true,
+  "capeQuadsBefore": 154,
+  "capeQuadsAfter": 48,
+  "performanceScope": "Measured geometry submitted for an animated cape in an isolated third-person scene. No online PvP or overall FPS claim.",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "2d82e2be149121d2b0ecdad3048f34bbf66981d1da97792f31557ceb8e76c588",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.1553,
+        "tabDraws": 2936,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 99,
+        "p95RequestMillis": 0.1016,
+        "maxRequestMillis": 0.1097
+      },
+      "thirdPerson": {
+        "liveDraws": 1465,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "198199a147e54fafe0fde8fe432cee34b52d7fe58fba9a2534e85bc36d0f0e89",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.2806,
+        "tabDraws": 790,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 94,
+        "p95RequestMillis": 0.3494,
+        "maxRequestMillis": 1.0587
+      },
+      "thirdPerson": {
+        "liveDraws": 393,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "f41c98e6a1aa7c518b69011c472c64141f93d57dfbd4bd0e5f470a83089e36ad",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.1847,
+        "tabDraws": 1764,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 96,
+        "p95RequestMillis": 0.153,
+        "maxRequestMillis": 0.171
+      },
+      "thirdPerson": {
+        "liveDraws": 827,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "251424744458de804cf2be7e2673bb6f735bd0900c3ce248fe75d4063ad5df37",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.1661,
+        "tabDraws": 3582,
+        "legacyDraws": 3582
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 98,
+        "p95RequestMillis": 0.135,
+        "maxRequestMillis": 0.1617
+      },
+      "thirdPerson": {
+        "liveDraws": 1790,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "595cea161298ffda3b82efb1a226445882ab4de8c0543f03ece3495e1259ee67",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.1604,
+        "tabDraws": 796,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 98,
+        "p95RequestMillis": 0.1652,
+        "maxRequestMillis": 0.2977
+      },
+      "thirdPerson": {
+        "liveDraws": 396,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "553b33c6298da803be4f3672d436519b2e59fd22365b9458669e7158defadc61",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.2448,
+        "tabDraws": 800,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 97,
+        "p95RequestMillis": 0.123,
+        "maxRequestMillis": 0.2164
+      },
+      "thirdPerson": {
+        "liveDraws": 397,
+        "capeQuads": 48
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "73ff6c660868884e430061796c44311d504159a153d2a2ea9550026a3f8feee0",
+      "clothBenchmark": {
+        "samples": 80,
+        "nonempty": 100,
+        "p95CapeRequestMillis": 0.082,
+        "tabDraws": 2628,
+        "legacyDraws": 0
+      },
+      "wingBenchmark": {
+        "samples": 80,
+        "nonempty": 98,
+        "p95RequestMillis": 0.1086,
+        "maxRequestMillis": 0.1602
+      },
+      "thirdPerson": {
+        "liveDraws": 1312,
+        "capeQuads": 48
+      }
+    }
+  ]
+}

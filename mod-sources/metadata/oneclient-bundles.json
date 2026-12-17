@@ -1,0 +1,156 @@
+{
+  "versions": {
+    "1.21.1": {
+      "fabric": [
+        {
+          "path": "/oneclient/bundles/generated/hud-1.21.1-fabric.mrpack",
+          "sha1": "bba724fc61d426bfda5a452f851a27af6f9e139d"
+        },
+        {
+          "path": "/oneclient/bundles/generated/performance-1.21.1-fabric.mrpack",
+          "sha1": "f005dbdec1d5419b80f6ec02523e9a68e131672d"
+        },
+        {
+          "path": "/oneclient/bundles/generated/qol-1.21.1-fabric.mrpack",
+          "sha1": "e3bbe8f454dee6e2e4bdbe846948efc3d09773b0"
+        },
+        {
+          "path": "/oneclient/bundles/generated/utility-1.21.1-fabric.mrpack",
+          "sha1": "5a7bb3b6273c1ac4285e4aea8c71b14ba6441429"
+        }
+      ]
+    },
+    "1.21.10": {
+      "fabric": [
+        {
+          "path": "/oneclient/bundles/generated/hud-1.21.10-fabric.mrpack",
+          "sha1": "19c91cf229ebee43ea1b4fe73d54307835355166"
+        },
+        {
+          "path": "/oneclient/bundles/generated/performance-1.21.10-fabric.mrpack",
+          "sha1": "2a8b7c02320394e8f9f25094b662dcd63bfd388b"
+        },
+        {
+          "path": "/oneclient/bundles/generated/qol-1.21.10-fabric.mrpack",
+          "sha1": "b1dba72c914d2510123e9350f28cb14350a38753"
+        },
+        {
+          "path": "/oneclient/bundles/generated/utility-1.21.10-fabric.mrpack",
+          "sha1": "01e0f789d6dfc9cec32afb6a5db4627184c944af"
+        }
+      ]
+    },
+    "1.21.11": {
+      "fabric": [
+        {
+          "path": "/oneclient/bundles/generated/hud-1.21.11-fabric.mrpack",
+          "sha1": "efc3950cfa7b8c21e39e3a287e3162acc788fdaf"
+        },
+        {
+          "path": "/oneclient/bundles/generated/performance-1.21.11-fabric.mrpack",
+          "sha1": "c8c21f290f1fdf54e49ad20396d90e80ce8d26a9"
+        },
+        {
+          "path": "/oneclient/bundles/generated/qol-1.21.11-fabric.mrpack",
+          "sha1": "bc3989e8a3c2ee6df2a857ccc14bc95341e85a8b"
+        },
+        {
+          "path": "/oneclient/bundles/generated/utility-1.21.11-fabric.mrpack",
+          "sha1": "15b631189d689961420af5d4d062dd0a104b8598"
+        }
+      ]
+    },
+    "1.8.9": {
+      "ornithe": [
+        {
+          "path": "/oneclient/bundles/generated/hud-1.8.9-ornithe.mrpack",
+          "sha1": "2fee6487a204d6720732d9c1fe5ed020367eef1f"
+        },
+        {
+          "path": "/oneclient/bundles/generated/performance-1.8.9-ornithe.mrpack",
+          "sha1": "ade14f10dacb9a7a18f0bbcff576262a18ff0a14"
+        },
+        {
+          "path": "/oneclient/bundles/generated/qol-1.8.9-ornithe.mrpack",
+          "sha1": "515cb3258f4e5138de0594a03691f084442e18e5"
+        },
+        {
+          "path": "/oneclient/bundles/generated/utility-1.8.9-ornithe.mrpack",
+          "sha1": "276be512e17308cdc1b16817e58d60dfef097ec9"
+        }
+      ]
+    },
+    "26.1.2": {
+      "fabric": [
+        {
+          "path": "/oneclient/bundles/generated/hud-26.1.2-fabric.mrpack",
+          "sha1": "73fd1c515438173a6edf36c238d3320150a807c5"
+        },
+        {
+          "path": "/oneclient/bundles/generated/performance-26.1.2-fabric.mrpack",
+          "sha1": "eb7fbbbda10b3e50d02cbfe2f0fdd787996677a6"
+        },
+        {
+          "path": "/oneclient/bundles/generated/qol-26.1.2-fabric.mrpack",
+          "sha1": "bf4f00f8d1d3821a9aa23b5fec41cdd264c5bee6"
+        },
+        {
+          "path": "/oneclient/bundles/generated/skyblock-26.1.2-fabric.mrpack",
+          "sha1": "7eb67755ce00dce2f76b685b7d1dd1bca6597799"
+        },
+        {
+          "path": "/oneclient/bundles/generated/utility-26.1.2-fabric.mrpack",
+          "sha1": "e2b42e888b02da586be70b020b646fa2b0eff4af"
+        }
+      ]
+    },
+    "26.2": {
+      "fabric": [
+        {
+          "path": "/oneclient/bundles/generated/hud-26.2-fabric.mrpack",
+          "sha1": "d6ad7b801e49028eeff6f79423c77853febb96d1"
+        },
+        {
+          "path": "/oneclient/bundles/generated/performance-26.2-fabric.mrpack",
+          "sha1": "5c91857dad22e88be64645895a5ced37157dbe86"
+        },
+        {
+          "path": "/oneclient/bundles/generated/qol-26.2-fabric.mrpack",
+          "sha1": "ea687600faddf13d85b6d64242eb26622854b027"
+        },
+        {
+          "path": "/oneclient/bundles/generated/skyblock-26.2-fabric.mrpack",
+          "sha1": "e73bcd0965f1b8731f5116aafb04aec402dc54a8"
+        },
+        {
+          "path": "/oneclient/bundles/generated/utility-26.2-fabric.mrpack",
+          "sha1": "00ebd9e59d3d085787760a3964a014776cbe82e3"
+        }
+      ]
+    },
+    "26.3": {
+      "fabric": [
+        {
+          "path": "/oneclient/bundles/generated/hud-26.3-fabric.mrpack",
+          "sha1": "28609186c2c2251037fadc8d3906ef650bdb40aa"
+        },
+        {
+          "path": "/oneclient/bundles/generated/performance-26.3-fabric.mrpack",
+          "sha1": "6b7a28bcb0fe37da8ebe4aa4701a8935bcfffbed"
+        },
+        {
+          "path": "/oneclient/bundles/generated/qol-26.3-fabric.mrpack",
+          "sha1": "368dd81a6a58b8bcf384e67a8bc8660c1409a3fc"
+        },
+        {
+          "path": "/oneclient/bundles/generated/skyblock-26.3-fabric.mrpack",
+          "sha1": "b670e21fac02a286cfdc69f39ae8a30665fb76be"
+        },
+        {
+          "path": "/oneclient/bundles/generated/utility-26.3-fabric.mrpack",
+          "sha1": "659e9b2a0520c276bb8c1584550d8d22415fac7e"
+        }
+      ]
+    }
+  }
+}

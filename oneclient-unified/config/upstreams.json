@@ -1,0 +1,631 @@
+[
+  {
+    "name": "AutoText",
+    "upstream": "https://github.com/Polyfrost/AutoText",
+    "commit": "0d70993cb71fb7235ea676296df31460b7259e5c",
+    "branch": "main",
+    "projectTitles": [
+      "Auto Text"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "Blur",
+    "upstream": "https://github.com/Polyfrost/Blur",
+    "commit": "ee20a8288113edd926af99214458e91d6b668170",
+    "branch": "ornithe-1.8.9",
+    "projectTitles": [
+      "Legacy GUI Blur"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "BehindYouV3",
+    "upstream": "https://github.com/Polyfrost/BehindYouV3",
+    "commit": "44f3689a4f7dd705a2d0c91d6707d7175f46bf7a",
+    "branch": "3.x",
+    "projectTitles": [
+      "BehindYou (SnapLook)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "Argentum",
+    "upstream": "https://github.com/Polyfrost/Argentum",
+    "commit": "98fd5913f1dbbc852ab9c48825114399b47740e3",
+    "branch": "main",
+    "projectTitles": [
+      "QRMV06RW",
+      "Tc8Lbsu7",
+      "z4ctq7MO"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "ColorSaturation",
+    "upstream": "https://github.com/Polyfrost/ColorSaturation",
+    "commit": "a7cbe15e6af1193e1561cb859bb4e04396380140",
+    "branch": "main",
+    "projectTitles": [
+      "ColorSaturation (Color Boost)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "ChatTweaks",
+    "upstream": "https://github.com/Polyfrost/ChatTweaks",
+    "commit": "529a1c1b4387fd8d2c662517521fba5cb5ba5f5f",
+    "branch": "master",
+    "projectTitles": [
+      "ChatTweaks (Compact Chat + More)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "DamageTint",
+    "upstream": "https://github.com/Polyfrost/DamageTint",
+    "commit": "60882209800f0bebd9f2f21cdf7550beca9cc762",
+    "branch": "main",
+    "projectTitles": [
+      "DamageTint (Hit Color)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "CrashPatch",
+    "upstream": "https://github.com/Polyfrost/CrashPatch",
+    "commit": "1b8d0921dd92429ec8be1e19898acfbecf140796",
+    "branch": "main",
+    "projectTitles": [
+      "CrashPatch (Crash Preventer)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "Chatting",
+    "upstream": "https://github.com/Polyfrost/Chatting",
+    "commit": "6a3128517d4617e3102ef0e38de3cb5a79242e38",
+    "branch": "main",
+    "projectTitles": [
+      "Chatting (Chat Animations + More)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "Dynamic-FPS",
+    "upstream": "https://github.com/Polyfrost/Dynamic-FPS",
+    "commit": "99f3c39210410354c3d148ee752797eb5c84f354",
+    "branch": "1.8.9",
+    "projectTitles": [
+      "Legacy Dynamic FPS"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "GlintColorizer",
+    "upstream": "https://github.com/Polyfrost/GlintColorizer",
+    "commit": "9d09f37e8e5c475415216b42cd8e9009f417929e",
+    "branch": "main",
+    "projectTitles": [
+      "GlintColorizer"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "LegacySkinLayers",
+    "upstream": "https://github.com/Polyfrost/LegacySkinLayers",
+    "commit": "b811d887a474b6accc175e3bc2970aa17dd9e23e",
+    "branch": "master",
+    "projectTitles": [
+      "Legacy 3D Skin Layers"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "ForgeCompat",
+    "upstream": "https://github.com/Polyfrost/ForgeCompat",
+    "commit": "e688d4f5ba2ba1dbb4cb681f8895addee3ded504",
+    "branch": "main",
+    "projectTitles": [
+      "Forge Compat"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "EvergreenHUD",
+    "upstream": "https://github.com/Polyfrost/EvergreenHUD",
+    "commit": "b5277751eea8c11bf2fb7a2b714b79c17b71870e",
+    "branch": "oneconfig",
+    "projectTitles": [
+      "EvergreenHUD (FPS / CPS / Keystrokes HUD)"
+    ],
+    "versions": [
+      "1.21.10",
+      "1.21.1",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "LegacyWaveyCapes",
+    "upstream": "https://github.com/Polyfrost/LegacyWaveyCapes",
+    "commit": "6794db719cf6a489835d198a4139be4d4d09031f",
+    "branch": "master",
+    "projectTitles": [
+      "Legacy WaveyCapes"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyBlur",
+    "upstream": "https://github.com/Polyfrost/PolyBlur",
+    "commit": "3decac4975cb5f91c1c246134136203e10539f4d",
+    "branch": "main",
+    "projectTitles": [
+      "PolyBlur (Motion Blur)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "OverflowAnimationsV2",
+    "upstream": "https://github.com/Polyfrost/OverflowAnimationsV2",
+    "commit": "d18446d55294ba1595e2bca4402419d8855ef5fb",
+    "branch": "stonecutter",
+    "projectTitles": [
+      "OverflowAnimations (Old Animations)"
+    ],
+    "versions": [
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "OverflowParticles",
+    "upstream": "https://github.com/Polyfrost/OverflowParticles",
+    "commit": "c04d92a6fc19268ce4b10391d189cbb8fd16cf04",
+    "branch": "main",
+    "projectTitles": [
+      "OverflowParticles (Particles Mod)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyCrosshair",
+    "upstream": "https://github.com/Polyfrost/PolyCrosshair",
+    "commit": "11081ace5b10e1a9e5e4f101be712309d9552fa9",
+    "branch": "main",
+    "projectTitles": [
+      "PolyCrosshair (Custom Crosshairs)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyFullBright",
+    "upstream": "https://github.com/Polyfrost/PolyFullBright",
+    "commit": "6b11db9c880fd975976ffda3e4245dd207d2f47d",
+    "branch": "master",
+    "projectTitles": [
+      "PolyFullbright (1.8 Fullbright)"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyHitbox",
+    "upstream": "https://github.com/Polyfrost/PolyHitbox",
+    "commit": "ac776dc19d67136352d1695e6aa4a3bfefd9d9c0",
+    "branch": "main",
+    "projectTitles": [
+      "PolyHitbox (Custom Hitboxes)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyNametag",
+    "upstream": "https://github.com/Polyfrost/PolyNametag",
+    "commit": "095579d9346eb6fb622724b771071229137c6d73",
+    "branch": "main",
+    "projectTitles": [
+      "PolyNametag (Nametags)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "OneConfig",
+    "upstream": "https://github.com/Polyfrost/OneConfig",
+    "commit": "c2181c6ddd313d6028e2434d1c9229ac4f35a8cb",
+    "branch": "v1",
+    "projectTitles": [
+      "OneConfig",
+      "Compose Multiplatform"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolySprint",
+    "upstream": "https://github.com/Polyfrost/PolySprint",
+    "commit": "52752ec8a3d01996b0582b62f4cf53ca43884911",
+    "branch": "main",
+    "projectTitles": [
+      "PolySprint (Toggle Sprint / Sneak)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyWeather",
+    "upstream": "https://github.com/Polyfrost/PolyWeather",
+    "commit": "33844b1ce54d3bb74b5a4408135cb7f0da1401a4",
+    "branch": "main",
+    "projectTitles": [
+      "PolyWeather (Weather Changer)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyTime",
+    "upstream": "https://github.com/Polyfrost/PolyTime",
+    "commit": "04f9005b91e7c30168dec7d69c1452bcf68bb9b3",
+    "branch": "main",
+    "projectTitles": [
+      "PolyTime (Time Changer)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyZoom",
+    "upstream": "https://github.com/Polyfrost/PolyZoom",
+    "commit": "1dfcbdc00356eb4d08c563da7c01372894ffc44e",
+    "branch": "main",
+    "projectTitles": [
+      "PolyZoom (1.8 Zoom)"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "SoundTweaks",
+    "upstream": "https://github.com/Polyfrost/SoundTweaks",
+    "commit": "08b2789292bba1406915fa0ea2ff5da45b5cfc0e",
+    "branch": "master",
+    "projectTitles": [
+      "SoundTweaks"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "SmartSearch",
+    "upstream": "https://github.com/Polyfrost/SmartSearch",
+    "commit": "bbdf050364d6482bde89ce956de81d719e1e9f30",
+    "branch": "master",
+    "projectTitles": [
+      "SmartSearch"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "Sarcio",
+    "upstream": "https://github.com/Polyfrost/Sarcio",
+    "commit": "d7c541093b93a6dfc559629d8762427b812b5f11",
+    "branch": "main",
+    "projectTitles": [
+      "sarcio"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "PolyPlus",
+    "upstream": "https://github.com/Polyfrost/PolyPlus",
+    "commit": "c68c30a41c43e67a755a28659d4fed4107bcd4c6",
+    "branch": "main",
+    "projectTitles": [
+      "Poly+ (PolyPlus)"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "REDACTION",
+    "upstream": "https://github.com/Polyfrost/REDACTION",
+    "commit": "fd5845a19038e293434c7677bd3b409b4ba7c187",
+    "branch": "main",
+    "projectTitles": [
+      "Redaction"
+    ],
+    "versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "VanillaHUD",
+    "upstream": "https://github.com/Polyfrost/VanillaHUD",
+    "commit": "3f5ad1c3ef405cb9e19966aca4c987f8d274c42c",
+    "branch": "main",
+    "projectTitles": [
+      "VanillaHUD (Scoreboard / Hotbar / More)"
+    ],
+    "versions": [
+      "1.21.10",
+      "1.21.1",
+      "1.21.11",
+      "1.8.9",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "Tooltip-Scroll-Fabric",
+    "upstream": "https://github.com/Polyfrost/Tooltip-Scroll-Fabric",
+    "commit": "2288d7de37bc848e2fa01b241fa846ea725f50dc",
+    "branch": "1.8.9",
+    "projectTitles": [
+      "Legacy Tooltip Scroll"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  },
+  {
+    "name": "spark",
+    "upstream": "https://github.com/Polyfrost/spark",
+    "commit": "5f4d25aaa1d511459cc1a38891b1bf22a3b96602",
+    "branch": "legacy-1.8.9",
+    "projectTitles": [
+      "spark"
+    ],
+    "versions": [
+      "1.8.9"
+    ],
+    "filesPatched": 0,
+    "callsPatched": 0
+  }
+]

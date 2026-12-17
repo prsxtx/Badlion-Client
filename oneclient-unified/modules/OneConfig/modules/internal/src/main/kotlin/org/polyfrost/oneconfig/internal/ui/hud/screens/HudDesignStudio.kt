@@ -1,0 +1,3847 @@
+package org.polyfrost.oneconfig.internal.ui.hud.screens
+
+import androidx.compose.animation.*
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.*
+import androidx.compose.foundation.gestures.animateScrollBy
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.interaction.collectIsFocusedAsState
+import androidx.compose.foundation.interaction.collectIsHoveredAsState
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.v2.ScrollbarAdapter
+import androidx.compose.runtime.*
+import androidx.compose.runtime.snapshots.Snapshot
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.*
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
+import androidx.compose.ui.input.key.*
+import androidx.compose.ui.input.pointer.*
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.DpSize
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlin.coroutines.cancellation.CancellationException
+import kotlin.math.abs
+import kotlin.math.hypot
+import kotlin.math.roundToInt
+import kotlin.math.sqrt
+import kotlin.ranges.coerceAtLeast
+import kotlin.ranges.coerceAtMost
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.withContext
+import org.apache.logging.log4j.LogManager
+import org.polyfrost.compose.backend.drawPoly
+import org.polyfrost.compose.render.PolyFont
+import org.polyfrost.compose.render.RenderContext
+import org.polyfrost.oneconfig.api.config.v1.Config
+import org.polyfrost.oneconfig.api.config.v1.Properties
+import org.polyfrost.oneconfig.api.config.v1.Property
+import org.polyfrost.oneconfig.api.config.v1.Tree
+import org.polyfrost.oneconfig.api.hud.v1.ExternalPlacement
+import org.polyfrost.oneconfig.api.hud.v1.Hud
+import org.polyfrost.oneconfig.api.hud.v1.HudAnchor
+import org.polyfrost.oneconfig.api.hud.v1.HudManager
+import org.polyfrost.oneconfig.api.hud.v1.HudResize
+import org.polyfrost.oneconfig.api.hud.v1.LegacyHudMarker as LegacyHud
+import org.polyfrost.oneconfig.api.notifications.v1.Notification
+import org.polyfrost.oneconfig.api.notifications.v1.Notifications
+import org.polyfrost.oneconfig.api.notifications.v1.NotificationsManager
+import org.polyfrost.oneconfig.api.platform.v1.Platform
+import org.polyfrost.oneconfig.api.ui.v1.keybind.KeybindUtils
+import org.polyfrost.oneconfig.api.ui.v1.keybind.TextInputFocus
+import org.polyfrost.oneconfig.api.ui.v1.keybind.trackTextInputFocus
+import org.polyfrost.oneconfig.internal.OneConfigConfig
+import org.polyfrost.oneconfig.internal.ThemeConfig
+import org.polyfrost.oneconfig.internal.ui.components.ReducedMotion
+import org.polyfrost.oneconfig.utils.v1.NetworkUtils
+import org.polyfrost.oneconfig.internal.ui.api.ConfigRegistry
+import org.polyfrost.oneconfig.internal.ui.components.*
+import org.polyfrost.oneconfig.internal.ui.hud.HudCanvasPasteMenu
+import org.polyfrost.oneconfig.internal.ui.hud.HudCanvasResetMenu
+import org.polyfrost.oneconfig.internal.ui.hud.components.HudPreviewCanvas
+import org.polyfrost.oneconfig.internal.ui.hud.components.HudPreviewState
+import org.polyfrost.oneconfig.internal.ui.hud.components.rememberHudPreview
+import org.polyfrost.oneconfig.internal.ui.hud.modNameFor
+import org.polyfrost.oneconfig.internal.ui.hud.repairHudStaticSize
+import org.polyfrost.oneconfig.internal.ui.hud.screens.sections.Designer
+import org.polyfrost.oneconfig.internal.ui.hud.screens.sections.Settings
+import org.polyfrost.oneconfig.internal.ui.search.SearchCorpus
+import org.polyfrost.oneconfig.internal.ui.search.SearchScope
+import org.polyfrost.oneconfig.internal.ui.shell.LocalShell
+import org.polyfrost.oneconfig.internal.ui.sound.UiSoundEvent
+import org.polyfrost.oneconfig.internal.ui.sound.UiSounds
+import org.polyfrost.oneconfig.internal.ui.themes.*
+
+private val LOGGER = LogManager.getLogger("OneConfig/HudDesignStudio")
+
+/** How far the cursor must travel while pressing a HUD before it counts as a drag attempt */
+private const val DRAG_SLOP_PX = 3f
+
+private var lockedHudToast: Notification? = null
+
+/**
+ * Tells the user why a HUD refused to move
+ *
+ * Re-uses the toast while it is still on screen so repeated attempts do not stack up identical entries
+ */
+internal fun notifyHudLocked() {
+    lockedHudToast?.let { if (NotificationsManager.contains(it)) return }
+    lockedHudToast = Notifications.info(
+        "HUD element locked",
+        "Unlock in settings to change its position.",
+    )
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+private fun Modifier.safePointerEvent(
+    eventType: PointerEventType,
+    pass: PointerEventPass = PointerEventPass.Main,
+    onEvent: AwaitPointerEventScope.(event: PointerEvent) -> Unit,
+): Modifier = onPointerEvent(eventType, pass) { event ->
+    try {
+        onEvent(event)
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: Throwable) {
+        LOGGER.error("Error while handling $eventType in the HUD Design Studio", e)
+    }
+}
+
+enum class StudioCategory(val title: String, val icon: String) {
+    Settings("Settings", "qol"),
+    Designer("Designer", "paintbrush");
+}
+
+object HudEditorViewport {
+    var screenWidth by mutableStateOf(0)
+        private set
+    var screenHeight by mutableStateOf(0)
+        private set
+
+    var gridEnabled by mutableStateOf(false)
+
+    // observable mirror of HudManager.guiScreenWidth/Height
+    private var guiWidth by mutableStateOf(0f)
+    private var guiHeight by mutableStateOf(0f)
+
+    fun update(width: Int, height: Int) {
+        val gw = HudManager.guiScreenWidth
+        val gh = HudManager.guiScreenHeight
+        if (width == screenWidth && height == screenHeight && gw == guiWidth && gh == guiHeight) return
+        Snapshot.withMutableSnapshot {
+            screenWidth = width
+            screenHeight = height
+            guiWidth = gw
+            guiHeight = gh
+        }
+    }
+
+    fun observe() {
+        @Suppress("UNUSED_EXPRESSION") screenWidth
+        @Suppress("UNUSED_EXPRESSION") screenHeight
+        @Suppress("UNUSED_EXPRESSION") guiWidth
+        @Suppress("UNUSED_EXPRESSION") guiHeight
+    }
+}
+
+private data class HudBounds(val x: Float, val y: Float, val width: Float, val height: Float)
+
+
+/** The search field the search keybind focuses */
+private enum class StudioSearch {
+    Panel,
+    Library,
+}
+
+private enum class ResizeCorner {
+    TopLeft,
+    TopRight,
+    BottomLeft,
+    BottomRight;
+
+    val isLeft get() = this == TopLeft || this == BottomLeft
+    val isTop get() = this == TopLeft || this == TopRight
+}
+
+private const val SELECTION_BLUE_ARGB = 0xFF0D99FF.toInt()
+private const val HUD_SIZE_BADGE_HEIGHT = 16f
+private const val HUD_SIZE_BADGE_GAP = 9f
+private val selectionBlue = Color(SELECTION_BLUE_ARGB)
+private val marqueeFillColor = Color(SELECTION_BLUE_ARGB).copy(alpha = 0.15f)
+
+private val idleHudBoxColor = Color.White.copy(0.2f)
+private val hoveredHudBoxColor = Color.White.copy(0.5f)
+private val hiddenHudBoxColor = Color.White.copy(0.4f)
+private val hiddenHudDashEffect = PathEffect.dashPathEffect(floatArrayOf(4f, 3f), 0f)
+
+// locked HUDs get a dashed amber box instead of the plain white one
+private val lockedHudBoxColor = Color(0xFFE0A44C)
+private val lockedHudDashEffect = PathEffect.dashPathEffect(floatArrayOf(2f, 4f), 0f)
+
+private val hiddenLegacyScrimColor = Color.Black.copy(0.45f)
+
+// backdrop for the per-HUD action bar so the icons stay readable over any HUD content
+private val hudActionBarBackground = Color.Black.copy(0.55f)
+private val hudActionBarBorder = Color.White.copy(0.12f)
+private val hudActionBarDeleteColor = Color(0xFFE5484D)
+
+private const val SNAP_DISTANCE_PX = 6f
+
+private const val CHROME_SETTINGS_PANEL = "settings-panel"
+private const val CHROME_LIBRARY = "library"
+private const val CHROME_LIBRARY_ICONS = "library-icons"
+private const val CHROME_TOUR = "tour"
+private const val CHROME_TOUR_CARD = "tour-card"
+private const val SIDE_CHROME_DIM_ALPHA = 0.45f
+
+/** An unlocked HUD press that becomes a click or drag depending on whether it moves past [DRAG_SLOP_PX] */
+private class PendingPress(
+    val hud: Hud,
+    val origin: Offset,
+    val wasSelected: Boolean,
+    val narrowsSelection: Boolean,
+)
+
+private fun HudBounds.toRect() = Rect(x, y, x + width, y + height)
+
+private fun followsAny(hud: Hud, dragged: Collection<Hud>): Boolean {
+    var current = hud.effectiveAnchorParent
+    var depth = 0
+    while (current != null && depth <= HudManager.activeInstances.size) {
+        if (current in dragged) return true
+        current = current.effectiveAnchorParent
+        depth++
+    }
+    return false
+}
+
+private fun beginHudSnap(
+    snapper: HudDragSnapper,
+    dragged: Collection<Hud>,
+    grabbed: Hud,
+    starts: Map<Hud, Pair<Float, Float>> = emptyMap(),
+    refresh: Boolean = false,
+) {
+    fun startRect(hud: Hud): Rect? {
+        val rect = hudBounds(hud)?.toRect() ?: return null
+        val start = starts[hud] ?: return rect
+        return rect.translate(start.first - hud.x, start.second - hud.y)
+    }
+    val draggedRects = dragged.mapNotNull(::startRect)
+    if (refresh && snapper.startsWith(draggedRects)) return
+    snapper.begin(
+        dragged = draggedRects,
+        grabbed = startRect(grabbed),
+        others = HudManager.activeInstances
+            .filter { other ->
+                other !in dragged && dragged.none { other.anchorChainContains(it) } && !followsAny(other, dragged)
+            }
+            .mapNotNull { hudBounds(it)?.toRect() },
+        screenWidth = HudManager.guiScreenWidth,
+        screenHeight = HudManager.guiScreenHeight,
+    )
+}
+
+private fun selectionMeasurement(selection: Collection<Hud>, hovered: Hud?): HudMeasurement? {
+    val selected = selection.mapNotNull { hudBounds(it)?.toRect() }
+    if (selected.isEmpty()) return null
+    val a = selected.reduce { x, y ->
+        Rect(minOf(x.left, y.left), minOf(x.top, y.top), maxOf(x.right, y.right), maxOf(x.bottom, y.bottom))
+    }
+    val b = hovered?.takeIf { it !in selection }?.let { hudBounds(it)?.toRect() }
+        ?: Rect(0f, 0f, HudManager.guiScreenWidth, HudManager.guiScreenHeight)
+    return hudMeasurement(a, b)
+}
+
+private fun overlapArea(a: Rect, b: Rect): Float {
+    val w = minOf(a.right, b.right) - maxOf(a.left, b.left)
+    if (w <= 0f) return 0f
+    val h = minOf(a.bottom, b.bottom) - maxOf(a.top, b.top)
+    if (h <= 0f) return 0f
+    return w * h
+}
+
+/**
+ * Places the canvas hint where it covers the least
+ *
+ * HUDs live anywhere on screen so a hint pinned to one edge sooner or later sits on top of the HUD being
+ * worked on
+ *
+ * Every edge and corner is scored by how much a HUD or panel would cover it and the clearest one wins
+ */
+private fun pickHintSlot(root: IntSize, hint: IntSize, margin: Float, obstacles: List<Rect>): Offset {
+    val w = hint.width.toFloat()
+    val h = hint.height.toFloat()
+    val centerX = (root.width - w) / 2f
+    val left = margin
+    val right = root.width - w - margin
+    val top = margin
+    val bottom = root.height - h - margin
+    val slots = listOf(
+        Offset(centerX, bottom),
+        Offset(centerX, top),
+        Offset(left, bottom),
+        Offset(right, bottom),
+        Offset(left, top),
+        Offset(right, top),
+    )
+    var best = slots[0]
+    var bestScore = Float.MAX_VALUE
+    for ((i, slot) in slots.withIndex()) {
+        var score = i.toFloat()
+        for (o in obstacles) {
+            val overlapX = minOf(slot.x + w, o.right) - maxOf(slot.x, o.left)
+            if (overlapX <= 0f) continue
+            val overlapY = minOf(slot.y + h, o.bottom) - maxOf(slot.y, o.top)
+            if (overlapY <= 0f) continue
+            score += overlapX * overlapY
+        }
+        if (score < bestScore) {
+            bestScore = score
+            best = slot
+        }
+    }
+    return best
+}
+
+internal enum class HudAlign(val icon: String, val label: String) {
+    Left("align-left", "Align left"), CenterX("align-center", "Align centre"), Right("align-right", "Align right"),
+    Top("align-top", "Align top"), CenterY("align-middle", "Align middle"), Bottom("align-bottom", "Align bottom"),
+}
+
+internal fun alignHuds(huds: List<Hud>, align: HudAlign) {
+    val boxes = huds.mapNotNull { hud -> hudBounds(hud)?.let { hud to it } }
+    if (boxes.isEmpty()) return
+    if (boxes.any { it.first.locked }) notifyHudLocked()
+    val single = boxes.size == 1
+    val x0 = if (single) 0f else boxes.minOf { it.second.x }
+    val y0 = if (single) 0f else boxes.minOf { it.second.y }
+    val x1 = if (single) HudManager.guiScreenWidth else boxes.maxOf { it.second.x + it.second.width }
+    val y1 = if (single) HudManager.guiScreenHeight else boxes.maxOf { it.second.y + it.second.height }
+    val targets = boxes.filter { !it.first.locked }.map { (hud, b) ->
+        val dx = when (align) {
+            HudAlign.Left -> x0 - b.x
+            HudAlign.CenterX -> (x0 + x1 - b.width) / 2f - b.x
+            HudAlign.Right -> x1 - b.width - b.x
+            else -> 0f
+        }
+        val dy = when (align) {
+            HudAlign.Top -> y0 - b.y
+            HudAlign.CenterY -> (y0 + y1 - b.height) / 2f - b.y
+            HudAlign.Bottom -> y1 - b.height - b.y
+            else -> 0f
+        }
+        Triple(hud, hud.x + dx, hud.y + dy)
+    }
+    applyHudTargets(targets)
+}
+
+private fun hudBounds(hud: Hud): HudBounds? {
+    val scale = hud.effectiveScale
+    if (hud is LegacyHud) {
+        if (!HudManager.inWorld) return null
+        val (minW, minH) = hud.minimumSize()
+        val width = minW.takeIf { it > 0f }?.times(scale)
+            ?: hud.renderedW.takeIf { it > 0f }
+            ?: hud.staticW.takeIf { it > 0f }?.times(scale)
+            ?: return null
+        val height = minH.takeIf { it > 0f }?.times(scale)
+            ?: hud.renderedH.takeIf { it > 0f }
+            ?: hud.staticH.takeIf { it > 0f }?.times(scale)
+            ?: return null
+        return HudBounds(hud.x, hud.y, width, height)
+    }
+    val width = if (hud.staticWidth) {
+        hud.staticW.takeIf { it > 0f }?.times(scale)
+    } else {
+        hud.renderedW.takeIf { it > 0f } ?: hud.staticW.takeIf { it > 0f }?.times(scale)
+    } ?: return null
+    val height = if (hud.staticWidth) {
+        hud.staticH.takeIf { it > 0f }?.times(scale)
+    } else {
+        hud.renderedH.takeIf { it > 0f } ?: hud.staticH.takeIf { it > 0f }?.times(scale)
+    } ?: return null
+    return HudBounds(hud.x, hud.y, width, height)
+}
+
+/** The nine points of a HUD box the user can pin another HUD to in reading order */
+private val ANCHOR_POINTS = listOf(
+    HudAnchor.TopLeft, HudAnchor.Top, HudAnchor.TopRight,
+    HudAnchor.Left, HudAnchor.Center, HudAnchor.Right,
+    HudAnchor.BottomLeft, HudAnchor.Bottom, HudAnchor.BottomRight,
+)
+
+private const val ANCHOR_DOT_RADIUS_PX = 5f
+private const val ANCHOR_HIT_RADIUS_PX = 10f
+private val anchorLineColor = Color(0xFF0D99FF)
+private val anchorLineDashEffect = PathEffect.dashPathEffect(floatArrayOf(4f, 4f), 0f)
+private val anchorPickScrimColor = Color.Black.copy(0.25f)
+
+private fun anchorFractions(hud: Hud, point: HudAnchor): Pair<Float, Float> {
+    val resolved = if (point == HudAnchor.Auto) hud.effectiveGrowthAnchor else point
+    val fx = when (resolved) {
+        HudAnchor.TopLeft, HudAnchor.Left, HudAnchor.BottomLeft -> 0f
+        HudAnchor.Top, HudAnchor.Center, HudAnchor.Bottom -> 0.5f
+        else -> 1f
+    }
+    val fy = when (resolved) {
+        HudAnchor.TopLeft, HudAnchor.Top, HudAnchor.TopRight -> 0f
+        HudAnchor.Left, HudAnchor.Center, HudAnchor.Right -> 0.5f
+        else -> 1f
+    }
+    return fx to fy
+}
+
+/** Where [point] sits on [hud]'s box in gui coordinates */
+private fun anchorPointOf(hud: Hud, point: HudAnchor): Offset? {
+    val b = hudBounds(hud) ?: return null
+    val (fx, fy) = anchorFractions(hud, point)
+    return Offset(b.x + fx * b.width, b.y + fy * b.height)
+}
+
+/** Every HUD [sources] may be anchored to excluding themselves and any already hanging off one */
+private fun anchorTargetsFor(sources: List<Hud>): List<Hud> =
+    HudManager.activeInstances.filter { candidate ->
+        sources.none { it === candidate || candidate.anchorChainContains(it) }
+    }
+
+/** The point on [source]'s own box under the cursor while picking which point gets anchored */
+private fun hitTestSelfAnchorPoint(
+    source: Hud,
+    screenX: Float,
+    screenY: Float,
+    mcToScreen: Float,
+): HudAnchor? {
+    var best: HudAnchor? = null
+    var bestDist = ANCHOR_HIT_RADIUS_PX
+    for (point in ANCHOR_POINTS) {
+        val p = anchorPointOf(source, point) ?: continue
+        val d = hypot(p.x * mcToScreen - screenX, p.y * mcToScreen - screenY)
+        if (d >= bestDist) continue
+        bestDist = d
+        best = point
+    }
+    return best
+}
+
+private fun hitTestAnchorPoint(
+    sources: List<Hud>,
+    screenX: Float,
+    screenY: Float,
+    mcToScreen: Float,
+): Pair<Hud, HudAnchor>? {
+    var best: Pair<Hud, HudAnchor>? = null
+    var bestDist = ANCHOR_HIT_RADIUS_PX
+    for (target in anchorTargetsFor(sources)) {
+        for (point in ANCHOR_POINTS) {
+            val p = anchorPointOf(target, point) ?: continue
+            val d = hypot(p.x * mcToScreen - screenX, p.y * mcToScreen - screenY)
+            if (d >= bestDist) continue
+            bestDist = d
+            best = target to point
+        }
+    }
+    return best
+}
+
+private fun DrawScope.drawHudContents(mcToScreen: Float) {
+    HudManager.renderRevision.intValue
+    HudManager.instancesRevision.intValue
+    HudManager.revision
+    drawPoly { ctx -> drawHudContents(ctx, mcToScreen) }
+}
+
+private fun drawHudContents(ctx: RenderContext, mcToScreen: Float) {
+    val sk = ctx.renderer
+    sk.save()
+    if (mcToScreen != 1f) sk.scale(mcToScreen, mcToScreen)
+    HudManager.drawMergedBackgrounds(ctx)
+    sk.restore()
+    for (hud in HudManager.activeInstances) {
+        if (hud is LegacyHud) continue
+        val root = hud.runtimeOrNull?.root ?: continue
+        val bounds = hudBounds(hud) ?: continue
+        val contentScale = hud.effectiveScale * mcToScreen
+        sk.save()
+        sk.translate(bounds.x * mcToScreen, bounds.y * mcToScreen)
+        if (contentScale != 1f) sk.scale(contentScale, contentScale)
+        if (hud.hidden) sk.saveLayerAlpha(0.35f)
+        try { root.render(ctx) } catch (_: Throwable) {}
+        if (hud.hidden) sk.restore()
+        sk.restore()
+    }
+}
+
+private fun orderedInstances(): List<Hud> = HudManager.zOrderedInstances { hud ->
+    hudBounds(hud)?.let { floatArrayOf(it.x, it.y, it.width, it.height) }
+}
+
+private fun hitTestHud(hud: Hud, screenX: Float, screenY: Float): Boolean {
+    val s = Platform.screen().screenToMcScale()
+    val mcX = screenX * s
+    val mcY = screenY * s
+    val bounds = hudBounds(hud) ?: return false
+    return mcX >= bounds.x && mcX <= bounds.x + bounds.width && mcY >= bounds.y && mcY <= bounds.y + bounds.height
+}
+
+/**
+ * Huds under the cursor with the topmost last
+ *
+ * Locked huds are only considered when nothing unlocked is under the cursor
+ */
+private fun hudStackAt(screenX: Float, screenY: Float): List<Hud> {
+    val stack = orderedInstances().filter { hitTestHud(it, screenX, screenY) }
+    return stack.filter { !it.locked }.ifEmpty { stack }
+}
+
+private fun topHudAt(screenX: Float, screenY: Float): Hud? = hudStackAt(screenX, screenY).lastOrNull()
+
+private fun pickHudAt(screenX: Float, screenY: Float, current: Hud?): Hud? {
+    val stack = hudStackAt(screenX, screenY)
+    if (stack.isEmpty()) return null
+    val index = stack.indexOfFirst { it === current }
+    if (index < 0) return stack.last()
+    return stack[(index - 1 + stack.size) % stack.size]
+}
+
+/** Screen-space rectangle of the whole action bar including the backdrop */
+private data class HudActionBarLayout(
+    val x: Float,
+    val y: Float,
+    val width: Float,
+    val height: Float,
+) {
+    fun contains(px: Float, py: Float) =
+        px >= x && px <= x + width && py >= y && py <= y + height
+}
+
+private const val HUD_ACTION_BAR_ICONS = 3
+
+private fun hudActionBarIcons(hud: Hud) =
+    if (hud.canDelete()) HUD_ACTION_BAR_ICONS + 1 else HUD_ACTION_BAR_ICONS
+
+/** Inset between the backdrop edge and the icons */
+private fun actionBarPadding(gapPx: Float) = gapPx / 2f
+
+private fun hudActionBarLayout(
+    hud: Hud,
+    mcToScreen: Float,
+    iconPx: Float,
+    gapPx: Float,
+): HudActionBarLayout? {
+    val bounds = hudBounds(hud) ?: return null
+    val sx = bounds.x * mcToScreen
+    val sy = bounds.y * mcToScreen
+    val sw = bounds.width * mcToScreen
+    val sh = bounds.height * mcToScreen
+
+    // the bar lives outside the HUD box because small HUDs swallow or overlap the icons when the
+    // buttons are laid out inside the bounds
+    val screenW = HudEditorViewport.screenWidth.toFloat()
+        .takeIf { it > 0f } ?: (HudManager.guiScreenWidth * mcToScreen)
+    val screenH = HudEditorViewport.screenHeight.toFloat()
+        .takeIf { it > 0f } ?: (HudManager.guiScreenHeight * mcToScreen)
+
+    val padPx = actionBarPadding(gapPx)
+    val icons = hudActionBarIcons(hud)
+    val barWidth = iconPx * icons + gapPx * (icons - 1) + padPx * 2f
+    val barHeight = iconPx + padPx * 2f
+    val maxLeft = (screenW - barWidth).coerceAtLeast(0f)
+    val left = (sx + (sw - barWidth) / 2f).coerceIn(0f, maxLeft)
+
+    val below = sy + sh + gapPx
+    // keep clear of the size badge that is drawn above the selection box
+    val above = sy - gapPx - barHeight - (HUD_SIZE_BADGE_GAP + HUD_SIZE_BADGE_HEIGHT)
+    val y = when {
+        below + barHeight <= screenH -> below
+        above >= 0f -> above
+        // no room either side so sit on the bottom edge of the HUD clamped to the screen
+        else -> (sy + sh - barHeight).coerceIn(0f, (screenH - barHeight).coerceAtLeast(0f))
+    }
+
+    return HudActionBarLayout(left, y, barWidth, barHeight)
+}
+
+private fun hitTestHudActionBar(
+    hud: Hud,
+    screenX: Float,
+    screenY: Float,
+    mcToScreen: Float,
+    iconPx: Float,
+    gapPx: Float,
+): Boolean = hudActionBarLayout(hud, mcToScreen, iconPx, gapPx)?.contains(screenX, screenY) == true
+
+/**
+ * The bar plus the thin corridor between it and the HUD box
+ *
+ * At small GUI scales the gap the cursor crosses to reach the icons is usually owned by a neighbouring
+ * HUD and without claiming it the hover flips mid-travel
+ */
+private fun hitTestHudActionBarZone(
+    hud: Hud,
+    screenX: Float,
+    screenY: Float,
+    mcToScreen: Float,
+    iconPx: Float,
+    gapPx: Float,
+): Boolean {
+    val bar = hudActionBarLayout(hud, mcToScreen, iconPx, gapPx) ?: return false
+    if (bar.contains(screenX, screenY)) return true
+    val bounds = hudBounds(hud) ?: return false
+    val hudLeft = bounds.x * mcToScreen
+    val hudTop = bounds.y * mcToScreen
+    val hudRight = hudLeft + bounds.width * mcToScreen
+    val hudBottom = hudTop + bounds.height * mcToScreen
+
+    val top: Float
+    val bottom: Float
+    when {
+        bar.y >= hudBottom -> { top = hudBottom; bottom = bar.y }
+        bar.y + bar.height <= hudTop -> { top = bar.y + bar.height; bottom = hudTop }
+        // bar overlaps the box so there is no corridor to claim
+        else -> return false
+    }
+    if (screenY < top || screenY > bottom) return false
+    return screenX >= minOf(hudLeft, bar.x) && screenX <= maxOf(hudRight, bar.x + bar.width)
+}
+
+/**
+ * The HUD box unioned with its action bar
+ *
+ * The bar sits outside the box with a gap in between so hover has to survive the whole span
+ */
+private fun hitTestHudWithActionBar(
+    hud: Hud,
+    screenX: Float,
+    screenY: Float,
+    mcToScreen: Float,
+    iconPx: Float,
+    gapPx: Float,
+): Boolean {
+    val bounds = hudBounds(hud) ?: return false
+    var left = bounds.x * mcToScreen
+    var top = bounds.y * mcToScreen
+    var right = left + bounds.width * mcToScreen
+    var bottom = top + bounds.height * mcToScreen
+    hudActionBarLayout(hud, mcToScreen, iconPx, gapPx)?.let { bar ->
+        left = minOf(left, bar.x)
+        top = minOf(top, bar.y)
+        right = maxOf(right, bar.x + bar.width)
+        bottom = maxOf(bottom, bar.y + bar.height)
+    }
+    return screenX >= left && screenX <= right && screenY >= top && screenY <= bottom
+}
+
+private fun hitTestResizeHandle(hud: Hud, screenX: Float, screenY: Float, mcToScreen: Float): ResizeCorner? {
+    if (hud.resizeAxes == HudResize.None) return null
+    val bounds = hudBounds(hud) ?: return null
+    val sx = bounds.x * mcToScreen
+    val sy = bounds.y * mcToScreen
+    val sw = bounds.width * mcToScreen
+    val sh = bounds.height * mcToScreen
+    val hitSize = 14f
+    fun contains(cx: Float, cy: Float): Boolean =
+        screenX >= cx - hitSize / 2 && screenX <= cx + hitSize / 2 &&
+            screenY >= cy - hitSize / 2 && screenY <= cy + hitSize / 2
+
+    return when {
+        contains(sx, sy) -> ResizeCorner.TopLeft
+        contains(sx + sw, sy) -> ResizeCorner.TopRight
+        contains(sx, sy + sh) -> ResizeCorner.BottomLeft
+        contains(sx + sw, sy + sh) -> ResizeCorner.BottomRight
+        else -> null
+    }
+}
+
+private fun resizeHud(
+    hud: Hud,
+    corner: ResizeCorner,
+    startBounds: HudBounds,
+    startTextScale: Float,
+    startScale: Float,
+    startStaticW: Float,
+    startStaticH: Float,
+    mouseX: Float,
+    mouseY: Float,
+    freeResize: Boolean,
+) {
+    val anchorX = if (corner.isLeft) startBounds.x + startBounds.width else startBounds.x
+    val anchorY = if (corner.isTop) startBounds.y + startBounds.height else startBounds.y
+    val targetWidth = (if (corner.isLeft) anchorX - mouseX else mouseX - anchorX).coerceAtLeast(1f)
+    val targetHeight = (if (corner.isTop) anchorY - mouseY else mouseY - anchorY).coerceAtLeast(1f)
+
+    if (hud.resizeAxes == HudResize.Width) {
+        hud.applyEditorWidth(targetWidth)
+        return
+    }
+
+    if (hud is LegacyHud) {
+        val cornerVecX = if (corner.isLeft) -startBounds.width else startBounds.width
+        val cornerVecY = if (corner.isTop) -startBounds.height else startBounds.height
+        val mouseVecX = mouseX - anchorX
+        val mouseVecY = mouseY - anchorY
+        val diagLenSq = cornerVecX * cornerVecX + cornerVecY * cornerVecY
+        val rawFactor = if (diagLenSq > 0f) {
+            (mouseVecX * cornerVecX + mouseVecY * cornerVecY) / diagLenSq
+        } else 1f
+        val baseScale = startScale.coerceAtLeast(0.001f)
+        val newScale = (baseScale * rawFactor).coerceIn(0.25f, 4f)
+        hud.customScale = newScale
+        return
+    }
+
+    if (freeResize) {
+        val effectiveScale = hud.effectiveScale.coerceAtLeast(0.001f)
+        val (minStaticW, minStaticH) = hud.minimumSize()
+        val newWidth = targetWidth.coerceAtLeast(minStaticW * effectiveScale)
+        val newHeight = targetHeight.coerceAtLeast(minStaticH * effectiveScale)
+
+        hud.staticWidth = true
+        hud.staticW = newWidth / effectiveScale
+        hud.staticH = newHeight / effectiveScale
+        return
+    }
+
+    // scale proportionally by projecting the mouse onto the diagonal from the anchor to the dragged
+    // corner because a per-axis max-deviation factor turns small moves on the short axis into huge jumps
+    val cornerVecX = if (corner.isLeft) -startBounds.width else startBounds.width
+    val cornerVecY = if (corner.isTop) -startBounds.height else startBounds.height
+    val mouseVecX = mouseX - anchorX
+    val mouseVecY = mouseY - anchorY
+    val diagLenSq = cornerVecX * cornerVecX + cornerVecY * cornerVecY
+    val rawFactor = if (diagLenSq > 0f) {
+        (mouseVecX * cornerVecX + mouseVecY * cornerVecY) / diagLenSq
+    } else 1f
+    val minTextScale = 6f / 14f
+    val maxTextScale = 64f / 14f
+    val newTextScale = (startTextScale * rawFactor).coerceIn(minTextScale, maxTextScale)
+    val factor = if (startTextScale > 0f) newTextScale / startTextScale else 1f
+
+    hud.textScale = newTextScale
+    if (hud.staticWidth && startStaticW > 0f && startStaticH > 0f) {
+        hud.staticW = startStaticW * factor
+        hud.staticH = startStaticH * factor
+    }
+}
+
+private fun DrawScope.drawSelectedHudBounds(
+    bounds: HudBounds,
+    mcToScreen: Float,
+    showHandles: Boolean,
+    showBadge: Boolean = true,
+) {
+    val sx = bounds.x * mcToScreen
+    val sy = bounds.y * mcToScreen
+    val sw = bounds.width * mcToScreen
+    val sh = bounds.height * mcToScreen
+
+    drawRect(
+        color = selectionBlue,
+        topLeft = Offset(sx, sy),
+        size = Size(sw, sh),
+        style = Stroke(width = 1f)
+    )
+
+    if (showHandles) {
+        val handleSize = 7f
+        listOf(
+            Offset(sx, sy),
+            Offset(sx + sw, sy),
+            Offset(sx, sy + sh),
+            Offset(sx + sw, sy + sh),
+        ).forEach { corner ->
+            val topLeft = Offset(corner.x - handleSize / 2, corner.y - handleSize / 2)
+            drawRect(color = Color.White, topLeft = topLeft, size = Size(handleSize, handleSize))
+            drawRect(color = selectionBlue, topLeft = topLeft, size = Size(handleSize, handleSize), style = Stroke(width = 1f))
+        }
+    }
+
+    if (showBadge) {
+        val badgeTopY = (sy - HUD_SIZE_BADGE_GAP - HUD_SIZE_BADGE_HEIGHT).coerceAtLeast(0f)
+        drawHudSizeBadge("${bounds.width.roundToInt()} x ${bounds.height.roundToInt()}", sx + sw / 2, badgeTopY)
+    }
+}
+
+internal fun placementLabel(p: ExternalPlacement): String {
+    val action = when {
+        p.moved && p.scaled -> "Moved and scaled"
+        p.scaled -> "Scaled"
+        else -> "Moved"
+    }
+    return "$action by ${p.mod ?: "another mod"}"
+}
+
+private fun DrawScope.drawHudPlacementBadge(label: String, centerX: Float, bottomY: Float) {
+    val font = PolyFont.default(10f)
+    val metrics = font.metrics
+    val textWidth = font.measureTextWidth(label)
+    val textHeight = metrics.descent - metrics.ascent
+    val horizontalPadding = 5f
+    val badgeWidth = textWidth + horizontalPadding * 2
+    val badgeHeight = HUD_SIZE_BADGE_HEIGHT
+    val badgeX = centerX - badgeWidth / 2
+    val topY = bottomY + HUD_SIZE_BADGE_GAP
+
+    drawRoundRect(
+        color = lockedHudBoxColor,
+        topLeft = Offset(badgeX, topY),
+        size = Size(badgeWidth, badgeHeight),
+        cornerRadius = CornerRadius(3f, 3f)
+    )
+    val textX = badgeX + horizontalPadding
+    val textY = topY + (badgeHeight - textHeight) / 2f - metrics.ascent
+    drawPoly { it.renderer.text(label, textX, textY, Color.White.toArgb(), font) }
+}
+
+private fun DrawScope.drawHudSizeBadge(label: String, centerX: Float, topY: Float) {
+    val font = PolyFont.default(10f)
+    val metrics = font.metrics
+    val textWidth = font.measureTextWidth(label)
+    val textHeight = metrics.descent - metrics.ascent
+    val horizontalPadding = 5f
+    val badgeWidth = textWidth + horizontalPadding * 2
+    val badgeHeight = HUD_SIZE_BADGE_HEIGHT
+    val badgeX = centerX - badgeWidth / 2
+
+    drawRoundRect(
+        color = selectionBlue,
+        topLeft = Offset(badgeX, topY),
+        size = Size(badgeWidth, badgeHeight),
+        cornerRadius = CornerRadius(3f, 3f)
+    )
+    val textX = badgeX + horizontalPadding
+    val textY = topY + (badgeHeight - textHeight) / 2f - metrics.ascent
+    drawPoly { it.renderer.text(label, textX, textY, Color.White.toArgb(), font) }
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+private fun HudActionButton(
+    icon: String,
+    size: Dp,
+    foreground: Color,
+    hoveredForeground: Color,
+    sound: UiSoundEvent,
+    onClick: () -> Unit,
+) {
+    Box(
+        modifier = Modifier
+            .safePointerEvent(PointerEventType.Move, PointerEventPass.Final) { event ->
+                if (event.changes.any { it.pressed }) return@safePointerEvent
+                event.changes.forEach { if (!it.isConsumed) it.consume() }
+            }
+            .safePointerEvent(PointerEventType.Press, PointerEventPass.Final) { event ->
+                if (event.changes.none { it.isConsumed }) {
+                    event.changes.forEach { it.consume() }
+                    UiSounds.play(sound)
+                    onClick()
+                }
+            },
+    ) {
+        IconButton(
+            icon,
+            modifier = Modifier.size(size),
+            foreground = foreground,
+            hoveredForeground = hoveredForeground,
+            onClick = onClick,
+        )
+    }
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+private fun HudActionBar(
+    hud: Hud,
+    mcToScreen: Float,
+    densityFloat: Float,
+    actionIconPx: Float,
+    actionBarGapPx: Float,
+    chromeAlpha: Float,
+    onDelete: () -> Unit,
+    onSettings: () -> Unit,
+) {
+    val bounds = hudBounds(hud) ?: return
+    if (bounds.width <= 0f || bounds.height <= 0f) return
+    val layout = hudActionBarLayout(hud, mcToScreen, actionIconPx, actionBarGapPx) ?: return
+    val shape = LocalTheme.current.buttonShape
+    val iconSize = (actionIconPx / densityFloat).dp
+    val barX = (layout.x / densityFloat).coerceAtLeast(0f)
+    val barY = (layout.y / densityFloat).coerceAtLeast(0f)
+    val barPadding = (actionBarPadding(actionBarGapPx) / densityFloat).dp
+    val isHidden = hud.hidden
+    val isLocked = hud.locked
+    Row(
+        modifier = Modifier
+            .padding(start = barX.dp, top = barY.dp)
+            .graphicsLayer { alpha = chromeAlpha }
+            .background(hudActionBarBackground, shape)
+            .border(1.dp, hudActionBarBorder, shape)
+            .padding(barPadding),
+        horizontalArrangement = Arrangement.spacedBy((actionBarGapPx / densityFloat).dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        HudActionButton(
+            "settings",
+            iconSize,
+            foreground = Color.White.copy(0.7f),
+            hoveredForeground = Color.White,
+            sound = UiSoundEvent.HUD_SELECT,
+            onClick = onSettings,
+        )
+        HudActionButton(
+            if (isHidden) "eye-off" else "eye",
+            iconSize,
+            foreground = Color.White.copy(0.7f),
+            hoveredForeground = Color.White,
+            sound = UiSoundEvent.CLICK,
+        ) {
+            Snapshot.withMutableSnapshot { hud.hidden = !hud.hidden }
+        }
+        HudActionButton(
+            if (isLocked) "lock" else "unlock",
+            iconSize,
+            foreground = if (isLocked) Accent else Color.White.copy(0.7f),
+            hoveredForeground = if (isLocked) Accent else Color.White,
+            sound = UiSoundEvent.CLICK,
+        ) {
+            Snapshot.withMutableSnapshot { hud.locked = !hud.locked }
+        }
+        if (hud.canDelete()) {
+            HudActionButton(
+                "trash",
+                iconSize,
+                foreground = hudActionBarDeleteColor.copy(alpha = 0.7f),
+                hoveredForeground = hudActionBarDeleteColor,
+                sound = UiSoundEvent.CLICK,
+                onClick = onDelete,
+            )
+        }
+    }
+}
+
+private fun pickTourHud(): Hud? {
+    val visible = HudManager.activeInstances.filter { it !is LegacyHud && !it.hidden && hudBounds(it) != null }
+    val mergeable = visible.filter(::canTourMerge)
+    return mergeable.firstOrNull { hud -> mergeable.any { canTourMergeInto(hud, it) } }
+        ?: visible.firstOrNull()
+}
+
+private fun hasTourMergePair(): Boolean {
+    val mergeable = HudManager.activeInstances.filter(::canTourMerge)
+    return mergeable.any { a -> mergeable.any { b -> canTourMergeInto(a, b) } }
+}
+
+private fun canTourMergeInto(mover: Hud, neighbour: Hud): Boolean =
+    neighbour !== mover && HudManager.backgroundStylesMatch(mover, neighbour) &&
+        HudManager.mergeGroupOf(neighbour).none { it === mover }
+
+private fun canTourMerge(hud: Hud): Boolean =
+    !hud.locked && !hud.hidden && HudManager.isMergeCandidate(hud)
+
+private fun tourMergeHint(mcToScreen: Float): Pair<Rect, Rect>? =
+    tourMergeHint(mcToScreen, stacked = true) ?: tourMergeHint(mcToScreen, stacked = false)
+
+private fun tourMergeHint(mcToScreen: Float, stacked: Boolean): Pair<Rect, Rect>? {
+    val candidates = HudManager.activeInstances.filter(::canTourMerge)
+    val screenW = HudManager.guiScreenWidth
+    val screenH = HudManager.guiScreenHeight
+    var best: Pair<Rect, Rect>? = null
+    var bestDistance = Float.MAX_VALUE
+    for (mover in candidates) {
+        val a = hudBounds(mover) ?: continue
+        for (neighbour in candidates) {
+            if (!canTourMergeInto(mover, neighbour)) continue
+            val b = hudBounds(neighbour) ?: continue
+            val slots = if (stacked) {
+                listOf(Offset(b.x, b.y + b.height), Offset(b.x, b.y - a.height))
+            } else {
+                listOf(Offset(b.x + b.width, b.y), Offset(b.x - a.width, b.y))
+            }
+            for (slot in slots) {
+                if (slot.x < 0f || slot.y < 0f || slot.x + a.width > screenW || slot.y + a.height > screenH) continue
+                val distance = hypot(slot.x - a.x, slot.y - a.y)
+                if (distance >= bestDistance) continue
+                bestDistance = distance
+                best = Rect(a.x, a.y, a.x + a.width, a.y + a.height).scaled(mcToScreen) to
+                    Rect(slot.x, slot.y, slot.x + a.width, slot.y + a.height).scaled(mcToScreen)
+            }
+        }
+    }
+    return best
+}
+
+private fun Rect.scaled(factor: Float) = Rect(left * factor, top * factor, right * factor, bottom * factor)
+
+private fun Rect.including(other: Rect) =
+    Rect(minOf(left, other.left), minOf(top, other.top), maxOf(right, other.right), maxOf(bottom, other.bottom))
+
+private fun tourMenuRect(hud: Rect, menu: IntSize, root: IntSize, gap: Float): Rect {
+    val rightX = hud.right + gap
+    val x = if (rightX + menu.width <= root.width - gap) rightX else hud.left - gap - menu.width
+    val y = hud.top.coerceIn(gap, (root.height - menu.height - gap).coerceAtLeast(gap))
+    return Rect(Offset(x.coerceAtLeast(gap), y), Size(menu.width.toFloat(), menu.height.toFloat()))
+}
+
+private fun placeHudCentered(provider: Hud): Hud? = try {
+    val instance = if (provider.isReal) provider else provider.make()
+    HudManager.markProviderKnown(instance)
+    val screenW = HudManager.guiScreenWidth
+    val screenH = HudManager.guiScreenHeight
+    val scale = instance.effectiveScale
+    val (minW, minH) = instance.minimumSize()
+    val w = if (instance.staticWidth) {
+        instance.staticW.takeIf { it > 0f }?.times(scale)
+    } else {
+        instance.renderedW.takeIf { it > 0f } ?: minW.takeIf { it > 0f }?.times(scale) ?: instance.staticW.takeIf { it > 0f }?.times(scale)
+    } ?: 60f
+    val h = if (instance.staticWidth) {
+        instance.staticH.takeIf { it > 0f }?.times(scale)
+    } else {
+        instance.renderedH.takeIf { it > 0f } ?: minH.takeIf { it > 0f }?.times(scale) ?: instance.staticH.takeIf { it > 0f }?.times(scale)
+    } ?: 20f
+    instance.setAbsolutePosition((screenW - w) / 2f, (screenH - h) / 2f)
+    if (instance !in HudManager.activeInstances) {
+        HudManager.activeInstances.add(instance)
+        HudManager.instancesRevision.intValue++
+        instance.setup()
+        instance.captureStaticSizeDefaults()
+        instance.capturePositionDefaults()
+    }
+    instance
+} catch (e: Throwable) {
+    LOGGER.error("Failed to place HUD ${provider.title}", e)
+    null
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+fun HudDesignStudio(visible: Boolean = true) {
+    HudEditorViewport.observe()
+    var activeCategory by remember { mutableStateOf(StudioCategory.Settings) }
+    var selectedHuds by remember { mutableStateOf<Set<Hud>>(emptySet()) }
+    var panelOpen by remember { mutableStateOf(false) }
+    var panelUserMoved by remember { mutableStateOf(false) }
+    var hoveredHud by remember { mutableStateOf<Hud?>(null) }
+    var dragOffsetX by remember { mutableStateOf(0f) }
+    var dragOffsetY by remember { mutableStateOf(0f) }
+    var isDragging by remember { mutableStateOf(false) }
+    var draggedHud by remember { mutableStateOf<Hud?>(null) }
+    var draggedGroup by remember { mutableStateOf<Set<Hud>>(emptySet()) }
+    var dragStarts by remember { mutableStateOf<Map<Hud, Pair<Float, Float>>>(emptyMap()) }
+    // set while the current drag grabbed a whole fused shape rather than the selection itself
+    var dragTookWholeMerge by remember { mutableStateOf(false) }
+    var pendingPress by remember { mutableStateOf<PendingPress?>(null) }
+    val dragSnapper = remember { HudDragSnapper() }
+    var altHeld by remember { mutableStateOf(false) }
+    var gridKeyHeld by remember { mutableStateOf(false) }
+    var isResizing by remember { mutableStateOf(false) }
+    var resizedHud by remember { mutableStateOf<Hud?>(null) }
+    var resizeCorner by remember { mutableStateOf<ResizeCorner?>(null) }
+    var resizeStartBounds by remember { mutableStateOf<HudBounds?>(null) }
+    var resizeStartTextScale by remember { mutableStateOf(1f) }
+    var resizeStartScale by remember { mutableStateOf(1f) }
+    var resizeStartStaticW by remember { mutableStateOf(0f) }
+    var resizeStartStaticH by remember { mutableStateOf(0f) }
+    var libraryVisible by remember { mutableStateOf(true) }
+    var searchText by remember { mutableStateOf("") }
+    var searchFocusTarget by remember { mutableStateOf<StudioSearch?>(null) }
+    var pendingLibraryScroll by remember { mutableStateOf<String?>(null) }
+    // the mod last picked from the icon column kept separate from the scroll-derived section because the
+    // list clamps at its end so the final sections can never become the first visible item
+    var libraryModIntent by remember { mutableStateOf<String?>(null) }
+    val libraryScrollState = rememberLazyListState()
+    var librarySectionIndexes by remember { mutableStateOf<Map<String, Int>>(emptyMap()) }
+    val chromeRects = remember { mutableStateMapOf<String, Rect>() }
+    val rootCoords = remember { arrayOfNulls<LayoutCoordinates>(1) }
+    var panelOffset by remember { mutableStateOf(Offset.Zero) }
+    var panelBoxWidth by remember { mutableStateOf(0) }
+    var rootSize by remember { mutableStateOf(IntSize.Zero) }
+    var hudContextMenuTarget by remember { mutableStateOf<Hud?>(null) }
+    var hudContextMenuOffset by remember { mutableStateOf(IntOffset.Zero) }
+    // a locked HUD currently being pressed so a far enough move can explain why it is not following
+    var lockedPressHud by remember { mutableStateOf<Hud?>(null) }
+    var lockedPressOrigin by remember { mutableStateOf(Offset.Zero) }
+    val keyFocusRequester = remember { FocusRequester() }
+    val history = remember { HudHistory() }
+    var pointerDown by remember { mutableStateOf(false) }
+    var hudClipboard by remember { mutableStateOf<List<Hud>>(emptyList()) }
+    var pasteMenuOffset by remember { mutableStateOf<IntOffset?>(null) }
+    var marqueeStart by remember { mutableStateOf<Offset?>(null) }
+    var marqueeCurrent by remember { mutableStateOf<Offset?>(null) }
+    var marqueeActive by remember { mutableStateOf(false) }
+    var marqueeAdditive by remember { mutableStateOf(false) }
+    var pressWasSecondary by remember { mutableStateOf(false) }
+    var pressOnCanvas by remember { mutableStateOf(false) }
+    val lastPointerPos = remember { FloatArray(2) }
+    // HUDs waiting for the user to pick an anchor point and non-empty while the picker overlay is up
+    var anchorPickSources by remember { mutableStateOf<List<Hud>>(emptyList()) }
+    var hoveredAnchor by remember { mutableStateOf<Pair<Hud, HudAnchor>?>(null) }
+    // null while the first click is still choosing which point of the HUD being anchored is pinned
+    var anchorPickSelf by remember { mutableStateOf<HudAnchor?>(null) }
+    var tourStep by remember { mutableStateOf<HudTourStep?>(null) }
+    var tourHud by remember { mutableStateOf<Hud?>(null) }
+    var tourTaskDone by remember { mutableStateOf(false) }
+    var tourPreviousCategory by remember { mutableStateOf(StudioCategory.Settings) }
+    var tourPreviousSelection by remember { mutableStateOf<Set<Hud>>(emptySet()) }
+    var tourPreviousPanelOpen by remember { mutableStateOf(false) }
+    var tourDeferred by remember { mutableStateOf(false) }
+    val tourBlocksEditor = tourStep?.interactive == false
+    val tourMergePairExists by remember {
+        derivedStateOf { HudManager.instancesRevision.intValue.let { hasTourMergePair() } }
+    }
+
+    // the active HUD of a selection driving the settings panel resize handles action bar and keybinds
+    fun primaryHud(): Hud? = selectedHuds.lastOrNull()
+
+    fun closeLibrary() {
+        libraryVisible = false
+        pendingLibraryScroll = null
+        libraryModIntent = null
+    }
+
+    val panelHud: Hud? = if (panelOpen) primaryHud() else null
+
+    fun clearTransientEditorState() {
+        hudContextMenuTarget = null
+        pasteMenuOffset = null
+        anchorPickSources = emptyList()
+        anchorPickSelf = null
+        hoveredAnchor = null
+        hoveredHud = null
+    }
+
+    fun startTour() {
+        Snapshot.withMutableSnapshot {
+            clearTransientEditorState()
+            if (tourStep == null) {
+                tourPreviousCategory = activeCategory
+                tourPreviousSelection = selectedHuds
+                tourPreviousPanelOpen = panelOpen
+            }
+            tourHud = null
+            tourTaskDone = false
+            tourStep = HudTourStep.entries.first()
+        }
+        keyFocusRequester.requestFocus()
+    }
+
+    fun endTour() {
+        if (tourStep == null) return
+        OneConfigConfig.markHudEditorTourSeen()
+        Snapshot.withMutableSnapshot {
+            clearTransientEditorState()
+            tourStep = null
+            tourHud = null
+            val restored = tourPreviousSelection.filterTo(LinkedHashSet()) { it in HudManager.activeInstances }
+            selectedHuds = restored
+            panelOpen = tourPreviousPanelOpen && restored.isNotEmpty()
+            activeCategory = tourPreviousCategory
+            tourPreviousSelection = emptySet()
+        }
+    }
+
+    LaunchedEffect(visible) {
+        if (!visible && tourStep != null) endTour()
+    }
+
+    fun moveTour(delta: Int) {
+        val step = tourStep ?: return
+        if (delta > 0 && step.interactive && !tourTaskDone) return
+        val next = step.offset(delta)
+        if (next != null) tourStep = next else if (delta > 0) endTour()
+    }
+
+    LaunchedEffect(tourStep) {
+        val step = tourStep ?: return@LaunchedEffect
+        val hud = tourHud?.takeIf { it in HudManager.activeInstances && !it.hidden } ?: pickTourHud()
+        Snapshot.withMutableSnapshot {
+            clearTransientEditorState()
+            tourHud = hud
+            if (step.focus == HudTourFocus.Panel && hud != null) {
+                selectedHuds = setOf(hud)
+                panelOpen = true
+                activeCategory = step.category
+            } else {
+                selectedHuds = emptySet()
+                panelOpen = false
+            }
+            if (step.focus == HudTourFocus.Library || step.interactive) libraryVisible = true
+        }
+        if (step.interactive && !tourTaskDone) {
+            var stillMerged = HudManager.activeInstances.filter { it.bgMerged }
+            snapshotFlow {
+                val huds = HudManager.instancesRevision.intValue.let { HudManager.activeInstances.toList() }
+                isDragging to huds.filter { it.bgMerged }
+            }.first { (dragging, merged) ->
+                stillMerged = stillMerged.filter { hud -> merged.any { it === hud } }
+                !dragging && merged.any { hud -> stillMerged.none { it === hud } }
+            }
+            tourTaskDone = true
+        }
+    }
+
+    val deleteHuds: (Collection<Hud>) -> Unit = { huds ->
+        val removed = huds.filter { it.canDelete() }
+        if (removed.isNotEmpty()) {
+            Snapshot.withMutableSnapshot {
+                val removedSet = removed.toSet()
+                selectedHuds = selectedHuds - removedSet
+                removed.forEach { hud ->
+                    if (hoveredHud === hud) hoveredHud = null
+                    HudManager.removeHud(hud, delete = true)
+                }
+            }
+            UiSounds.play(UiSoundEvent.CLICK)
+        }
+    }
+
+    LaunchedEffect(HudManager.editorOpenRevision.intValue) {
+        val pending = HudManager.pendingSelection
+        val pendingAdd = HudManager.pendingAdd
+        HudManager.pendingSelection = null
+        HudManager.pendingAdd = null
+        tourDeferred = pending != null || pendingAdd != null
+        if (tourDeferred && tourStep != null) endTour()
+        if (pendingAdd != null) {
+            snapshotFlow { HudEditorViewport.screenWidth }.first { it > 0 }
+            val instance = placeHudCentered(pendingAdd)
+            if (instance != null) {
+                Snapshot.withMutableSnapshot {
+                    selectedHuds = setOf(instance)
+                    panelOpen = true
+                    closeLibrary()
+                }
+            }
+        } else if (pending != null) {
+            if (pending in HudManager.activeInstances) {
+                Snapshot.withMutableSnapshot {
+                    selectedHuds = setOf(pending)
+                    panelOpen = true
+                }
+            }
+        }
+    }
+
+    LaunchedEffect(HudManager.editorOpenRevision.intValue) {
+        if (OneConfigConfig.hudEditorTourSeen || tourDeferred) return@LaunchedEffect
+        snapshotFlow { HudEditorViewport.screenWidth }.first { it > 0 }
+        while (true) {
+            snapshotFlow {
+                tourStep == null && !isDragging && !isResizing && !pointerDown && !panelOpen && tourMergePairExists
+            }.first { it }
+            if (!TextInputFocus.isTyping) break
+            delay(250)
+        }
+        if (!OneConfigConfig.hudEditorTourSeen) startTour()
+    }
+
+    DisposableEffect(Unit) {
+        onDispose {
+            HudDesignSession.activeSelection = emptyList()
+            HudDesignSession.clearCommands()
+        }
+    }
+
+    LaunchedEffect(selectedHuds, tourBlocksEditor) {
+        val primary = primaryHud()
+        primary?.let { repairHudStaticSize(it) }
+        HudDesignSession.activeSelection = if (tourBlocksEditor) emptyList() else selectedHuds.toList()
+    }
+
+    LaunchedEffect(panelOpen) {
+        if (!panelOpen) {
+            panelOffset = Offset.Zero
+            panelUserMoved = false
+        }
+    }
+
+    val providers = remember { HudManager.providers().toList() }
+    fun libraryHuds() = providers.filter { it.addableToLibrary }
+    fun libraryModIds(huds: List<Hud> = libraryHuds()) = huds.mapNotNull { it.configId }.distinct()
+    val addable = libraryHuds()
+    val modIds = libraryModIds(addable)
+
+    LaunchedEffect(HudManager.editorOpenRevision.intValue) {
+        HudDesignSession.clearCommands()
+        for (command in HudDesignSession.commands) {
+            if (tourStep?.interactive == false) continue
+            try {
+                when (command) {
+                    is StudioCommand.Select -> {
+                        val huds = command.huds
+                        if (huds.isNotEmpty() && huds.all { it in HudManager.activeInstances }) {
+                            Snapshot.withMutableSnapshot { selectedHuds = huds.toSet() }
+                        }
+                    }
+
+                    StudioCommand.OpenSettings -> {
+                        if (primaryHud() != null) {
+                            Snapshot.withMutableSnapshot {
+                                panelOpen = true
+                                activeCategory = StudioCategory.Settings
+                            }
+                        }
+                    }
+
+                    StudioCommand.Copy -> {
+                        Snapshot.withMutableSnapshot { hudClipboard = selectedHuds.toList() }
+                        UiSounds.play(UiSoundEvent.CLICK)
+                    }
+
+                    StudioCommand.Cut -> {
+                        Snapshot.withMutableSnapshot { hudClipboard = selectedHuds.toList() }
+                        deleteHuds(selectedHuds)
+                    }
+
+                    StudioCommand.Paste -> {
+                        if (hudClipboard.isNotEmpty()) {
+                            val s = Platform.screen().screenToMcScale()
+                            val pasted = duplicateHudGroup(
+                                hudClipboard,
+                                Offset(lastPointerPos[0] * s, lastPointerPos[1] * s),
+                            )
+                            if (pasted.isNotEmpty()) {
+                                Snapshot.withMutableSnapshot {
+                                    selectedHuds = pasted.toSet()
+                                    pasteMenuOffset = null
+                                }
+                            }
+                            UiSounds.play(UiSoundEvent.CLICK)
+                        }
+                    }
+
+                    StudioCommand.Delete -> deleteHuds(selectedHuds)
+
+                    StudioCommand.SelectAll -> Snapshot.withMutableSnapshot {
+                        selectedHuds = HudManager.activeInstances.filter { !it.locked }.toSet()
+                    }
+
+                    StudioCommand.Lock -> {
+                        val targets = selectedHuds.toList()
+                        if (targets.isNotEmpty()) {
+                            val lock = targets.any { !it.locked }
+                            Snapshot.withMutableSnapshot {
+                                targets.forEach { it.locked = lock }
+                            }
+                            OneConfigConfig.INSTANCE.save()
+                        }
+                    }
+
+                    StudioCommand.Search -> {
+                        if (!isDragging && !isResizing && !marqueeActive && pendingPress == null) {
+                            Snapshot.withMutableSnapshot {
+                                if (selectedHuds.isNotEmpty()) {
+                                    panelOpen = true
+                                    searchFocusTarget = StudioSearch.Panel
+                                } else if (libraryModIds().isNotEmpty()) {
+                                    libraryVisible = true
+                                    searchFocusTarget = StudioSearch.Library
+                                }
+                            }
+                        }
+                    }
+
+                    StudioCommand.Undo, StudioCommand.Redo -> {
+                        if (!isDragging && !isResizing && pendingPress == null) {
+                            val revived = if (command == StudioCommand.Undo) history.undo() else history.redo()
+                            if (revived != null) {
+                                Snapshot.withMutableSnapshot {
+                                    val live = HudManager.activeInstances
+                                    selectedHuds = selectedHuds.filterTo(LinkedHashSet()) { it in live } + revived
+                                    if (hoveredHud !in live) hoveredHud = null
+                                    if (hudContextMenuTarget !in live) hudContextMenuTarget = null
+                                }
+                                UiSounds.play(UiSoundEvent.CLICK)
+                            }
+                        }
+                    }
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Throwable) {
+                LOGGER.error("Failed to handle $command in the HUD Design Studio", e)
+            }
+        }
+    }
+
+    LaunchedEffect(Unit) {
+        while (true) {
+            try {
+                history.poll(busy = isDragging || isResizing || pointerDown)
+            } catch (e: Exception) {
+                LOGGER.error("Failed to record HUD history", e)
+            }
+            delay(250)
+        }
+    }
+
+    val modNames = remember(modIds) { modIds.associateWith { modNameFor(it) ?: it } }
+    val searchHits = rememberHudSearchResults(providers, searchText)
+    val groupedHuds = searchHits?.map { (modId, huds) -> modId to huds.filter { it.addableToLibrary } }
+        ?: addable.groupBy { it.configId }.map { (modId, huds) -> modId to huds }
+    val librarySections = remember(groupedHuds, modNames) {
+        groupedHuds.mapNotNull { (modId, huds) ->
+            huds.takeIf { it.isNotEmpty() }
+                ?.let { HudLibrarySection(modId, modId?.let { id -> modNames[id] } ?: "Other", it) }
+        }
+    }
+    val scrolledLibraryMod by remember(librarySections, librarySectionIndexes, libraryScrollState) {
+        derivedStateOf {
+            val info = libraryScrollState.layoutInfo
+            if (!libraryScrollState.canScrollForward && !libraryScrollState.canScrollBackward) {
+                librarySections.firstOrNull()?.modId
+            } else {
+                val activationLine =
+                    info.viewportStartOffset + (info.viewportEndOffset - info.viewportStartOffset) * 0.55f
+                val activeItem = info.visibleItemsInfo.lastOrNull { it.offset <= activationLine }?.index
+                    ?: libraryScrollState.firstVisibleItemIndex
+                librarySections.lastOrNull { section ->
+                    val index = librarySectionIndexes[librarySectionKey(section.modId)]
+                    index != null && index <= activeItem
+                }?.modId ?: librarySections.firstOrNull()?.modId
+            }
+        }
+    }
+    val activeLibraryMod = libraryModIntent?.takeIf { intent -> librarySections.any { it.modId == intent } }
+        ?: scrolledLibraryMod
+
+    LaunchedEffect(libraryScrollState) {
+        snapshotFlow { libraryScrollState.isScrollInProgress }
+            .collect { scrolling ->
+                if (scrolling && pendingLibraryScroll == null) libraryModIntent = null
+            }
+    }
+
+    val densityObj = LocalDensity.current
+    val densityFloat = densityObj.density
+    val actionIconPx = with(densityObj) { 24.dp.toPx() }
+    val actionBarGapPx = with(densityObj) { 8.dp.toPx() }
+    val libraryChromeVisible = selectedHuds.isEmpty() && !isDragging && !marqueeActive
+
+    fun Modifier.chromeRegion(key: String) = onGloballyPositioned { coords ->
+        val root = rootCoords[0]?.takeIf { it.isAttached } ?: return@onGloballyPositioned
+        chromeRects[key] = root.localBoundingBoxOf(coords)
+    }
+
+    fun Modifier.chromeBlocker(key: String) = this
+        .chromeRegion(key)
+        .safePointerEvent(PointerEventType.Press, PointerEventPass.Final) { event ->
+            event.changes.forEach { if (!it.isConsumed) it.consume() }
+        }
+        .safePointerEvent(PointerEventType.Move, PointerEventPass.Final) { event ->
+            if (event.changes.any { it.pressed }) return@safePointerEvent
+            event.changes.forEach { if (!it.isConsumed) it.consume() }
+        }
+        .safePointerEvent(PointerEventType.Release, PointerEventPass.Final) { event ->
+            event.changes.forEach { if (!it.isConsumed) it.consume() }
+        }
+
+    fun inChrome(px: Float, py: Float): Boolean {
+        val point = Offset(px, py)
+        return chromeRects.values.any { it.contains(point) }
+    }
+
+    fun movePanel(delta: Offset) {
+        panelUserMoved = true
+        val rect = chromeRects[CHROME_SETTINGS_PANEL]
+        if (rect == null || rootSize.width <= 0 || rootSize.height <= 0) {
+            panelOffset += delta
+            return
+        }
+        val dx = delta.x.coerceIn(minOf(-rect.left, 0f), maxOf(rootSize.width - rect.right, 0f))
+        val dy = delta.y.coerceIn(minOf(-rect.top, 0f), maxOf(rootSize.height - rect.bottom, 0f))
+        panelOffset += Offset(dx, dy)
+    }
+
+    /** Recomputes the marquee selection from [marqueeStart]..[marqueeCurrent] */
+    fun updateMarqueeSelection() {
+        val start = marqueeStart ?: return
+        val cur = marqueeCurrent ?: return
+        val s = Platform.screen().screenToMcScale()
+        val left = minOf(start.x, cur.x) * s
+        val top = minOf(start.y, cur.y) * s
+        val right = maxOf(start.x, cur.x) * s
+        val bottom = maxOf(start.y, cur.y) * s
+        val intersecting = HudManager.activeInstances.filter { hud ->
+            if (hud.locked) return@filter false
+            val b = hudBounds(hud) ?: return@filter false
+            b.x < right && b.x + b.width > left && b.y < bottom && b.y + b.height > top
+        }.toSet()
+        selectedHuds = if (marqueeAdditive) selectedHuds + intersecting else intersecting
+    }
+
+    val pointerModifier = Modifier
+        .safePointerEvent(PointerEventType.Press) { event ->
+            pressOnCanvas = false
+            if (event.changes.any { it.isConsumed }) return@safePointerEvent
+            val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
+            if (inChrome(pos.x, pos.y)) return@safePointerEvent
+            pressOnCanvas = true
+            // while picking an anchor a left click takes the point under the cursor or cancels and a
+            // right click drops the anchor
+            if (anchorPickSources.isNotEmpty()) {
+                val sources = anchorPickSources
+                val secondary = event.buttons.isSecondaryPressed
+                val mcToScreen = Platform.screen().mcToScreenScale()
+                event.changes.forEach { it.consume() }
+                // first click picks the point on the HUD being anchored and second the point it hangs off
+                val self = anchorPickSelf
+                if (!secondary && self == null) {
+                    val pickedSelf = hitTestSelfAnchorPoint(sources[0], pos.x, pos.y, mcToScreen)
+                    Snapshot.withMutableSnapshot {
+                        if (pickedSelf != null) {
+                            anchorPickSelf = pickedSelf
+                        } else {
+                            anchorPickSources = emptyList()
+                        }
+                        hoveredAnchor = null
+                        pressWasSecondary = true
+                    }
+                    if (pickedSelf != null) UiSounds.play(UiSoundEvent.CLICK)
+                    return@safePointerEvent
+                }
+                val picked = if (secondary) null else hitTestAnchorPoint(sources, pos.x, pos.y, mcToScreen)
+                Snapshot.withMutableSnapshot {
+                    when {
+                        secondary -> sources.forEach { it.clearAnchor() }
+                        picked != null -> sources.forEach {
+                            it.anchorTo(picked.first, picked.second, self ?: HudAnchor.Auto)
+                        }
+                    }
+                    anchorPickSources = emptyList()
+                    anchorPickSelf = null
+                    hoveredAnchor = null
+                    // swallows the release that follows so it cannot fall through to selection
+                    pressWasSecondary = true
+                }
+                if (secondary || picked != null) UiSounds.play(UiSoundEvent.CLICK)
+                return@safePointerEvent
+            }
+            if (event.buttons.isSecondaryPressed) {
+                val hit = primaryHud()?.takeIf { hitTestHud(it, pos.x, pos.y) }
+                    ?: topHudAt(pos.x, pos.y)
+                event.changes.forEach { it.consume() }
+                Snapshot.withMutableSnapshot {
+                    pressWasSecondary = true
+                    if (hit != null) {
+                        if (hit !in selectedHuds) {
+                            UiSounds.play(UiSoundEvent.HUD_SELECT)
+                            selectedHuds = setOf(hit)
+                        }
+                        hudContextMenuTarget = hit
+                        hudContextMenuOffset = IntOffset(pos.x.roundToInt(), pos.y.roundToInt())
+                        closeLibrary()
+                        pasteMenuOffset = null
+                    } else {
+                        hudContextMenuTarget = null
+                        pasteMenuOffset = IntOffset(pos.x.roundToInt(), pos.y.roundToInt())
+                    }
+                }
+                return@safePointerEvent
+            }
+            pressWasSecondary = false
+            pendingPress = null
+            val mcToScreen = Platform.screen().mcToScreenScale()
+            val singleSelection = selectedHuds.size == 1
+            val selected = if (singleSelection) primaryHud() else null
+            if (selected != null && !selected.locked) {
+                val handle = hitTestResizeHandle(selected, pos.x, pos.y, mcToScreen)
+                val bounds = hudBounds(selected)
+                if (handle != null && bounds != null) {
+                    event.changes.forEach { it.consume() }
+                    UiSounds.play(UiSoundEvent.HUD_RESIZE_START)
+                    Snapshot.withMutableSnapshot {
+                        selected.pinCorner(
+                            when (handle) {
+                                ResizeCorner.TopLeft -> HudAnchor.BottomRight
+                                ResizeCorner.TopRight -> HudAnchor.BottomLeft
+                                ResizeCorner.BottomLeft -> HudAnchor.TopRight
+                                ResizeCorner.BottomRight -> HudAnchor.TopLeft
+                            }
+                        )
+                        isResizing = true
+                        resizedHud = selected
+                        resizeCorner = handle
+                        resizeStartBounds = bounds
+                        resizeStartTextScale = selected.textScale
+                        resizeStartScale = selected.customScale
+                        resizeStartStaticW = selected.staticW
+                        resizeStartStaticH = selected.staticH
+                        hoveredHud = selected
+                        closeLibrary()
+                        pasteMenuOffset = null
+                    }
+                    return@safePointerEvent
+                }
+            }
+            // clicks inside the bar belong to its buttons so never select or drag the HUD behind it
+            if (hoveredHud?.let { hitTestHudActionBar(it, pos.x, pos.y, mcToScreen, actionIconPx, actionBarGapPx) } == true) {
+                Snapshot.withMutableSnapshot { pasteMenuOffset = null }
+                return@safePointerEvent
+            }
+            val s = Platform.screen().screenToMcScale()
+            val actionPressed = KeybindUtils.isActionModifierPressed(event.keyboardModifiers)
+            val shift = event.keyboardModifiers.isShiftPressed
+            val hit = pickHudAt(pos.x, pos.y, primaryHud())
+            if (hit != null && hit.locked) {
+                event.changes.forEach { it.consume() }
+                if (hit !in selectedHuds) UiSounds.play(UiSoundEvent.HUD_SELECT)
+                Snapshot.withMutableSnapshot {
+                    selectedHuds = if (actionPressed) selectedHuds + hit else setOf(hit)
+                    closeLibrary()
+                    lockedPressHud = hit
+                    lockedPressOrigin = pos
+                }
+                return@safePointerEvent
+            }
+            if (hit != null) event.changes.forEach { it.consume() }
+            Snapshot.withMutableSnapshot {
+                if (hit != null) {
+                    val wasSelected = hit in selectedHuds
+                    val newSelection = when {
+                        actionPressed -> if (wasSelected) selectedHuds - hit else selectedHuds + hit
+                        shift -> if (wasSelected) selectedHuds else selectedHuds + hit
+                        else -> if (wasSelected) selectedHuds else setOf(hit)
+                    }
+                    selectedHuds = newSelection
+                    closeLibrary()
+                    pendingPress = PendingPress(
+                        hud = hit,
+                        origin = pos,
+                        wasSelected = wasSelected,
+                        narrowsSelection = wasSelected && !actionPressed && !shift && newSelection.size > 1,
+                    )
+                    dragOffsetX = pos.x * s - hit.x
+                    dragOffsetY = pos.y * s - hit.y
+                    hoveredHud = hit
+                } else {
+                    selectedHuds = if (actionPressed || shift) selectedHuds else emptySet()
+                    marqueeStart = pos
+                    marqueeCurrent = pos
+                    marqueeActive = true
+                    marqueeAdditive = actionPressed || shift
+                    pasteMenuOffset = null
+                }
+            }
+        }
+        .safePointerEvent(PointerEventType.Move) { event ->
+            val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
+            lastPointerPos[0] = pos.x
+            lastPointerPos[1] = pos.y
+            val alt = event.keyboardModifiers.isAltPressed
+            if (alt != altHeld) altHeld = alt
+            if (anchorPickSources.isNotEmpty()) {
+                val mcToScreen = Platform.screen().mcToScreenScale()
+                val source = anchorPickSources[0]
+                val hit = if (anchorPickSelf == null) {
+                    hitTestSelfAnchorPoint(source, pos.x, pos.y, mcToScreen)?.let { source to it }
+                } else {
+                    hitTestAnchorPoint(anchorPickSources, pos.x, pos.y, mcToScreen)
+                }
+                if (hit != hoveredAnchor) hoveredAnchor = hit
+                return@safePointerEvent
+            }
+            val press = pendingPress
+            if (press != null) {
+                if (event.changes.none { it.pressed }) {
+                    pendingPress = null
+                } else {
+                    if (press.hud !in selectedHuds || press.hud.locked) return@safePointerEvent
+                    if ((pos - press.origin).getDistance() <= DRAG_SLOP_PX) return@safePointerEvent
+                    UiSounds.play(UiSoundEvent.HUD_DRAG_START)
+                    val movable = selectedHuds.filterTo(LinkedHashSet()) { !it.locked }
+                    // grabbing an unselected HUD drags the whole fused shape while grabbing an already selected
+                    // one pulls it back out of that shape
+                    val detach = press.wasSelected
+                    val dragSet = if (detach) {
+                        movable
+                    } else {
+                        movable + HudManager.mergeGroupOf(press.hud).filter { !it.locked }
+                    }
+                    HudManager.setMergeExclusions(if (detach) dragSet else emptySet())
+                    press.hud.onEditorDragStart()
+                    beginHudSnap(dragSnapper, dragSet, press.hud)
+                    Snapshot.withMutableSnapshot {
+                        pendingPress = null
+                        dragTookWholeMerge = !detach && dragSet.size > movable.size
+                        isDragging = true
+                        draggedHud = press.hud
+                        draggedGroup = dragSet
+                        dragStarts = dragSet.associateWith { it.x to it.y }
+                    }
+                }
+            }
+            if (isResizing) {
+                if (event.changes.none { it.pressed }) {
+                    Snapshot.withMutableSnapshot {
+                        resizedHud?.unpinCorner()
+                        isResizing = false
+                        resizedHud = null
+                        resizeCorner = null
+                        resizeStartBounds = null
+                    }
+                    return@safePointerEvent
+                }
+                val hit = resizedHud ?: return@safePointerEvent
+                val corner = resizeCorner ?: return@safePointerEvent
+                val bounds = resizeStartBounds ?: return@safePointerEvent
+                val s = Platform.screen().screenToMcScale()
+                Snapshot.withMutableSnapshot {
+                    resizeHud(
+                        hud = hit,
+                        corner = corner,
+                        startBounds = bounds,
+                        startTextScale = resizeStartTextScale,
+                        startScale = resizeStartScale,
+                        startStaticW = resizeStartStaticW,
+                        startStaticH = resizeStartStaticH,
+                        mouseX = pos.x * s,
+                        mouseY = pos.y * s,
+                        freeResize = event.keyboardModifiers.isShiftPressed,
+                    )
+                }
+            } else if (isDragging) {
+                if (event.changes.none { it.pressed }) {
+                    val dropped = draggedHud
+                    HudManager.setMergeExclusions(emptySet())
+                    Snapshot.withMutableSnapshot {
+                        isDragging = false
+                        draggedHud = null
+                        draggedGroup = emptySet()
+                        dragStarts = emptyMap()
+                        dragTookWholeMerge = false
+                        dragSnapper.end()
+                    }
+                    dropped?.onEditorDragEnd()
+                    return@safePointerEvent
+                }
+                val s = Platform.screen().screenToMcScale()
+                val hit = draggedHud ?: return@safePointerEvent
+                val starts = dragStarts
+                val start = starts[hit] ?: return@safePointerEvent
+                beginHudSnap(dragSnapper, draggedGroup, hit, starts, refresh = true)
+                val (dx, dy) = dragSnapper.move(
+                    rawDx = pos.x * s - dragOffsetX - start.first,
+                    rawDy = pos.y * s - dragOffsetY - start.second,
+                    threshold = SNAP_DISTANCE_PX * s,
+                    snapping = !event.keyboardModifiers.isAltPressed,
+                    gridEnabled = HudEditorViewport.gridEnabled,
+                )
+                Snapshot.withMutableSnapshot {
+                    for (member in draggedGroup) {
+                        val ms = starts[member] ?: continue
+                        member.setAbsolutePosition(ms.first + dx, ms.second + dy)
+                    }
+                }
+            } else if (marqueeActive) {
+                if (event.changes.none { it.pressed }) {
+                    Snapshot.withMutableSnapshot {
+                        marqueeActive = false
+                        marqueeStart = null
+                        marqueeCurrent = null
+                    }
+                    return@safePointerEvent
+                }
+                Snapshot.withMutableSnapshot {
+                    marqueeCurrent = pos
+                    updateMarqueeSelection()
+                }
+            } else {
+                if (lockedPressHud != null) {
+                    if (event.changes.none { it.pressed }) {
+                        lockedPressHud = null
+                    } else if ((pos - lockedPressOrigin).getDistance() > DRAG_SLOP_PX) {
+                        // no toast because the canvas hint already says the same thing under the pointer
+                        lockedPressHud = null
+                    }
+                }
+                if (!pressOnCanvas && event.changes.any { it.pressed }) return@safePointerEvent
+                if (inChrome(pos.x, pos.y)) {
+                    hoveredHud = null
+                    return@safePointerEvent
+                }
+                val hit = topHudAt(pos.x, pos.y)
+                val mcToScreen = Platform.screen().mcToScreenScale()
+                val hovered = hoveredHud
+                // over the bar or on the way to it the hover must stick even over another HUD or the
+                // icons swap out from under the cursor
+                val overActionBar = hovered?.let { hh ->
+                    hitTestHudActionBarZone(hh, pos.x, pos.y, mcToScreen, actionIconPx, actionBarGapPx)
+                } == true
+                val inExpandedZone = hovered?.let { hh ->
+                    hitTestHudWithActionBar(hh, pos.x, pos.y, mcToScreen, actionIconPx, actionBarGapPx)
+                } == true
+                hoveredHud = when {
+                    overActionBar -> hovered
+                    hit != null -> hit
+                    inExpandedZone -> hovered
+                    else -> null
+                }
+            }
+        }
+        .safePointerEvent(PointerEventType.Release) { event ->
+            lockedPressHud = null
+            if (marqueeActive) {
+                Snapshot.withMutableSnapshot {
+                    marqueeActive = false
+                    marqueeStart = null
+                    marqueeCurrent = null
+                }
+                return@safePointerEvent
+            }
+            val wasResizing = isResizing
+            val wasResizedHud = resizedHud
+            Snapshot.withMutableSnapshot {
+                wasResizedHud?.unpinCorner()
+                isResizing = false
+                resizedHud = null
+                resizeCorner = null
+                resizeStartBounds = null
+            }
+            if (wasResizing) {
+                UiSounds.play(UiSoundEvent.HUD_RESIZE_END)
+                Snapshot.withMutableSnapshot {
+                    if (wasResizedHud != null) selectedHuds = setOf(wasResizedHud)
+                    closeLibrary()
+                }
+                return@safePointerEvent
+            }
+            val click = pendingPress
+            if (click != null) {
+                val narrowsSelection = click.narrowsSelection && click.hud in selectedHuds
+                if (!click.wasSelected || narrowsSelection) UiSounds.play(UiSoundEvent.HUD_SELECT)
+                Snapshot.withMutableSnapshot {
+                    pendingPress = null
+                    if (narrowsSelection) selectedHuds = setOf(click.hud)
+                }
+                return@safePointerEvent
+            }
+            val wasDragging = isDragging
+            val wasDraggedHud = draggedHud
+            val wasDraggedGroup = draggedGroup
+            val wasCluster = dragTookWholeMerge
+            HudManager.setMergeExclusions(emptySet())
+            Snapshot.withMutableSnapshot {
+                isDragging = false
+                draggedHud = null
+                draggedGroup = emptySet()
+                dragStarts = emptyMap()
+                dragTookWholeMerge = false
+                dragSnapper.end()
+            }
+            if (wasDragging) wasDraggedHud?.onEditorDragEnd()
+            if (!wasDragging || wasDraggedHud == null) {
+                // skip releases of presses that were already handled
+                if (event.changes.any { it.isConsumed } || pressWasSecondary || !pressOnCanvas) return@safePointerEvent
+                val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
+                if (inChrome(pos.x, pos.y)) return@safePointerEvent
+                val mcToScreen = Platform.screen().mcToScreenScale()
+                if (hoveredHud?.let { hitTestHudActionBar(it, pos.x, pos.y, mcToScreen, actionIconPx, actionBarGapPx) } == true) {
+                    return@safePointerEvent
+                }
+                val hit = pickHudAt(pos.x, pos.y, primaryHud())
+                if (hit != null) {
+                    if (hit !in selectedHuds) UiSounds.play(UiSoundEvent.HUD_SELECT)
+                    Snapshot.withMutableSnapshot {
+                        selectedHuds = setOf(hit)
+                        closeLibrary()
+                    }
+                }
+            } else {
+                UiSounds.play(UiSoundEvent.HUD_DRAG_END)
+                Snapshot.withMutableSnapshot {
+                    // a shape dragged as a whole leaves only the grabbed HUD selected so grabbing it again
+                    // pulls that one out instead of moving the shape a second time
+                    if (wasCluster) selectedHuds = setOf(wasDraggedHud)
+                    else if (wasDraggedGroup.isNotEmpty()) selectedHuds = wasDraggedGroup
+                    closeLibrary()
+                }
+            }
+        }
+
+    LaunchedEffect(selectedHuds) {
+        if (selectedHuds.isNotEmpty()) keyFocusRequester.requestFocus()
+    }
+
+    LaunchedEffect(visible) {
+        if (!visible || TextInputFocus.isTyping) return@LaunchedEffect
+        try {
+            keyFocusRequester.requestFocus()
+        } catch (_: IllegalStateException) {
+        }
+    }
+
+    val chromeAlpha by animateFloatAsState(
+        targetValue = if (isDragging) ThemeConfig.hudDragUiOpacity.coerceIn(0f, 1f) else 1f,
+        animationSpec = tween(150),
+        label = "hudDragChromeAlpha"
+    )
+
+    val marqueeAnimEnabled = OneConfigConfig.marqueeSelectionAnim
+    val marqueeAnimDuration = OneConfigConfig.marqueeSelectionAnimDuration.toInt().coerceAtLeast(1)
+    val marqueeAlpha by animateFloatAsState(
+        targetValue = if (marqueeActive) 1f else 0f,
+        animationSpec = tween(if (marqueeAnimEnabled) marqueeAnimDuration else 0),
+        label = "marqueeAlpha"
+    )
+
+    var lastMarqueeStart by remember { mutableStateOf<Offset?>(null) }
+    var lastMarqueeCurrent by remember { mutableStateOf<Offset?>(null) }
+
+    if (marqueeStart != null && marqueeCurrent != null) {
+        lastMarqueeStart = marqueeStart
+        lastMarqueeCurrent = marqueeCurrent
+    }
+
+    val theme = LocalTheme.current
+    val selectionCornerRadius = theme.buttonShape.cornerRadiusOrNull() ?: Radii.SM
+
+    // the library and return chip stay on screen while a HUD is selected but dimmed so the settings
+    // panel reads as the focus
+    val sideChromeAlpha by animateFloatAsState(
+        targetValue = if (selectedHuds.isNotEmpty()) SIDE_CHROME_DIM_ALPHA else 1f,
+        animationSpec = tween(150),
+        label = "sideChromeAlpha"
+    )
+
+    var panelDockedLeft by remember { mutableStateOf(false) }
+    val panelWidthPx = panelBoxWidth.toFloat()
+    if (panelHud != null && !panelUserMoved && panelWidthPx > 0f && rootSize.width > 0) {
+        val mcToScreen = Platform.screen().mcToScreenScale()
+        val rootW = rootSize.width.toFloat()
+        val rootH = rootSize.height.toFloat()
+        val leftSlot = Rect(0f, 0f, panelWidthPx, rootH)
+        val rightSlot = Rect(rootW - panelWidthPx, 0f, rootW, rootH)
+        var leftScore = 0f
+        var rightScore = 0f
+        for (hud in HudManager.activeInstances) {
+            val b = hudBounds(hud) ?: continue
+            val box = Rect(
+                b.x * mcToScreen,
+                b.y * mcToScreen,
+                (b.x + b.width) * mcToScreen,
+                (b.y + b.height) * mcToScreen,
+            )
+            val weight = if (hud in selectedHuds) 8f else 1f
+            leftScore += overlapArea(box, leftSlot) * weight
+            rightScore += overlapArea(box, rightSlot) * weight
+        }
+        panelDockedLeft = leftScore < rightScore
+    }
+    val panelDockX by animateFloatAsState(
+        targetValue = if (panelDockedLeft) -(rootSize.width - panelWidthPx) else 0f,
+        animationSpec = ReducedMotion.spec(tween(220)),
+        label = "panelDockX"
+    )
+
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .onSizeChanged { rootSize = it }
+            .onGloballyPositioned { rootCoords[0] = it }
+            .focusRequester(keyFocusRequester)
+            .focusable()
+            .pointerInput(Unit) {
+                awaitPointerEventScope {
+                    while (true) {
+                        pointerDown = awaitPointerEvent(PointerEventPass.Initial).changes.any { it.pressed }
+                    }
+                }
+            }
+            .onKeyEvent { keyEvent ->
+                when (keyEvent.key) {
+                    Key.AltLeft, Key.AltRight -> altHeld = keyEvent.type == KeyEventType.KeyDown
+                    Key.G -> if (keyEvent.type == KeyEventType.KeyUp) gridKeyHeld = false
+                }
+                if (keyEvent.type != KeyEventType.KeyDown) return@onKeyEvent false
+                if (tourBlocksEditor) {
+                    when (keyEvent.key) {
+                        Key.DirectionRight, Key.Enter -> moveTour(1)
+                        Key.DirectionLeft -> moveTour(-1)
+                    }
+                    return@onKeyEvent keyEvent.key != Key.Escape
+                }
+                if (keyEvent.key == Key.Escape && anchorPickSources.isNotEmpty()) {
+                    Snapshot.withMutableSnapshot {
+                        // step back to picking the point on the HUD before dropping the pick entirely
+                        if (anchorPickSelf != null) anchorPickSelf = null else anchorPickSources = emptyList()
+                        hoveredAnchor = null
+                    }
+                    return@onKeyEvent true
+                }
+                if (keyEvent.key == Key.Escape && (selectedHuds.isNotEmpty() || panelOpen)) {
+                    Snapshot.withMutableSnapshot {
+                        selectedHuds = emptySet()
+                        panelOpen = false
+                    }
+                    return@onKeyEvent true
+                }
+                if (keyEvent.key == Key.G && !TextInputFocus.isTyping &&
+                    !keyEvent.isCtrlPressed && !keyEvent.isMetaPressed && !keyEvent.isAltPressed
+                ) {
+                    if (!gridKeyHeld) {
+                        gridKeyHeld = true
+                        HudEditorViewport.gridEnabled = !HudEditorViewport.gridEnabled
+                    }
+                    return@onKeyEvent true
+                }
+                if (selectedHuds.isEmpty()) return@onKeyEvent false
+                val key = keyEvent.key
+                primaryHud() ?: return@onKeyEvent false
+                val step = if (keyEvent.isShiftPressed) 10f else 1f
+                val (dx, dy) = when (key) {
+                    Key.DirectionLeft -> -step to 0f
+                    Key.DirectionRight -> step to 0f
+                    Key.DirectionUp -> 0f to -step
+                    Key.DirectionDown -> 0f to step
+                    else -> return@onKeyEvent false
+                }
+                if (selectedHuds.any { it.locked }) {
+                    notifyHudLocked()
+                    return@onKeyEvent true
+                }
+                Snapshot.withMutableSnapshot {
+                    for (hud in selectedHuds) {
+                        hud.setAbsolutePosition(hud.x + dx, hud.y + dy)
+                    }
+                }
+                true
+            }
+            .then(pointerModifier)
+    ) {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .drawWithContent {
+                    // read in the draw scope so the cached outlines redraw on viewport changes
+                    HudEditorViewport.observe()
+                    drawContent()
+                    val mcToScreen = Platform.screen().mcToScreenScale()
+                    if (!HudManager.inWorld) {
+                        drawHudContents(mcToScreen)
+                    }
+                    if (HudEditorViewport.gridEnabled) drawHudGrid(HUD_GRID_SIZE, mcToScreen)
+                    for (hud in HudManager.activeInstances) {
+                        val bounds = hudBounds(hud) ?: continue
+                        val resizable = hud.resizeAxes != HudResize.None
+                        val sx = bounds.x * mcToScreen
+                        val sy = bounds.y * mcToScreen
+                        val sw = bounds.width * mcToScreen
+                        val sh = bounds.height * mcToScreen
+                        val isSelected = hud in selectedHuds
+                        val isPrimary = hud === primaryHud()
+                        val isHovered = hud === hoveredHud
+                        // every HUD carried by the drag reads as being dragged so a fused shape shows the
+                        // whole shape moving
+                        val isBeingDragged = isDragging && (hud === draggedHud || hud in draggedGroup)
+                        val singleSelection = selectedHuds.size == 1
+
+                        if (isSelected || isHovered) {
+                            hud.externalPlacement?.takeIf { it.moved || it.scaled }?.let {
+                                drawHudPlacementBadge(placementLabel(it), sx + sw / 2, sy + sh)
+                            }
+                        }
+
+                        if (hud.locked) {
+                            // no selection handles because a locked HUD can be neither moved nor resized
+                            if (isSelected || isHovered) {
+                                drawRect(
+                                    color = lockedHudBoxColor,
+                                    topLeft = Offset(sx, sy),
+                                    size = Size(sw, sh),
+                                    style = Stroke(width = 1f, pathEffect = lockedHudDashEffect)
+                                )
+                            }
+                            continue
+                        }
+
+                        if (isBeingDragged) {
+                            drawRect(
+                                color = selectionBlue.copy(alpha = 0.10f),
+                                topLeft = Offset(sx, sy),
+                                size = Size(sw, sh),
+                            )
+                            drawSelectedHudBounds(bounds, mcToScreen, resizable && singleSelection, showBadge = singleSelection)
+                        } else if (isSelected) {
+                            drawSelectedHudBounds(
+                                bounds,
+                                mcToScreen,
+                                showHandles = isPrimary && singleSelection,
+                                showBadge = singleSelection,
+                            )
+                        } else if (hud.hidden) {
+                            if (hud is LegacyHud) {
+                                drawRect(
+                                    color = hiddenLegacyScrimColor,
+                                    topLeft = Offset(sx, sy),
+                                    size = Size(sw, sh),
+                                )
+                            }
+                            drawRect(
+                                color = if (isHovered) hoveredHudBoxColor else hiddenHudBoxColor,
+                                topLeft = Offset(sx, sy),
+                                size = Size(sw, sh),
+                                style = Stroke(width = 1f, pathEffect = hiddenHudDashEffect)
+                            )
+                        } else {
+                            drawRect(
+                                color = if (isHovered) hoveredHudBoxColor else idleHudBoxColor,
+                                topLeft = Offset(sx, sy),
+                                size = Size(sw, sh),
+                                style = Stroke(width = 1f)
+                            )
+                        }
+                    }
+                    // hovering an anchored HUD traces the link back to the point it hangs off
+                    hoveredHud?.let { hovered ->
+                        val parent = hovered.effectiveAnchorParent
+                        val from = if (parent == null) null else anchorPointOf(hovered, hovered.effectiveSelfAnchorPoint)
+                        val to = if (parent == null) null else anchorPointOf(parent, hovered.effectiveAnchorPoint)
+                        if (from != null && to != null) {
+                            drawLine(
+                                color = anchorLineColor,
+                                start = from * mcToScreen,
+                                end = to * mcToScreen,
+                                strokeWidth = 1.5f,
+                                pathEffect = anchorLineDashEffect,
+                            )
+                            drawCircle(anchorLineColor, radius = ANCHOR_DOT_RADIUS_PX, center = to * mcToScreen)
+                        }
+                    }
+
+                    if (isDragging) drawHudDragFeedback(dragSnapper.result, mcToScreen)
+                    if (altHeld && !isDragging && !isResizing && !marqueeActive && anchorPickSources.isEmpty() && !tourBlocksEditor) {
+                        selectionMeasurement(selectedHuds, hoveredHud)?.let { drawHudMeasurement(it, mcToScreen) }
+                    }
+
+                    if (anchorPickSources.isNotEmpty()) {
+                        drawRect(color = anchorPickScrimColor, size = size)
+                        val hotAnchor = hoveredAnchor
+                        val self = anchorPickSelf
+                        val source = anchorPickSources[0]
+                        // step one shows the points on the HUD being anchored and step two keeps its chosen
+                        // point on screen so it is clear what gets pinned where
+                        if (self == null || anchorPickSources.size == 1) {
+                            val b = hudBounds(source)
+                            if (b != null) {
+                                drawRect(
+                                    color = Accent.copy(alpha = 0.5f),
+                                    topLeft = Offset(b.x * mcToScreen, b.y * mcToScreen),
+                                    size = Size(b.width * mcToScreen, b.height * mcToScreen),
+                                    style = Stroke(width = 1f),
+                                )
+                            }
+                            for (point in ANCHOR_POINTS) {
+                                if (self != null && point != self) continue
+                                val p = anchorPointOf(source, point) ?: continue
+                                val center = p * mcToScreen
+                                val hot = self == point ||
+                                    (hotAnchor?.first === source && hotAnchor.second == point)
+                                val radius = if (hot) ANCHOR_DOT_RADIUS_PX + 2f else ANCHOR_DOT_RADIUS_PX
+                                drawCircle(Color.White, radius = radius, center = center)
+                                drawCircle(
+                                    color = if (hot) Accent else anchorLineColor,
+                                    radius = radius - 2f,
+                                    center = center,
+                                )
+                            }
+                        }
+                        val targets = if (self == null) emptyList() else anchorTargetsFor(anchorPickSources)
+                        for (target in targets) {
+                            val b = hudBounds(target) ?: continue
+                            drawRect(
+                                color = anchorLineColor.copy(alpha = 0.5f),
+                                topLeft = Offset(b.x * mcToScreen, b.y * mcToScreen),
+                                size = Size(b.width * mcToScreen, b.height * mcToScreen),
+                                style = Stroke(width = 1f),
+                            )
+                            for (point in ANCHOR_POINTS) {
+                                val p = anchorPointOf(target, point) ?: continue
+                                val center = p * mcToScreen
+                                val hot = hotAnchor?.first === target && hotAnchor.second == point
+                                val radius = if (hot) ANCHOR_DOT_RADIUS_PX + 2f else ANCHOR_DOT_RADIUS_PX
+                                drawCircle(Color.White, radius = radius, center = center)
+                                drawCircle(
+                                    color = if (hot) Accent else anchorLineColor,
+                                    radius = radius - 2f,
+                                    center = center,
+                                )
+                            }
+                        }
+                    }
+
+                    val renderStart = if (marqueeActive) marqueeStart else lastMarqueeStart
+                    val renderCurrent = if (marqueeActive) marqueeCurrent else lastMarqueeCurrent
+                    if (marqueeAlpha > 0f && renderStart != null && renderCurrent != null) {
+                        val left = minOf(renderStart.x, renderCurrent.x)
+                        val top = minOf(renderStart.y, renderCurrent.y)
+                        val w = abs(renderCurrent.x - renderStart.x)
+                        val h = abs(renderCurrent.y - renderStart.y)
+                        if (w > 0f && h > 0f) {
+                            val cornerRadiusPx = selectionCornerRadius.toPx()
+                            val cornerRadius = CornerRadius(cornerRadiusPx, cornerRadiusPx)
+                            drawRoundRect(
+                                color = marqueeFillColor.copy(alpha = marqueeFillColor.alpha * marqueeAlpha),
+                                topLeft = Offset(left, top),
+                                size = Size(w, h),
+                                cornerRadius = cornerRadius,
+                            )
+                            drawRoundRect(
+                                color = selectionBlue.copy(alpha = selectionBlue.alpha * marqueeAlpha),
+                                topLeft = Offset(left, top),
+                                size = Size(w, h),
+                                cornerRadius = cornerRadius,
+                                style = Stroke(width = 1.dp.toPx()),
+                            )
+                        }
+                    }
+                }
+        )
+
+        // hover-only or the bar would show for every locked HUD at once and linger over a selected HUD
+        val actionBarTarget = hoveredHud
+        if (actionBarTarget != null) {
+            key(actionBarTarget) {
+                HudActionBar(
+                    hud = actionBarTarget,
+                    mcToScreen = Platform.screen().mcToScreenScale(),
+                    densityFloat = densityFloat,
+                    actionIconPx = actionIconPx,
+                    actionBarGapPx = actionBarGapPx,
+                    chromeAlpha = chromeAlpha,
+                    onDelete = { deleteHuds(listOf(actionBarTarget)) },
+                ) {
+                    Snapshot.withMutableSnapshot {
+                        selectedHuds = setOf(actionBarTarget)
+                        panelOpen = true
+                    }
+                }
+            }
+        }
+
+        // one line of guidance for the gestures the canvas cannot show on its own
+        val hintText = when {
+            anchorPickSources.isNotEmpty() && anchorPickSelf == null ->
+                "Click the point on this HUD that gets anchored  ·  Esc to cancel"
+            anchorPickSources.isNotEmpty() ->
+                "Click the point to anchor it to  ·  Right click to remove the anchor  ·  Esc to go back"
+            isDragging -> null
+            lockedPressHud != null || hoveredHud?.locked == true ->
+                "This HUD is locked  ·  Use the lock button above it to move or resize it"
+            hoveredHud?.let { it.bgMerged && !it.locked } == true ->
+                "Drag to move the merged HUDs together  ·  Click it first, then drag, to pull it out"
+            else -> null
+        }
+        var lastHint by remember { mutableStateOf("") }
+        if (hintText != null) lastHint = hintText
+        var hintSize by remember { mutableStateOf(IntSize.Zero) }
+        var hintSlot by remember { mutableStateOf(Offset.Zero) }
+        // no slide the first time round when the hint has nowhere to slide from
+        val hintPlaced = hintSlot != Offset.Zero
+        val hintMargin = with(densityObj) { 16.dp.toPx() }
+        // the action bar floats above the hovered HUD so keep that strip clear as well
+        val actionBarStrip = with(densityObj) { 40.dp.toPx() }
+        if (hintText != null && rootSize.width > 0 && hintSize.width > 0) {
+            val mcToScreen = Platform.screen().mcToScreenScale()
+            val obstacles = ArrayList<Rect>(HudManager.activeInstances.size + chromeRects.size)
+            for (hud in HudManager.activeInstances) {
+                val b = hudBounds(hud) ?: continue
+                val top = b.y * mcToScreen - if (hud === hoveredHud) actionBarStrip else 0f
+                obstacles.add(
+                    Rect(b.x * mcToScreen, top, (b.x + b.width) * mcToScreen, (b.y + b.height) * mcToScreen)
+                )
+            }
+            obstacles.addAll(chromeRects.values)
+            hintSlot = pickHintSlot(rootSize, hintSize, hintMargin, obstacles)
+        }
+        val hintSpec = tween<Float>(durationMillis = if (hintPlaced && !ReducedMotion.enabled) 160 else 0)
+        val hintX by animateFloatAsState(hintSlot.x, hintSpec, label = "hintX")
+        val hintY by animateFloatAsState(hintSlot.y, hintSpec, label = "hintY")
+        AnimatedVisibility(
+            visible = hintText != null,
+            modifier = Modifier.align(Alignment.TopStart)
+                .offset { IntOffset(hintX.roundToInt(), hintY.roundToInt()) },
+            enter = fadeIn(),
+            exit = fadeOut(),
+        ) {
+            Box(
+                modifier = Modifier
+                    .onSizeChanged { hintSize = it }
+                    .background(theme.popupBackground, theme.backgroundShape)
+                    .border(1.dp, theme.borderColor, theme.backgroundShape)
+                    .padding(horizontal = 12.dp, vertical = 6.dp)
+            ) {
+                Text(lastHint, color = theme.textColorSecondary, fontSize = 12.sp)
+            }
+        }
+
+        Box(
+            modifier = Modifier.align(Alignment.CenterEnd)
+                .onSizeChanged { panelBoxWidth = it.width }
+                .offset {
+                    IntOffset(
+                        (panelDockX + panelOffset.x).roundToInt(),
+                        panelOffset.y.roundToInt(),
+                    )
+                }
+                .graphicsLayer { alpha = chromeAlpha }
+        ) {
+        val panelContentHud = remember { mutableStateOf<Hud?>(null) }
+        if (panelHud != null) panelContentHud.value = panelHud
+        AnimatedVisibility(
+            visible = panelHud != null,
+            enter = ReducedMotion.enter(slideInHorizontally(initialOffsetX = { it }) + fadeIn()),
+            exit = ReducedMotion.exit(slideOutHorizontally(targetOffsetX = { it }) + fadeOut()),
+        ) {
+            DisposableEffect(Unit) { onDispose { chromeRects.remove(CHROME_SETTINGS_PANEL) } }
+            Box {
+                DesignStudioPanel(
+                    modifier = Modifier.chromeBlocker(CHROME_SETTINGS_PANEL),
+                    selectedHud = panelContentHud.value,
+                    activeCategory = activeCategory,
+                    onCategoryChange = { activeCategory = it },
+                    searchFocusRequested = searchFocusTarget == StudioSearch.Panel,
+                    onSearchFocused = { searchFocusTarget = null },
+                    onBack = {
+                        Snapshot.withMutableSnapshot {
+                            panelOpen = false
+                            selectedHuds = emptySet()
+                        }
+                    },
+                    onDragPanel = { movePanel(it) },
+                )
+            }
+        }
+        }
+
+        AnimatedVisibility(
+            visible = libraryChromeVisible,
+            modifier = Modifier.align(Alignment.CenterEnd),
+            enter = ReducedMotion.enter(slideInHorizontally(initialOffsetX = { it })),
+            exit = ReducedMotion.exit(slideOutHorizontally(targetOffsetX = { it })),
+        ) {
+            DisposableEffect(Unit) {
+                onDispose {
+                    chromeRects.remove(CHROME_LIBRARY)
+                    chromeRects.remove(CHROME_LIBRARY_ICONS)
+                }
+            }
+            Row(
+                modifier = Modifier.graphicsLayer { alpha = sideChromeAlpha },
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(24.dp)
+            ) {
+                AnimatedVisibility(
+                    visible = libraryVisible,
+                    enter = ReducedMotion.enter(slideInHorizontally(initialOffsetX = { it }) + fadeIn()),
+                    exit = ReducedMotion.exit(slideOutHorizontally(targetOffsetX = { it }) + fadeOut()),
+                ) {
+                    DisposableEffect(Unit) { onDispose { chromeRects.remove(CHROME_LIBRARY) } }
+                    HudLibraryPanel(
+                        modifier = Modifier.chromeBlocker(CHROME_LIBRARY),
+                        searchText = searchText,
+                        onSearchChange = { searchText = it },
+                        searchFocusRequested = searchFocusTarget == StudioSearch.Library,
+                        onSearchFocused = { searchFocusTarget = null },
+                        onClose = { closeLibrary() },
+                        sections = librarySections,
+                        suggestEvergreenHud = modIds.isEmpty(),
+                        activeModId = activeLibraryMod,
+                        scrollState = libraryScrollState,
+                        onSectionIndexesChanged = { librarySectionIndexes = it },
+                        pendingScroll = pendingLibraryScroll,
+                        onScrollComplete = { target, interrupted ->
+                            if (pendingLibraryScroll == target) {
+                                pendingLibraryScroll = null
+                                if (interrupted) libraryModIntent = null
+                            }
+                        },
+                        onDragStart = { hud, sx, sy, hudLocalOffX, hudLocalOffY ->
+                            try {
+                                // a single-instance provider is its own instance so a real but inactive one
+                                // is re-used rather than made a second time
+                                val instance = if (hud.isReal) hud else hud.make()
+                                HudManager.markProviderKnown(instance)
+                                val s = Platform.screen().screenToMcScale()
+                                val effScale = instance.effectiveScale
+                                val offX = hudLocalOffX * effScale
+                                val offY = hudLocalOffY * effScale
+                                val cursorX = if (lastPointerPos[0] > 0f) lastPointerPos[0] else sx
+                                val cursorY = if (lastPointerPos[1] > 0f) lastPointerPos[1] else sy
+                                val initX = cursorX * s - offX
+                                val initY = cursorY * s - offY
+                                instance.setAbsolutePosition(initX, initY)
+                                if (instance !in HudManager.activeInstances) {
+                                    HudManager.activeInstances.add(instance)
+                                    HudManager.instancesRevision.intValue++
+                                    instance.setup()
+                                    instance.captureStaticSizeDefaults()
+                                    instance.capturePositionDefaults()
+                                }
+                                UiSounds.play(UiSoundEvent.HUD_DRAG_START)
+                                instance.onEditorDragStart()
+                                beginHudSnap(dragSnapper, setOf(instance), instance)
+                                Snapshot.withMutableSnapshot {
+                                    dragOffsetX = offX
+                                    dragOffsetY = offY
+                                    isDragging = true
+                                    draggedHud = instance
+                                    draggedGroup = setOf(instance)
+                                    dragStarts = mapOf(instance to (initX to initY))
+                                    selectedHuds = setOf(instance)
+                                    hoveredHud = instance
+                                    closeLibrary()
+                                }
+                            } catch (_: Throwable) {}
+                        },
+                        onCardClick = { hud ->
+                            val instance = placeHudCentered(hud)
+                            if (instance != null) {
+                                UiSounds.play(UiSoundEvent.HUD_SELECT)
+                                Snapshot.withMutableSnapshot {
+                                    selectedHuds = setOf(instance)
+                                    panelOpen = true
+                                    closeLibrary()
+                                }
+                            }
+                        },
+                    )
+                }
+                if (modIds.isNotEmpty()) Column(
+                    modifier = Modifier.padding(end = 16.dp, top = 16.dp, bottom = 16.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ModIconColumn(
+                        modifier = Modifier.chromeBlocker(CHROME_LIBRARY_ICONS),
+                        modIds = modIds,
+                        activeModId = activeLibraryMod,
+                        libraryVisible = libraryVisible,
+                    ) { modId ->
+                        Snapshot.withMutableSnapshot {
+                            if (librarySections.none { it.modId == modId }) searchText = ""
+                            libraryVisible = true
+                            libraryModIntent = modId
+                            pendingLibraryScroll = modId
+                        }
+                    }
+                }
+            }
+        }
+
+        val contextMenuTargets = hudContextMenuTarget?.let { hud ->
+            if (hud in selectedHuds) selectedHuds.toList() else listOf(hud)
+        } ?: emptyList()
+
+        val menuOpen = hudContextMenuTarget != null || pasteMenuOffset != null
+        val canUndo = remember(menuOpen) { menuOpen && history.canUndo }
+        val canRedo = remember(menuOpen) { menuOpen && history.canRedo }
+
+        HudCanvasResetMenu(
+            hud = hudContextMenuTarget,
+            expanded = hudContextMenuTarget != null,
+            offset = hudContextMenuOffset,
+            onDismiss = { hudContextMenuTarget = null },
+            targets = contextMenuTargets,
+            settingsEnabled = contextMenuTargets.size <= 1,
+            onSettings = { hud ->
+                Snapshot.withMutableSnapshot {
+                    hudContextMenuTarget = null
+                    selectedHuds = setOf(hud)
+                    panelOpen = true
+                }
+            },
+            onCopy = { _ ->
+                Snapshot.withMutableSnapshot { hudClipboard = contextMenuTargets }
+                UiSounds.play(UiSoundEvent.CLICK)
+            },
+            onCut = { _ ->
+                Snapshot.withMutableSnapshot {
+                    hudClipboard = contextMenuTargets
+                    hudContextMenuTarget = null
+                }
+                deleteHuds(contextMenuTargets)
+            },
+            onPaste = { _ ->
+                val s = Platform.screen().screenToMcScale()
+                val pasted = duplicateHudGroup(
+                    hudClipboard,
+                    Offset(hudContextMenuOffset.x * s, hudContextMenuOffset.y * s),
+                )
+                if (pasted.isNotEmpty()) {
+                    Snapshot.withMutableSnapshot { selectedHuds = pasted.toSet() }
+                }
+                UiSounds.play(UiSoundEvent.CLICK)
+            },
+            pasteEnabled = hudClipboard.any(::canDuplicateHud),
+            onDuplicate = { _ ->
+                val pasted = duplicateHudGroup(contextMenuTargets)
+                if (pasted.isNotEmpty()) {
+                    Snapshot.withMutableSnapshot { selectedHuds = pasted.toSet() }
+                }
+                UiSounds.play(UiSoundEvent.CLICK)
+            },
+            duplicateEnabled = contextMenuTargets.any(::canDuplicateHud),
+            onAnchor = { _ ->
+                Snapshot.withMutableSnapshot {
+                    anchorPickSources = contextMenuTargets
+                    // one HUD chooses which of its own points is pinned while a multi-selection has no
+                    // single box to pick on so each keeps its growth anchor
+                    anchorPickSelf = if (contextMenuTargets.size == 1) null else HudAnchor.Auto
+                    hoveredAnchor = null
+                    hoveredHud = null
+                    closeLibrary()
+                }
+            },
+            anchorEnabled = contextMenuTargets.isNotEmpty() &&
+                anchorTargetsFor(contextMenuTargets).isNotEmpty(),
+            onDelete = { _ -> deleteHuds(contextMenuTargets) },
+            onUndo = { HudDesignSession.handleUndo(true) },
+            undoEnabled = canUndo,
+            onRedo = { HudDesignSession.handleRedo(true) },
+            redoEnabled = canRedo,
+        )
+
+        HudCanvasPasteMenu(
+            expanded = pasteMenuOffset != null,
+            offset = pasteMenuOffset ?: IntOffset.Zero,
+            pasteEnabled = hudClipboard.any(::canDuplicateHud),
+            onDismiss = { pasteMenuOffset = null },
+            onPaste = {
+                val off = pasteMenuOffset ?: return@HudCanvasPasteMenu
+                val s = Platform.screen().screenToMcScale()
+                val pasted = duplicateHudGroup(hudClipboard, Offset(off.x * s, off.y * s))
+                if (pasted.isNotEmpty()) {
+                    Snapshot.withMutableSnapshot { selectedHuds = pasted.toSet() }
+                }
+                UiSounds.play(UiSoundEvent.CLICK)
+            },
+            onSelectAll = {
+                Snapshot.withMutableSnapshot {
+                    selectedHuds = HudManager.activeInstances.filter { !it.locked }.toSet()
+                }
+                UiSounds.play(UiSoundEvent.CLICK)
+            },
+            onUndo = { HudDesignSession.handleUndo(true) },
+            undoEnabled = canUndo,
+            onRedo = { HudDesignSession.handleRedo(true) },
+            redoEnabled = canRedo,
+            onTour = { startTour() },
+        )
+
+        var lastTourStep by remember { mutableStateOf(HudTourStep.entries.first()) }
+        tourStep?.let { lastTourStep = it }
+        AnimatedVisibility(
+            visible = tourStep != null,
+            modifier = Modifier.fillMaxSize(),
+            enter = fadeIn(),
+            exit = fadeOut(),
+        ) {
+            DisposableEffect(Unit) {
+                onDispose {
+                    chromeRects.remove(CHROME_TOUR)
+                    chromeRects.remove(CHROME_TOUR_CARD)
+                }
+            }
+            LaunchedEffect(tourBlocksEditor, tourStep == null) {
+                if (!tourBlocksEditor) chromeRects.remove(CHROME_TOUR)
+                if (tourStep == null) chromeRects.remove(CHROME_TOUR_CARD)
+            }
+            val mcToScreen = Platform.screen().mcToScreenScale()
+            val tourHudRect = tourHud?.let { hudBounds(it) }?.let { b ->
+                Rect(b.x, b.y, b.x + b.width, b.y + b.height).scaled(mcToScreen)
+            }
+            var tourMenuSize by remember { mutableStateOf(IntSize.Zero) }
+            val tourMenuGap = with(densityObj) { 8.dp.toPx() }
+            val tourMenuRect = if (lastTourStep.focus == HudTourFocus.AnchorMenu && tourHudRect != null) {
+                tourMenuRect(tourHudRect, tourMenuSize, rootSize, tourMenuGap)
+            } else {
+                null
+            }
+            val focusRect = when (lastTourStep.focus) {
+                HudTourFocus.None -> null
+                HudTourFocus.Library -> chromeRects[CHROME_LIBRARY]
+                HudTourFocus.Panel -> chromeRects[CHROME_SETTINGS_PANEL]
+                HudTourFocus.Hud -> tourHudRect
+                HudTourFocus.AnchorMenu -> tourHudRect?.let { hudRect ->
+                    tourMenuRect?.takeIf { tourMenuSize != IntSize.Zero }?.let { hudRect.including(it) } ?: hudRect
+                }
+            }
+            val previewHud = tourHud
+            if (tourStep?.focus == HudTourFocus.AnchorMenu && previewHud != null && tourMenuRect != null) {
+                HudCanvasResetMenu(
+                    hud = previewHud,
+                    expanded = true,
+                    offset = IntOffset(tourMenuRect.left.roundToInt(), tourMenuRect.top.roundToInt()),
+                    onDismiss = {},
+                    targets = listOf(previewHud),
+                    preview = true,
+                    onMeasured = { tourMenuSize = it },
+                )
+            }
+            val tourTask = if (!lastTourStep.interactive) {
+                null
+            } else when {
+                tourTaskDone -> tourString("${lastTourStep.id}.task_done")
+                !tourMergePairExists -> tourString("${lastTourStep.id}.task_add")
+                else -> tourString("${lastTourStep.id}.task")
+            }
+            val mergeHint by remember {
+                derivedStateOf {
+                    if (tourStep?.interactive == true && !tourTaskDone && !isDragging) {
+                        HudEditorViewport.observe()
+                        HudManager.instancesRevision.intValue.let {
+                            tourMergeHint(Platform.screen().mcToScreenScale())
+                        }
+                    } else {
+                        null
+                    }
+                }
+            }
+            val libraryRect = listOfNotNull(chromeRects[CHROME_LIBRARY], chromeRects[CHROME_LIBRARY_ICONS])
+                .reduceOrNull { a, b -> a.including(b) }
+            HudTourOverlay(
+                step = lastTourStep,
+                focus = focusRect,
+                task = tourTask,
+                taskDone = tourTaskDone,
+                dragHint = mergeHint,
+                avoid = libraryRect,
+                modifier = if (tourBlocksEditor) Modifier.chromeBlocker(CHROME_TOUR) else Modifier,
+                cardModifier = if (tourStep != null) Modifier.chromeBlocker(CHROME_TOUR_CARD) else Modifier,
+                onBack = { moveTour(-1) },
+                onNext = { moveTour(1) },
+                onSkip = { endTour() },
+            )
+        }
+    }
+}
+
+internal fun canDuplicateHud(hud: Hud?): Boolean =
+    hud != null && hud.isReal && (HudManager.getProvider(hud::class.java)?.multipleInstancesAllowed() == true)
+
+internal fun duplicateHud(
+    copied: Hud?,
+    anchor: Hud? = null,
+    offset: Float = 32f,
+    mcPosition: Offset? = null,
+): Hud? {
+    if (copied == null) return null
+    val provider = HudManager.getProvider(copied::class.java) ?: return null
+    if (!provider.multipleInstancesAllowed()) return null
+    val fresh = try {
+        provider.make()
+    } catch (e: Exception) {
+        LOGGER.warn("Failed to duplicate HUD {}", copied.title, e)
+        return null
+    }
+    Snapshot.withMutableSnapshot {
+        fresh.tree.overwrite(detachedValues(copied.tree), true, false, null)
+        fresh.hidden = copied.hidden
+        fresh.locked = copied.locked
+        fresh.staticWidth = copied.staticWidth
+        fresh.staticW = copied.staticW
+        fresh.staticH = copied.staticH
+        fresh.customScale = copied.customScale
+        if (mcPosition != null) {
+            val sw = HudManager.guiScreenWidth
+            val sh = HudManager.guiScreenHeight
+            val w = copied.scaledWidth
+            val h = copied.scaledHeight
+            fresh.renderedW = w
+            fresh.renderedH = h
+            fresh.setAbsolutePosition(
+                (mcPosition.x - w / 2f).coerceIn(0f, maxOf(0f, sw - w)),
+                (mcPosition.y - h / 2f).coerceIn(0f, maxOf(0f, sh - h)),
+            )
+        } else {
+            val source = anchor ?: copied
+            fresh.setAbsolutePosition(source.x + offset, source.y + offset)
+        }
+        HudManager.activeInstances.add(fresh)
+        HudManager.instancesRevision.intValue++
+    }
+    HudManager.markProviderKnown(fresh)
+    fresh.setup()
+    fresh.captureStaticSizeDefaults()
+    fresh.capturePositionDefaults()
+    HudManager.invalidate()
+    return fresh
+}
+
+@Suppress("UNCHECKED_CAST")
+private fun detachedValues(tree: Tree): Tree {
+    val out = Tree(tree.id, null, null, null)
+    for ((key, node) in tree.map) {
+        when (node) {
+            is Tree -> out.put(detachedValues(node))
+            is Property<*> -> {
+                if (node.type == Void::class.java) continue
+                val value = node.get() ?: continue
+                out.put(Properties.simple(key, null, null, Config.copyDefault(node.type, value), node.type as Class<Any?>))
+            }
+        }
+    }
+    return out
+}
+
+internal fun duplicateHudGroup(
+    clipboard: List<Hud>,
+    mcPosition: Offset? = null,
+): List<Hud> {
+    if (clipboard.isEmpty()) return emptyList()
+    val viable = clipboard.filter(::canDuplicateHud)
+    if (viable.isEmpty()) return emptyList()
+    val sw = HudManager.guiScreenWidth
+    val sh = HudManager.guiScreenHeight
+    val groupBounds = viable.mapNotNull { hud -> hudBounds(hud) }
+    if (groupBounds.isEmpty()) return emptyList()
+    var minX = Float.MAX_VALUE
+    var minY = Float.MAX_VALUE
+    var maxX = Float.NEGATIVE_INFINITY
+    var maxY = Float.NEGATIVE_INFINITY
+    for (b in groupBounds) {
+        if (b.x < minX) minX = b.x
+        if (b.y < minY) minY = b.y
+        if (b.x + b.width > maxX) maxX = b.x + b.width
+        if (b.y + b.height > maxY) maxY = b.y + b.height
+    }
+    val groupW = maxX - minX
+    val groupH = maxY - minY
+    val target = if (mcPosition != null) {
+        Offset(
+            (mcPosition.x - groupW / 2f).coerceIn(0f, maxOf(0f, sw - groupW)),
+            (mcPosition.y - groupH / 2f).coerceIn(0f, maxOf(0f, sh - groupH)),
+        )
+    } else {
+        Offset(minX + 32f, minY + 32f)
+    }
+    val pasted = mutableListOf<Hud>()
+    for (hud in viable) {
+        if (!canDuplicateHud(hud)) continue
+        val bounds = hudBounds(hud) ?: continue
+        val dx = bounds.x - minX
+        val dy = bounds.y - minY
+        val fresh = duplicateHud(hud, mcPosition = Offset.Zero) ?: continue
+        val w = bounds.width
+        val h = bounds.height
+        fresh.renderedW = w
+        fresh.renderedH = h
+        val nx = (target.x + dx).coerceIn(0f, maxOf(0f, sw - w))
+        val ny = (target.y + dy).coerceIn(0f, maxOf(0f, sh - h))
+        Snapshot.withMutableSnapshot {
+            fresh.setAbsolutePosition(nx, ny)
+        }
+        pasted.add(fresh)
+    }
+    return pasted
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+fun HudDragLayer(modifier: Modifier = Modifier) {
+    HudEditorViewport.observe()
+    val shellLayout = LocalShell.current.layout
+    var hoveredHud by remember { mutableStateOf<Hud?>(null) }
+    var draggedHud by remember { mutableStateOf<Hud?>(null) }
+    var isDragging by remember { mutableStateOf(false) }
+    var dragOffsetX by remember { mutableStateOf(0f) }
+    var dragOffsetY by remember { mutableStateOf(0f) }
+    val dragSnapper = remember { HudDragSnapper() }
+    var dragStart by remember { mutableStateOf(Offset.Zero) }
+    var lockedPressHud by remember { mutableStateOf<Hud?>(null) }
+    var lockedPressOrigin by remember { mutableStateOf(Offset.Zero) }
+
+    val densityObj = LocalDensity.current
+    val densityFloat = densityObj.density
+    val actionIconPx = with(densityObj) { 24.dp.toPx() }
+    val actionBarGapPx = with(densityObj) { 8.dp.toPx() }
+
+    fun endDrag() {
+        val dropped = if (isDragging) draggedHud else null
+        Snapshot.withMutableSnapshot {
+            isDragging = false
+            draggedHud = null
+            dragSnapper.end()
+            shellLayout.markHudDragging(false)
+        }
+        dropped?.onEditorDragEnd()
+    }
+
+    fun overShell(px: Float, py: Float) = shellLayout.shellBounds?.contains(Offset(px, py)) == true
+
+    Box(
+        modifier = modifier
+            .fillMaxSize()
+            .safePointerEvent(PointerEventType.Press) { event ->
+                if (event.changes.any { it.isConsumed }) return@safePointerEvent
+                if (event.buttons.isSecondaryPressed) return@safePointerEvent
+                val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
+                if (overShell(pos.x, pos.y)) return@safePointerEvent
+                if (!isDragging) {
+                    val actionTarget = hoveredHud
+                    if (actionTarget != null && hitTestHudActionBar(
+                            actionTarget, pos.x, pos.y,
+                            Platform.screen().mcToScreenScale(), actionIconPx, actionBarGapPx,
+                        )
+                    ) return@safePointerEvent
+                }
+                val s = Platform.screen().screenToMcScale()
+                val hit = orderedInstances().lastOrNull { !it.locked && hitTestHud(it, pos.x, pos.y) }
+                if (hit == null) {
+                    orderedInstances().lastOrNull { it.locked && hitTestHud(it, pos.x, pos.y) }?.let {
+                        Snapshot.withMutableSnapshot {
+                            lockedPressHud = it
+                            lockedPressOrigin = pos
+                        }
+                    }
+                    return@safePointerEvent
+                }
+                UiSounds.play(UiSoundEvent.HUD_DRAG_START)
+                hit.onEditorDragStart()
+                beginHudSnap(dragSnapper, setOf(hit), hit)
+                Snapshot.withMutableSnapshot {
+                    dragOffsetX = pos.x * s - hit.x
+                    dragOffsetY = pos.y * s - hit.y
+                    dragStart = Offset(hit.x, hit.y)
+                    isDragging = true
+                    draggedHud = hit
+                    hoveredHud = hit
+                    shellLayout.markHudDragging(true)
+                }
+            }
+            .safePointerEvent(PointerEventType.Move) { event ->
+                val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
+                if (isDragging) {
+                    if (event.changes.none { it.pressed }) {
+                        endDrag()
+                        return@safePointerEvent
+                    }
+                    val s = Platform.screen().screenToMcScale()
+                    val hit = draggedHud ?: return@safePointerEvent
+                    val start = dragStart
+                    val (dx, dy) = dragSnapper.move(
+                        rawDx = pos.x * s - dragOffsetX - start.x,
+                        rawDy = pos.y * s - dragOffsetY - start.y,
+                        threshold = SNAP_DISTANCE_PX * s,
+                        snapping = !event.keyboardModifiers.isAltPressed,
+                        gridEnabled = HudEditorViewport.gridEnabled,
+                    )
+                    Snapshot.withMutableSnapshot {
+                        hit.setAbsolutePosition(start.x + dx, start.y + dy)
+                    }
+                } else {
+                    if (lockedPressHud != null) {
+                        if (event.changes.none { it.pressed }) {
+                            lockedPressHud = null
+                        } else if ((pos - lockedPressOrigin).getDistance() > DRAG_SLOP_PX) {
+                            lockedPressHud = null
+                            notifyHudLocked()
+                        }
+                    }
+                    // locked HUDs are hoverable so their lock toggle stays reachable but they never steal
+                    // the hover from an unlocked HUD
+                    val hit = if (overShell(pos.x, pos.y)) null else topHudAt(pos.x, pos.y)
+                    val hovered = hoveredHud
+                    val mcToScreen = Platform.screen().mcToScreenScale()
+                    val overActionBar = hovered?.let {
+                        hitTestHudActionBarZone(it, pos.x, pos.y, mcToScreen, actionIconPx, actionBarGapPx)
+                    } == true
+                    val inExpandedZone = hovered?.let {
+                        hitTestHudWithActionBar(it, pos.x, pos.y, mcToScreen, actionIconPx, actionBarGapPx)
+                    } == true
+                    val next = when {
+                        overShell(pos.x, pos.y) -> null
+                        overActionBar -> hovered
+                        hit != null -> hit
+                        inExpandedZone -> hovered
+                        else -> null
+                    }
+                    if (next !== hoveredHud) hoveredHud = next
+                }
+            }
+            .safePointerEvent(PointerEventType.Release) {
+                lockedPressHud = null
+                if (isDragging) UiSounds.play(UiSoundEvent.HUD_DRAG_END)
+                endDrag()
+            }
+            .drawWithContent {
+                // HUD contents go under the children because the action bar is a child of this Box and
+                // drawing it first would put it behind every HUD painted here
+                HudEditorViewport.observe()
+                val mcToScreen = Platform.screen().mcToScreenScale()
+                drawHudContents(mcToScreen)
+                if (HudEditorViewport.gridEnabled) drawHudGrid(HUD_GRID_SIZE, mcToScreen)
+                for (hud in HudManager.activeInstances) {
+                    val bounds = hudBounds(hud) ?: continue
+                    val sx = bounds.x * mcToScreen
+                    val sy = bounds.y * mcToScreen
+                    val sw = bounds.width * mcToScreen
+                    val sh = bounds.height * mcToScreen
+                    val isBeingDragged = hud === draggedHud && isDragging
+                    val isHovered = hud === hoveredHud
+                    if (hud.locked) {
+                        if (isHovered) {
+                            drawRect(
+                                color = lockedHudBoxColor,
+                                topLeft = Offset(sx, sy),
+                                size = Size(sw, sh),
+                                style = Stroke(width = 1f, pathEffect = lockedHudDashEffect)
+                            )
+                        }
+                        continue
+                    }
+                    if (isBeingDragged) {
+                        drawRect(
+                            color = selectionBlue.copy(alpha = 0.10f),
+                            topLeft = Offset(sx, sy),
+                            size = Size(sw, sh),
+                        )
+                        drawSelectedHudBounds(bounds, mcToScreen, showHandles = false)
+                    } else if (hud.hidden) {
+                        if (hud is LegacyHud) {
+                            drawRect(
+                                color = hiddenLegacyScrimColor,
+                                topLeft = Offset(sx, sy),
+                                size = Size(sw, sh),
+                            )
+                        }
+                        drawRect(
+                            color = if (isHovered) hoveredHudBoxColor else hiddenHudBoxColor,
+                            topLeft = Offset(sx, sy),
+                            size = Size(sw, sh),
+                            style = Stroke(width = 1f, pathEffect = hiddenHudDashEffect)
+                        )
+                    } else {
+                        drawRect(
+                            color = if (isHovered) hoveredHudBoxColor else idleHudBoxColor,
+                            topLeft = Offset(sx, sy),
+                            size = Size(sw, sh),
+                            style = Stroke(width = 1f)
+                        )
+                    }
+                }
+                if (isDragging) drawHudDragFeedback(dragSnapper.result, mcToScreen)
+                drawContent()
+            }
+    ) {
+        val actionBarTarget = hoveredHud
+        if (actionBarTarget != null && !isDragging) {
+            val mcToScreen = Platform.screen().mcToScreenScale()
+            val bounds = hudBounds(actionBarTarget)
+            val layout = hudActionBarLayout(actionBarTarget, mcToScreen, actionIconPx, actionBarGapPx)
+            // HudDragLayer is composed outside OneConfigInterface's Theme scope so provide one for the
+            // icons since IconButton reads LocalTheme
+            if (bounds != null && bounds.width > 0f && bounds.height > 0f && layout != null) Theme {
+                HudActionBar(
+                    hud = actionBarTarget,
+                    mcToScreen = mcToScreen,
+                    densityFloat = densityFloat,
+                    actionIconPx = actionIconPx,
+                    actionBarGapPx = actionBarGapPx,
+                    chromeAlpha = 1f,
+                    onDelete = {
+                        if (actionBarTarget.canDelete()) {
+                            Snapshot.withMutableSnapshot {
+                                hoveredHud = null
+                                if (draggedHud === actionBarTarget) {
+                                    draggedHud = null
+                                    isDragging = false
+                                    shellLayout.markHudDragging(false)
+                                }
+                                HudManager.removeHud(actionBarTarget, delete = true)
+                            }
+                        }
+                    },
+                ) {
+                    HudManager.pendingSelection = actionBarTarget
+                    HudManager.openEditor()
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DesignStudioPanel(
+    modifier: Modifier = Modifier,
+    selectedHud: Hud?,
+    activeCategory: StudioCategory,
+    onCategoryChange: (StudioCategory) -> Unit,
+    searchFocusRequested: Boolean,
+    onSearchFocused: () -> Unit,
+    onBack: () -> Unit,
+    onDragPanel: (Offset) -> Unit,
+) {
+    val theme = LocalTheme.current
+    val isLegacy = selectedHud is LegacyHud
+    val categories = if (isLegacy) listOf(StudioCategory.Settings) else StudioCategory.entries
+    var searchText by remember { mutableStateOf("") }
+    val query = searchText.trim()
+    val subtitle = remember(selectedHud) {
+        selectedHud?.let { hud ->
+            val name = localizedLabel(hud.title) ?: return@let null
+            val modName = hud.configId?.let(::modNameFor)?.takeIf { it != name }
+            if (modName != null) "$name / $modName" else name
+        }
+    }
+    LaunchedEffect(isLegacy) {
+        if (isLegacy && activeCategory != StudioCategory.Settings) onCategoryChange(StudioCategory.Settings)
+    }
+    Box(
+        modifier = Modifier
+            .fillMaxHeight()
+            .width(500.dp)
+            .padding(16.dp)
+            .then(modifier)
+            .background(theme.popupBackground, theme.backgroundShape)
+            .border(1.dp, theme.borderColor, theme.backgroundShape),
+    ) {
+        Column(
+            modifier = Modifier.fillMaxSize().padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(32.dp)
+        ) {
+            Column(
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    IconButton("close") { onBack() }
+                    SearchBar(searchText, { searchText = it }, "Search...", searchFocusRequested, onSearchFocused)
+                }
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .pointerInput(Unit) {
+                            detectDragGestures { change, dragAmount ->
+                                change.consume()
+                                onDragPanel(dragAmount)
+                            }
+                        },
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    Icon(
+                        "dots-grid",
+                        color = theme.textColor.copy(0.5f),
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text("HUD Design Studio", color = theme.textColor, fontSize = 24.sp)
+                        subtitle?.let {
+                            Text(it, color = theme.textColor.copy(0.5f), fontSize = 14.sp)
+                        }
+                    }
+                }
+                if (categories.size > 1 && query.isEmpty()) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        categories.forEach {
+                            Chip(it.title, it == activeCategory, it.icon) { onCategoryChange(it) }
+                        }
+                    }
+                }
+            }
+            Box(modifier = Modifier.fillMaxSize()) {
+                AnimatedContent(
+                    targetState = activeCategory,
+                    transitionSpec = {
+                        val direction = if (targetState.ordinal > initialState.ordinal) 1 else -1
+                        if (ReducedMotion.enabled) fadeIn(tween(150)) togetherWith fadeOut(tween(150))
+                        else (slideInHorizontally(tween(250)) { direction * it / 3 } + fadeIn(tween(250)))
+                            .togetherWith(slideOutHorizontally(tween(250)) { -direction * it / 3 } + fadeOut(tween(250)))
+                    },
+                    modifier = Modifier.fillMaxSize()
+                ) { category ->
+                    val panelScrollState = rememberScrollState()
+                    Box(modifier = Modifier.fillMaxSize()) {
+                        Column(
+                            modifier = Modifier.fillMaxSize()
+                                .wheelScroll(panelScrollState)
+                                .verticalScroll(panelScrollState)
+                                .padding(end = 16.dp),
+                            verticalArrangement = Arrangement.spacedBy(22.dp)
+                        ) {
+                            // like the main config screen, a search spans every category rather than only the open one
+                            categories.forEach {
+                                if (query.isNotEmpty() || it == category) when (it) {
+                                    StudioCategory.Designer -> Designer(selectedHud, query)
+                                    StudioCategory.Settings -> Settings(selectedHud, query, onDeleted = onBack)
+                                }
+                            }
+                        }
+                        VerticalScrollbar(
+                            adapter = rememberScrollbarAdapter(panelScrollState),
+                            modifier = Modifier.align(Alignment.CenterEnd).fillMaxHeight()
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun rememberHudSearchResults(providers: List<Hud>, query: String): List<Pair<String?, List<Hud>>>? {
+    var results by remember { mutableStateOf<List<Pair<String?, List<Hud>>>?>(null) }
+    LaunchedEffect(providers, query) {
+        results = if (query.isBlank()) null
+        else withContext(Dispatchers.Default) {
+            val known = providers.toHashSet()
+            SearchCorpus.searchGrouped(query, setOf(SearchScope.Huds)) { (it.payload as? Hud)?.configId }
+                .map { (modId, documents) ->
+                    modId to documents.mapNotNull { document -> (document.payload as? Hud)?.takeIf { it in known } }
+                }
+                .filter { (_, huds) -> huds.isNotEmpty() }
+        }
+    }
+    return results.takeUnless { query.isBlank() }
+}
+
+/** One mod's worth of addable HUDs as shown in the continuous library list */
+private val Hud.addableToLibrary: Boolean
+    get() = multipleInstancesAllowed() || !HudManager.hasHudOfType(this::class.java)
+
+private val HudLibraryGutter = 18.dp
+
+private class HudLibrarySection(val modId: String?, val title: String, val huds: List<Hud>)
+
+/** Map key for a section since the catch-all section has no mod id */
+private fun librarySectionKey(modId: String?): String = modId ?: ""
+
+private fun libraryIconFor(modId: String?): String =
+    modId?.let { HudManager.iconFor(it) ?: ConfigRegistry.findById(it)?.icon } ?: "qol"
+
+private val LIBRARY_HEADER_HEIGHT = 16.dp
+
+private data class HudLibraryRowKey(val section: String, val firstHud: Hud)
+private data class HudLibraryRow(val huds: List<Hud>, val height: Int, val widths: List<Int>)
+
+private data class HudLibraryItem(
+    val section: HudLibrarySection,
+    val row: HudLibraryRow?,
+    val height: Int,
+    val bottomPadding: Dp = 0.dp,
+) {
+    val key: Any = row?.let { HudLibraryRowKey(librarySectionKey(section.modId), it.huds.first()) }
+        ?: "header:${librarySectionKey(section.modId)}"
+}
+
+private data class HudPreviewGeometry(val size: DpSize, val scale: Float, val cardSize: DpSize)
+
+private data class HudLibraryLayout(
+    val items: List<HudLibraryItem>,
+    val sectionIndexes: Map<String, Int>,
+    val measured: Boolean,
+    val previews: Map<Hud, HudPreviewState>,
+    val geometry: Map<Hud, HudPreviewGeometry>,
+)
+
+private data class HudLibraryScrollMetrics(
+    val itemOffsets: List<Int>,
+    val contentHeight: Int,
+)
+
+private fun hudLibraryScrollMetrics(
+    items: List<HudLibraryItem>,
+    spacing: Int,
+): HudLibraryScrollMetrics {
+    val offsets = ArrayList<Int>()
+    var height = 0
+    items.forEach { item ->
+        offsets.add(height)
+        height += item.height + spacing
+    }
+    if (offsets.isNotEmpty()) height -= spacing
+    return HudLibraryScrollMetrics(offsets, height)
+}
+
+private class HudLibraryScrollbarAdapter(
+    private val state: LazyListState,
+    private val metrics: HudLibraryScrollMetrics,
+    viewportHeight: Int,
+) : ScrollbarAdapter {
+    override val contentSize = metrics.contentHeight.toDouble()
+    override val viewportSize = viewportHeight.toDouble()
+    private val maxOffset get() = (contentSize - viewportSize).coerceAtLeast(0.0)
+
+    override val scrollOffset
+        get() = ((metrics.itemOffsets.getOrNull(state.firstVisibleItemIndex) ?: 0).toDouble() +
+            state.firstVisibleItemScrollOffset).coerceIn(0.0, maxOffset)
+
+    override suspend fun scrollTo(scrollOffset: Double) {
+        if (metrics.itemOffsets.isEmpty()) return
+        val target = scrollOffset.coerceIn(0.0, maxOffset).roundToInt()
+        val index = metrics.itemOffsets.binarySearch(target).let { if (it >= 0) it else (-it - 2) }
+        state.scrollToItem(index, target - metrics.itemOffsets[index])
+    }
+}
+
+@Composable
+private fun HudLibraryHeader(section: HudLibrarySection, active: Boolean) {
+    val theme = LocalTheme.current
+    val textColor by animateColorAsState(
+        if (active) theme.textColor else theme.textColorSecondary,
+        animationSpec = tween(150),
+    )
+    Row(
+        modifier = Modifier.fillMaxWidth().height(LIBRARY_HEADER_HEIGHT),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Icon(libraryIconFor(section.modId), modifier = Modifier.size(16.dp), color = theme.textColorSecondary)
+        Text(
+            section.title.uppercase(),
+            color = textColor,
+            fontSize = 12.sp,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+    }
+}
+
+private const val ROW_HEIGHT_TOLERANCE = 0.6f
+private const val MAX_CARD_STRETCH = 1.35f
+
+private fun packHudLibraryRows(huds: List<Hud>, sizes: Map<Hud, IntSize>, availableWidth: Int, spacing: Int): List<HudLibraryRow> {
+    val rows = ArrayList<MutableList<Hud>>()
+    val rowWidths = ArrayList<Int>()
+    val rowHeights = ArrayList<Int>()
+    // Tallest first, each HUD takes the first row with room, so small ones fill gaps left in earlier rows.
+    // A row only takes HUDs close to its height to keep cards from stretching much vertically.
+    for (hud in huds.filter { it in sizes }.sortedByDescending { sizes.getValue(it).height }) {
+        val size = sizes.getValue(hud)
+        val index = rows.indices.firstOrNull {
+            rowWidths[it] + spacing + size.width <= availableWidth && size.height >= rowHeights[it] * ROW_HEIGHT_TOLERANCE
+        }
+        if (index == null) {
+            rows.add(mutableListOf(hud))
+            rowWidths.add(size.width)
+            rowHeights.add(size.height)
+        } else {
+            rows[index].add(hud)
+            rowWidths[index] += spacing + size.width
+        }
+    }
+    return rows.mapIndexed { i, row ->
+        val natural = row.map { sizes.getValue(it).width }
+        val stretch = ((availableWidth - spacing * (row.size - 1)).toFloat() / natural.sum()).coerceIn(1f, MAX_CARD_STRETCH)
+        HudLibraryRow(row, rowHeights[i], natural.map { (it * stretch).toInt() })
+    }
+}
+
+@Composable
+private fun rememberHudLibraryLayout(sections: List<HudLibrarySection>, maxCardWidth: Dp): HudLibraryLayout {
+    val density = LocalDensity.current
+    // Create preview state up front for packing, only visible cards are composed
+    val previews = HashMap<Hud, HudPreviewState>()
+    for (section in sections) {
+        for (hud in section.huds) {
+            if (hud !is LegacyHud) previews[hud] = key(hud) { rememberHudPreview(hud) }
+        }
+    }
+    val textMeasurer = rememberTextMeasurer()
+    val labelStyle = TextStyle(fontSize = HUD_LABEL_FONT_SIZE, fontFamily = LocalTheme.current.typography.family)
+    // Preview dimensions can arrive after composition, repack only when sizes or layout inputs change
+    return remember(sections, previews, maxCardWidth, density, textMeasurer, labelStyle) {
+        derivedStateOf {
+            val sizes = HashMap<Hud, IntSize>()
+            val geometry = HashMap<Hud, HudPreviewGeometry>()
+            for (section in sections) {
+                for (hud in section.huds) {
+                    val (naturalW, naturalH) = if (hud is LegacyHud) {
+                        val (minW, minH) = hud.minimumSize()
+                        (if (minW > 0f) minW else LEGACY_PREVIEW_FALLBACK_SIZE) to
+                                (if (minH > 0f) minH else LEGACY_PREVIEW_FALLBACK_SIZE)
+                    } else previews.getValue(hud).let { it.naturalWidth to it.naturalHeight }
+                    if (naturalW > 0f && naturalH > 0f) {
+                        val scale = previewScaleFor(naturalW, naturalH, maxCardWidth, density.density)
+                        val size = previewCardSize(naturalW, naturalH, scale, maxCardWidth, density.density, hud is LegacyHud)
+                        val cardSize = if (hud is LegacyHud) size else {
+                            val labelWidth = with(density) { textMeasurer.measure(hudLabel(hud), labelStyle).size.width.toDp() }
+                            DpSize(
+                                maxOf(size.width, labelWidth + PREVIEW_CARD_PADDING * 2).coerceAtMost(maxCardWidth),
+                                size.height + HUD_LABEL_HEIGHT,
+                            )
+                        }
+                        geometry[hud] = HudPreviewGeometry(size, scale, cardSize)
+                        sizes[hud] = with(density) { IntSize(cardSize.width.roundToPx(), cardSize.height.roundToPx()) }
+                    }
+                }
+            }
+            val items = with(density) {
+                buildList {
+                    sections.forEachIndexed { sectionIndex, section ->
+                        add(HudLibraryItem(section, null, LIBRARY_HEADER_HEIGHT.roundToPx()))
+                        val rows = packHudLibraryRows(section.huds, sizes, maxCardWidth.roundToPx(), 10.dp.roundToPx())
+                        rows.forEachIndexed { rowIndex, row ->
+                            val padding = if (rowIndex == rows.lastIndex && sectionIndex < sections.lastIndex) 6.dp else 0.dp
+                            add(HudLibraryItem(section, row, row.height + padding.roundToPx(), padding))
+                        }
+                    }
+                }
+            }
+            val indexes = items.mapIndexedNotNull { index, item ->
+                if (item.row == null) librarySectionKey(item.section.modId) to index else null
+            }.toMap()
+            HudLibraryLayout(items, indexes, previews.values.all { it.measured }, previews, geometry)
+        }
+    }.value
+}
+
+@Composable
+private fun HudLibraryPanel(
+    modifier: Modifier = Modifier,
+    searchText: String,
+    onSearchChange: (String) -> Unit,
+    searchFocusRequested: Boolean,
+    onSearchFocused: () -> Unit,
+    onClose: () -> Unit,
+    sections: List<HudLibrarySection>,
+    suggestEvergreenHud: Boolean,
+    activeModId: String?,
+    scrollState: LazyListState,
+    onSectionIndexesChanged: (Map<String, Int>) -> Unit,
+    pendingScroll: String?,
+    onScrollComplete: (target: String, interrupted: Boolean) -> Unit,
+    onDragStart: (Hud, Float, Float, Float, Float) -> Unit = { _, _, _, _, _ -> },
+    onCardClick: (Hud) -> Unit = {},
+) {
+    val theme = LocalTheme.current
+    Column(
+        modifier = Modifier
+            .size(401.dp, 481.dp)
+            // the mod icon column normally supplies the gap to the screen edge
+            .padding(start = 16.dp, top = 16.dp, bottom = 16.dp, end = if (suggestEvergreenHud) 16.dp else 0.dp)
+            .then(modifier)
+            .background(theme.popupBackground, theme.backgroundShape)
+            .border(1.dp, theme.borderColor, theme.backgroundShape)
+            .padding(vertical = HudLibraryGutter),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(horizontal = HudLibraryGutter),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text("HUDs", color = theme.textColor, fontSize = 18.sp)
+            if (!suggestEvergreenHud) {
+                SearchBar(searchText, onSearchChange, "Search HUDs...", searchFocusRequested, onSearchFocused)
+                IconButton("close", modifier = Modifier.size(18.dp), onClick = onClose)
+            }
+        }
+        if (suggestEvergreenHud) {
+            EvergreenHudSuggestion(Modifier.fillMaxWidth().weight(1f).padding(horizontal = HudLibraryGutter))
+            return@Column
+        }
+        Text(
+            "Click to add  ·  Drag to place it yourself",
+            modifier = Modifier.padding(horizontal = HudLibraryGutter),
+            color = theme.textColorSecondary,
+            fontSize = 11.sp,
+        )
+        Box(Modifier.fillMaxWidth().weight(1f)) {
+            BoxWithConstraints(Modifier.fillMaxSize()) {
+                val maxCardWidth = maxWidth - HudLibraryGutter * 2
+                val density = LocalDensity.current
+                val (items, sectionIndexes, previewsMeasured, previews, geometry) = rememberHudLibraryLayout(sections, maxCardWidth)
+                val completeScroll by rememberUpdatedState(onScrollComplete)
+                val metrics = remember(items, density) {
+                    with(density) {
+                        hudLibraryScrollMetrics(items, 10.dp.roundToPx())
+                    }
+                }
+                val scrollbarAdapter = remember(scrollState, metrics, constraints.maxHeight) {
+                    HudLibraryScrollbarAdapter(scrollState, metrics, constraints.maxHeight)
+                }
+                SideEffect { onSectionIndexesChanged(sectionIndexes) }
+                LaunchedEffect(pendingScroll, sectionIndexes, previewsMeasured, searchText, metrics, constraints.maxHeight) {
+                    val target = pendingScroll ?: return@LaunchedEffect
+                    if (!previewsMeasured) return@LaunchedEffect
+                    val index = sectionIndexes[librarySectionKey(target)]
+                    if (index == null) {
+                        if (searchText.isEmpty()) completeScroll(target, false)
+                        return@LaunchedEffect
+                    }
+                    try {
+                        snapshotFlow { scrollState.layoutInfo.totalItemsCount }.first { it == metrics.itemOffsets.size }
+                        val maxOffset = (metrics.contentHeight - constraints.maxHeight).coerceAtLeast(0)
+                        val targetOffset = metrics.itemOffsets[index].coerceAtMost(maxOffset)
+                        val distance = targetOffset - scrollbarAdapter.scrollOffset
+                        if (ReducedMotion.enabled) scrollbarAdapter.scrollTo(targetOffset.toDouble())
+                        else scrollState.animateScrollBy(distance.toFloat())
+                    } catch (cancelled: CancellationException) {
+                        if (currentCoroutineContext().isActive) completeScroll(target, true)
+                        throw cancelled
+                    }
+                    completeScroll(target, false)
+                }
+                ScrollbarBox(scrollState, scrollbarAdapter, HudLibraryGutter, Modifier.fillMaxSize()) {
+                    LazyColumn(
+                        state = scrollState,
+                        modifier = Modifier.fillMaxSize(),
+                        contentPadding = PaddingValues(horizontal = HudLibraryGutter),
+                        verticalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        if (sections.isEmpty()) {
+                            item(key = "empty") {
+                                Text(
+                                    "No HUDs found",
+                                    color = theme.textColorSecondary,
+                                    fontSize = 14.sp,
+                                )
+                            }
+                        }
+                        items.forEach { libraryItem ->
+                            item(key = libraryItem.key, contentType = if (libraryItem.row == null) "header" else "cards") {
+                                val row = libraryItem.row
+                                if (row == null) {
+                                    HudLibraryHeader(libraryItem.section, active = libraryItem.section.modId == activeModId)
+                                } else {
+                                    Row(
+                                        modifier = Modifier
+                                            .padding(bottom = libraryItem.bottomPadding)
+                                            .height(with(density) { row.height.toDp() }),
+                                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                                    ) {
+                                        row.huds.forEachIndexed { i, hud ->
+                                            key(hud) {
+                                                val hudGeometry = geometry.getValue(hud)
+                                                val cardModifier = Modifier.width(with(density) { row.widths[i].toDp() }).fillMaxHeight()
+                                                if (hud is LegacyHud) {
+                                                    LegacyHudPreviewCard(hud, hudGeometry, onDragStart, onCardClick, cardModifier)
+                                                } else {
+                                                    ComposeHudPreviewCard(hud, previews.getValue(hud), hudGeometry, onDragStart, onCardClick, cardModifier)
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun EvergreenHudSuggestion(modifier: Modifier) {
+    val theme = LocalTheme.current
+    val source = rememberInteractionSource()
+    val isHovered by source.collectIsHoveredAsState()
+    val background by animateColorAsState(if (isHovered) Color.White.copy(0.12f).compositeOver(Accent) else Accent)
+    Column(
+        modifier = modifier,
+        verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text("No HUDs installed", color = theme.textColor, fontSize = 14.sp, fontWeight = FontWeight.Medium)
+        Text(
+            "Install EvergreenHUD for FPS, CPS, coordinates, ping, and many more HUDs.",
+            color = theme.textColorSecondary,
+            fontSize = 12.sp,
+            textAlign = TextAlign.Center,
+            modifier = Modifier.padding(horizontal = 24.dp),
+        )
+        Box(
+            modifier = Modifier
+                .clip(theme.buttonShape)
+                .background(background, theme.buttonShape)
+                .onClick(source) { NetworkUtils.browseLink("https://modrinth.com/mod/evergreenhud") }
+                .pointerHoverIcon(PointerIcon.Hand)
+                .padding(horizontal = 12.dp, vertical = 6.dp),
+        ) {
+            Text("Get EvergreenHUD", color = Color.White.copy(0.9f), fontSize = 12.sp, fontWeight = FontWeight.Medium)
+        }
+    }
+}
+
+@Composable
+private fun ModIconColumn(
+    modifier: Modifier = Modifier,
+    modIds: List<String>,
+    activeModId: String?,
+    libraryVisible: Boolean,
+    onModClick: (String) -> Unit,
+) {
+    val theme = LocalTheme.current
+    Column(
+        modifier = modifier
+            .background(theme.popupBackground, theme.backgroundShape)
+            .border(1.dp, theme.borderColor, theme.backgroundShape)
+            .padding(12.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        modIds.forEach { modId ->
+            ModFilterIcon(
+                iconName = libraryIconFor(modId),
+                selected = activeModId == modId && libraryVisible,
+            ) { onModClick(modId) }
+        }
+    }
+}
+
+private const val PREVIEW_SCALE = 2f
+private val hudCardOverlayScrim = Color.Black.copy(0.4f)
+
+@Composable
+private fun BoxScope.HudCardAddOverlay(visible: Boolean) {
+    AnimatedVisibility(
+        visible = visible,
+        modifier = Modifier.matchParentSize(),
+        enter = fadeIn(tween(150)),
+        exit = fadeOut(tween(150)),
+    ) {
+        Box(
+            modifier = Modifier.fillMaxSize().background(hudCardOverlayScrim),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon("plus", modifier = Modifier.size(20.dp), color = Color.White)
+        }
+    }
+}
+
+private val PREVIEW_CARD_PADDING = 12.dp
+private val HUD_LABEL_HEIGHT = 20.dp
+private val HUD_LABEL_FONT_SIZE = 11.sp
+
+private fun hudLabel(hud: Hud): String = localizedLabel(hud.title) ?: hud.title
+private val PREVIEW_MAX_CARD_HEIGHT = 160.dp
+private const val LEGACY_PREVIEW_FALLBACK_SIZE = 48f
+
+private fun previewScaleFor(naturalW: Float, naturalH: Float, maxCardWidth: Dp, density: Float): Float {
+    if (naturalW <= 0f || naturalH <= 0f) return PREVIEW_SCALE
+    val availableW = (maxCardWidth - PREVIEW_CARD_PADDING * 2).value.coerceAtLeast(0f)
+    val availableH = (PREVIEW_MAX_CARD_HEIGHT - PREVIEW_CARD_PADDING * 2).value
+    return minOf(PREVIEW_SCALE, availableW * density / naturalW, availableH * density / naturalH)
+        .coerceAtLeast(0.05f)
+}
+
+private fun previewCardSize(naturalW: Float, naturalH: Float, scale: Float, maxCardWidth: Dp, density: Float, legacy: Boolean): DpSize {
+    val width = (naturalW * scale / density).dp + PREVIEW_CARD_PADDING * 2
+    val height = (naturalH * scale / density).dp + PREVIEW_CARD_PADDING * 2
+    return DpSize(
+        (if (legacy) width.coerceAtLeast(72.dp) else width).coerceAtMost(maxCardWidth),
+        if (legacy) height.coerceAtLeast(72.dp) else height,
+    )
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+private fun LegacyHudPreviewCard(
+    hud: Hud,
+    geometry: HudPreviewGeometry,
+    onDragStart: (Hud, Float, Float, Float, Float) -> Unit,
+    onCardClick: (Hud) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val density = LocalDensity.current.density
+    val theme = LocalTheme.current
+
+    var isHovered by remember { mutableStateOf(false) }
+    val backgroundColor by animateColorAsState(
+        if (isHovered) Accent else theme.popupBackground,
+        animationSpec = tween(150)
+    )
+    var pressPos by remember { mutableStateOf<Offset?>(null) }
+    var dragStarted by remember { mutableStateOf(false) }
+    var cardSize by remember { mutableStateOf(IntSize.Zero) }
+
+    val cardPadding = PREVIEW_CARD_PADDING
+    val (size, previewScale) = geometry
+    Box(
+        modifier = modifier
+            .onSizeChanged { cardSize = it }
+            .background(backgroundColor, theme.buttonShape)
+            .border(1.dp, theme.borderColor, theme.buttonShape)
+            .clip(theme.buttonShape)
+            .safePointerEvent(PointerEventType.Enter) { isHovered = true }
+            .safePointerEvent(PointerEventType.Exit) {
+                isHovered = false
+                if (!dragStarted) pressPos = null
+            }
+            .safePointerEvent(PointerEventType.Press) { event ->
+                val pos = event.changes.firstOrNull()?.position
+                if (pos != null) {
+                    pressPos = pos
+                    dragStarted = false
+                }
+            }
+            .safePointerEvent(PointerEventType.Move) { event ->
+                val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
+                val start = pressPos ?: return@safePointerEvent
+                if (!dragStarted && event.changes.any { it.pressed }) {
+                    val dx = pos.x - start.x
+                    val dy = pos.y - start.y
+                    val dist = sqrt(dx * dx + dy * dy)
+                    if (dist > 8f) {
+                        dragStarted = true
+                        val paddingPx = cardPadding.value * density
+                        val insetX = (cardSize.width - size.width.value * density) / 2f + paddingPx
+                        val insetY = (cardSize.height - size.height.value * density) / 2f + paddingPx
+                        val hudLocalX = ((start.x - insetX) / previewScale).coerceAtLeast(0f)
+                        val hudLocalY = ((start.y - insetY) / previewScale).coerceAtLeast(0f)
+                        onDragStart(hud, pos.x, pos.y, hudLocalX, hudLocalY)
+                        pressPos = null
+                        isHovered = false
+                    }
+                }
+            }
+            .safePointerEvent(PointerEventType.Release) { event ->
+                // ignore the fake release Compose sends when a press is interrupted, such as by alt-tabbing
+                if (!dragStarted && pressPos != null && event.changes.none { it.isConsumed }) {
+                    onCardClick(hud)
+                }
+                pressPos = null
+                dragStarted = false
+            },
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            localizedLabel(hud.title) ?: "Legacy HUD",
+            color = theme.textColor.copy(0.85f),
+            fontSize = 12.sp,
+            modifier = Modifier.padding(cardPadding),
+        )
+        HudCardAddOverlay(isHovered)
+    }
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+private fun ComposeHudPreviewCard(
+    hud: Hud,
+    preview: HudPreviewState,
+    geometry: HudPreviewGeometry,
+    onDragStart: (Hud, Float, Float, Float, Float) -> Unit,
+    onCardClick: (Hud) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val density = LocalDensity.current.density
+    val theme = LocalTheme.current
+
+    var isHovered by remember { mutableStateOf(false) }
+    val backgroundColor by animateColorAsState(
+        if (isHovered) Accent else theme.popupBackground,
+        animationSpec = tween(150)
+    )
+
+    var pressPos by remember { mutableStateOf<Offset?>(null) }
+    var dragStarted by remember { mutableStateOf(false) }
+    var cardSize by remember { mutableStateOf(IntSize.Zero) }
+
+    val cardPadding = PREVIEW_CARD_PADDING
+    val (size, previewScale) = geometry
+    Box(
+        modifier = modifier
+            .onSizeChanged { cardSize = it }
+            .background(backgroundColor, theme.buttonShape)
+            .border(1.dp, theme.borderColor, theme.buttonShape)
+            .clip(theme.buttonShape)
+            .safePointerEvent(PointerEventType.Enter) { isHovered = true }
+            .safePointerEvent(PointerEventType.Exit) {
+                isHovered = false
+                if (!dragStarted) pressPos = null
+            }
+            .safePointerEvent(PointerEventType.Press) { event ->
+                val pos = event.changes.firstOrNull()?.position
+                if (pos != null) {
+                    pressPos = pos
+                    dragStarted = false
+                }
+            }
+            .safePointerEvent(PointerEventType.Move) { event ->
+                val pos = event.changes.firstOrNull()?.position ?: return@safePointerEvent
+                val start = pressPos ?: return@safePointerEvent
+                if (!dragStarted && event.changes.any { it.pressed }) {
+                    val dx = pos.x - start.x
+                    val dy = pos.y - start.y
+                    val dist = sqrt(dx * dx + dy * dy)
+                    if (dist > 8f) {
+                        dragStarted = true
+                        val paddingPx = cardPadding.value * density
+                        val insetX = (cardSize.width - size.width.value * density) / 2f + paddingPx
+                        val insetY = (cardSize.height - (size.height + HUD_LABEL_HEIGHT).value * density) / 2f + paddingPx
+                        val hudLocalX = ((start.x - insetX) / previewScale).coerceAtLeast(0f)
+                        val hudLocalY = ((start.y - insetY) / previewScale).coerceAtLeast(0f)
+                        onDragStart(hud, pos.x, pos.y, hudLocalX, hudLocalY)
+                        pressPos = null
+                        isHovered = false
+                    }
+                }
+            }
+            .safePointerEvent(PointerEventType.Release) { event ->
+                // ignore the fake release Compose sends when a press is interrupted, such as by alt-tabbing
+                if (!dragStarted && pressPos != null && event.changes.none { it.isConsumed }) {
+                    onCardClick(hud)
+                }
+                pressPos = null
+                dragStarted = false
+            },
+    ) {
+        Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
+            Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) {
+                HudPreviewCanvas(
+                    preview,
+                    previewScale,
+                    hud.alwaysRedraw,
+                    modifier = Modifier.size(size).padding(cardPadding),
+                )
+            }
+            Text(
+                hudLabel(hud),
+                modifier = Modifier.height(HUD_LABEL_HEIGHT).padding(horizontal = cardPadding),
+                color = theme.textColorSecondary,
+                fontSize = HUD_LABEL_FONT_SIZE,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+        HudCardAddOverlay(isHovered)
+    }
+}
+
+@Composable
+private fun ModFilterIcon(iconName: String, selected: Boolean, onClick: () -> Unit) {
+    val interactionSource = rememberInteractionSource()
+    val isHovered by interactionSource.collectIsHoveredAsState()
+    val theme = LocalTheme.current
+    val iconAlpha by animateFloatAsState(
+        if (selected) 1f else if (isHovered) 0.8f else 0.7f
+    )
+
+    Box(
+        modifier = Modifier
+            .size(36.dp)
+            .drawWithContent {
+                drawContent()
+                if (selected) {
+                    val barHeight = 24.dp.toPx()
+                    drawRoundRect(
+                        color = Accent,
+                        topLeft = Offset(-8.dp.toPx(), (size.height - barHeight) / 2f),
+                        size = Size(4.dp.toPx(), barHeight),
+                        cornerRadius = CornerRadius(2.dp.toPx()),
+                    )
+                }
+            }
+            .onClick(interactionSource) { onClick() },
+        contentAlignment = Alignment.Center
+    ) {
+        Icon(
+            iconName,
+            modifier = Modifier.size(32.dp).graphicsLayer { alpha = iconAlpha },
+            color = theme.textColor.copy(alpha = 1f),
+        )
+    }
+}
+
+@Composable
+private fun SearchBar(
+    value: String,
+    onValueChange: (String) -> Unit,
+    placeholder: String,
+    focusRequested: Boolean = false,
+    onFocused: () -> Unit = {},
+) {
+    val interactionSource = rememberInteractionSource()
+    val isFocused by interactionSource.collectIsFocusedAsState()
+    val focusRequester = remember { FocusRequester() }
+    // holds the selection alongside the caller's text so a focus request can select the query
+    var field by remember { mutableStateOf(TextFieldValue(value)) }
+    val current = field.copy(text = value)
+
+    LaunchedEffect(focusRequested) {
+        if (!focusRequested) return@LaunchedEffect
+        field = current.copy(selection = TextRange(0, value.length))
+        try {
+            focusRequester.requestFocus()
+        } catch (_: IllegalStateException) {
+        }
+        onFocused()
+    }
+    val theme = LocalTheme.current
+    val borderColor by animateColorAsState(
+        if (isFocused) theme.textColor.copy(.20f) else theme.textColor.copy(.10f)
+    )
+    val iconColor by animateColorAsState(
+        if (isFocused) theme.textColor.copy(0.70f) else theme.textColor.copy(0.50f)
+    )
+
+    // TextFieldState needs its own migration, as it changes how every field hoists its state
+    @Suppress("DEPRECATION")
+    BasicTextField(
+        current,
+        {
+            field = it
+            if (it.text != value) onValueChange(it.text)
+        },
+        modifier = Modifier.trackTextInputFocus().focusRequester(focusRequester),
+        interactionSource = interactionSource,
+        textStyle = TextStyle(
+            color = iconColor, fontSize = 12.sp,
+            fontFamily = theme.typography.family,
+        ),
+        cursorBrush = SolidColor(iconColor)
+    ) { innerTextField ->
+        Row(
+            modifier = Modifier.width(181.dp).height(32.dp)
+                .border(1.dp, borderColor, theme.buttonShape)
+                .background(theme.componentBackground, theme.buttonShape),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Icon("search", color = iconColor, modifier = Modifier.padding(start = 8.dp).size(12.dp))
+            Box(modifier = Modifier.weight(1f)) {
+                if (!isFocused && value.isEmpty())
+                    Text(placeholder, color = iconColor, fontSize = 12.sp)
+                innerTextField()
+            }
+            if (value.isNotEmpty()) {
+                IconButton("close", modifier = Modifier.padding(end = 4.dp).size(16.dp)) {
+                    onValueChange("")
+                }
+            }
+        }
+    }
+}

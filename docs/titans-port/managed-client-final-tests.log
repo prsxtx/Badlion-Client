@@ -1,0 +1,29 @@
+    Blocking waiting for file lock on build directory
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `polyio` (lib) generated 1 warning
+   Compiling oneclient_core v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core)
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_core-b009c373bea21afb.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_core-b009c373bea21afb.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (lib test) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2m 17s
+     Running unittests src\lib.rs (target\debug\deps\oneclient_core-b009c373bea21afb.exe)
+
+running 6 tests
+test managed_client::tests::normal_launch_cannot_override_mod_discovery_or_run_a_wrapper ... ok
+test managed_client::tests::legacy_aliases_do_not_produce_two_identically_named_versions ... ok
+test managed_client::tests::only_configured_managed_versions_are_visible_and_names_are_consistent ... ok
+test managed_client::tests::nested_mod_directories_are_rejected_and_absent_folders_are_harmless ... ok
+test managed_client::tests::renamed_changed_and_duplicate_mods_are_rejected_without_removing_files ... ok
+test managed_client::tests::every_configured_client_has_a_bundled_approved_mod_catalog ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 346 filtered out; finished in 0.02s
+

@@ -1,0 +1,63 @@
+{
+  "clientVersion": "0.1.24",
+  "revision": 22,
+  "signatureVerified": true,
+  "catalogSha256": "7dffcea45fb79e0770b88b1f36764238acac07bbce93b591c12a67d413b86ea1",
+  "assetCount": 38,
+  "adminForgeAddon": {
+    "minecraft": "1.8.9",
+    "name": "Sativa v10",
+    "sha256": "3b668a283f05cacc67af40f3a2de22a234459fc03ac7a59eafad1db99766ef20",
+    "publiclyBundled": false,
+    "classesVerified": 93,
+    "modulesInitialized": 38,
+    "defaultGuiKey": "Right Control",
+    "staleCacheDenied": true,
+    "productionAdminSessionVerified": false,
+    "guiScreenshot": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\tab-performance-0.1.24-1794801150284\\screenshots\\2026-11-16_04.53.01.png"
+  },
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sha256": "44b424d76e5fc6838e58dc32b38fb85c66f47584d2f70400cb34582369562899",
+      "runtimeEvidence": "unchanged-compiled-classes-from-0.1.23"
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sha256": "506872a248e6edc9388104945034b64ced3558417da1c06074f7e0cb7fbd7efe",
+      "runtimeEvidence": "unchanged-compiled-classes-from-0.1.23"
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sha256": "06bd516955789a6ee8dacda5c16c8f47fc86014ca0c06c047dff6936becadeac",
+      "runtimeEvidence": "unchanged-compiled-classes-from-0.1.23"
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sha256": "de0aecb29619affecc359b1e7aea2e14882a46c317128b60e9c86909c3df6738",
+      "runtimeEvidence": "native-forge-and-denial"
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sha256": "b7f4201ce7ef75d81578b0b9ae05612876428d55b71a07173280f9728893925f",
+      "runtimeEvidence": "unchanged-compiled-classes-from-0.1.23"
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sha256": "b63b7c7b20bd6cde4e8a010223477276765215cabe6597b3a4f4c39b39dcc33d",
+      "runtimeEvidence": "unchanged-compiled-classes-from-0.1.23"
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sha256": "010c095ad4ac2d555e4530ad467d7ccc136121bb27b8b4f9a561770a82c4b56a",
+      "runtimeEvidence": "unchanged-compiled-classes-from-0.1.23"
+    }
+  ]
+}

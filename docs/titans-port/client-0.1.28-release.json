@@ -1,0 +1,211 @@
+{
+  "clientVersion": "0.1.28",
+  "revision": 27,
+  "signatureVerified": true,
+  "catalogSha256": "625f7ad228c374566ebdc4e23d74698ffde6e434e101e0f50d7fdfd4571e9209",
+  "assetCount": 38,
+  "privateCosmetics": {
+    "uniqueMotifs": 52,
+    "photoCapes": 52,
+    "artCapes": 52,
+    "photoShields": 52,
+    "artShields": 52,
+    "roles": [
+      "admin",
+      "srmod"
+    ],
+    "privateAssetsBundled": false,
+    "backendVersion": 19
+  },
+  "noJumpDelayAdminOnly": true,
+  "sneakingNametagsAdminOnly": true,
+  "forgeBridgeCompatible": true,
+  "movementModules": {
+    "minecraft": "1.8.9",
+    "modules": [
+      "Eagle",
+      "KeepSprint"
+    ],
+    "sativaRequired": false,
+    "adminOnly": true,
+    "defaultEnabled": false,
+    "eagleChecks": {
+      "blockCheckDefault": true,
+      "sneakPressDefault": false,
+      "sneakPressMode": "while-physical-key-held"
+    }
+  },
+  "mutedWorldTestsPassed": 7,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sha256": "a65f8ed97eee2694f72fda117ff09c2c0a5aaa0a45895afaecb3637219d82f29",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.21-2.26-fabric",
+        "sha256": "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.1.jar"
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sha256": "198b4bcc1a113c47eb7f317e3e4a5b128e37200186947d8eeaba4375deb07b56",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.21.9-2.29-fabric",
+        "sha256": "96c59186e1678342432ff5515b3034a4fc723982f6aaf5e4554c09de0b7ef626",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.10.jar"
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sha256": "bae83449a258d1c035d86e08f0a0b3b4dcdf640b142c7b62c4ba1e53993c8bc4",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.21.11-2.30-fabric",
+        "sha256": "e6718c6f35f6435294632b68ef8f251fe680bcd5324ffb4943daa41390c1c3c6",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.11.jar"
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sha256": "ce50467f664a29ac679cc46df3a6b488b5cf933f44e718548274c92195d4e3c0",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.1.0+badlion.1",
+        "sha256": "ad83117559d35dbb8d53cdb78ebdf9350b64acd82d340c0ac4726fed9438c1ee",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.8.9.jar"
+      },
+      "movement": {
+        "eagleInput": true,
+        "blockCheckSwitch": true,
+        "sneakPressHeld": true,
+        "combinedChecks": true,
+        "releaseDisarms": true,
+        "manualSneakPreserved": true,
+        "excludedItems": true,
+        "menuDenied": true,
+        "authorizationDenied": true,
+        "nativeAttack": true,
+        "momentumPreserved": true,
+        "knockbackUnchanged": true,
+        "fakeFovOnce": true,
+        "standalone": true
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sha256": "cebd886c7aeaf32d688ab79e9241edf8deaada9dbe7f1132c79fd6088bbf86de",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "26.1-2.31-fabric",
+        "sha256": "56cabaa265034772de4e52d9a26d933a01bbab0f0a9de2ee47916a2ab9f2b660",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.1.2.jar"
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sha256": "c11a86eac6b9fdca6dfea1e575bedee066fcaeb1ad71427f4ad3146a8c40b09e",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "26.2-2.31-fabric",
+        "sha256": "4592eff38a2e7af3487688e888a637a8cbd4767b46662df94d993a889102effe",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.2.jar"
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sha256": "4a0d7d07d3a06d172cad58c71ed31a871295e8145b287e1f22d0fb538774ad93",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "26.3-2.31-fabric",
+        "sha256": "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.3.jar"
+      }
+    }
+  ]
+}

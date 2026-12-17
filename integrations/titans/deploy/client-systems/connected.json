@@ -1,0 +1,29 @@
+{
+  "snapshotId": "5bfa03f49f124a11ba046e18aebc7a1f",
+  "sources": {
+    ".dockerignore": "1fe47b148d319d37aa0496e3add44758523778c135b6b8c262c58f2603aff134",
+    "Dockerfile": "cb05a975dbdc3628d350f9c7c72b683dfc50c1f4a692ab1dc9ff5da035a39d35",
+    "catalog.json": "4cc8b3a01f30c751e30401130ecde60615e6df3acdf5eae09a2c28ca7842331a",
+    "client-systems.mjs": null,
+    "community.mjs": "a3d5e1fcc806729fd6f4e16d5ada3588c6ee6da56c9261738bf560e297f5b598",
+    "config-schema.json": "fd48bf4540217abc620e9e36cc8c421b6769a544e8732c7ccb9e4165aa12e73d",
+    "config-templates.json": "740eefe6bde3811c170e1e80ee55f7ed1b86b671e81302b6fc2bb459e64dd8a3",
+    "configs.mjs": "d9b6e7a2e8ad5530a465445303427ba5b36d581510592534fabc5b98008db722",
+    "cosmetic-activity.mjs": "1ad36bc1df0ef8ee8ca36f2988a19c1fb89d4961432584cbc333219367207c2c",
+    "friends.mjs": "87d8ebe0c4fe5b7fc5460e9f16f25b18d71d95ad2e22f7cf4e5c268d4a8ab6f8",
+    "holograms.mjs": "f43c5ca7e66e5d955b88e14c408e39973842ddf91ed384986f0645e41925e3f9",
+    "launcher-social.mjs": "0115b649c763cb878057edccc9f22c8ba56dc28556a6d70fc47fff68d4856d53",
+    "package-lock.json": "f681d052d5cad7c9a67d3b36754dca3e7bb887b868f3a4b50bb42bf26cf2b717",
+    "package.json": "0c702d044f0cf80e6e4bb4178344ccd10bb8a85fa932d96d7e277a1c5ab4f324",
+    "premium.mjs": "023a5fcdb32d08c19fe1c9ceda2ff32421d24a0f4b82768060211b4c66ab2619",
+    "private-sync.mjs": "ff5141600882d9785ae849113f283af4374ed641ff297cfae62054099d21c0a8",
+    "ranks.mjs": "9b4a44f956b133dd155718273495f74a6a844017b93c8bd289a71afebd21e711",
+    "seasonal.json": "66ecb2010043d4ec29ad11241ab479e4e591b6c660bcd49d9e4a3405a56c03a7",
+    "seasonal.mjs": "a5adad1989f2bd675faba29be804f37b5312ec5a4516299b38596add15064e62",
+    "server.mjs": "957165155575984dfa6bc2d4f7f47a98889b8993f575e564231a511db57cc72c",
+    "sprays.mjs": "bcf7cb828ec6dae31c3d9473cfab8d20b9dbf9a148d3521fae287b0a8341a300",
+    "staff-cosmetics.mjs": "96f0b374b9fb4f3cf453b105ea8c86fdcddbddd10a886c9f2b44ef8169afb923"
+  },
+  "snapshot": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\integrations\\titans\\deploy\\client-systems\\snapshots\\5bfa03f49f124a11ba046e18aebc7a1f",
+  "deployed": false
+}

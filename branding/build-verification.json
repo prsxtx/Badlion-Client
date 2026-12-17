@@ -1,0 +1,148 @@
+{
+  "checked": "2026-11-10T02:53:42.3653074Z",
+  "logoSha256": "9c613935ca558341496b268617f413632b3d1ffed12946c67e4721e427caeb11",
+  "windowsIconSizes": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "clients": [
+    {
+      "minecraft": "1.21.1",
+      "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.1-fabric-0.1.0.jar",
+      "name": "Badlion Client",
+      "sha256": "0b3c1ed7c17ae6f6e2fd86c669e4028f27857d847a3d12cd3d437bedb2f8c944",
+      "exactLogo": true,
+      "compiledWindowBranding": true,
+      "loaderDescriptors": 1,
+      "nestedJars": 0
+    },
+    {
+      "minecraft": "1.21.10",
+      "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.10-fabric-0.1.0.jar",
+      "name": "Badlion Client",
+      "sha256": "02281d5dd29106f8160b094d512f888c202cb4ad1ff707d99fbe231f2d349e15",
+      "exactLogo": true,
+      "compiledWindowBranding": true,
+      "loaderDescriptors": 1,
+      "nestedJars": 0
+    },
+    {
+      "minecraft": "1.21.11",
+      "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.21.11-fabric-0.1.0.jar",
+      "name": "Badlion Client",
+      "sha256": "00cdcd505b433f035a8f61b2d01e0a60885dbef84373a762934bd08b84dff8b9",
+      "exactLogo": true,
+      "compiledWindowBranding": true,
+      "loaderDescriptors": 1,
+      "nestedJars": 0
+    },
+    {
+      "minecraft": "1.8.9",
+      "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-1.8.9-ornithe-0.1.0.jar",
+      "name": "Badlion Client",
+      "sha256": "57a988f4d69ecf81c9043ec833571a4aa2b27de23cf7a619522919c3916fe61e",
+      "exactLogo": true,
+      "compiledWindowBranding": true,
+      "loaderDescriptors": 1,
+      "nestedJars": 0
+    },
+    {
+      "minecraft": "26.1.2",
+      "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.1.2-fabric-0.1.0.jar",
+      "name": "Badlion Client",
+      "sha256": "8f12a47e094bf877f1ae868a1fc4c0b58888c34483a218c1909846791ddc4f0a",
+      "exactLogo": true,
+      "compiledWindowBranding": true,
+      "loaderDescriptors": 1,
+      "nestedJars": 0
+    },
+    {
+      "minecraft": "26.2",
+      "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.2-fabric-0.1.0.jar",
+      "name": "Badlion Client",
+      "sha256": "dff3e9bf41ae4bb68bdce313099a3a295323491c1f4ccb8024cd0b6aba5244a8",
+      "exactLogo": true,
+      "compiledWindowBranding": true,
+      "loaderDescriptors": 1,
+      "nestedJars": 0
+    },
+    {
+      "minecraft": "26.3",
+      "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\dist\\Badlion-Client-26.3-fabric-0.1.0.jar",
+      "name": "Badlion Client",
+      "sha256": "fbc0af7352046c3a9c29cff6a0bd007eb74751920cd7992783e8f293fac84d41",
+      "exactLogo": true,
+      "compiledWindowBranding": true,
+      "loaderDescriptors": 1,
+      "nestedJars": 0
+    }
+  ],
+  "archivedPreviousFiles": 14,
+  "runtimeBrandingChecks": [
+    {
+      "minecraft": "1.8.9",
+      "sha256": "57a988f4d69ecf81c9043ec833571a4aa2b27de23cf7a619522919c3916fe61e",
+      "windowBrandingApplied": true,
+      "windowBrandingErrors": [],
+      "audioMuted": true,
+      "rendererReady": true,
+      "startupPassed": true,
+      "criticalDiagnostics": 0,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.8.9\\runs\\57a988f4d69e-1794279062561\\process.log"
+    },
+    {
+      "minecraft": "1.21.1",
+      "sha256": "0b3c1ed7c17ae6f6e2fd86c669e4028f27857d847a3d12cd3d437bedb2f8c944",
+      "windowBrandingApplied": true,
+      "windowBrandingErrors": [],
+      "audioMuted": true,
+      "rendererReady": true,
+      "startupPassed": true,
+      "criticalDiagnostics": 0,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.1\\runs\\0b3c1ed7c17a-1794278931891\\process.log"
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "00cdcd505b433f035a8f61b2d01e0a60885dbef84373a762934bd08b84dff8b9",
+      "windowBrandingApplied": true,
+      "windowBrandingErrors": [],
+      "audioMuted": true,
+      "rendererReady": false,
+      "startupPassed": false,
+      "criticalDiagnostics": 0,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\1.21.11\\runs\\00cdcd505b43-1794279017031\\process.log"
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "fbc0af7352046c3a9c29cff6a0bd007eb74751920cd7992783e8f293fac84d41",
+      "windowBrandingApplied": true,
+      "windowBrandingErrors": [],
+      "audioMuted": true,
+      "rendererReady": false,
+      "startupPassed": false,
+      "criticalDiagnostics": 0,
+      "log": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\oneclient-unified\\build\\runtime-tests\\26.3\\runs\\fbc0af735204-1794279174271\\process.log"
+    }
+  ],
+  "launcher": {
+    "file": "C:\\Users\\TX\\Desktop\\OneLauncher-main\\target\\debug\\badlion_launcher.exe",
+    "sha256": "d0552fc2f6f6e4fad2d5465af1598f5343150e2f50d849a33244fc401d89e113",
+    "productName": "Badlion Launcher",
+    "fileDescription": "Badlion Launcher",
+    "originalFilename": "badlion_launcher.exe",
+    "windowsIconVerified": true,
+    "buildProfile": "debug",
+    "buildPassed": true,
+    "allTargetsCheckPassed": true,
+    "guiRuntimeTested": false
+  },
+  "integrationTests": {
+    "passed": 20,
+    "failed": 0
+  }
+}

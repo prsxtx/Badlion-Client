@@ -1,0 +1,14 @@
+{
+  "catalog": "https://169.58.79.130/badlion/mods.json",
+  "revision": 10,
+  "catalogSha256": "7a09c19885186e8170b075b16d3babb03c7fde28e1a8488790e6aaa8cb5609c1",
+  "signatureVerified": true,
+  "minecraft": "1.8.9",
+  "clientVersion": "0.1.12",
+  "clientSha256": "0025137c1798c37cb529a5778d1810c224445b24744dbf81f3bf149c3460463a",
+  "changedBundleCount": 4,
+  "unchangedBundleCount": 27,
+  "windowClass": "LWJGL",
+  "matchesTitansWindowFilter": true,
+  "mutedStartupPassed": true
+}

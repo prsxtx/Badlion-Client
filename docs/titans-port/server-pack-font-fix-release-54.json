@@ -1,0 +1,186 @@
+{
+  "published": true,
+  "signatureVerified": true,
+  "clientVersion": "0.1.57",
+  "revision": 54,
+  "baselineRevision": 53,
+  "minecraft": "26.2",
+  "verifiedAt": "2026-12-14T14:47:55.319629+01:00",
+  "catalogSha256": "1b670435e27c7945635ea4ef80e7d19819e3315c89695ebada219ffd80c1d75d",
+  "rollbackSha256": "1c91290fac6540243a772f8301bafd97c6b0227476a3e8a8ec14c71c46996957",
+  "changedBundles": {
+    "hud-26_2-fabric": "333f1394af82b8a394a64029fd35f172fab8a9dc8fb5df17876e86877c7c30cb",
+    "performance-26_2-fabric": "ebb026be206793c2842b463a3d581f95325fbef3aac9efa1c4bf4a7fb3e00cd1",
+    "qol-26_2-fabric": "8aa867b3af1789798b69f46173800fce6e4497084701943cea832c3f61e553a3",
+    "skyblock-26_2-fabric": "e985b0236fe0ecc6fa26ee7b2985a3593d662499f4310ce2dc2aa8e0ca304e52",
+    "utility-26_2-fabric": "16b58299664ac1fd724c0d1cf7b17f076330ea2400426cc63d68dde5c53482e7"
+  },
+  "hotfixSha256": "822a22c8bde9c5f74fd3df20b0993ea81124fc0a6d362916e5fbe0857c792545",
+  "assets": [
+    {
+      "path": "bundles/b56d559c6b478988a04bfce3963dfcf488bc068818bcdd62696b829e86b8a7fe.mrpack",
+      "sha256": "b56d559c6b478988a04bfce3963dfcf488bc068818bcdd62696b829e86b8a7fe",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/b5f799985274dda4aa521d86bd1108bdf0d0f6890509b77d11a24e110244f28e.mrpack",
+      "sha256": "b5f799985274dda4aa521d86bd1108bdf0d0f6890509b77d11a24e110244f28e",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/99f0a531df4f860c0b930210f2087563f200c5dd09076dc3e6ea49d34ab84649.mrpack",
+      "sha256": "99f0a531df4f860c0b930210f2087563f200c5dd09076dc3e6ea49d34ab84649",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/a4c3cd5c948ca1cc09255ef352ab65ff19ab05ba54f69a0c5916ba7acdb10fb8.mrpack",
+      "sha256": "a4c3cd5c948ca1cc09255ef352ab65ff19ab05ba54f69a0c5916ba7acdb10fb8",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/bccac6b81b6f29649cc93a59b292c3df738690610eec2d093f420c16eb6b8401.mrpack",
+      "sha256": "bccac6b81b6f29649cc93a59b292c3df738690610eec2d093f420c16eb6b8401",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/333f1394af82b8a394a64029fd35f172fab8a9dc8fb5df17876e86877c7c30cb.mrpack",
+      "sha256": "333f1394af82b8a394a64029fd35f172fab8a9dc8fb5df17876e86877c7c30cb",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/3201d9fb6d87ca800f37936a3f5990aebb8a7cb5df4cebd1d9938bb4fe80df62.mrpack",
+      "sha256": "3201d9fb6d87ca800f37936a3f5990aebb8a7cb5df4cebd1d9938bb4fe80df62",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/54d84b625e8ae83b680ed79d83ed895f51d9ce9fc72ad458d78763d0d4ba1ae7.mrpack",
+      "sha256": "54d84b625e8ae83b680ed79d83ed895f51d9ce9fc72ad458d78763d0d4ba1ae7",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/46e1c5f30bccf8fae1096817537380439eff5b784d51de0e346333739bc553cb.mrpack",
+      "sha256": "46e1c5f30bccf8fae1096817537380439eff5b784d51de0e346333739bc553cb",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f6e16f3028e4ac7968424b24f22dc4a745ceb312c62772a4a1c3d77bb93a8b01.mrpack",
+      "sha256": "f6e16f3028e4ac7968424b24f22dc4a745ceb312c62772a4a1c3d77bb93a8b01",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f266777def2b47c32423c74d90a6140fa1fa8da9d25a78ac44070b830e68945c.mrpack",
+      "sha256": "f266777def2b47c32423c74d90a6140fa1fa8da9d25a78ac44070b830e68945c",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/a016759a2636d438102ebac5fe2018c1d5c3520c8f854d33a57eafc3f22282a3.mrpack",
+      "sha256": "a016759a2636d438102ebac5fe2018c1d5c3520c8f854d33a57eafc3f22282a3",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/ebb026be206793c2842b463a3d581f95325fbef3aac9efa1c4bf4a7fb3e00cd1.mrpack",
+      "sha256": "ebb026be206793c2842b463a3d581f95325fbef3aac9efa1c4bf4a7fb3e00cd1",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/d74cf2b875c20847d719fbbb0a67534f2d3d302c55b781f866c0fd81a77a2be7.mrpack",
+      "sha256": "d74cf2b875c20847d719fbbb0a67534f2d3d302c55b781f866c0fd81a77a2be7",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/be050c824027e26368e652fe5c3d0769b8bf6c059e64c89209c28b8232ee8487.mrpack",
+      "sha256": "be050c824027e26368e652fe5c3d0769b8bf6c059e64c89209c28b8232ee8487",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/3e56b3bef931e3fe51e206449a8c1da6a321929e7619142938f851c208fb1a0c.mrpack",
+      "sha256": "3e56b3bef931e3fe51e206449a8c1da6a321929e7619142938f851c208fb1a0c",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/06fa8e4e339f94e08602eb02b0bfd4e11f648023fadce916777adaf9ff70d70a.mrpack",
+      "sha256": "06fa8e4e339f94e08602eb02b0bfd4e11f648023fadce916777adaf9ff70d70a",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/6b8ef1e69b28c437b9b730ae3cf3645b003d48e1cd42182138d5395ee78d205f.mrpack",
+      "sha256": "6b8ef1e69b28c437b9b730ae3cf3645b003d48e1cd42182138d5395ee78d205f",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/eac8a784532180ef00e87c55093136610d7077388d47a1c187570ac200445d3f.mrpack",
+      "sha256": "eac8a784532180ef00e87c55093136610d7077388d47a1c187570ac200445d3f",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/8aa867b3af1789798b69f46173800fce6e4497084701943cea832c3f61e553a3.mrpack",
+      "sha256": "8aa867b3af1789798b69f46173800fce6e4497084701943cea832c3f61e553a3",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/537112e4d000cd5834675ba952f2249315a910024d64748d2f1180a2851aab27.mrpack",
+      "sha256": "537112e4d000cd5834675ba952f2249315a910024d64748d2f1180a2851aab27",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/faaf4be2a18e3d13aa37ca0dc9b968fcacb0ab4111bb3daea150b513398a717c.mrpack",
+      "sha256": "faaf4be2a18e3d13aa37ca0dc9b968fcacb0ab4111bb3daea150b513398a717c",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/e985b0236fe0ecc6fa26ee7b2985a3593d662499f4310ce2dc2aa8e0ca304e52.mrpack",
+      "sha256": "e985b0236fe0ecc6fa26ee7b2985a3593d662499f4310ce2dc2aa8e0ca304e52",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/44ba1a40a13c99a8ea32802a62019b9919d8ba08cf57349ddfba34cd039cffe1.mrpack",
+      "sha256": "44ba1a40a13c99a8ea32802a62019b9919d8ba08cf57349ddfba34cd039cffe1",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f3d15d972c3bb4d098e71b7cf174a74bf2e2a084f11ad26515ba748930a915b6.mrpack",
+      "sha256": "f3d15d972c3bb4d098e71b7cf174a74bf2e2a084f11ad26515ba748930a915b6",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/b151132a5dc7a0fa39da5b6f21da851bb46372beb3eb9983688e3e5325f45626.mrpack",
+      "sha256": "b151132a5dc7a0fa39da5b6f21da851bb46372beb3eb9983688e3e5325f45626",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/218e418519a96bad53b466eb0e0c48c1baa9ecbec28c97a71091f9165da6920d.mrpack",
+      "sha256": "218e418519a96bad53b466eb0e0c48c1baa9ecbec28c97a71091f9165da6920d",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/16718aa5dfbf244a73f305bf4d5a4335aee1913e1c6c55e21dca91167c67fda9.mrpack",
+      "sha256": "16718aa5dfbf244a73f305bf4d5a4335aee1913e1c6c55e21dca91167c67fda9",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/f93d35909a281f96b7568d70688a893e647b7b548758340c9adfdf60ce6cb0bb.mrpack",
+      "sha256": "f93d35909a281f96b7568d70688a893e647b7b548758340c9adfdf60ce6cb0bb",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/16b58299664ac1fd724c0d1cf7b17f076330ea2400426cc63d68dde5c53482e7.mrpack",
+      "sha256": "16b58299664ac1fd724c0d1cf7b17f076330ea2400426cc63d68dde5c53482e7",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "bundles/d02177e4c82cb7e55d852e94c912e5292d5c446edba4e4dd70dab2f0aad1fef4.mrpack",
+      "sha256": "d02177e4c82cb7e55d852e94c912e5292d5c446edba4e4dd70dab2f0aad1fef4",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "files/822a22c8bde9c5f74fd3df20b0993ea81124fc0a6d362916e5fbe0857c792545/badlion-server-pack-font-fix-26.2-1.0.0.jar",
+      "sha256": "822a22c8bde9c5f74fd3df20b0993ea81124fc0a6d362916e5fbe0857c792545",
+      "fullHttpsVerified": true
+    },
+    {
+      "path": "sources/badlion-server-pack-font-fix-26.2-1.0.0-sources.zip",
+      "sha256": "f7d08cb62fc72ba9037ad7c7b6c52d3b8fc7611a0f3371d1883ab9da7f236e75",
+      "fullHttpsVerified": true
+    }
+  ]
+}

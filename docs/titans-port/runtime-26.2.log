@@ -1,0 +1,2 @@
+Launching isolated 26.2 runtime test; bounded to 90 seconds. Log: C:\Users\TX\Desktop\OneLauncher-main\oneclient-unified\build\runtime-tests\26.2\runs\1122ecd47aeb-1794351481897\process.log
+26.2: startup failed, renderer ready: false, critical diagnostics: 0, audio muted.

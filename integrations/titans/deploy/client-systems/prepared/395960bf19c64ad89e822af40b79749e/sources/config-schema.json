@@ -1,0 +1,1973 @@
+{
+  "aimAssist": {
+    "part": "MODULES",
+    "settings": [
+      "fov",
+      "mode",
+      "rotation",
+      "smoothness",
+      "onHold",
+      "weaponsOnly",
+      "target",
+      "targets",
+      "entities",
+      "bones"
+    ],
+    "keys": [],
+    "types": {
+      "fov": "SliderSetting",
+      "mode": "EnumSetting",
+      "rotation": "EnumSetting",
+      "smoothness": "SliderSetting",
+      "onHold": "BoolSetting",
+      "weaponsOnly": "BoolSetting",
+      "target": "EnumSetting",
+      "targets": "MultiSetting",
+      "entities": "EntitySetting",
+      "bones": "MultiSetting"
+    }
+  },
+  "triggerbot": {
+    "part": "MODULES",
+    "settings": [
+      "cooldown",
+      "extraDelay",
+      "range",
+      "blocks",
+      "weaponsOnly",
+      "targets",
+      "entities",
+      "crits"
+    ],
+    "keys": [],
+    "types": {
+      "cooldown": "RangeSetting",
+      "extraDelay": "BoolSetting",
+      "range": "BoolSetting",
+      "blocks": "RangeSetting",
+      "weaponsOnly": "BoolSetting",
+      "targets": "MultiSetting",
+      "entities": "EntitySetting",
+      "crits": "BoolSetting"
+    }
+  },
+  "keepSprint": {
+    "part": "MODULES",
+    "settings": [
+      "sprintPreservation",
+      "motionPreservation",
+      "motionMultiplier"
+    ],
+    "keys": [],
+    "types": {
+      "sprintPreservation": "BoolSetting",
+      "motionPreservation": "BoolSetting",
+      "motionMultiplier": "SliderSetting"
+    }
+  },
+  "reach": {
+    "part": "MODULES",
+    "settings": [
+      "reachDistance",
+      "throughBlocks",
+      "weapons",
+      "onlyWhenSprinting",
+      "onlyOnGround",
+      "showRange"
+    ],
+    "keys": [],
+    "types": {
+      "reachDistance": "SliderSetting",
+      "throughBlocks": "BoolSetting",
+      "weapons": "MultiSetting",
+      "onlyWhenSprinting": "BoolSetting",
+      "onlyOnGround": "BoolSetting",
+      "showRange": "BoolSetting"
+    }
+  },
+  "autoRod": {
+    "part": "MODULES",
+    "settings": [
+      "targetRange",
+      "rodDelay",
+      "autoSwitch",
+      "silentSwitch",
+      "switchBack",
+      "onlyPlayers",
+      "requireTarget",
+      "rotationMode",
+      "silentRotation",
+      "lineOfSight",
+      "rodCooldown",
+      "targetPrediction",
+      "randomizedDelay"
+    ],
+    "keys": [],
+    "types": {
+      "targetRange": "SliderSetting",
+      "rodDelay": "RangeSetting",
+      "autoSwitch": "BoolSetting",
+      "silentSwitch": "BoolSetting",
+      "switchBack": "BoolSetting",
+      "onlyPlayers": "BoolSetting",
+      "requireTarget": "BoolSetting",
+      "rotationMode": "EnumSetting",
+      "silentRotation": "BoolSetting",
+      "lineOfSight": "BoolSetting",
+      "rodCooldown": "SliderSetting",
+      "targetPrediction": "BoolSetting",
+      "randomizedDelay": "BoolSetting"
+    }
+  },
+  "shieldBreaker": {
+    "part": "MODULES",
+    "settings": [
+      "delay",
+      "facing",
+      "switchBack"
+    ],
+    "keys": [],
+    "types": {
+      "delay": "SliderSetting",
+      "facing": "BoolSetting",
+      "switchBack": "BoolSetting"
+    }
+  },
+  "autoHitCrystal": {
+    "part": "MODULES",
+    "settings": [
+      "delay",
+      "silentSwap",
+      "swapBack"
+    ],
+    "keys": [],
+    "types": {
+      "delay": "SliderSetting",
+      "silentSwap": "BoolSetting",
+      "swapBack": "BoolSetting"
+    }
+  },
+  "autoCrystal": {
+    "part": "MODULES",
+    "settings": [
+      "automaticAura",
+      "playersOnly",
+      "auraRange",
+      "maxSelfDamage",
+      "minTargetDamage",
+      "delay",
+      "headBob",
+      "silentSwap",
+      "swapBack"
+    ],
+    "keys": [],
+    "types": {
+      "automaticAura": "BoolSetting",
+      "playersOnly": "BoolSetting",
+      "auraRange": "SliderSetting",
+      "maxSelfDamage": "SliderSetting",
+      "minTargetDamage": "SliderSetting",
+      "delay": "SliderSetting",
+      "headBob": "BoolSetting",
+      "silentSwap": "BoolSetting",
+      "swapBack": "BoolSetting"
+    }
+  },
+  "autoAnchor": {
+    "part": "MODULES",
+    "settings": [
+      "automaticAura",
+      "playersOnly",
+      "auraRange",
+      "maxSelfDamage",
+      "minTargetDamage",
+      "delay",
+      "safe",
+      "silentSwap",
+      "swapBack"
+    ],
+    "keys": [],
+    "types": {
+      "automaticAura": "BoolSetting",
+      "playersOnly": "BoolSetting",
+      "auraRange": "SliderSetting",
+      "maxSelfDamage": "SliderSetting",
+      "minTargetDamage": "SliderSetting",
+      "delay": "SliderSetting",
+      "safe": "BoolSetting",
+      "silentSwap": "BoolSetting",
+      "swapBack": "BoolSetting"
+    }
+  },
+  "autoCart": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "smoothness",
+      "delay",
+      "silentSwap",
+      "swapBack"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "smoothness": "SliderSetting",
+      "delay": "SliderSetting",
+      "silentSwap": "BoolSetting",
+      "swapBack": "BoolSetting"
+    }
+  },
+  "backtrack": {
+    "part": "MODULES",
+    "settings": [
+      "packetDelay",
+      "maxRange",
+      "threshold",
+      "stopOnHit"
+    ],
+    "keys": [],
+    "types": {
+      "packetDelay": "RangeSetting",
+      "maxRange": "RangeSetting",
+      "threshold": "SliderSetting",
+      "stopOnHit": "BoolSetting"
+    }
+  },
+  "sprint": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "moveFix": {
+    "part": "MODULES",
+    "settings": [
+      "mode"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting"
+    }
+  },
+  "jumpReset": {
+    "part": "MODULES",
+    "settings": [
+      "chance"
+    ],
+    "keys": [],
+    "types": {
+      "chance": "SliderSetting"
+    }
+  },
+  "noJumpDelay": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "scaffold": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "eagle",
+      "silentEagle",
+      "safeWalk",
+      "autoBlock",
+      "silentSlot",
+      "rotationMode",
+      "rotationSpeed",
+      "keepY",
+      "sameY",
+      "tower",
+      "sprint",
+      "placementDelay",
+      "raycastCheck",
+      "blockFilter",
+      "blocks",
+      "autoJump",
+      "expand",
+      "swing",
+      "placeTiming"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "eagle": "BoolSetting",
+      "silentEagle": "BoolSetting",
+      "safeWalk": "BoolSetting",
+      "autoBlock": "BoolSetting",
+      "silentSlot": "BoolSetting",
+      "rotationMode": "EnumSetting",
+      "rotationSpeed": "SliderSetting",
+      "keepY": "BoolSetting",
+      "sameY": "BoolSetting",
+      "tower": "EnumSetting",
+      "sprint": "EnumSetting",
+      "placementDelay": "RangeSetting",
+      "raycastCheck": "BoolSetting",
+      "blockFilter": "EnumSetting",
+      "blocks": "BlockSetting",
+      "autoJump": "BoolSetting",
+      "expand": "SliderSetting",
+      "swing": "EnumSetting",
+      "placeTiming": "EnumSetting"
+    }
+  },
+  "esp": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "distance",
+      "targets",
+      "entities",
+      "type",
+      "color",
+      "show",
+      "fillOpacity",
+      "healthPosition",
+      "outlineWidth",
+      "outlineShow",
+      "outlineLayers",
+      "glowIntensity",
+      "glowRadius",
+      "shaderMode",
+      "shader",
+      "invisible",
+      "visibleColor",
+      "invisibleColor",
+      "handColor"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "distance": "SliderSetting",
+      "targets": "MultiSetting",
+      "entities": "EntitySetting",
+      "type": "EnumSetting",
+      "color": "ColorSetting",
+      "show": "MultiSetting",
+      "fillOpacity": "SliderSetting",
+      "healthPosition": "EnumSetting",
+      "outlineWidth": "SliderSetting",
+      "outlineShow": "MultiSetting",
+      "outlineLayers": "EnumSetting",
+      "glowIntensity": "SliderSetting",
+      "glowRadius": "SliderSetting",
+      "shaderMode": "EnumSetting",
+      "shader": "EnumSetting",
+      "invisible": "BoolSetting",
+      "visibleColor": "ColorSetting",
+      "invisibleColor": "ColorSetting",
+      "handColor": "ColorSetting"
+    }
+  },
+  "chams": {
+    "part": "MODULES",
+    "settings": [
+      "throughWalls",
+      "visibleColor",
+      "hiddenColor",
+      "alpha",
+      "separateAlpha",
+      "hiddenAlpha",
+      "armorHelmet",
+      "armorChest",
+      "armorLegs",
+      "armorBoots",
+      "renderSelf",
+      "renderOtherPlayers",
+      "renderFriends",
+      "flatColor",
+      "glint",
+      "distanceLimit"
+    ],
+    "keys": [],
+    "types": {
+      "throughWalls": "BoolSetting",
+      "visibleColor": "ColorSetting",
+      "hiddenColor": "ColorSetting",
+      "alpha": "SliderSetting",
+      "separateAlpha": "BoolSetting",
+      "hiddenAlpha": "SliderSetting",
+      "armorHelmet": "BoolSetting",
+      "armorChest": "BoolSetting",
+      "armorLegs": "BoolSetting",
+      "armorBoots": "BoolSetting",
+      "renderSelf": "BoolSetting",
+      "renderOtherPlayers": "BoolSetting",
+      "renderFriends": "BoolSetting",
+      "flatColor": "BoolSetting",
+      "glint": "BoolSetting",
+      "distanceLimit": "SliderSetting"
+    }
+  },
+  "nametags": {
+    "part": "MODULES",
+    "settings": [
+      "scale",
+      "distance",
+      "health",
+      "showDistance",
+      "showSelf",
+      "targets",
+      "entities"
+    ],
+    "keys": [],
+    "types": {
+      "scale": "SliderSetting",
+      "distance": "SliderSetting",
+      "health": "BoolSetting",
+      "showDistance": "BoolSetting",
+      "showSelf": "BoolSetting",
+      "targets": "MultiSetting",
+      "entities": "EntitySetting"
+    }
+  },
+  "blockEsp": {
+    "part": "MODULES",
+    "settings": [
+      "blocks",
+      "color",
+      "fillOpacity",
+      "lineWidth"
+    ],
+    "keys": [],
+    "types": {
+      "blocks": "BlockSetting",
+      "color": "ColorSetting",
+      "fillOpacity": "SliderSetting",
+      "lineWidth": "SliderSetting"
+    }
+  },
+  "capes": {
+    "part": "COSMETICS",
+    "settings": [
+      "cape",
+      "cloth",
+      "animationFps"
+    ],
+    "keys": [],
+    "types": {
+      "cape": "CapeSetting",
+      "cloth": "BoolSetting",
+      "animationFps": "SliderSetting"
+    }
+  },
+  "worldModifier": {
+    "part": "MODULES",
+    "settings": [
+      "theme"
+    ],
+    "keys": [],
+    "types": {
+      "theme": "EnumSetting"
+    }
+  },
+  "notifications": {
+    "part": "HUD",
+    "settings": [
+      "color",
+      "textColor"
+    ],
+    "keys": [],
+    "types": {
+      "color": "EnumSetting",
+      "textColor": "ColorSetting"
+    }
+  },
+  "arraylist": {
+    "part": "HUD",
+    "settings": [
+      "position",
+      "prefix",
+      "scale",
+      "color",
+      "textColor"
+    ],
+    "keys": [],
+    "types": {
+      "position": "PositionSetting",
+      "prefix": "BoolSetting",
+      "scale": "SliderSetting",
+      "color": "EnumSetting",
+      "textColor": "ColorSetting"
+    }
+  },
+  "watermark": {
+    "part": "HUD",
+    "settings": [
+      "position",
+      "scale",
+      "showFps",
+      "showPing",
+      "showPlayer",
+      "color",
+      "textColor"
+    ],
+    "keys": [],
+    "types": {
+      "position": "PositionSetting",
+      "scale": "SliderSetting",
+      "showFps": "BoolSetting",
+      "showPing": "BoolSetting",
+      "showPlayer": "BoolSetting",
+      "color": "EnumSetting",
+      "textColor": "ColorSetting"
+    }
+  },
+  "keybinds": {
+    "part": "HUD",
+    "settings": [
+      "position",
+      "scale"
+    ],
+    "keys": [],
+    "types": {
+      "position": "PositionSetting",
+      "scale": "SliderSetting"
+    }
+  },
+  "keyPearl": {
+    "part": "MODULES",
+    "settings": [
+      "delay",
+      "silentSwap",
+      "swapBack"
+    ],
+    "keys": [],
+    "types": {
+      "delay": "SliderSetting",
+      "silentSwap": "BoolSetting",
+      "swapBack": "BoolSetting"
+    }
+  },
+  "autoTotem": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "openInventory",
+      "slot",
+      "delay",
+      "timing"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "openInventory": "BoolSetting",
+      "slot": "SliderSetting",
+      "delay": "SliderSetting",
+      "timing": "EnumSetting"
+    }
+  },
+  "autoTool": {
+    "part": "MODULES",
+    "settings": [
+      "silent",
+      "switchBack",
+      "preferEfficiency",
+      "avoidLowDurability",
+      "minimumDurability",
+      "onlySurvival",
+      "ignoreCreative",
+      "selectionDelay"
+    ],
+    "keys": [],
+    "types": {
+      "silent": "BoolSetting",
+      "switchBack": "BoolSetting",
+      "preferEfficiency": "BoolSetting",
+      "avoidLowDurability": "BoolSetting",
+      "minimumDurability": "SliderSetting",
+      "onlySurvival": "BoolSetting",
+      "ignoreCreative": "BoolSetting",
+      "selectionDelay": "SliderSetting"
+    }
+  },
+  "mlg": {
+    "part": "MODULES",
+    "settings": [
+      "mlgType",
+      "fallDistance",
+      "predictLanding",
+      "rotationMode",
+      "silentRotation",
+      "autoSwitch",
+      "silentSwitch",
+      "switchBack",
+      "placementDelay",
+      "minimumFallHeight",
+      "checkInventory",
+      "avoidUnnecessaryPlacement"
+    ],
+    "keys": [],
+    "types": {
+      "mlgType": "EnumSetting",
+      "fallDistance": "SliderSetting",
+      "predictLanding": "BoolSetting",
+      "rotationMode": "EnumSetting",
+      "silentRotation": "BoolSetting",
+      "autoSwitch": "BoolSetting",
+      "silentSwitch": "BoolSetting",
+      "switchBack": "BoolSetting",
+      "placementDelay": "SliderSetting",
+      "minimumFallHeight": "SliderSetting",
+      "checkInventory": "BoolSetting",
+      "avoidUnnecessaryPlacement": "BoolSetting"
+    }
+  },
+  "refill": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "slots",
+      "delay"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "slots": "HotbarSetting",
+      "delay": "SliderSetting"
+    }
+  },
+  "friends": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "antiBot": {
+    "part": "MODULES",
+    "settings": [
+      "preset",
+      "advanced",
+      "checks",
+      "grace"
+    ],
+    "keys": [],
+    "types": {
+      "preset": "EnumSetting",
+      "advanced": "BoolSetting",
+      "checks": "MultiSetting",
+      "grace": "SliderSetting"
+    }
+  },
+  "serverRPSpoofer": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "ambience": {
+    "part": "MODULES",
+    "settings": [
+      "time",
+      "customTime"
+    ],
+    "keys": [],
+    "types": {
+      "time": "EnumSetting",
+      "customTime": "SliderSetting"
+    }
+  },
+  "arrows": {
+    "part": "MODULES",
+    "settings": [
+      "radius",
+      "range",
+      "color",
+      "friendColor"
+    ],
+    "keys": [],
+    "types": {
+      "radius": "SliderSetting",
+      "range": "SliderSetting",
+      "color": "ColorSetting",
+      "friendColor": "ColorSetting"
+    }
+  },
+  "auctionHelper": {
+    "part": "MODULES",
+    "settings": [
+      "filterThorns",
+      "pricePerItem"
+    ],
+    "keys": [],
+    "types": {
+      "filterThorns": "BoolSetting",
+      "pricePerItem": "BoolSetting"
+    }
+  },
+  "aura": {
+    "part": "MODULES",
+    "settings": [
+      "aimMode",
+      "attackRange",
+      "searchRange",
+      "targets",
+      "throughWalls",
+      "pauseEating",
+      "onlyCriticals",
+      "smartCriticals",
+      "resetSprint"
+    ],
+    "keys": [],
+    "types": {
+      "aimMode": "EnumSetting",
+      "attackRange": "SliderSetting",
+      "searchRange": "SliderSetting",
+      "targets": "MultiSetting",
+      "throughWalls": "BoolSetting",
+      "pauseEating": "BoolSetting",
+      "onlyCriticals": "BoolSetting",
+      "smartCriticals": "BoolSetting",
+      "resetSprint": "BoolSetting"
+    }
+  },
+  "autoBrewer": {
+    "part": "MODULES",
+    "settings": [
+      "recipe",
+      "splash",
+      "actionTicks"
+    ],
+    "keys": [],
+    "types": {
+      "recipe": "EnumSetting",
+      "splash": "BoolSetting",
+      "actionTicks": "SliderSetting"
+    }
+  },
+  "autoBuy": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "servers",
+      "updateDelayMillis",
+      "serverSwitchSeconds",
+      "notifications"
+    ],
+    "keys": [
+      "pauseKey"
+    ],
+    "types": {
+      "mode": "EnumSetting",
+      "servers": "EnumSetting",
+      "updateDelayMillis": "SliderSetting",
+      "serverSwitchSeconds": "SliderSetting",
+      "notifications": "BoolSetting",
+      "pauseKey": "KeySetting"
+    }
+  },
+  "autoDuel": {
+    "part": "MODULES",
+    "settings": [
+      "kit",
+      "requestDelayMillis",
+      "coinBet"
+    ],
+    "keys": [],
+    "types": {
+      "kit": "EnumSetting",
+      "requestDelayMillis": "SliderSetting",
+      "coinBet": "BoolSetting"
+    }
+  },
+  "autoGApple": {
+    "part": "MODULES",
+    "settings": [
+      "health",
+      "hotbar",
+      "absorption",
+      "returnSlot"
+    ],
+    "keys": [],
+    "types": {
+      "health": "SliderSetting",
+      "hotbar": "BoolSetting",
+      "absorption": "BoolSetting",
+      "returnSlot": "BoolSetting"
+    }
+  },
+  "autoLavaFarm": {
+    "part": "MODULES",
+    "settings": [
+      "farmRadius",
+      "autoWalk",
+      "storeBuckets",
+      "keepLavaBuckets",
+      "actionTicks"
+    ],
+    "keys": [],
+    "types": {
+      "farmRadius": "SliderSetting",
+      "autoWalk": "BoolSetting",
+      "storeBuckets": "BoolSetting",
+      "keepLavaBuckets": "SliderSetting",
+      "actionTicks": "SliderSetting"
+    }
+  },
+  "autoLeave": {
+    "part": "MODULES",
+    "settings": [
+      "action",
+      "distance"
+    ],
+    "keys": [],
+    "types": {
+      "action": "EnumSetting",
+      "distance": "SliderSetting"
+    }
+  },
+  "autoMend": {
+    "part": "MODULES",
+    "settings": [
+      "startPercent",
+      "stopPercent",
+      "actionTicks",
+      "bottleLimit",
+      "equipment"
+    ],
+    "keys": [],
+    "types": {
+      "startPercent": "SliderSetting",
+      "stopPercent": "SliderSetting",
+      "actionTicks": "SliderSetting",
+      "bottleLimit": "SliderSetting",
+      "equipment": "MultiSetting"
+    }
+  },
+  "autoParser": {
+    "part": "MODULES",
+    "settings": [
+      "discountPercent",
+      "commandDelayMillis",
+      "enabledRulesOnly",
+      "notifications"
+    ],
+    "keys": [],
+    "types": {
+      "discountPercent": "SliderSetting",
+      "commandDelayMillis": "SliderSetting",
+      "enabledRulesOnly": "BoolSetting",
+      "notifications": "BoolSetting"
+    }
+  },
+  "autoPilot": {
+    "part": "MODULES",
+    "settings": [
+      "range"
+    ],
+    "keys": [],
+    "types": {
+      "range": "SliderSetting"
+    }
+  },
+  "autoPotion": {
+    "part": "MODULES",
+    "settings": [
+      "effects",
+      "autoDisable"
+    ],
+    "keys": [],
+    "types": {
+      "effects": "MultiSetting",
+      "autoDisable": "BoolSetting"
+    }
+  },
+  "autoRegear": {
+    "part": "MODULES",
+    "settings": [
+      "actionTicks"
+    ],
+    "keys": [],
+    "types": {
+      "actionTicks": "SliderSetting"
+    }
+  },
+  "autoRespawn": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "autoShulker": {
+    "part": "MODULES",
+    "settings": [
+      "depositSurplus",
+      "openNearby",
+      "actionTicks"
+    ],
+    "keys": [],
+    "types": {
+      "depositSurplus": "BoolSetting",
+      "openNearby": "BoolSetting",
+      "actionTicks": "SliderSetting"
+    }
+  },
+  "autoSwap": {
+    "part": "MODULES",
+    "settings": [
+      "primary",
+      "secondary",
+      "mode",
+      "delayMillis",
+      "stopMovement"
+    ],
+    "keys": [
+      "swapKey"
+    ],
+    "types": {
+      "swapKey": "KeySetting",
+      "primary": "EnumSetting",
+      "secondary": "EnumSetting",
+      "mode": "EnumSetting",
+      "delayMillis": "SliderSetting",
+      "stopMovement": "BoolSetting"
+    }
+  },
+  "autoTpAccept": {
+    "part": "MODULES",
+    "settings": [
+      "friendsOnly"
+    ],
+    "keys": [],
+    "types": {
+      "friendsOnly": "BoolSetting"
+    }
+  },
+  "autoTrade": {
+    "part": "MODULES",
+    "settings": [
+      "offer",
+      "actionTicks",
+      "tradeLimit"
+    ],
+    "keys": [],
+    "types": {
+      "offer": "SliderSetting",
+      "actionTicks": "SliderSetting",
+      "tradeLimit": "SliderSetting"
+    }
+  },
+  "autoWeb": {
+    "part": "MODULES",
+    "settings": [
+      "range",
+      "predictionTicks",
+      "actionTicks",
+      "playersOnly"
+    ],
+    "keys": [],
+    "types": {
+      "range": "SliderSetting",
+      "predictionTicks": "SliderSetting",
+      "actionTicks": "SliderSetting",
+      "playersOnly": "BoolSetting"
+    }
+  },
+  "blink": {
+    "part": "MODULES",
+    "settings": [
+      "packetDirection",
+      "autoDisable"
+    ],
+    "keys": [],
+    "types": {
+      "packetDirection": "EnumSetting",
+      "autoDisable": "SliderSetting"
+    }
+  },
+  "blockOverlay": {
+    "part": "MODULES",
+    "settings": [
+      "color"
+    ],
+    "keys": [],
+    "types": {
+      "color": "ColorSetting"
+    }
+  },
+  "bowAssist": {
+    "part": "MODULES",
+    "settings": [
+      "range",
+      "fov",
+      "turnSpeed",
+      "playersOnly",
+      "predictMovement"
+    ],
+    "keys": [],
+    "types": {
+      "range": "SliderSetting",
+      "fov": "SliderSetting",
+      "turnSpeed": "SliderSetting",
+      "playersOnly": "BoolSetting",
+      "predictMovement": "BoolSetting"
+    }
+  },
+  "bowSpammer": {
+    "part": "MODULES",
+    "settings": [
+      "drawTicks"
+    ],
+    "keys": [],
+    "types": {
+      "drawTicks": "SliderSetting"
+    }
+  },
+  "cameraSettings": {
+    "part": "MODULES",
+    "settings": [
+      "cameraClip",
+      "cameraDistance",
+      "zoomFov"
+    ],
+    "keys": [
+      "zoomKey"
+    ],
+    "types": {
+      "cameraClip": "BoolSetting",
+      "cameraDistance": "SliderSetting",
+      "zoomKey": "KeySetting",
+      "zoomFov": "SliderSetting"
+    }
+  },
+  "chestStealer": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "delayMillis",
+      "items"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "delayMillis": "SliderSetting",
+      "items": "MultiSetting"
+    }
+  },
+  "chinaHat": {
+    "part": "MODULES",
+    "settings": [
+      "firstColor",
+      "secondColor"
+    ],
+    "keys": [],
+    "types": {
+      "firstColor": "ColorSetting",
+      "secondColor": "ColorSetting"
+    }
+  },
+  "chunkAnimator": {
+    "part": "MODULES",
+    "settings": [
+      "speed"
+    ],
+    "keys": [],
+    "types": {
+      "speed": "SliderSetting"
+    }
+  },
+  "clickFriend": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "clientSounds": {
+    "part": "MODULES",
+    "settings": [
+      "sound",
+      "volume"
+    ],
+    "keys": [],
+    "types": {
+      "sound": "EnumSetting",
+      "volume": "SliderSetting"
+    }
+  },
+  "cosmeticColors": {
+    "part": "COSMETICS",
+    "settings": [
+      "hatColor",
+      "wingsColor",
+      "itemColor",
+      "capeColor",
+      "shieldColor",
+      "petColor",
+      "linkedPalette",
+      "paletteColor"
+    ],
+    "keys": [],
+    "types": {
+      "hatColor": "ColorSetting",
+      "wingsColor": "ColorSetting",
+      "itemColor": "ColorSetting",
+      "capeColor": "ColorSetting",
+      "shieldColor": "ColorSetting",
+      "petColor": "ColorSetting",
+      "linkedPalette": "BoolSetting",
+      "paletteColor": "ColorSetting"
+    }
+  },
+  "customItems": {
+    "part": "COSMETICS",
+    "settings": [
+      "sword",
+      "bow",
+      "inventoryPreview"
+    ],
+    "keys": [],
+    "types": {
+      "sword": "EnumSetting",
+      "bow": "EnumSetting",
+      "inventoryPreview": "BoolSetting"
+    }
+  },
+  "elytraHelper": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "autoTakeoff",
+      "autoFirework"
+    ],
+    "keys": [
+      "swapKey",
+      "fireworkKey"
+    ],
+    "types": {
+      "mode": "EnumSetting",
+      "swapKey": "KeySetting",
+      "fireworkKey": "KeySetting",
+      "autoTakeoff": "BoolSetting",
+      "autoFirework": "BoolSetting"
+    }
+  },
+  "elytraMotion": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "elytraTarget": {
+    "part": "MODULES",
+    "settings": [
+      "aimDistance",
+      "leadTicks"
+    ],
+    "keys": [
+      "toggleLead"
+    ],
+    "types": {
+      "aimDistance": "SliderSetting",
+      "leadTicks": "SliderSetting",
+      "toggleLead": "KeySetting"
+    }
+  },
+  "emotes": {
+    "part": "COSMETICS",
+    "settings": [
+      "autoCamera"
+    ],
+    "keys": [],
+    "types": {
+      "autoCamera": "BoolSetting"
+    }
+  },
+  "fly": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "horizontalSpeed",
+      "verticalSpeed"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "horizontalSpeed": "SliderSetting",
+      "verticalSpeed": "SliderSetting"
+    }
+  },
+  "freeCam": {
+    "part": "MODULES",
+    "settings": [
+      "speed",
+      "freeze",
+      "reloadChunks",
+      "disableOnDisconnect"
+    ],
+    "keys": [],
+    "types": {
+      "speed": "SliderSetting",
+      "freeze": "BoolSetting",
+      "reloadChunks": "BoolSetting",
+      "disableOnDisconnect": "BoolSetting"
+    }
+  },
+  "freeLook": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [
+      "freeLookKey"
+    ],
+    "types": {
+      "freeLookKey": "KeySetting"
+    }
+  },
+  "fullBright": {
+    "part": "MODULES",
+    "settings": [
+      "brightness"
+    ],
+    "keys": [],
+    "types": {
+      "brightness": "SliderSetting"
+    }
+  },
+  "glassHands": {
+    "part": "MODULES",
+    "settings": [
+      "tintColor",
+      "opacity"
+    ],
+    "keys": [],
+    "types": {
+      "tintColor": "ColorSetting",
+      "opacity": "SliderSetting"
+    }
+  },
+  "hats": {
+    "part": "COSMETICS",
+    "settings": [
+      "design"
+    ],
+    "keys": [],
+    "types": {
+      "design": "EnumSetting"
+    }
+  },
+  "hitBox": {
+    "part": "MODULES",
+    "settings": [
+      "horizontalExpand",
+      "verticalExpand"
+    ],
+    "keys": [],
+    "types": {
+      "horizontalExpand": "SliderSetting",
+      "verticalExpand": "SliderSetting"
+    }
+  },
+  "hitEffect": {
+    "part": "MODULES",
+    "settings": [
+      "color"
+    ],
+    "keys": [],
+    "types": {
+      "color": "ColorSetting"
+    }
+  },
+  "hitSound": {
+    "part": "MODULES",
+    "settings": [
+      "sound",
+      "volume"
+    ],
+    "keys": [],
+    "types": {
+      "sound": "EnumSetting",
+      "volume": "SliderSetting"
+    }
+  },
+  "inventoryMove": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "stopOnClose"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "stopOnClose": "BoolSetting"
+    }
+  },
+  "itemParser": {
+    "part": "MODULES",
+    "settings": [
+      "showInChat",
+      "saveToFile"
+    ],
+    "keys": [
+      "parseKey"
+    ],
+    "types": {
+      "showInChat": "BoolSetting",
+      "saveToFile": "BoolSetting",
+      "parseKey": "KeySetting"
+    }
+  },
+  "itemPhysic": {
+    "part": "MODULES",
+    "settings": [
+      "rotationSpeed"
+    ],
+    "keys": [],
+    "types": {
+      "rotationSpeed": "SliderSetting"
+    }
+  },
+  "itemScroller": {
+    "part": "MODULES",
+    "settings": [
+      "delayMillis"
+    ],
+    "keys": [],
+    "types": {
+      "delayMillis": "SliderSetting"
+    }
+  },
+  "jesus": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "speed"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "speed": "SliderSetting"
+    }
+  },
+  "jumpCircle": {
+    "part": "MODULES",
+    "settings": [
+      "color",
+      "radius",
+      "durationMillis"
+    ],
+    "keys": [],
+    "types": {
+      "color": "ColorSetting",
+      "radius": "SliderSetting",
+      "durationMillis": "SliderSetting"
+    }
+  },
+  "longJump": {
+    "part": "MODULES",
+    "settings": [
+      "mode"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting"
+    }
+  },
+  "maceTarget": {
+    "part": "MODULES",
+    "settings": [
+      "server",
+      "swapMode",
+      "height",
+      "targets",
+      "autoChestplate",
+      "prediction"
+    ],
+    "keys": [],
+    "types": {
+      "server": "EnumSetting",
+      "swapMode": "EnumSetting",
+      "height": "SliderSetting",
+      "targets": "MultiSetting",
+      "autoChestplate": "BoolSetting",
+      "prediction": "BoolSetting"
+    }
+  },
+  "nameProtect": {
+    "part": "MODULES",
+    "settings": [
+      "friends"
+    ],
+    "keys": [],
+    "types": {
+      "friends": "BoolSetting"
+    }
+  },
+  "noDelay": {
+    "part": "MODULES",
+    "settings": [
+      "rightClick",
+      "miningDelay"
+    ],
+    "keys": [],
+    "types": {
+      "rightClick": "BoolSetting",
+      "miningDelay": "BoolSetting"
+    }
+  },
+  "noEntityTrace": {
+    "part": "MODULES",
+    "settings": [
+      "disableWithSword"
+    ],
+    "keys": [],
+    "types": {
+      "disableWithSword": "BoolSetting"
+    }
+  },
+  "noFallDamage": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "noFriendDamage": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "noInteract": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "noPush": {
+    "part": "MODULES",
+    "settings": [
+      "ignore"
+    ],
+    "keys": [],
+    "types": {
+      "ignore": "MultiSetting"
+    }
+  },
+  "noRender": {
+    "part": "MODULES",
+    "settings": [
+      "elements"
+    ],
+    "keys": [],
+    "types": {
+      "elements": "MultiSetting"
+    }
+  },
+  "noSlow": {
+    "part": "MODULES",
+    "settings": [
+      "mode"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting"
+    }
+  },
+  "noWeb": {
+    "part": "MODULES",
+    "settings": [],
+    "keys": [],
+    "types": {}
+  },
+  "particles": {
+    "part": "MODULES",
+    "settings": [
+      "shape",
+      "triggers",
+      "amount",
+      "lifetimeMillis",
+      "size",
+      "speed",
+      "color",
+      "randomColor"
+    ],
+    "keys": [],
+    "types": {
+      "shape": "EnumSetting",
+      "triggers": "MultiSetting",
+      "amount": "SliderSetting",
+      "lifetimeMillis": "SliderSetting",
+      "size": "SliderSetting",
+      "speed": "SliderSetting",
+      "color": "ColorSetting",
+      "randomColor": "BoolSetting"
+    }
+  },
+  "pearlCatch": {
+    "part": "MODULES",
+    "settings": [
+      "minimumFall",
+      "minimumHealth"
+    ],
+    "keys": [],
+    "types": {
+      "minimumFall": "SliderSetting",
+      "minimumHealth": "SliderSetting"
+    }
+  },
+  "ping": {
+    "part": "MODULES",
+    "settings": [
+      "incomingPing",
+      "outgoingPing",
+      "combatMode",
+      "resetAtDistance"
+    ],
+    "keys": [],
+    "types": {
+      "incomingPing": "RangeSetting",
+      "outgoingPing": "RangeSetting",
+      "combatMode": "BoolSetting",
+      "resetAtDistance": "SliderSetting"
+    }
+  },
+  "projectileDodge": {
+    "part": "MODULES",
+    "settings": [
+      "predictionTicks",
+      "scanRange"
+    ],
+    "keys": [],
+    "types": {
+      "predictionTicks": "SliderSetting",
+      "scanRange": "SliderSetting"
+    }
+  },
+  "projectileHelper": {
+    "part": "MODULES",
+    "settings": [
+      "searchDistance",
+      "targets"
+    ],
+    "keys": [],
+    "types": {
+      "searchDistance": "SliderSetting",
+      "targets": "MultiSetting"
+    }
+  },
+  "rankIcons": {
+    "part": "COSMETICS",
+    "settings": [
+      "tabSize",
+      "tabGap",
+      "nametagSize",
+      "nametagGap"
+    ],
+    "keys": [],
+    "types": {
+      "tabSize": "SliderSetting",
+      "tabGap": "SliderSetting",
+      "nametagSize": "SliderSetting",
+      "nametagGap": "SliderSetting"
+    }
+  },
+  "regionExploit": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "regionRadius"
+    ],
+    "keys": [
+      "sendKey"
+    ],
+    "types": {
+      "mode": "EnumSetting",
+      "regionRadius": "SliderSetting",
+      "sendKey": "KeySetting"
+    }
+  },
+  "richHud": {
+    "part": "HUD",
+    "settings": [
+      "elements",
+      "x",
+      "y",
+      "portalCoordinates"
+    ],
+    "keys": [],
+    "types": {
+      "elements": "MultiSetting",
+      "x": "SliderSetting",
+      "y": "SliderSetting",
+      "portalCoordinates": "BoolSetting"
+    }
+  },
+  "seeInvisible": {
+    "part": "MODULES",
+    "settings": [
+      "onlyPlayers"
+    ],
+    "keys": [],
+    "types": {
+      "onlyPlayers": "BoolSetting"
+    }
+  },
+  "serverHelper": {
+    "part": "MODULES",
+    "settings": [
+      "server",
+      "swapMode",
+      "fillColor",
+      "lineColor"
+    ],
+    "keys": [
+      "antiFlight",
+      "expScroll",
+      "explosiveTrap",
+      "normalTrap",
+      "stun",
+      "explosiveItem",
+      "freezeSnowball",
+      "godAura",
+      "trap",
+      "plast",
+      "flashPowder",
+      "fireSwirl",
+      "disorientation",
+      "jacksLantern",
+      "expBubble",
+      "backpackTier1",
+      "backpackTier2",
+      "backpackTier3",
+      "backpackTier4",
+      "clapper",
+      "holyWater",
+      "wrathPotion",
+      "paladinPotion",
+      "assassinPotion",
+      "radiationPotion",
+      "sleepingPotion"
+    ],
+    "types": {
+      "server": "EnumSetting",
+      "swapMode": "EnumSetting",
+      "fillColor": "ColorSetting",
+      "lineColor": "ColorSetting",
+      "antiFlight": "KeySetting",
+      "expScroll": "KeySetting",
+      "explosiveTrap": "KeySetting",
+      "normalTrap": "KeySetting",
+      "stun": "KeySetting",
+      "explosiveItem": "KeySetting",
+      "freezeSnowball": "KeySetting",
+      "godAura": "KeySetting",
+      "trap": "KeySetting",
+      "plast": "KeySetting",
+      "flashPowder": "KeySetting",
+      "fireSwirl": "KeySetting",
+      "disorientation": "KeySetting",
+      "jacksLantern": "KeySetting",
+      "expBubble": "KeySetting",
+      "backpackTier1": "KeySetting",
+      "backpackTier2": "KeySetting",
+      "backpackTier3": "KeySetting",
+      "backpackTier4": "KeySetting",
+      "clapper": "KeySetting",
+      "holyWater": "KeySetting",
+      "wrathPotion": "KeySetting",
+      "paladinPotion": "KeySetting",
+      "assassinPotion": "KeySetting",
+      "radiationPotion": "KeySetting",
+      "sleepingPotion": "KeySetting"
+    }
+  },
+  "shields": {
+    "part": "COSMETICS",
+    "settings": [
+      "shield",
+      "animationFps",
+      "size"
+    ],
+    "keys": [],
+    "types": {
+      "shield": "ShieldSetting",
+      "animationFps": "SliderSetting",
+      "size": "SliderSetting"
+    }
+  },
+  "shiftTap": {
+    "part": "MODULES",
+    "settings": [
+      "durationMillis"
+    ],
+    "keys": [],
+    "types": {
+      "durationMillis": "SliderSetting"
+    }
+  },
+  "shoulderBuddies": {
+    "part": "COSMETICS",
+    "settings": [
+      "design",
+      "leftShoulder",
+      "size",
+      "offset",
+      "height",
+      "reactions"
+    ],
+    "keys": [],
+    "types": {
+      "design": "EnumSetting",
+      "leftShoulder": "BoolSetting",
+      "size": "SliderSetting",
+      "offset": "SliderSetting",
+      "height": "SliderSetting",
+      "reactions": "BoolSetting"
+    }
+  },
+  "speed": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "speed"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "speed": "SliderSetting"
+    }
+  },
+  "spider": {
+    "part": "MODULES",
+    "settings": [
+      "mode"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting"
+    }
+  },
+  "sprays": {
+    "part": "COSMETICS",
+    "settings": [
+      "design",
+      "showOthers"
+    ],
+    "keys": [],
+    "types": {
+      "design": "EnumSetting",
+      "showOthers": "BoolSetting"
+    }
+  },
+  "strafe": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "speed"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "speed": "SliderSetting"
+    }
+  },
+  "superFireWork": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "customSpeed",
+      "nearPlayerBoost"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "customSpeed": "SliderSetting",
+      "nearPlayerBoost": "BoolSetting"
+    }
+  },
+  "surround": {
+    "part": "MODULES",
+    "settings": [
+      "disableWhenComplete",
+      "actionTicks"
+    ],
+    "keys": [],
+    "types": {
+      "disableWhenComplete": "BoolSetting",
+      "actionTicks": "SliderSetting"
+    }
+  },
+  "swingAnimation": {
+    "part": "MODULES",
+    "settings": [
+      "swingType",
+      "strength",
+      "duration",
+      "onlySwing",
+      "onlyAura"
+    ],
+    "keys": [],
+    "types": {
+      "swingType": "EnumSetting",
+      "strength": "SliderSetting",
+      "duration": "SliderSetting",
+      "onlySwing": "BoolSetting",
+      "onlyAura": "BoolSetting"
+    }
+  },
+  "tpAura": {
+    "part": "MODULES",
+    "settings": [
+      "maxDistance",
+      "stepSize",
+      "attacksPerSecond",
+      "targetPlayers",
+      "targetMobs",
+      "targetAnimals"
+    ],
+    "keys": [],
+    "types": {
+      "maxDistance": "SliderSetting",
+      "stepSize": "SliderSetting",
+      "attacksPerSecond": "SliderSetting",
+      "targetPlayers": "BoolSetting",
+      "targetMobs": "BoolSetting",
+      "targetAnimals": "BoolSetting"
+    }
+  },
+  "tapeMouse": {
+    "part": "MODULES",
+    "settings": [
+      "button",
+      "delayMillis"
+    ],
+    "keys": [],
+    "types": {
+      "button": "EnumSetting",
+      "delayMillis": "SliderSetting"
+    }
+  },
+  "targetESP": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "color"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "color": "ColorSetting"
+    }
+  },
+  "targetStrafe": {
+    "part": "MODULES",
+    "settings": [
+      "mode",
+      "path",
+      "matrixRadius",
+      "grimRadius",
+      "speed",
+      "autoJump",
+      "onlyKeyPressed",
+      "inFrontOfTarget",
+      "direction",
+      "independentTarget",
+      "safeGround"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting",
+      "path": "EnumSetting",
+      "matrixRadius": "SliderSetting",
+      "grimRadius": "SliderSetting",
+      "speed": "SliderSetting",
+      "autoJump": "BoolSetting",
+      "onlyKeyPressed": "BoolSetting",
+      "inFrontOfTarget": "BoolSetting",
+      "direction": "EnumSetting",
+      "independentTarget": "BoolSetting",
+      "safeGround": "BoolSetting"
+    }
+  },
+  "velocity": {
+    "part": "MODULES",
+    "settings": [
+      "mode"
+    ],
+    "keys": [],
+    "types": {
+      "mode": "EnumSetting"
+    }
+  },
+  "viewModel": {
+    "part": "MODULES",
+    "settings": [
+      "mainX",
+      "mainY",
+      "mainZ",
+      "offX",
+      "offY",
+      "offZ"
+    ],
+    "keys": [],
+    "types": {
+      "mainX": "SliderSetting",
+      "mainY": "SliderSetting",
+      "mainZ": "SliderSetting",
+      "offX": "SliderSetting",
+      "offY": "SliderSetting",
+      "offZ": "SliderSetting"
+    }
+  },
+  "waterSpeed": {
+    "part": "MODULES",
+    "settings": [
+      "iceBoost",
+      "iceSpeed"
+    ],
+    "keys": [],
+    "types": {
+      "iceBoost": "BoolSetting",
+      "iceSpeed": "SliderSetting"
+    }
+  },
+  "windJump": {
+    "part": "MODULES",
+    "settings": [
+      "mode"
+    ],
+    "keys": [
+      "chargeKey"
+    ],
+    "types": {
+      "mode": "EnumSetting",
+      "chargeKey": "KeySetting"
+    }
+  },
+  "wings": {
+    "part": "COSMETICS",
+    "settings": [
+      "design",
+      "size",
+      "animationSpeed"
+    ],
+    "keys": [],
+    "types": {
+      "design": "EnumSetting",
+      "size": "SliderSetting",
+      "animationSpeed": "SliderSetting"
+    }
+  },
+  "worldParticles": {
+    "part": "MODULES",
+    "settings": [
+      "shape",
+      "amount",
+      "lifetimeSeconds",
+      "size",
+      "color",
+      "physics",
+      "randomColor"
+    ],
+    "keys": [],
+    "types": {
+      "shape": "EnumSetting",
+      "amount": "SliderSetting",
+      "lifetimeSeconds": "SliderSetting",
+      "size": "SliderSetting",
+      "color": "ColorSetting",
+      "physics": "BoolSetting",
+      "randomColor": "BoolSetting"
+    }
+  }
+}

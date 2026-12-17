@@ -1,0 +1,12 @@
+✔ Packaged Titans assets and selections work with modern Gson (15263.0001ms)
+✔ Packaged Titans assets and selections work with legacy Gson (14163.2572ms)
+✔ Titans Java protocol works with modern Gson against the actual service (11296.855ms)
+✔ Titans Java protocol works with legacy Gson against the actual service (10404.6751ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 29573.4492

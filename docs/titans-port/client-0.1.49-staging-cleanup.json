@@ -1,0 +1,33 @@
+{
+  "clientVersion": "0.1.49",
+  "rollbackVersion": "0.1.48",
+  "retainedPublic": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\public-0.1.49-complete",
+  "retainedPacks": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\packs-0.1.49-complete",
+  "deleted": [
+    {
+      "path": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\packs-0.1.49-release",
+      "logicalBytes": 201039.0
+    },
+    {
+      "path": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\public-0.1.49-release",
+      "logicalBytes": 3657876259.0
+    },
+    {
+      "path": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\packs-0.1.49-final",
+      "logicalBytes": 201039.0
+    },
+    {
+      "path": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\public-0.1.49-final",
+      "logicalBytes": 3657979816.0
+    },
+    {
+      "path": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\packs-0.1.49-verified",
+      "logicalBytes": 201030.0
+    },
+    {
+      "path": "C:\\Users\\TX\\AppData\\Local\\BadlionRelease\\TitansVServer\\public-0.1.49-verified",
+      "logicalBytes": 3658171902.0
+    }
+  ],
+  "diskFreeIncreaseBytes": 10973040640
+}

@@ -1,0 +1,122 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Configuration on demand is an incubating feature.
+Calculating task graph as no cached configuration is available for tasks: :modules:config-impl:j21Tests --tests org.polyfrost.oneconfig.api.config.v1.ProfileManagerTest --tests org.polyfrost.oneconfig.api.config.v1.ProfileTrashTest --tests org.polyfrost.oneconfig.api.config.v1.CompatSnapshotsTest
+Running Stonecutter 0.9.8
+creating version catalogue common263
+creating version catalogue fabric263
+creating version catalogue common262
+creating version catalogue fabric262
+creating version catalogue common261
+creating version catalogue fabric261
+creating version catalogue common12111
+creating version catalogue fabric12111
+creating version catalogue common12110
+creating version catalogue fabric12110
+creating version catalogue common1218
+creating version catalogue fabric1218
+creating version catalogue common1215
+creating version catalogue fabric1215
+creating version catalogue common1214
+creating version catalogue fabric1214
+creating version catalogue common1211
+creating version catalogue fabric1211
+creating version catalogue common189
+creating version catalogue ornithe189
+> Task :buildSrc:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:compileKotlin UP-TO-DATE
+> Task :buildSrc:compileJava NO-SOURCE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:processResources UP-TO-DATE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+> Task :modules:utils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:config:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:config-impl:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:events:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:mod-toggles:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:mod-toggles:compileKotlin NO-SOURCE
+> Task :modules:mod-toggles:compileJava UP-TO-DATE
+> Task :modules:notifications:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:notifications:compileSkiaStubKotlin NO-SOURCE
+> Task :modules:notifications:compileSkiaStubJava UP-TO-DATE
+> Task :modules:notifications:processSkiaStubResources NO-SOURCE
+> Task :modules:notifications:skiaStubClasses UP-TO-DATE
+> Task :modules:poly-compose:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:utils:compileKotlin UP-TO-DATE
+> Task :modules:utils:compileJava UP-TO-DATE
+> Task :modules:config:compileKotlin UP-TO-DATE
+> Task :modules:config:compileJava UP-TO-DATE
+> Task :modules:config:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:poly-compose:compileKotlin UP-TO-DATE
+> Task :modules:events:compileKotlin UP-TO-DATE
+> Task :modules:events:compileJava UP-TO-DATE
+> Task :modules:poly-compose:compileJava NO-SOURCE
+> Task :modules:notifications:compileKotlin UP-TO-DATE
+> Task :modules:notifications:compileJava NO-SOURCE
+> Task :modules:ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :modules:ui:compileKotlin UP-TO-DATE
+> Task :modules:ui:compileJava UP-TO-DATE
+> Task :modules:config:checkKotlinAbi
+> Task :modules:events:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:events:checkKotlinAbi
+> Task :modules:mod-toggles:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:mod-toggles:checkKotlinAbi
+> Task :modules:notifications:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:notifications:checkKotlinAbi
+> Task :modules:poly-compose:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:poly-compose:checkKotlinAbi
+> Task :modules:ui:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:ui:checkKotlinAbi
+> Task :modules:utils:internalDumpKotlinAbi UP-TO-DATE
+> Task :modules:utils:checkKotlinAbi
+> Task :modules:config-impl:processResources NO-SOURCE
+> Task :modules:config:processResources NO-SOURCE
+> Task :modules:config:classes UP-TO-DATE
+> Task :modules:config:jar UP-TO-DATE
+> Task :modules:config-impl:processJ21TestsResources UP-TO-DATE
+> Task :modules:config-impl:processTestResources UP-TO-DATE
+> Task :modules:events:processResources NO-SOURCE
+> Task :modules:events:classes UP-TO-DATE
+> Task :modules:events:jar UP-TO-DATE
+> Task :modules:mod-toggles:processResources NO-SOURCE
+> Task :modules:mod-toggles:classes UP-TO-DATE
+> Task :modules:mod-toggles:jar UP-TO-DATE
+> Task :modules:notifications:processResources NO-SOURCE
+> Task :modules:notifications:classes UP-TO-DATE
+> Task :modules:notifications:jar UP-TO-DATE
+> Task :modules:poly-compose:processResources NO-SOURCE
+> Task :modules:poly-compose:classes UP-TO-DATE
+> Task :modules:poly-compose:jar UP-TO-DATE
+> Task :modules:ui:processResources UP-TO-DATE
+> Task :modules:ui:classes UP-TO-DATE
+> Task :modules:ui:jar UP-TO-DATE
+> Task :modules:utils:processResources NO-SOURCE
+> Task :modules:utils:classes UP-TO-DATE
+> Task :modules:utils:jar UP-TO-DATE
+> Task :modules:config-impl:compileKotlin
+> Task :modules:config-impl:compileJava
+> Task :modules:config-impl:classes
+> Task :modules:config-impl:jar
+> Task :modules:config-impl:compileTestKotlin UP-TO-DATE
+> Task :modules:config-impl:compileJ21TestsKotlin UP-TO-DATE
+> Task :modules:config-impl:compileTestJava UP-TO-DATE
+> Task :modules:config-impl:testClasses UP-TO-DATE
+> Task :modules:config-impl:compileJ21TestsJava UP-TO-DATE
+> Task :modules:config-impl:j21TestsClasses UP-TO-DATE
+> Task :modules:config-impl:internalDumpKotlinAbi
+> Task :modules:config-impl:checkKotlinAbi
+> Task :modules:config-impl:j21Tests
+
+[Incubating] Problems report is available at: file:///C:/Users/TX/Desktop/OneLauncher-main/oneclient-unified/modules/OneConfig/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 40s
+50 actionable tasks: 13 executed, 37 up-to-date
+Configuration cache entry stored.

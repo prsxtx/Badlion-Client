@@ -1,0 +1,730 @@
+[
+  {
+    "name": "REDACTION",
+    "head": "fd5845a19038e293434c7677bd3b409b4ba7c187",
+    "valid": true,
+    "tracked_files": 56,
+    "detail": ""
+  },
+  {
+    "name": "DamageTint",
+    "head": "60882209800f0bebd9f2f21cdf7550beca9cc762",
+    "valid": true,
+    "tracked_files": 40,
+    "detail": ""
+  },
+  {
+    "name": "Hytils-Reborn",
+    "head": "c226d52f1cc13b5162788d21862b4c888a3d775e",
+    "valid": true,
+    "tracked_files": 171,
+    "detail": ""
+  },
+  {
+    "name": "CrashPatch",
+    "head": "1b8d0921dd92429ec8be1e19898acfbecf140796",
+    "valid": true,
+    "tracked_files": 86,
+    "detail": ""
+  },
+  {
+    "name": "BehindYouV3",
+    "head": "44f3689a4f7dd705a2d0c91d6707d7175f46bf7a",
+    "valid": true,
+    "tracked_files": 43,
+    "detail": ""
+  },
+  {
+    "name": "GlintColorizer",
+    "head": "9d09f37e8e5c475415216b42cd8e9009f417929e",
+    "valid": true,
+    "tracked_files": 35,
+    "detail": ""
+  },
+  {
+    "name": "PolyTime",
+    "head": "04f9005b91e7c30168dec7d69c1452bcf68bb9b3",
+    "valid": true,
+    "tracked_files": 40,
+    "detail": ""
+  },
+  {
+    "name": "VanillaHUD",
+    "head": "3f5ad1c3ef405cb9e19966aca4c987f8d274c42c",
+    "valid": true,
+    "tracked_files": 100,
+    "detail": ""
+  },
+  {
+    "name": "PolySprint",
+    "head": "52752ec8a3d01996b0582b62f4cf53ca43884911",
+    "valid": true,
+    "tracked_files": 51,
+    "detail": ""
+  },
+  {
+    "name": "Chatting",
+    "head": "6a3128517d4617e3102ef0e38de3cb5a79242e38",
+    "valid": true,
+    "tracked_files": 96,
+    "detail": ""
+  },
+  {
+    "name": "PolyBlur",
+    "head": "3decac4975cb5f91c1c246134136203e10539f4d",
+    "valid": true,
+    "tracked_files": 108,
+    "detail": ""
+  },
+  {
+    "name": "PolyWeather",
+    "head": "33844b1ce54d3bb74b5a4408135cb7f0da1401a4",
+    "valid": true,
+    "tracked_files": 42,
+    "detail": ""
+  },
+  {
+    "name": "Spice",
+    "head": "2d9d82908e9e1540005b8774cabe543fc8622c09",
+    "valid": true,
+    "tracked_files": 101,
+    "detail": ""
+  },
+  {
+    "name": "PolyPatcher",
+    "head": "e96a179939b6e36435393f793a948447eaf74c51",
+    "valid": true,
+    "tracked_files": 482,
+    "detail": ""
+  },
+  {
+    "name": "OverflowAnimationsV2",
+    "head": "d18446d55294ba1595e2bca4402419d8855ef5fb",
+    "valid": true,
+    "tracked_files": 506,
+    "detail": ""
+  },
+  {
+    "name": "PolyNametag",
+    "head": "095579d9346eb6fb622724b771071229137c6d73",
+    "valid": true,
+    "tracked_files": 47,
+    "detail": ""
+  },
+  {
+    "name": "PolyHitbox",
+    "head": "ac776dc19d67136352d1695e6aa4a3bfefd9d9c0",
+    "valid": true,
+    "tracked_files": 54,
+    "detail": ""
+  },
+  {
+    "name": "BlockOverlay",
+    "head": "3a6924edcb8e7639a8a8db960b08209cd2188795",
+    "valid": true,
+    "tracked_files": 20,
+    "detail": ""
+  },
+  {
+    "name": "EvergreenHUD",
+    "head": "b5277751eea8c11bf2fb7a2b714b79c17b71870e",
+    "valid": true,
+    "tracked_files": 145,
+    "detail": ""
+  },
+  {
+    "name": "PolyCrosshair",
+    "head": "11081ace5b10e1a9e5e4f101be712309d9552fa9",
+    "valid": true,
+    "tracked_files": 47,
+    "detail": ""
+  },
+  {
+    "name": "Legacy-Crafty-Crashes",
+    "head": "2d0de72cce49d9d98c62ab36ac59d77c795e4e9f",
+    "valid": true,
+    "tracked_files": 28,
+    "detail": ""
+  },
+  {
+    "name": "ColoredBedsDataModV1",
+    "head": "0ad9d324a8e3d26b9cd8887af5e810a6c25b733a",
+    "valid": true,
+    "tracked_files": 19,
+    "detail": ""
+  },
+  {
+    "name": "OverflowParticles",
+    "head": "c04d92a6fc19268ce4b10391d189cbb8fd16cf04",
+    "valid": true,
+    "tracked_files": 74,
+    "detail": ""
+  },
+  {
+    "name": "ColorSaturation",
+    "head": "a7cbe15e6af1193e1561cb859bb4e04396380140",
+    "valid": true,
+    "tracked_files": 47,
+    "detail": ""
+  },
+  {
+    "name": "OverlayTweaks",
+    "head": "533fce27c087703160063560dc85eb48d1c91f41",
+    "valid": true,
+    "tracked_files": 21,
+    "detail": ""
+  },
+  {
+    "name": "ScrollTweaks",
+    "head": "ebf5edf439388a4bfc4a1348793082abd57acc87",
+    "valid": true,
+    "tracked_files": 19,
+    "detail": ""
+  },
+  {
+    "name": "ShakeTweaks",
+    "head": "7ad287aad4b8c230bc575e5b3149ddcc78f445ff",
+    "valid": true,
+    "tracked_files": 18,
+    "detail": ""
+  },
+  {
+    "name": "DroppedItemTweaks",
+    "head": "54ff7ffb5e30226ad6004d641329b7d43d206cc3",
+    "valid": true,
+    "tracked_files": 19,
+    "detail": ""
+  },
+  {
+    "name": "MountOpacity",
+    "head": "26534991d88b0baa28626d769bdd0345ccaf7d90",
+    "valid": true,
+    "tracked_files": 22,
+    "detail": ""
+  },
+  {
+    "name": "NumericalEnchantments",
+    "head": "95fedf045287f1452483ce416860fac4593f57d2",
+    "valid": true,
+    "tracked_files": 20,
+    "detail": ""
+  },
+  {
+    "name": "RenderTweaks",
+    "head": "e63007ada3434957c417002a0ee34334ed740dcb",
+    "valid": true,
+    "tracked_files": 20,
+    "detail": ""
+  },
+  {
+    "name": "ConfirmDisconnect",
+    "head": "e281e1506c20ec23a7fc22233ca353179ed81f8a",
+    "valid": true,
+    "tracked_files": 22,
+    "detail": ""
+  },
+  {
+    "name": "FPSLimiter",
+    "head": "fed4fbfee1fb940f18e5f9b215636239135e3b6d",
+    "valid": true,
+    "tracked_files": 20,
+    "detail": ""
+  },
+  {
+    "name": "BetterScreens",
+    "head": "15e8620a75a88fc258119638b89b66ac5fdbcb45",
+    "valid": true,
+    "tracked_files": 29,
+    "detail": ""
+  },
+  {
+    "name": "LegacyTweaks",
+    "head": "cd83264793da0ff8c75bc3aa48d05fb3ea810074",
+    "valid": true,
+    "tracked_files": 25,
+    "detail": ""
+  },
+  {
+    "name": "PolyFullBright",
+    "head": "6b11db9c880fd975976ffda3e4245dd207d2f47d",
+    "valid": true,
+    "tracked_files": 25,
+    "detail": ""
+  },
+  {
+    "name": "SoundTweaks",
+    "head": "08b2789292bba1406915fa0ea2ff5da45b5cfc0e",
+    "valid": true,
+    "tracked_files": 29,
+    "detail": ""
+  },
+  {
+    "name": "WindowedFullscreen",
+    "head": "f8b93a284efd68484aba5631f8ca6c47e66ffe35",
+    "valid": true,
+    "tracked_files": 19,
+    "detail": ""
+  },
+  {
+    "name": "ChatTweaks",
+    "head": "529a1c1b4387fd8d2c662517521fba5cb5ba5f5f",
+    "valid": true,
+    "tracked_files": 63,
+    "detail": ""
+  },
+  {
+    "name": "PackManager",
+    "head": "0b1ed0500ff3fa7fb81c517f6e2185a078cf8fce",
+    "valid": true,
+    "tracked_files": 1,
+    "detail": ""
+  },
+  {
+    "name": "SmartSearch",
+    "head": "bbdf050364d6482bde89ce956de81d719e1e9f30",
+    "valid": true,
+    "tracked_files": 47,
+    "detail": ""
+  },
+  {
+    "name": "PolyDebug",
+    "head": "162ad13d583cc337488a5444a2b6358b6ef6fea0",
+    "valid": true,
+    "tracked_files": 66,
+    "detail": ""
+  },
+  {
+    "name": "PolyZoom",
+    "head": "1dfcbdc00356eb4d08c563da7c01372894ffc44e",
+    "valid": true,
+    "tracked_files": 20,
+    "detail": ""
+  },
+  {
+    "name": "PolyPlus",
+    "head": "c68c30a41c43e67a755a28659d4fed4107bcd4c6",
+    "valid": true,
+    "tracked_files": 598,
+    "detail": ""
+  },
+  {
+    "name": "LegacySkinLayers",
+    "head": "b811d887a474b6accc175e3bc2970aa17dd9e23e",
+    "valid": true,
+    "tracked_files": 48,
+    "detail": ""
+  },
+  {
+    "name": "PolyReflex",
+    "head": "ff654ac980bff21bccb1a71bb89a59f2721df9c6",
+    "valid": true,
+    "tracked_files": 17,
+    "detail": ""
+  },
+  {
+    "name": "LegacyWaveyCapes",
+    "head": "6794db719cf6a489835d198a4139be4d4d09031f",
+    "valid": true,
+    "tracked_files": 38,
+    "detail": ""
+  },
+  {
+    "name": "Legacy-Starlight",
+    "head": "ed5214d0f9ff787a43aafd915c31c793620ef280",
+    "valid": true,
+    "tracked_files": 33,
+    "detail": ""
+  },
+  {
+    "name": "Polydium",
+    "head": "27328449a84a53e6bf8f93354c4f9d9bf2c7e418",
+    "valid": true,
+    "tracked_files": 369,
+    "detail": ""
+  },
+  {
+    "name": "AutoText",
+    "head": "0d70993cb71fb7235ea676296df31460b7259e5c",
+    "valid": true,
+    "tracked_files": 42,
+    "detail": ""
+  },
+  {
+    "name": "OneClient",
+    "head": "6866470cf88fecdf0f0b75bcbae3d1530c60234d",
+    "valid": true,
+    "tracked_files": 39,
+    "detail": ""
+  },
+  {
+    "name": "ForgeCompat",
+    "head": "e688d4f5ba2ba1dbb4cb681f8895addee3ded504",
+    "valid": true,
+    "tracked_files": 95,
+    "detail": ""
+  },
+  {
+    "name": "flashback-legacy",
+    "head": "9c9eada08cbbcff2b33e1a8689d0b841ed183be7",
+    "valid": true,
+    "tracked_files": 219,
+    "detail": ""
+  },
+  {
+    "name": "OneConfigLoader",
+    "head": "3eb69d46b9444953aa12247ad432b7f0023cedbb",
+    "valid": true,
+    "tracked_files": 81,
+    "detail": ""
+  },
+  {
+    "name": "PolyIO",
+    "head": "9c991b99af322f4b859580bbfbd4391a8ebde610",
+    "valid": true,
+    "tracked_files": 26,
+    "detail": ""
+  },
+  {
+    "name": "JTokens",
+    "head": "b794a63b2afd75822d077a374851f4becb546be9",
+    "valid": true,
+    "tracked_files": 44,
+    "detail": ""
+  },
+  {
+    "name": "UniversalCraft",
+    "head": "12a52e0afcc4e0d60f39dd869b15301278f5ba0c",
+    "valid": true,
+    "tracked_files": 114,
+    "detail": ""
+  },
+  {
+    "name": "lwjgl3-repacked",
+    "head": "b273a017b15e13ccf622b6f62264954c49288ac1",
+    "valid": true,
+    "tracked_files": 9,
+    "detail": ""
+  },
+  {
+    "name": "isolated-lwjgl3-loader",
+    "head": "86eac89d87003bc092ff732f7d0b10fd1c4e880c",
+    "valid": true,
+    "tracked_files": 20,
+    "detail": ""
+  },
+  {
+    "name": "ursa-minor",
+    "head": "77cb53523ce52e8bc8927400ddca7a56f61cd341",
+    "valid": true,
+    "tracked_files": 34,
+    "detail": ""
+  },
+  {
+    "name": "pylon",
+    "head": "7c7cb32d4780cd4c69841f3d96a23adc03b08044",
+    "valid": true,
+    "tracked_files": 107,
+    "detail": ""
+  },
+  {
+    "name": "plusrenderer",
+    "head": "914ddf8cae388126407d86925a05fa3db085ebbc",
+    "valid": true,
+    "tracked_files": 53,
+    "detail": ""
+  },
+  {
+    "name": "Server-API",
+    "head": "24f8255404620c15f56fa981703e52456163f85d",
+    "valid": true,
+    "tracked_files": 44,
+    "detail": ""
+  },
+  {
+    "name": "OneConfig",
+    "head": "c2181c6ddd313d6028e2434d1c9229ac4f35a8cb",
+    "valid": true,
+    "tracked_files": 1222,
+    "detail": ""
+  },
+  {
+    "name": "SkyblockAPI",
+    "head": "f4a429e475b6eba9313efa95777d5cf9a8b9c517",
+    "valid": true,
+    "tracked_files": 539,
+    "detail": ""
+  },
+  {
+    "name": "Snapper",
+    "head": "5276d58dfd6e3a80dd85aad1821bfcb5a16f26ef",
+    "valid": true,
+    "tracked_files": 76,
+    "detail": ""
+  },
+  {
+    "name": "PolyMixin",
+    "head": "d5b78b0321de65740833bac13a5422d53f611165",
+    "valid": true,
+    "tracked_files": 538,
+    "detail": ""
+  },
+  {
+    "name": "quick-pack",
+    "head": "1750636ae4b9c3f33c057babdd19918ed3157bcc",
+    "valid": true,
+    "tracked_files": 56,
+    "detail": ""
+  },
+  {
+    "name": "sodium",
+    "head": "27bbd7f157a0f263f52594b357f24dccd6a2bfbf",
+    "valid": true,
+    "tracked_files": 769,
+    "detail": ""
+  },
+  {
+    "name": "Tooltip-Scroll-Fabric",
+    "head": "3af15051d0a6e2ba377fc65a2671bc6d6c55dfc5",
+    "valid": true,
+    "tracked_files": 33,
+    "detail": ""
+  },
+  {
+    "name": "skiko",
+    "head": "a19525e86d1308742d99ca14180776b4087cf0b1",
+    "valid": true,
+    "tracked_files": 980,
+    "detail": ""
+  },
+  {
+    "name": "View-Model",
+    "head": "2035b867143c44e9fffc7c33e6e8c243b139692a",
+    "valid": true,
+    "tracked_files": 30,
+    "detail": ""
+  },
+  {
+    "name": "betterhurtcam",
+    "head": "545607d7dac901a210aad3e76dfe8497638410f4",
+    "valid": true,
+    "tracked_files": 23,
+    "detail": ""
+  },
+  {
+    "name": "Dynamic-FPS",
+    "head": "99f3c39210410354c3d148ee752797eb5c84f354",
+    "valid": true,
+    "tracked_files": 132,
+    "detail": ""
+  },
+  {
+    "name": "Blur",
+    "head": "ee20a8288113edd926af99214458e91d6b668170",
+    "valid": true,
+    "tracked_files": 27,
+    "detail": ""
+  },
+  {
+    "name": "Sarcio",
+    "head": "d7c541093b93a6dfc559629d8762427b812b5f11",
+    "valid": true,
+    "tracked_files": 212,
+    "detail": ""
+  },
+  {
+    "name": "packed_packs",
+    "head": "daed0844f4d437de6ccef54cd870da2281a30a1f",
+    "valid": true,
+    "tracked_files": 72,
+    "detail": ""
+  },
+  {
+    "name": "Argentum",
+    "head": "98fd5913f1dbbc852ab9c48825114399b47740e3",
+    "valid": true,
+    "tracked_files": 578,
+    "detail": ""
+  },
+  {
+    "name": "Tabulous",
+    "head": "cc6fc2f1c4c14ee652790835c74fc23732d6a4d8",
+    "valid": true,
+    "tracked_files": 22,
+    "detail": ""
+  },
+  {
+    "name": "spark",
+    "head": "5f4d25aaa1d511459cc1a38891b1bf22a3b96602",
+    "valid": true,
+    "tracked_files": 389,
+    "detail": ""
+  },
+  {
+    "name": "CrosshairV2",
+    "head": "d8a0876dd873c52be0695d2afff6808e7f8f74df",
+    "valid": true,
+    "tracked_files": 38,
+    "detail": ""
+  },
+  {
+    "name": "Canelex-KeyStrokes-Revamp",
+    "head": "e4b2ecec6e3ceaeee11937676cc4c8c33f62fb1a",
+    "valid": true,
+    "tracked_files": 21,
+    "detail": ""
+  },
+  {
+    "name": "OverflowAnimations",
+    "head": "d97de23940dd34f7699ea92541c652802bd848a6",
+    "valid": true,
+    "tracked_files": 40,
+    "detail": ""
+  },
+  {
+    "name": "Easeify",
+    "head": "26f1846b4d8667805f764170222af6dd4359003e",
+    "valid": true,
+    "tracked_files": 43,
+    "detail": ""
+  },
+  {
+    "name": "ColoredBedsDataMod",
+    "head": "6f835ee19b6461d617010d5e916247b098152c4f",
+    "valid": true,
+    "tracked_files": 13,
+    "detail": ""
+  },
+  {
+    "name": "Keystrokes-Reborn",
+    "head": "78c8c8bc16eda4917d6bde9b2e3c8e66212d954c",
+    "valid": true,
+    "tracked_files": 29,
+    "detail": ""
+  },
+  {
+    "name": "PolyZoomOld",
+    "head": "fefb78a9bec7e8e67230c5daac521a3ef542143f",
+    "valid": true,
+    "tracked_files": 23,
+    "detail": ""
+  },
+  {
+    "name": "PolyPack",
+    "head": "26b0a4c3714779ddf89c5352022de8261ac21cc2",
+    "valid": true,
+    "tracked_files": 19,
+    "detail": ""
+  },
+  {
+    "name": "FOVTweaks",
+    "head": "95355b54c2b37de61fee0d06106de753722b52ca",
+    "valid": true,
+    "tracked_files": 19,
+    "detail": ""
+  },
+  {
+    "name": "Crashylizer",
+    "head": "85f178202996717e25604735cc71f323f5e8835c",
+    "valid": true,
+    "tracked_files": 23,
+    "detail": ""
+  },
+  {
+    "name": "VintageFix",
+    "head": "4237a588d15b6f294c396fc18e445792df95ae27",
+    "valid": true,
+    "tracked_files": 188,
+    "detail": ""
+  },
+  {
+    "name": "OneConfig-Bootstrap",
+    "head": "1a60f363f56ce8b9ef9963c5b9b853785bc6e118",
+    "valid": true,
+    "tracked_files": 12,
+    "detail": ""
+  },
+  {
+    "name": "OneConfigWrapper",
+    "head": "df2a14472d4db0897178ae0689c593922a136f88",
+    "valid": true,
+    "tracked_files": 12,
+    "detail": ""
+  },
+  {
+    "name": "interlaced",
+    "head": "5c90fb3d16794268255abde07ee6c44cd25747ee",
+    "valid": true,
+    "tracked_files": 85,
+    "detail": ""
+  },
+  {
+    "name": "keventbus-forge",
+    "head": "5d1127a9200edddac014e7c38de5a187d87ab926",
+    "valid": true,
+    "tracked_files": 28,
+    "detail": ""
+  },
+  {
+    "name": "polyfrost-gradle-toolkit",
+    "head": "d63097e13989d7aef484ec3aec5e64885698ab1b",
+    "valid": true,
+    "tracked_files": 36,
+    "detail": ""
+  },
+  {
+    "name": "Elementa",
+    "head": "d4b78400bc26aadd208051c4b9b0f4deadd1e2c9",
+    "valid": true,
+    "tracked_files": 288,
+    "detail": ""
+  },
+  {
+    "name": "OmniCore",
+    "head": "e6a1e2bcf6c8566c2a77b1a5005107548a9efb9b",
+    "valid": true,
+    "tracked_files": 464,
+    "detail": ""
+  },
+  {
+    "name": "blossom",
+    "head": "6b08693f8df51da7fc3fb7240d7c7e6fabd0e055",
+    "valid": true,
+    "tracked_files": 19,
+    "detail": ""
+  },
+  {
+    "name": "PolySigner",
+    "head": "a89942558f4c099dfee4d7123aea80439ffa2f91",
+    "valid": true,
+    "tracked_files": 10,
+    "detail": ""
+  },
+  {
+    "name": "OneConfigExampleMod",
+    "head": "4c80e169024958c159e79c28e06ac13b7d60fd9b",
+    "valid": true,
+    "tracked_files": 22,
+    "detail": ""
+  },
+  {
+    "name": "ExamplePolyUIMod",
+    "head": "526c5975d8f257f792219d4d6af045c22a199d75",
+    "valid": true,
+    "tracked_files": 20,
+    "detail": ""
+  },
+  {
+    "name": "architectury-loom",
+    "head": "3da8c1b210ba7fe0c2f6f8ab69ebaae2db75aa3f",
+    "valid": true,
+    "tracked_files": 837,
+    "detail": ""
+  },
+  {
+    "name": "polyui-jvm",
+    "head": "d0b50fae1f482f5c922a082bf7a8e87db70a585b",
+    "valid": true,
+    "tracked_files": 151,
+    "detail": ""
+  }
+]

@@ -1,0 +1,58 @@
+    Blocking waiting for file lock on build directory
+   Compiling proc-macro2 v1.0.107
+   Compiling smallvec v1.16.2
+   Compiling windows-sys v0.61.2
+   Compiling quote v1.0.47
+   Compiling syn v3.0.6
+   Compiling syn v2.0.117
+   Compiling synstructure v0.14.0
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.3
+   Compiling zerofrom v0.1.8
+   Compiling zerovec-derive v0.11.6
+   Compiling yoke v0.8.3
+   Compiling displaydoc v0.2.7
+   Compiling zerotrie v0.2.5
+   Compiling zerovec v0.11.8
+   Compiling windows-implement v0.60.2
+   Compiling tinystr v0.8.4
+   Compiling icu_locale_core v2.3.0
+   Compiling potential_utf v0.1.6
+   Compiling windows-interface v0.59.3
+   Compiling windows-core v0.62.2
+   Compiling icu_provider v2.3.1
+   Compiling icu_collections v2.3.0
+   Compiling serde_derive v1.0.229
+   Compiling icu_properties v2.3.0
+   Compiling serde v1.0.229
+   Compiling icu_normalizer v2.3.0
+   Compiling windows-future v0.3.2
+   Compiling idna_adapter v1.2.2
+   Compiling windows-numerics v0.3.1
+   Compiling windows-collections v0.3.2
+   Compiling thiserror-impl v2.0.21
+   Compiling percent-encoding v2.3.2
+   Compiling form_urlencoded v1.2.2
+   Compiling strum_macros v0.28.0
+   Compiling thiserror v2.0.21
+   Compiling dirs-sys v0.5.0
+   Compiling windows v0.62.2
+   Compiling idna v1.1.0
+   Compiling chrono v0.4.45
+   Compiling interfrost v1.5.0
+   Compiling url v2.5.8
+   Compiling strum v0.28.0
+   Compiling directories v6.0.0
+   Compiling sysinfo v0.39.6
+   Compiling oneclient_common v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_common)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6m 45s
+     Running unittests src\lib.rs (target\debug\deps\oneclient_common-adc4af2278a0cdb9.exe)
+
+running 4 tests
+test paths::tests::a_shared_group_name_cannot_leave_the_shared_folder ... ok
+test paths::tests::a_windows_install_roams_with_the_user ... ok
+test paths::tests::the_launcher_sits_one_level_under_the_organization_folder ... ok
+test paths::tests::clean_installs_and_existing_profiles_use_the_expected_directory ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 26 filtered out; finished in 0.00s
+

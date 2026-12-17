@@ -1,0 +1,21 @@
+{
+  "change": "Titans Gameplay camera return hook composes with Zoomify",
+  "version": "1.10.1+gameplay",
+  "validation": "oneclient-unified/build/zoom-compat/validation.json",
+  "successfulChecks": 6,
+  "baselineFailuresReproduced": 2,
+  "installationReceipt": "oneclient-unified/build/zoom-compat/installation.json",
+  "installationDeferredAtUserRequest": true,
+  "userPreference": "Continue the current Minecraft session; install after its process exits.",
+  "runtimeDependencyFilesRetained": 558,
+  "clientRelease": "0.1.54",
+  "coreClientBytesChanged": false,
+  "source": "C:/Users/TX/Desktop/adin-0.1/src/client/java/dev/koifih/client/mixin/rich/CameraHooks.java",
+  "cleanup": {
+    "report": "oneclient-unified/build/logs/workspace-cleanup-20261202-195635-result.json",
+    "deletedTargets": 29,
+    "diskFreeIncreaseBytes": 2416369664,
+    "retainedHashesVerified": true,
+    "errors": []
+  }
+}

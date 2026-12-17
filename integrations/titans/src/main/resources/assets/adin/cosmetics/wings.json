@@ -1,0 +1,458 @@
+{
+  "format": 1,
+  "designs": [
+    {
+      "id": "obsidian_raven",
+      "label": "Obsidian Raven",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/obsidian_raven.png"
+    },
+    {
+      "id": "solar_seraph",
+      "label": "Solar Seraph",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/solar_seraph.png"
+    },
+    {
+      "id": "frostwing",
+      "label": "Frostwing",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/frostwing.png"
+    },
+    {
+      "id": "crimson_drake",
+      "label": "Crimson Drake",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/crimson_drake.png"
+    },
+    {
+      "id": "amethyst_fae",
+      "label": "Amethyst Fae",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/amethyst_fae.png"
+    },
+    {
+      "id": "emerald_moth",
+      "label": "Emerald Moth",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/emerald_moth.png"
+    },
+    {
+      "id": "phoenix_blaze",
+      "label": "Phoenix Blaze",
+      "type": "sprite",
+      "parts": [],
+      "pages": [
+        "adin:textures/wings/4/wing_4-0.png",
+        "adin:textures/wings/4/wing_4-1.png",
+        "adin:textures/wings/4/wing_4-2.png"
+      ],
+      "rows": 4,
+      "thumbnail": "adin:textures/wings/previews/phoenix_blaze.png"
+    },
+    {
+      "id": "glacial_flare",
+      "label": "Glacial Flare",
+      "type": "sprite",
+      "parts": [],
+      "pages": [
+        "adin:textures/wings/5/wing_5-0.png",
+        "adin:textures/wings/5/wing_5-1.png",
+        "adin:textures/wings/5/wing_5-2.png"
+      ],
+      "rows": 4,
+      "thumbnail": "adin:textures/wings/previews/glacial_flare.png"
+    },
+    {
+      "id": "seraph_feathers",
+      "label": "Seraph Feathers",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/angel_wings.obj",
+          "texture": "adin:textures/wings/wing_6.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/seraph_feathers.png"
+    },
+    {
+      "id": "raven_feathers",
+      "label": "Raven Feathers",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/angel_wings.obj",
+          "texture": "adin:textures/wings/wing_7.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/raven_feathers.png"
+    },
+    {
+      "id": "ivory_relic",
+      "label": "Ivory Relic",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/bone_wings.obj",
+          "texture": "adin:textures/wings/wing_8.png"
+        },
+        {
+          "model": "adin:models/wings/bone_wings_spikes.obj",
+          "texture": "adin:textures/wings/wing_spike_8.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/ivory_relic.png"
+    },
+    {
+      "id": "aurora_shards",
+      "label": "Aurora Shards",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/rainbow_wings.obj",
+          "texture": "adin:textures/wings/wing_9.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/aurora_shards.png"
+    },
+    {
+      "id": "crystal_crown",
+      "label": "Crystal Crown",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/crystal_wings.obj",
+          "texture": "adin:textures/wings/wing_10.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/crystal_crown.png"
+    },
+    {
+      "id": "cupid_aura",
+      "label": "Cupid Aura",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/cupid_wings.obj",
+          "texture": "adin:textures/wings/wing_11.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/cupid_aura.png"
+    },
+    {
+      "id": "shadow_moth",
+      "label": "Shadow Moth",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/butterfly_wings_1.obj",
+          "texture": "adin:textures/wings/wing_12.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/shadow_moth.png"
+    },
+    {
+      "id": "moon_moth",
+      "label": "Moon Moth",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/butterfly_wings_2.obj",
+          "texture": "adin:textures/wings/wing_12_2.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/moon_moth.png"
+    },
+    {
+      "id": "cyber_cyan",
+      "label": "Cyber Cyan",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/tech_wing_base.obj",
+          "texture": "adin:textures/wings/wing_13.png"
+        },
+        {
+          "model": "adin:models/wings/tech_wings.obj",
+          "texture": "adin:textures/wings/wing_13-14_wing.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/cyber_cyan.png"
+    },
+    {
+      "id": "cyber_amber",
+      "label": "Cyber Amber",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/tech_wing_base.obj",
+          "texture": "adin:textures/wings/wing_14.png"
+        },
+        {
+          "model": "adin:models/wings/tech_wings.obj",
+          "texture": "adin:textures/wings/wing_13-14_wing.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/cyber_amber.png"
+    },
+    {
+      "id": "neon_cascade",
+      "label": "Neon Cascade",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/anime_wings.obj",
+          "texture": "adin:textures/wings/wing_15.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/neon_cascade.png"
+    },
+    {
+      "id": "prism_drake",
+      "label": "Prism Drake",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/floaty_wings.obj",
+          "texture": "adin:textures/wings/wing_16.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/prism_drake.png"
+    },
+    {
+      "id": "ember_fae",
+      "label": "Ember Fae",
+      "type": "mesh",
+      "parts": [
+        {
+          "model": "adin:models/wings/fairywings.obj",
+          "texture": "adin:textures/wings/wing_17.png"
+        }
+      ],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/ember_fae.png"
+    },
+    {
+      "id": "ender_drake",
+      "label": "Ender Drake",
+      "type": "dragon",
+      "parts": [],
+      "pages": [
+        "adin:textures/wings/dragon.png"
+      ],
+      "rows": 1,
+      "thumbnail": "adin:textures/wings/previews/ender_drake.png"
+    },
+    {
+      "id": "titans_royal",
+      "label": "Royal Wings",
+      "type": "procedural",
+      "thumbnail": "textures/sets/aurora.png"
+    },
+    {
+      "id": "titans_eclipse",
+      "label": "Eclipse Wings",
+      "type": "procedural",
+      "thumbnail": "textures/sets/aurora.png"
+    },
+    {
+      "id": "titans_verdant",
+      "label": "Verdant Wings",
+      "type": "procedural",
+      "thumbnail": "textures/sets/aurora.png"
+    },
+    {
+      "id": "titans_astral",
+      "label": "Astral Wings",
+      "type": "procedural",
+      "thumbnail": "textures/sets/aurora.png"
+    },
+    {
+      "id": "atelier_abyssal",
+      "label": "Abyssal Regent Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/abyssal.png"
+    },
+    {
+      "id": "atelier_honeycourt",
+      "label": "Honey Court Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/honeycourt.png"
+    },
+    {
+      "id": "atelier_paperdream",
+      "label": "Paper Dreams Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/paperdream.png"
+    },
+    {
+      "id": "atelier_stormcaller",
+      "label": "Stormcaller Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/stormcaller.png"
+    },
+    {
+      "id": "atelier_frostwarden",
+      "label": "Frost Warden Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/frostwarden.png"
+    },
+    {
+      "id": "atelier_emberphoenix",
+      "label": "Ember Phoenix Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/emberphoenix.png"
+    },
+    {
+      "id": "atelier_moonlotus",
+      "label": "Moon Lotus Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/moonlotus.png"
+    },
+    {
+      "id": "atelier_clockwork",
+      "label": "Clockwork Reverie Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/clockwork.png"
+    },
+    {
+      "id": "atelier_ghostlight",
+      "label": "Ghostlight Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/ghostlight.png"
+    },
+    {
+      "id": "atelier_coralreef",
+      "label": "Coral Reef Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/coralreef.png"
+    },
+    {
+      "id": "festive_winter_snowglobe",
+      "label": "Snowglobe Express Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/winter_snowglobe.png"
+    },
+    {
+      "id": "festive_winter_nutcracker",
+      "label": "Yuletide Guard Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/winter_nutcracker.png"
+    },
+    {
+      "id": "festive_winter_gingerbread",
+      "label": "Gingerbread Dreams Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/winter_gingerbread.png"
+    },
+    {
+      "id": "festive_newyear_midnight",
+      "label": "Midnight Royale Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/newyear_midnight.png"
+    },
+    {
+      "id": "festive_newyear_prism",
+      "label": "Prismatic Countdown Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/newyear_prism.png"
+    },
+    {
+      "id": "festive_newyear_starlight",
+      "label": "Starlight Celebration Wings",
+      "type": "procedural",
+      "parts": [],
+      "pages": [],
+      "rows": 1,
+      "thumbnail": "adin:textures/sets/newyear_starlight.png"
+    }
+  ]
+}

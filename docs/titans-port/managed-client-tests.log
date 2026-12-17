@@ -1,0 +1,245 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+   Compiling windows-sys v0.61.2
+   Compiling serde_json v1.0.151
+   Compiling either v1.18.0
+   Compiling aho-corasick v1.1.5
+   Compiling regex-automata v0.4.18
+   Compiling socket2 v0.6.5
+   Compiling mio v1.2.3
+   Compiling chrono v0.4.45
+   Compiling tokio v1.53.1
+   Compiling tokio-util v0.7.19
+   Compiling h2 v0.4.19
+   Compiling tokio-stream v0.1.19
+   Compiling async-compression v0.4.48
+   Compiling typenum v1.20.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling generic-array v0.14.7
+   Compiling hyper v1.11.1
+   Compiling regex v1.13.1
+   Compiling tower v0.5.3
+   Compiling hyper-util v0.1.21
+   Compiling windows v0.62.2
+   Compiling tokio-rustls v0.26.6
+   Compiling dirs-sys v0.5.0
+   Compiling binrw_derive v0.15.2
+   Compiling tower-http v0.6.11
+   Compiling hyper-rustls v0.27.10
+   Compiling crossbeam-queue v0.3.14
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling base64 v0.22.1
+   Compiling slab v0.4.12
+   Compiling futures-util v0.3.34
+   Compiling binrw v0.15.2
+   Compiling reqwest v0.13.5
+   Compiling digest v0.10.7
+   Compiling directories v6.0.0
+   Compiling schannel v0.1.29
+   Compiling interfrost v1.5.0
+   Compiling astral-tokio-tar v0.7.0
+   Compiling rustls-native-certs v0.8.4
+   Compiling sha2 v0.10.9
+   Compiling async_zip v0.0.19
+   Compiling sysinfo v0.39.6
+   Compiling oneclient_common v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_common)
+   Compiling sanitize-filename v0.6.0
+   Compiling async-tempfile v0.8.0
+   Compiling junction v2.1.0
+   Compiling sqlx-core v0.9.0
+   Compiling sentry-types v0.49.3
+   Compiling polyio v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\polyio)
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `polyio` (lib) generated 1 warning
+   Compiling futures-executor v0.3.32
+   Compiling oneclient_events v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_events)
+   Compiling oneclient_net v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net)
+   Compiling sqlx-sqlite v0.9.0
+   Compiling sentry-core v0.49.3
+   Compiling sqlx-macros-core v0.9.0
+   Compiling atoi v2.0.0
+   Compiling sqlx-macros v0.9.0
+   Compiling sentry-backtrace v0.49.3
+   Compiling nu-ansi-term v0.50.3
+   Compiling sqlx v0.9.0
+   Compiling oneclient_db v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db)
+   Compiling os_info v3.15.0
+   Compiling matchers v0.2.0
+   Compiling console v0.16.6
+   Compiling tracing-subscriber v0.3.23
+   Compiling sentry-contexts v0.49.3
+   Compiling discord-rich-presence v1.1.0
+   Compiling oneclient_auth v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_auth)
+   Compiling sentry-panic v0.49.3
+   Compiling reqwest-websocket v0.6.0
+   Compiling sentry-debug-images v0.49.3
+   Compiling pulldown-cmark v0.13.6
+   Compiling trash v5.2.9
+   Compiling sentry v0.49.3
+   Compiling oneclient_content v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content)
+   Compiling indicatif v0.18.6
+   Compiling oneclient_cluster v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_cluster)
+   Compiling oneclient_polyplus v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus)
+   Compiling oneclient_discord v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_discord)
+   Compiling sentry-tracing v0.49.3
+   Compiling tungstenite v0.30.0
+   Compiling oneclient_java v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_java)
+   Compiling oneclient_mc v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_mc)
+   Compiling async-tungstenite v0.35.0
+   Compiling oneclient_core v2.9.0 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core)
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\clusters-0868616ca9db872e.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\clusters-0868616ca9db872e.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "clusters") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_core-b009c373bea21afb.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_core-b009c373bea21afb.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (lib test) generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\packs_folder-13fd09262246a990.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\packs_folder-13fd09262246a990.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "packs_folder") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\bundle_updates-f0e5ae5b44c4e34a.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\bundle_updates-f0e5ae5b44c4e34a.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "bundle_updates") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\providers-044c55782c73a434.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\providers-044c55782c73a434.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "providers") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\mods_folder_sync-39289bbcb8fca054.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\mods_folder_sync-39289bbcb8fca054.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "mods_folder_sync") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\instance_archive-e150564232cb5461.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\instance_archive-e150564232cb5461.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "instance_archive") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\sharing-4b468a0ee86f002c.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\sharing-4b468a0ee86f002c.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "sharing") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\cloud_sync-114f89c193ccf258.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\cloud_sync-114f89c193ccf258.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "cloud_sync") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\shared_groups-dceecaa1881a10a7.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\shared_groups-dceecaa1881a10a7.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "shared_groups") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\cluster_share-4cd8ff0362c920a9.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\cluster_share-4cd8ff0362c920a9.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "cluster_share") generated 1 warning
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\download_verify-c3d8b663e32e7a01.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\download_verify-c3d8b663e32e7a01.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_core` (test "download_verify") generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6m 34s
+     Running unittests src\lib.rs (target\debug\deps\oneclient_core-b009c373bea21afb.exe)
+
+running 6 tests
+test managed_client::tests::normal_launch_cannot_override_mod_discovery_or_run_a_wrapper ... ok
+test managed_client::tests::only_configured_managed_versions_are_visible_and_names_are_consistent ... ok
+test managed_client::tests::legacy_aliases_do_not_produce_two_identically_named_versions ... ok
+test managed_client::tests::nested_mod_directories_are_rejected_and_absent_folders_are_harmless ... ok
+test managed_client::tests::renamed_changed_and_duplicate_mods_are_rejected_without_removing_files ... ok
+test managed_client::tests::every_configured_client_has_a_bundled_approved_mod_catalog ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 346 filtered out; finished in 0.02s
+
+     Running tests\bundle_updates.rs (target\debug\deps\bundle_updates-f0e5ae5b44c4e34a.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 41 filtered out; finished in 0.00s
+
+     Running tests\cloud_sync.rs (target\debug\deps\cloud_sync-114f89c193ccf258.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+     Running tests\cluster_share.rs (target\debug\deps\cluster_share-4cd8ff0362c920a9.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.00s
+
+     Running tests\clusters.rs (target\debug\deps\clusters-0868616ca9db872e.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+     Running tests\download_verify.rs (target\debug\deps\download_verify-c3d8b663e32e7a01.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s
+
+     Running tests\instance_archive.rs (target\debug\deps\instance_archive-e150564232cb5461.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests\mods_folder_sync.rs (target\debug\deps\mods_folder_sync-39289bbcb8fca054.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+     Running tests\packs_folder.rs (target\debug\deps\packs_folder-13fd09262246a990.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests\patch.rs (target\debug\deps\patch-4ac9c36b4361d586.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+     Running tests\providers.rs (target\debug\deps\providers-044c55782c73a434.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests\shared_groups.rs (target\debug\deps\shared_groups-dceecaa1881a10a7.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+     Running tests\sharing.rs (target\debug\deps\sharing-4b468a0ee86f002c.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.00s
+

@@ -1,0 +1,74 @@
+{
+  "verifiedAt": "2026-11-13T04:43:01.994298+00:00",
+  "catalog": "https://169.58.79.130/badlion/mods.json",
+  "revision": 8,
+  "clientVersion": "0.1.10",
+  "signatureVerified": true,
+  "catalogSha256": "ede9c46f2c0dc58a3757a1cf6b6acf0ae24c42d2ee32719bc9c1aca5165d5245",
+  "bundleCount": 31,
+  "assetCount": 38,
+  "assetUploadAndHttpsHashesVerified": true,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "sha256": "1c7b2d7aab046522251a0f15aa38737060d020be3d6f87b3b6d4766a48a170d6",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "sha256": "9f8ad61d9f55e8ecc153b6c5c7d867eb69947498dae23d90b57de713dc8f73d4",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "sha256": "202b31cc758dd052661402c7ab7dcdf65d9441cc3aed264df9d50e3220566827",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "sha256": "fbe338e1bf9912f43dd2954d87377f2a5b66cb1050465d5f5d2ac1580176307a",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "sha256": "7ff72843fe40fe418136ea753527417fe2d0bd32b4151f3282a77083dd09b8c1",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "26.2",
+      "sha256": "f30f0777d24362875018e489f5b18f342f7bcc95b0bf88333571c1c1a7980201",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    },
+    {
+      "minecraft": "26.3",
+      "sha256": "5ad0fca3a5ce957f127ee2d66d91982e40c18a03e6d4d862902b47116edc7432",
+      "mutedRuntimeProbePassed": true,
+      "fontSwitchVerified": true,
+      "visualSettingsVerified": true
+    }
+  ],
+  "authenticatedMultiplayerVerified": false,
+  "settingsUiObservedOnEarlierAssembly": {
+    "minecraft": "1.8.9",
+    "crosshairTypeAndWidthPreview": true,
+    "canvasTab": true,
+    "particleControlsAndOwnParticlePersistence": true,
+    "mlgModuleToggleAndControls": true
+  },
+  "mlgPhysicsCollisionTestsPassed": true,
+  "fpsBenchmarkPerformed": false,
+  "serviceVersion": 16,
+  "hatPositionsCapabilityVerified": true
+}

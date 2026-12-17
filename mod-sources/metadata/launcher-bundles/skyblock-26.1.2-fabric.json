@@ -1,0 +1,618 @@
+{
+    "formatVersion": 1,
+    "game": "minecraft",
+    "versionId": "1.0.0",
+    "name": "OneClient 26.1.2 Fabric [SkyBlock]",
+    "enabled": false,
+    "id": "skyblock-26.1.2-fabric",
+    "category": "SkyBlock",
+    "polyFormat": "1",
+    "updateUrl": "oneclient/generated/skyblock-26.1.2-fabric.mrpack",
+    "files": [
+        {
+            "path": "mods/Catharsis-1.0.0-beta.22-26.1.jar",
+            "hashes": {
+                "sha1": "c1d0822a28674fec5657bd09e5928741289b5d98",
+                "sha512": "21d5ea120a6e827fe44ce7535f14d52ac6b6cf238303d1460479cc1860d87ca9f9046ad7539b2ae688f64f990efaedce7768561ba6d5b7b77237b05bc7f908f6"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "fc4wBpRx",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/fc4wBpRx/versions/kPx89llE/Catharsis-1.0.0-beta.22-26.1.jar"
+            ],
+            "fileSize": 7164434,
+            "overrides": {}
+        },
+        {
+            "path": "mods/CustomScoreboard-1.13.2-26.1.jar",
+            "hashes": {
+                "sha1": "968683369c973b644a043dfcee14d053ba4cbeb2",
+                "sha512": "21b8e1cc129347d43b49c9384843dfc44224bba3f081b55d29f84d47aaaaed3c428d9a6f60b5a44a1d4aad545d1b73c19b54a43ee21449feaed6a9db46889ee5"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "fpb5uaJt",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/fpb5uaJt/versions/6wFQd8RG/CustomScoreboard-1.13.2-26.1.jar"
+            ],
+            "fileSize": 8996327,
+            "overrides": {}
+        },
+        {
+            "path": "mods/Firmament-44.3.0+mc26.1.2.jar",
+            "hashes": {
+                "sha1": "281d2f5b331a4335b4b051e1f98d2693a10633be",
+                "sha512": "245aceedc3c7cac1145ac15b87946442cc25f0563420766eb76d8e6dbd45f07dde8c728fd958faf9c28dc935a2a399176f021f1dbeffe44e230fb1c5a9b75c98"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "IJNUBZ2a",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/IJNUBZ2a/versions/J4SP0hOE/Firmament-44.3.0%2Bmc26.1.2.jar"
+            ],
+            "fileSize": 5690396,
+            "overrides": {}
+        },
+        {
+            "path": "mods/HypixelModAPI-1.0.2+build.1+mc26.1.jar",
+            "hashes": {
+                "sha1": "88726ef6465e41d6f5bce83b7575bdf0a279b800",
+                "sha512": "ceb4cf37edf3e263801d23d80f88f331798133d8facc56b2501b2f5f86e32d7cea7a94356b1cf29865cae20fb07a50f4765a35180af265d708e05cea976a3fe8"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "1A2mKfBx",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/1A2mKfBx/versions/SlqCF6Or/HypixelModAPI-1.0.2%2Bbuild.1%2Bmc26.1.jar"
+            ],
+            "fileSize": 93769,
+            "overrides": {}
+        },
+        {
+            "path": "mods/LegacySkyblock-2.8.0-26.1+_fabric.jar",
+            "hashes": {
+                "sha1": "24dded3ab41492981986ee0a031df5b88571dbc8",
+                "sha512": "ca092c5d7176eb2117e8920995d0b087d53f3deb8644fe56faa6cc2c0c4bb945864c911a8863866ec1b3e3923407cc2c4c9cf99530d6df4e1c16951e819f6f18"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "61aTg1r5",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/61aTg1r5/versions/jwPy9mnU/LegacySkyblock-2.8.0-26.1%2B_fabric.jar"
+            ],
+            "fileSize": 166468,
+            "overrides": {}
+        },
+        {
+            "path": "mods/Odin-0.3.4.jar",
+            "hashes": {
+                "sha1": "c402ac9dcc44b97e570fbdd3731b95c189bca247",
+                "sha512": "24052ccd13c2c831c0f974619c150e1c6c1d9c4af79344ff0547fd1e0d37850ac46a9716df1007f6e7f8cff4b64ff0e1093ab174808646e1a56060744f6606bd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "jJJLywXp",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/jJJLywXp/versions/7FcnBdo7/Odin-0.3.4.jar"
+            ],
+            "fileSize": 4925348,
+            "overrides": {}
+        },
+        {
+            "path": "mods/OneConfig-26.1-fabric-1.6.2.jar",
+            "hashes": {
+                "sha1": "cfd151be835903fb17ab5dc06dbe415bd8a529db",
+                "sha512": "fb9c478fb9ba18a0084699bd60dabd8375d3e0016405da71d80e113883a1297db79d4b47755e05499e2f86e51cc36ecdb08632d7c7a153f836e2b429793bdcb5"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "AibBIVmj",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/AibBIVmj/versions/G9dUSaYT/OneConfig-26.1-fabric-1.6.2.jar"
+            ],
+            "fileSize": 14009023,
+            "overrides": {}
+        },
+        {
+            "path": "mods/SBO-0.7.1+26.1.2-fabric.jar",
+            "hashes": {
+                "sha1": "07e1fb04f8eecaff17457250053565f76f2b07e6",
+                "sha512": "8a53d3af53f821f753ca5e695c1aa549bf0f4cf1b747754f9c3c5ce110978e6d875ca3a67570ca14b58e0608b90a4d6d9d2ebef205ce66b671cc4eb13a8a23a7"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "9lBqVbQF",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/9lBqVbQF/versions/sVDxEFl5/SBO-0.7.1%2B26.1.2-fabric.jar"
+            ],
+            "fileSize": 6267685,
+            "overrides": {}
+        },
+        {
+            "path": "mods/SkyBlockPv-1.9.2-26.1.jar",
+            "hashes": {
+                "sha1": "6c12388494640923608fd553f149abc24ed18712",
+                "sha512": "e4396aee20886aa9b838a2885cd483cf876ed854ead2c98dcf4bfc6ac0ba21d68e32acf1e0490e471c286ebec0e6660c1ff349270432ef755674e7907fd66bc3"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "8yqXwFLl",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/8yqXwFLl/versions/xqACrDEZ/SkyBlockPv-1.9.2-26.1.jar"
+            ],
+            "fileSize": 10474118,
+            "overrides": {}
+        },
+        {
+            "path": "mods/SkyCubed-1.10.0-26.1.jar",
+            "hashes": {
+                "sha1": "c50331de710c0f2dd6c46d2c9f3962ea50aca564",
+                "sha512": "c389bbbe06759b6538ecf7e1e0f9c9ccdcec5b0ee9dba41477287cf9196fc54d861d96949b816c6e13689f2cfa62c31281dfcdc0cf87e99b3b8195206e558cb7"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "znwUKvZc",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/znwUKvZc/versions/wIfd81fo/SkyCubed-1.10.0-26.1.jar"
+            ],
+            "fileSize": 9814357,
+            "overrides": {}
+        },
+        {
+            "path": "mods/SkyHanni-9.3.0-mc26.1.jar",
+            "hashes": {
+                "sha1": "4aff435825c999941a9e965a0c8d085fe36e4669",
+                "sha512": "3409e2625c935d542ac3a19cc96b32b74803b71bb95e6a87de757eb08d62ab0a25b7ff914e49d1c08f3cb45c9d156e486ebbccf44286b17bdf4335296f7aa6c4"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "byNkmv5G",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/byNkmv5G/versions/HyE5l649/SkyHanni-9.3.0-mc26.1.jar"
+            ],
+            "fileSize": 29379417,
+            "overrides": {}
+        },
+        {
+            "path": "mods/SkyOcean-1.18.2-26.1.jar",
+            "hashes": {
+                "sha1": "011c5b3ed0f5ad828c448692aebf80d99ec31456",
+                "sha512": "bbd38f3c859eb760fbe259280899b6d812f8dea481bd6c104204a055cb4877f7241f813e8d1571d70bdd05d2d65eaa45da22141ed235a9bc49138197b1313551"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "dIczrQAR",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/dIczrQAR/versions/k48AJX1G/SkyOcean-1.18.2-26.1.jar"
+            ],
+            "fileSize": 12644319,
+            "overrides": {}
+        },
+        {
+            "path": "mods/cloth-config-26.1.154.jar",
+            "hashes": {
+                "sha1": "832f9047bc4af13587709c74f7c37e1c8579d1eb",
+                "sha512": "8bfb75f2cac0a9910316c6a368a228c0f8f1261ac6f03dec5fba594e1619ac04334a3df4fb29778d61d0b8290d55949371a523d722b35501bf9a2902956d3b17"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "9s6osm5g",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/9s6osm5g/versions/GFM8zh9J/cloth-config-26.1.154.jar"
+            ],
+            "fileSize": 1135373,
+            "overrides": {}
+        },
+        {
+            "path": "mods/compose-bundle-2.1.0+compose.1.13.0-alpha02.jar",
+            "hashes": {
+                "sha1": "fb1e085a6227995961a604605eaa8ed352fe4d01",
+                "sha512": "6367dcf17f93cd664c95a7d1e9b16e4461726e342a6af8be207aa82ecbacfb213738efb856668d26f8332bcca0367fe08e57a575fc237340469ead9e9d4fc9dd"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "eHe8QhtD",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eHe8QhtD/versions/bMhjbdhu/compose-bundle-2.1.0%2Bcompose.1.13.0-alpha02.jar"
+            ],
+            "fileSize": 12066946,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-api-0.155.3+26.1.2.jar",
+            "hashes": {
+                "sha1": "16c30dfcceaed1ac3b6ac84cbd348a906dc5093e",
+                "sha512": "fa0308b42e9cd0dc3ff946f246d199d74547e0c946d7e3c9780a2537155307baf25129f69bd1349273babf879ffb4608b7e4af0740938f9c0f7b371b1c67d6ca"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "P7dR8mSH",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/P7dR8mSH/versions/3dM0X6ou/fabric-api-0.155.3%2B26.1.2.jar"
+            ],
+            "fileSize": 2521340,
+            "overrides": {}
+        },
+        {
+            "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+            "hashes": {
+                "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+                "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "Ha28R6CL",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+            ],
+            "fileSize": 8142878,
+            "overrides": {}
+        },
+        {
+            "path": "mods/iconographic-1.0.0-beta.2-26.1+afce0b75.jar",
+            "hashes": {
+                "sha1": "2e6d7e6f1a1abd0e692bab3eefdafccef4d916b3",
+                "sha512": "26e752857327e0529365ecb5f7248f059ec903f359a1b00d9c9d94682096fbcb9a03d12dcdef010baf65cb9437cc64dfa5da9f9534c875a92ec0b325bf0bc1ea"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "jrPpQCNN",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/jrPpQCNN/versions/4iJu6er1/iconographic-1.0.0-beta.2-26.1%2Bafce0b75.jar"
+            ],
+            "fileSize": 7463541,
+            "overrides": {}
+        },
+        {
+            "path": "mods/iq-1.0.4+mc26.1.2.jar",
+            "hashes": {
+                "sha1": "8cabd6350b6db4d6d49b2ad1a571131220d3ff61",
+                "sha512": "f126371be079d9bbb9056233773461b0df8e2650f16ac08165fdc3370fdc0e48d07dab9a350a6e3490a019e143f8fa2bd93ab9a37a7e32dbcfc363369cb785e8"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "RDr7Qmy0",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/RDr7Qmy0/versions/l5Xvdvem/iq-1.0.4%2Bmc26.1.2.jar"
+            ],
+            "fileSize": 3188781,
+            "overrides": {}
+        },
+        {
+            "path": "mods/modernwarpmenu-0.2.4+26.1.2.jar",
+            "hashes": {
+                "sha1": "88ec5f32da45d6b9793ca7652e6f771d8c18e9cf",
+                "sha512": "cc959e22ab396b7bd1ed298922ce4cf9ee8ff59916d30b055a1ef260fa0e72a62f9b77ce55b2f01fec974e42602fd03178ee24cfda5996ff90ada2ccc1d09d8b"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "3GNyRk4I",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/3GNyRk4I/versions/qE039OfC/modernwarpmenu-0.2.4%2B26.1.2.jar"
+            ],
+            "fileSize": 19836428,
+            "overrides": {}
+        },
+        {
+            "path": "mods/polyplus-1.4.6+26.1.jar",
+            "hashes": {
+                "sha1": "d837832d2c4f5b351a91ea5d893d5db0b2beec38",
+                "sha512": "94fce3820669997f9c730e0b41298b6700b4e50bb27fa91f0b26cdf2e28052eaebf70a250872ee03c5a0296d68c5c809189259b9228672bea94041c347df5685"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Iw9mZi4a",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Iw9mZi4a/versions/C1u9mkVH/polyplus-1.4.6%2B26.1.jar"
+            ],
+            "fileSize": 87026802,
+            "overrides": {}
+        },
+        {
+            "path": "mods/skyblock-item-list-0.0.24+26.1.2.jar",
+            "hashes": {
+                "sha1": "40b9c1ad7d25bc906926b71d0fdeda2effe2142a",
+                "sha512": "56a03db2be34c4a59844927440f17f7a388c7c3f144bf25a4f38c1026708547a8a0bbe402230365b550b5fff32fd89dd1fcc4651a79208533821fed2795e450e"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "OaKmV2nB",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/OaKmV2nB/versions/e4sN7NvG/skyblock-item-list-0.0.24%2B26.1.2.jar"
+            ],
+            "fileSize": 5685409,
+            "overrides": {}
+        },
+        {
+            "path": "mods/skyblocker-6.11.0+26.1.2.jar",
+            "hashes": {
+                "sha1": "193745e0f4708c991919242525feb8061b542e4b",
+                "sha512": "f41bec42a1ec3ee336eb8dc06f5e2511534c66a35382f26144ac0acf0809f390c36c7f82d7e953cfca3f0fd938b43a5e55ae90d188acfe4aafbd093c755fa854"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "y6DuFGwJ",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/y6DuFGwJ/versions/oJBCoaXX/skyblocker-6.11.0%2B26.1.2.jar"
+            ],
+            "fileSize": 19888718,
+            "overrides": {}
+        },
+        {
+            "path": "mods/yet_another_config_lib_v3-3.9.7+26.1-fabric.jar",
+            "hashes": {
+                "sha1": "ccb1503a786d833901ace18322b7b6c89d24c7cb",
+                "sha512": "734a2735521940b23b49cc645c49f8ad760212adb315602daf9cfb3c2f401cdd8a07250dc3e0b7429120a641032f6c8be1e5955d7aec3b07547ca34e7bacd4fa"
+            },
+            "env": {
+                "client": "required",
+                "server": "required"
+            },
+            "id": "1eAoo2KR",
+            "enabled": true,
+            "hidden": true,
+            "type": "advanced",
+            "downloads": [
+                "https://cdn.modrinth.com/data/1eAoo2KR/versions/IODousKT/yet_another_config_lib_v3-3.9.7%2B26.1-fabric.jar"
+            ],
+            "fileSize": 1124837,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/Bazaar Graph Fix.zip",
+            "hashes": {
+                "sha1": "72a21067d07be18937b0ad60ad2c4c05c77fcd53",
+                "sha512": "73a2635fceb2f5c2f61aaf616be4187a0ea5f272814a42dbd1286d2ac1c1774488eb99a968ae927cae1f5959f9da31f84b4e47708e1aae0cf4d42e1c031c9cba"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "PTaRRA81",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/PTaRRA81/versions/4M6floac/Bazaar%20Graph%20Fix.zip"
+            ],
+            "fileSize": 26532,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/DarkModeSkyblock 1.2.0 v26.X.zip",
+            "hashes": {
+                "sha1": "fde91d2aaed128f4ce197cc3d606a831b3a1ac65",
+                "sha512": "f63fd6d6f541c0506673eb2cee5104f3713340699874c285a2d13893bbdd1213fef9747384368eba3af3c0951c6bffcd1a8bf4fd6e4319fbb4ada1a0a06b16fb"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "NpllRsQ9",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/NpllRsQ9/versions/QixTOPu6/DarkModeSkyblock%201.2.0%20v26.X.zip"
+            ],
+            "fileSize": 172053,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/FurSky Reborn.cats.zip",
+            "hashes": {
+                "sha1": "08a6873bfd402d57ffbbff1e4b2d6a6340c8da6d",
+                "sha512": "77ef397021a4a56f51b14ae4961e612d8ea002db82222bce168f03ba8382ead12bba8e64da70750ac5537dea6574c354190eeba42a07b19b4b211cc22f62e6de"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "khMbd0K1",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/khMbd0K1/versions/ZvrKZR97/FurSky%20Reborn.cats.zip"
+            ],
+            "fileSize": 2358634,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/OBExHypixelSkyblock.zip",
+            "hashes": {
+                "sha1": "e4f7c8c7bdcf8fd1a973b8e1f15406313bd4367c",
+                "sha512": "5d49ceb3d3796473c284dd05d8685c319bf6ae64d17669f1d27b37980f82d88d44b8f01ac76311bba65b503ed619bc5f266f5e39e34dd3be87c7366c4fe6d27d"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "WkYmsTk1",
+            "enabled": true,
+            "hidden": false,
+            "type": "",
+            "downloads": [
+                "https://cdn.modrinth.com/data/WkYmsTk1/versions/1QBBH4VW/OBExHypixelSkyblock.zip"
+            ],
+            "fileSize": 51052,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/SkyBlock Enchanted Books.zip",
+            "hashes": {
+                "sha1": "73794dfc76c20850665f3d28e432ce8e882d0be3",
+                "sha512": "43bb1c163b672cd1af7954642fae78394b385bb76b311d9616875bec632a6486923e07eb9dfb5809db78a75f2d810fe1b1d9ae9ba1fe4a78d22cf599210f1eaa"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Z3mvPSZb",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Z3mvPSZb/versions/wzAE0jIs/SkyBlock%20Enchanted%20Books.zip"
+            ],
+            "fileSize": 1807001,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/SkyBlock Legacy.zip",
+            "hashes": {
+                "sha1": "3888862ea7263d9ad1fde3a9d15ab1bb3d5c3914",
+                "sha512": "8412bb16efa8b2725da78eaf2d3ebf55dad57d1aa673f03f9111295bf02d8ba63eb13874b5ff8241db6588926a2d3fc6cfddd35330c2fa3ef60e92100296e9ea"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "eiWiefXD",
+            "enabled": false,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/eiWiefXD/versions/ihPd4oZU/SkyBlock%20Legacy.zip"
+            ],
+            "fileSize": 5397592,
+            "overrides": {}
+        },
+        {
+            "path": "resourcepacks/Skyblock Dark UI 1.19 for 26.1.2+.zip",
+            "hashes": {
+                "sha1": "c40a9ed43890406bd6e80713371f7bcb04b67df0",
+                "sha512": "2f9a08a418d8e15176daddd478a2e782c6cc6c36bbe07a25955dba1c507d4b1027b9a90fe5d0da7ba647c5d46fe42f2bccc16638882128aedb58cf8d292b9bba"
+            },
+            "env": {
+                "client": "required",
+                "server": "unsupported"
+            },
+            "id": "Ed25eRJG",
+            "enabled": true,
+            "hidden": false,
+            "type": "normal",
+            "downloads": [
+                "https://cdn.modrinth.com/data/Ed25eRJG/versions/T0E3LmO5/Skyblock%20Dark%20UI%201.19%20for%2026.1.2%2B.zip"
+            ],
+            "fileSize": 404280,
+            "overrides": {}
+        }
+    ],
+    "dependencies": {
+        "fabric-loader": "0.20.1",
+        "minecraft": "26.1.2"
+    }
+}
+

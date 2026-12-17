@@ -1,0 +1,329 @@
+{
+  "clientVersion": "0.1.31",
+  "revision": 30,
+  "signatureVerified": true,
+  "catalogSha256": "4d4a84b9574f036c1722c58358592f647796c99c60f4d267e6378617a2f7c5e6",
+  "assetCount": 38,
+  "privateCosmetics": {
+    "uniqueMotifs": 52,
+    "photoCapes": 52,
+    "artCapes": 52,
+    "photoShields": 52,
+    "artShields": 52,
+    "roles": [
+      "admin",
+      "srmod"
+    ],
+    "privateAssetsBundled": false,
+    "backendVersion": 19
+  },
+  "noJumpDelayAdminOnly": true,
+  "sneakingNametagsAdminOnly": true,
+  "forgeBridgeCompatible": true,
+  "movementModules": {
+    "minecraft": "1.8.9",
+    "modules": [
+      "Eagle",
+      "KeepSprint"
+    ],
+    "sativaRequired": false,
+    "adminOnly": true,
+    "defaultEnabled": false,
+    "eagleChecks": {
+      "blockCheckDefault": true,
+      "sneakPressDefault": false,
+      "sneakPressMode": "while-physical-key-held"
+    }
+  },
+  "mutedWorldTestsPassed": 7,
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "sha256": "96d799d69886b00666d50c02e1bc1f79109685dbc3e7bea1e2dbe6f4fb904b74",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.21-2.26-fabric",
+        "sha256": "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.1.jar"
+      },
+      "artifactVersion": "0.1.31",
+      "registeredCapeTested": false,
+      "framePacing": {
+        "frames": 600,
+        "p50Millis": 8.1278,
+        "p95Millis": 97.3518,
+        "p99Millis": 204.9938,
+        "over20Millis": 194,
+        "maxCosmeticDraws": 6,
+        "pixelCopyP95Millis": 0.8287
+      }
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "sha256": "5857bbdca7a2ca33747d265626aa834d417ba92f5acf2fb5c32abd5feb3ebbde",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.21.9-2.29-fabric",
+        "sha256": "96c59186e1678342432ff5515b3034a4fc723982f6aaf5e4554c09de0b7ef626",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.10.jar"
+      },
+      "artifactVersion": "0.1.31",
+      "registeredCapeTested": false,
+      "framePacing": {
+        "frames": 600,
+        "p50Millis": 16.6292,
+        "p95Millis": 95.7673,
+        "p99Millis": 167.5629,
+        "over20Millis": 271,
+        "maxCosmeticDraws": 6,
+        "pixelCopyP95Millis": 0.2477
+      },
+      "adinAvatars": {
+        "nearbyWithoutTab": true,
+        "remoteCapeAndHat": true,
+        "localLook": true,
+        "withdrawalClearsState": true
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "sha256": "a97ae816cc5461e3b32b2b4572e5bce6e7a2a831d022ae9eb124ef170dfa6d03",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.21.11-2.30-fabric",
+        "sha256": "e6718c6f35f6435294632b68ef8f251fe680bcd5324ffb4943daa41390c1c3c6",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.21.11.jar"
+      },
+      "artifactVersion": "0.1.31",
+      "registeredCapeTested": false,
+      "framePacing": {
+        "frames": 600,
+        "p50Millis": 15.3873,
+        "p95Millis": 91.8033,
+        "p99Millis": 154.0566,
+        "over20Millis": 261,
+        "maxCosmeticDraws": 6,
+        "pixelCopyP95Millis": 0.2504
+      },
+      "adinAvatars": {
+        "nearbyWithoutTab": true,
+        "remoteCapeAndHat": true,
+        "localLook": true,
+        "withdrawalClearsState": true
+      }
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "sha256": "d1b6279c017c8eb5d0db4d1d8a8f4dcc8eb9e8e0f54856ad94126011653122b6",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "1.1.0+badlion.1",
+        "sha256": "ad83117559d35dbb8d53cdb78ebdf9350b64acd82d340c0ac4726fed9438c1ee",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-1.8.9.jar"
+      },
+      "movement": {
+        "eagleInput": true,
+        "blockCheckSwitch": true,
+        "sneakPressHeld": true,
+        "combinedChecks": true,
+        "releaseDisarms": true,
+        "manualSneakPreserved": true,
+        "excludedItems": true,
+        "menuDenied": true,
+        "authorizationDenied": true,
+        "nativeAttack": true,
+        "momentumPreserved": true,
+        "knockbackUnchanged": true,
+        "fakeFovOnce": true,
+        "standalone": true
+      },
+      "artifactVersion": "0.1.31",
+      "registeredCapeTested": false,
+      "framePacing": {
+        "frames": 600,
+        "p50Millis": 29.4859,
+        "p95Millis": 210.7546,
+        "p99Millis": 1228.1161,
+        "over20Millis": 364,
+        "maxCosmeticDraws": 6
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "sha256": "8d4ae453a08f50f5dc851cdee5517d31a7de222b9e2872d19476f425ffc4485b",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "26.1-2.31-fabric",
+        "sha256": "56cabaa265034772de4e52d9a26d933a01bbab0f0a9de2ee47916a2ab9f2b660",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.1.2.jar"
+      },
+      "artifactVersion": "0.1.31",
+      "registeredCapeTested": false,
+      "framePacing": {
+        "frames": 600,
+        "p50Millis": 17.7024,
+        "p95Millis": 99.4275,
+        "p99Millis": 168.8757,
+        "over20Millis": 275,
+        "maxCosmeticDraws": 6,
+        "pixelCopyP95Millis": 0.2475
+      },
+      "adinAvatars": {
+        "nearbyWithoutTab": true,
+        "remoteCapeAndHat": true,
+        "localLook": true,
+        "withdrawalClearsState": true
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "sha256": "0a3ee7ae7f0cdd352abb813c16cc06e910cf51e6bc9d393103a64791cdefc65b",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "26.2-2.31-fabric",
+        "sha256": "4592eff38a2e7af3487688e888a637a8cbd4767b46662df94d993a889102effe",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.2.jar"
+      },
+      "artifactVersion": "0.1.31",
+      "registeredCapeTested": false,
+      "framePacing": {
+        "frames": 600,
+        "p50Millis": 16.7604,
+        "p95Millis": 97.3948,
+        "p99Millis": 282.4096,
+        "over20Millis": 264,
+        "maxCosmeticDraws": 6,
+        "pixelCopyP95Millis": 0.316
+      },
+      "adinAvatars": {
+        "nearbyWithoutTab": true,
+        "remoteCapeAndHat": true,
+        "localLook": true,
+        "withdrawalClearsState": true
+      },
+      "waveyCapesTested": true
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "sha256": "63202376aef53bb39f837038d98a2f5878c63821898f32e783bfb9877d6b671d",
+      "staffCosmetics": {
+        "admin": true,
+        "srmod": true,
+        "otherRanksDenied": true,
+        "viewerAndWearerChecked": true,
+        "expiredDenied": true,
+        "accountBound": true,
+        "capeGpu": true,
+        "shieldGpu": true,
+        "cacheRevoked": true,
+        "checksumVerified": true
+      },
+      "mouseTweaks": {
+        "version": "26.3-2.31-fabric",
+        "sha256": "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655",
+        "nestedJar": "META-INF/jars/badlion-mouse-tweaks-26.3.jar"
+      },
+      "artifactVersion": "0.1.31",
+      "registeredCapeTested": false,
+      "framePacing": {
+        "frames": 600,
+        "p50Millis": 16.1144,
+        "p95Millis": 85.0724,
+        "p99Millis": 115.5126,
+        "over20Millis": 239,
+        "maxCosmeticDraws": 6,
+        "pixelCopyP95Millis": 0.2877
+      },
+      "adinAvatars": {
+        "nearbyWithoutTab": true,
+        "remoteCapeAndHat": true,
+        "localLook": true,
+        "withdrawalClearsState": true
+      }
+    }
+  ],
+  "realMultiplayerTested": false,
+  "framePacingBaseline26_2": {
+    "frames": 600,
+    "p50Millis": 7.5541,
+    "p95Millis": 80.7215,
+    "p99Millis": 119.7685,
+    "over20Millis": 146,
+    "maxCosmeticDraws": 6,
+    "pixelCopyP95Millis": 6.4384
+  },
+  "nearbyAvatarTestsPassed": 5
+}

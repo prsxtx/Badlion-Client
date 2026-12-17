@@ -1,0 +1,107 @@
+{
+  "clientVersion": "0.1.43",
+  "revision": 39,
+  "signatureVerified": true,
+  "catalogSha256": "f912d956614baba65529e6933b93aaf567a81bf540516896f92960b6dfbedfd7",
+  "assetCount": 38,
+  "mutedWorldTestsPassed": 7,
+  "rollbackVersion": "0.1.42",
+  "versions": [
+    {
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "artifactVersion": "0.1.43",
+      "sha256": "a7d2984ade190ca6a98e866790f3a5675ad9a76f888800a8b3c2caba3cd6f09f",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true
+    },
+    {
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "artifactVersion": "0.1.43",
+      "sha256": "4e8f340d70fc10963d72facecd9e0551508171334484aba6d55c8d27f9c5b35c",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "artifactVersion": "0.1.43",
+      "sha256": "66a1c20c88bc072d688de18c5df4ec8c4da5d544f2b633c2ca29a4071de5f2fa",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true
+    },
+    {
+      "minecraft": "1.8.9",
+      "loader": "ornithe",
+      "artifactVersion": "0.1.43",
+      "sha256": "f5e462ef6cceeccd52c5d158f3dfcec0d656dff35109c74b5674e6d9f1889a20",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": true,
+      "individualUnequipPassed": true,
+      "keepSprintRestoredVersion": "0.1.37",
+      "keepSprintSharedWorldPassed": true,
+      "keepSprintAbsentServerPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.43",
+      "sha256": "5e6f7bb3464957f46354284ecf8d350b0a11a7c4bfc88e058456e706a6376f71",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "artifactVersion": "0.1.43",
+      "sha256": "bf91772c5c8f0993689cdbd5a8e7fc6d951d55b6d1855628657090d2a209f717",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "artifactVersion": "0.1.43",
+      "sha256": "e2f104df25296514e9e169e49aeeabcd97dc49ca1cafbb06b46b139620a6f7c0",
+      "velocityFiltersPassed": true,
+      "eagleLookDownPassed": null,
+      "individualUnequipPassed": true,
+      "adminMultiplayerPassed": true,
+      "adminOptionsPassed": true
+    }
+  ],
+  "realMicrosoftAccountTested": false,
+  "updatedWorldTestsPassed": 7,
+  "keepSprintSettings": {
+    "enabled": true,
+    "vanillaCombatMovement": false,
+    "role": "admin"
+  },
+  "keepSprintTestScope": "isolated native attack with simulated shared-world and absent-server states",
+  "adminMultiplayerTestScope": "isolated native client attack and incoming motion/explosion packets with simulated external-server context",
+  "comboWindowMillis": {
+    "default": 750,
+    "minimum": 100,
+    "maximum": 3000
+  },
+  "legacyComboConfirmation": "1.8.9 hurt event correlated to a recent own attack; attacker identity is unavailable in this protocol",
+  "adminOptionsTestScope": "native damage-event confirmation and timeout, settings filters, keys, packet impulses, explosions, profiles and access checks"
+}

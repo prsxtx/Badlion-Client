@@ -1,0 +1,30 @@
+    Checking oneclient_common v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_common)
+    Checking polyio v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\polyio)
+    Checking oneclient_events v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_events)
+    Checking oneclient_db v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_db)
+   Compiling oneclient_app v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_app)
+    Checking oneclient_discord v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_discord)
+   Compiling oneclient_macro v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_macro)
+warning: function `unix_permissions` is never used
+  --> packages\polyio\src\archive.rs:48:4
+   |
+48 | fn unix_permissions(cdr: &CDR) -> Option<u32> {
+   |    ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `polyio` (lib) generated 1 warning
+    Checking oneclient_net v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_net)
+warning: linker stdout: Bibliothek "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-ac4696efa2045760.dll.lib" und Objekt "C:\Users\TX\Desktop\OneLauncher-main\target\debug\deps\oneclient_macro-ac4696efa2045760.dll.exp" werden erstellt.
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `oneclient_macro` (lib) generated 1 warning
+    Checking oneclient_auth v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_auth)
+    Checking oneclient_mc v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_mc)
+    Checking oneclient_java v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_java)
+    Checking oneclient_cluster v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_cluster)
+    Checking oneclient_polyplus v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_polyplus)
+    Checking oneclient_content v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_content)
+    Checking oneclient_core v2.9.8 (C:\Users\TX\Desktop\OneLauncher-main\packages\oneclient_core)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 10s

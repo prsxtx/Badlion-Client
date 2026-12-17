@@ -1,0 +1,26 @@
+Collecting paramiko<5,>=4
+  Using cached paramiko-4.0.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting bcrypt>=3.2 (from paramiko<5,>=4)
+  Using cached bcrypt-5.0.0-cp39-abi3-win_amd64.whl.metadata (10 kB)
+Collecting cryptography>=3.3 (from paramiko<5,>=4)
+  Using cached cryptography-50.0.2-cp311-abi3-win_amd64.whl.metadata (4.4 kB)
+Collecting invoke>=2.0 (from paramiko<5,>=4)
+  Using cached invoke-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting pynacl>=1.5 (from paramiko<5,>=4)
+  Using cached pynacl-1.6.2-cp38-abi3-win_amd64.whl.metadata (10 kB)
+Collecting cffi>=2.0.0 (from cryptography>=3.3->paramiko<5,>=4)
+  Using cached cffi-2.1.1-cp312-cp312-win_amd64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=3.3->paramiko<5,>=4)
+  Using cached pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Using cached paramiko-4.0.0-py3-none-any.whl (223 kB)
+Using cached bcrypt-5.0.0-cp39-abi3-win_amd64.whl (150 kB)
+Using cached cryptography-50.0.2-cp311-abi3-win_amd64.whl (3.8 MB)
+Using cached invoke-3.0.3-py3-none-any.whl (160 kB)
+Using cached pynacl-1.6.2-cp38-abi3-win_amd64.whl (239 kB)
+Using cached cffi-2.1.1-cp312-cp312-win_amd64.whl (185 kB)
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: pycparser, invoke, bcrypt, cffi, pynacl, cryptography, paramiko
+Successfully installed bcrypt-5.0.0 cffi-2.1.1 cryptography-50.0.2 invoke-3.0.3 paramiko-4.0.0 pycparser-3.12 pynacl-1.6.2
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\TX\Desktop\OneLauncher-main\oneclient-unified\build\titans-ssh\Scripts\python.exe -m pip install --upgrade pip

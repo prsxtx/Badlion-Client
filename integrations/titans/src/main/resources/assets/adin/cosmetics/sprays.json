@@ -1,0 +1,733 @@
+{
+  "format": 1,
+  "designs": [
+    {
+      "id": "spray_0",
+      "label": "Pumpkin Familiar",
+      "texture": "adin:textures/sprays/spray_0.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "01a529c324bb1e3879ba89102760e74c5e53ecc2e1797aca01a803d248fd4dfc"
+    },
+    {
+      "id": "spray_1",
+      "label": "Forest Spirit",
+      "texture": "adin:textures/sprays/spray_1.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "faca5d6520944463c1fca1416941a64dd93cc27664b992e30ed280ac541008c7"
+    },
+    {
+      "id": "spray_2",
+      "label": "Halloween Cheers",
+      "texture": "adin:textures/sprays/spray_2.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "d34164d56f0ff679fb4fb918d518feab67b7bb2b5464f64a14a4ee8034110366"
+    },
+    {
+      "id": "spray_3",
+      "label": "Candy Shower",
+      "texture": "adin:textures/sprays/spray_3.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "5a27b60f05c2c31ebdf2c65f0e8b3c1b4d9b9dcdea9b4e32791d0376c039eb88"
+    },
+    {
+      "id": "spray_4",
+      "label": "Trickster Ghost",
+      "texture": "adin:textures/sprays/spray_4.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "ede1aab2aae799a088cc511bb4972fe208a30ba2ba2914bbd66a14553d8ea1a1"
+    },
+    {
+      "id": "spray_5",
+      "label": "Resting Place",
+      "texture": "adin:textures/sprays/spray_5.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "044fbffcd9a16b9ab8ea854fe32ca7ce174e89837916adba6945fe23e58900d8"
+    },
+    {
+      "id": "spray_6",
+      "label": "Devilish Titan",
+      "texture": "adin:textures/sprays/spray_6.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "d517035ad3a5aaebc966daa7c0520e5d1e341b5f0e6c244aed557e19ced9a8cb"
+    },
+    {
+      "id": "spray_7",
+      "label": "Jack-o'-Lantern",
+      "texture": "adin:textures/sprays/spray_7.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "b873fc9df8dadf3f5fb447086269bf12a333f062c4d6bc5270be398491255a00"
+    },
+    {
+      "id": "spray_8",
+      "label": "Phantom Watch",
+      "texture": "adin:textures/sprays/spray_8.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "4937bbb1e6450cd1626df9937eee8dfdef548ee238b4d2160ead3302ded69eb5"
+    },
+    {
+      "id": "spray_9",
+      "label": "Midnight Cat",
+      "texture": "adin:textures/sprays/spray_9.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "e02f1a91a085078c07afb5e0be2b6547677ed0877480a561fad95be7bb7c3b17"
+    },
+    {
+      "id": "spray_10",
+      "label": "Happy Little Tree",
+      "texture": "adin:textures/sprays/spray_10.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "9cce6f5f5b7daeb59f37bb0362ef1775aff7afd18faea0000da3ad50ae01321f"
+    },
+    {
+      "id": "spray_11",
+      "label": "Forest Acorn",
+      "texture": "adin:textures/sprays/spray_11.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "a64864f277a9571bc14b7aaafcaeb15c166578594763fd7dc521a9071267ec3a"
+    },
+    {
+      "id": "spray_12",
+      "label": "Team Trees",
+      "texture": "adin:textures/sprays/spray_12.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "d04d65f6a63eb483b618017ce9fd4d94552422db8e56e57c638ff911c9336382"
+    },
+    {
+      "id": "spray_13",
+      "label": "Second Life",
+      "texture": "adin:textures/sprays/spray_13.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "fa1325399aa6e14f43193f31f590dc2e6dd7fd0b1695dffacac604cc4311da54"
+    },
+    {
+      "id": "spray_14",
+      "label": "Maple Leaf",
+      "texture": "adin:textures/sprays/spray_14.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "88958c10349437ee22c6829bc30fa22012c88dcc5d1ac99137eb32e8976af5d2"
+    },
+    {
+      "id": "spray_15",
+      "label": "Take the L",
+      "texture": "adin:textures/sprays/spray_15.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "2bb09014492797bdc3507114d1cb5ac7225719db4e60148e879a68927e9b42a5"
+    },
+    {
+      "id": "spray_16",
+      "label": "Red Cross",
+      "texture": "adin:textures/sprays/spray_16.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "affbd8916dc9daabc8692e7543d32741b34ce83bffc39289c8f31f5984b28260"
+    },
+    {
+      "id": "spray_17",
+      "label": "Hi There",
+      "texture": "adin:textures/sprays/spray_17.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "07d95f4ff2453ebc963a569a6d8dabeaaa97dac822bb5caf964789637a8c006b"
+    },
+    {
+      "id": "spray_18",
+      "label": "See You",
+      "texture": "adin:textures/sprays/spray_18.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "29737bf89738b3a50095870c7db53758b97799293a0c2e88adb2b217381410b6"
+    },
+    {
+      "id": "spray_19",
+      "label": "Oops",
+      "texture": "adin:textures/sprays/spray_19.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "d8684392befe45ff40fadbd5689d62558a763b25e4f63c77aabd0776c2ef3111"
+    },
+    {
+      "id": "spray_20",
+      "label": "Autumn Gobbler",
+      "texture": "adin:textures/sprays/spray_20.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "3629825a8b254c4ec6fe3672268e4d6a0c51757c616afe921e68dc4ae5998e25"
+    },
+    {
+      "id": "spray_21",
+      "label": "Pilgrim's Hat",
+      "texture": "adin:textures/sprays/spray_21.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "063dba3bb2255ccfb7a677b50112f749caf8948a8a54bcb5c6575d19007e29fa"
+    },
+    {
+      "id": "spray_22",
+      "label": "Pumpkin Slice",
+      "texture": "adin:textures/sprays/spray_22.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "c3558aec6b3d17b732f2609b02cadef1ac563fc6737168e9126c7d985cdab776"
+    },
+    {
+      "id": "spray_23",
+      "label": "Golden Roast",
+      "texture": "adin:textures/sprays/spray_23.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "f9bd0c6ab2e736e746c898f4d8e2bd96421422c24d03e995b73e77d4e43ec06b"
+    },
+    {
+      "id": "spray_24",
+      "label": "Harvest Horn",
+      "texture": "adin:textures/sprays/spray_24.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "04213814939369e69738e75a1516beaacddcb5c9089ba32cfe92109fdfa60ba2"
+    },
+    {
+      "id": "spray_25",
+      "label": "Evergreen Wishes",
+      "texture": "adin:textures/sprays/spray_25.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "09d444ff7d13a577f21e9e150f49273746243f42c78f72127dc669ed317dcf44"
+    },
+    {
+      "id": "spray_26",
+      "label": "Winter Reindeer",
+      "texture": "adin:textures/sprays/spray_26.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "78a30afad04132817c61fc523c2da58b34cdd9071337b6ef7859fc9cff610ffe"
+    },
+    {
+      "id": "spray_27",
+      "label": "Gingerbread Shield",
+      "texture": "adin:textures/sprays/spray_27.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "6f569af9875991e6532a6022b98f5be3286fcead29856e92d99464b69aa7d28c"
+    },
+    {
+      "id": "spray_28",
+      "label": "Santa's Hat",
+      "texture": "adin:textures/sprays/spray_28.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "e04730dd7230b2190e363f19e02e24a1387c25811f6732bd6e4c564df67d8721"
+    },
+    {
+      "id": "spray_29",
+      "label": "Merry Moments",
+      "texture": "adin:textures/sprays/spray_29.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "8b52c0a8220f948e7d437edc7cb6d0ab1a88252ec6cc6963fe6863abb22972ee"
+    },
+    {
+      "id": "spray_30",
+      "label": "Frostflake",
+      "texture": "adin:textures/sprays/spray_30.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "805197e2b846b41c4ddb2ad4152b2769e57744e9258ca5cc23812048a24c29ad"
+    },
+    {
+      "id": "spray_31",
+      "label": "Snow Pal",
+      "texture": "adin:textures/sprays/spray_31.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "0851cea51463d3301ccf04493766c7b437cbea7f46ab059ca5f845ede2c0f570"
+    },
+    {
+      "id": "spray_32",
+      "label": "Igloo Hideout",
+      "texture": "adin:textures/sprays/spray_32.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "905aa4b4f1406ffaa9eedd037cc43974cc79e03d5ab47243692bca7c464179d0"
+    },
+    {
+      "id": "spray_33",
+      "label": "Winter Penguin",
+      "texture": "adin:textures/sprays/spray_33.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "afee36c0eb076076da38ee1c76d37518e93222aa6388da707c51a7933f77fd14"
+    },
+    {
+      "id": "spray_34",
+      "label": "Holiday Flourish",
+      "texture": "adin:textures/sprays/spray_34.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "d2932d7ddeae74de55eb7dc3c60b4be93d16e1b45e4d3169a4fbbef1020ca777"
+    },
+    {
+      "id": "spray_35",
+      "label": "Sky Rocket",
+      "texture": "adin:textures/sprays/spray_35.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "211cb5796645fe58f1e5c38f0ce55284bd00e8db46120d0a582314e85f558e02"
+    },
+    {
+      "id": "spray_36",
+      "label": "Golden Fireworks",
+      "texture": "adin:textures/sprays/spray_36.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "ac9924eceb5334db2abb0c5c753bf79a6d79dfc506cd6e09de7c4493492667be"
+    },
+    {
+      "id": "spray_37",
+      "label": "Golden Toast",
+      "texture": "adin:textures/sprays/spray_37.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "2f8adea75bde26573f7ecb9068a3842a3d7a361cd1ae12893b77b96387fc4caa"
+    },
+    {
+      "id": "spray_38",
+      "label": "New Year Glow",
+      "texture": "adin:textures/sprays/spray_38.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "9f55d9315bf1bfad0d7d82a9f50a8805bf25a42c20ce7b749029f56320ea316f"
+    },
+    {
+      "id": "spray_39",
+      "label": "Cosmic Seal",
+      "texture": "adin:textures/sprays/spray_39.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "b32ac333ab4c60e3c73820e4410441fbf01dc3830c2494e21818b15e7adfffdf"
+    },
+    {
+      "id": "spray_40",
+      "label": "Golden Titan",
+      "texture": "adin:textures/sprays/spray_40.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "3a3d90a72192e6eeb120162fa3759be4039548ca0c17f0d334c89e1f0c5a4882"
+    },
+    {
+      "id": "spray_41",
+      "label": "Rainbow Jester",
+      "texture": "adin:textures/sprays/spray_41.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "acd99b9fe6aa3d6a3d0bea84f8469b137dfc257e7723819bf8ea8e634bec66df"
+    },
+    {
+      "id": "spray_42",
+      "label": "Pride Flag",
+      "texture": "adin:textures/sprays/spray_42.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "9301cc6620cc2fb320a6f1f8874b78ab1560d44ecd8129615ef376174868e5ed"
+    },
+    {
+      "id": "spray_43",
+      "label": "Rainbow Cloud",
+      "texture": "adin:textures/sprays/spray_43.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "aeaaddbca768fa0f41c3bd1710730ea4a9d83f6785ae5e7609047080aeb415fa"
+    },
+    {
+      "id": "spray_44",
+      "label": "Moonlight Pair",
+      "texture": "adin:textures/sprays/spray_44.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "b177e86cdbbc7be79a7b2127b3afa7529a51aa5d639417f14bf2a2a37a570967"
+    },
+    {
+      "id": "spray_45",
+      "label": "Prism Enderman",
+      "texture": "adin:textures/sprays/spray_45.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "3d14b9aeeb19ca499ad3b7ba208e3f9ed69c901ba942cc84016df62a617cf7a6"
+    },
+    {
+      "id": "spray_46",
+      "label": "Summer Heat",
+      "texture": "adin:textures/sprays/spray_46.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "20e8ba4c3177fca8cb3008aa3a2eb08041ad9b7ba722b1db7cbd785b330cb122"
+    },
+    {
+      "id": "spray_47",
+      "label": "Emerald Cheers",
+      "texture": "adin:textures/sprays/spray_47.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "0eb818f062da407d76928d3bd748c47867b4b3460fb2248ed087c1c196177dde"
+    },
+    {
+      "id": "spray_48",
+      "label": "Beach Break",
+      "texture": "adin:textures/sprays/spray_48.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "3d0f3c1fdafe36ba9ac5a6c79d58ed21705e21822341ca772a5d2e13623c49e1"
+    },
+    {
+      "id": "spray_49",
+      "label": "Night Hunter",
+      "texture": "adin:textures/sprays/spray_49.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "419e2f31db345291fbb53d7023d0a226b90299a4ff6664f60074aa9191b4d95d"
+    },
+    {
+      "id": "spray_50",
+      "label": "Campfire Princess",
+      "texture": "adin:textures/sprays/spray_50.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "c4aa4efd163c84c232c62cbc2a461d756aa65aed09e39db3b05d1fc5d76f17b2"
+    },
+    {
+      "id": "spray_51",
+      "label": "Emerald Gamer",
+      "texture": "adin:textures/sprays/spray_51.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "f8118b5e30acb9ca61ba8145c618bcc0a37739655fb35c8eca3da1fb4cefc7fe"
+    },
+    {
+      "id": "spray_52",
+      "label": "Frost Rivals",
+      "texture": "adin:textures/sprays/spray_52.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "36d979952f6129dd2577dbf51d709f0d6cee99af4f9d13314bd733ed8968d327"
+    },
+    {
+      "id": "spray_53",
+      "label": "Neon Desk",
+      "texture": "adin:textures/sprays/spray_53.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "7e31e4b5403f912ca3e235454238562478c9e3ed55c4d02c9b0d9c8570a0efb8"
+    },
+    {
+      "id": "spray_54",
+      "label": "Ocean Ember",
+      "texture": "adin:textures/sprays/spray_54.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "0bde75f166bcfc29da0bc64d1b173a3efb4c2767d538e11e604e87a2fd9d781a"
+    },
+    {
+      "id": "spray_55",
+      "label": "Starlight Scroll",
+      "texture": "adin:textures/sprays/spray_55.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "9e51e2102c58e429dc1a9454f1219f439a45de87552255eda793156a014011d3"
+    },
+    {
+      "id": "spray_56",
+      "label": "Mint Guardian",
+      "texture": "adin:textures/sprays/spray_56.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "7b453516b9d26c0b36b3b4e84f0f019fce6bc16d1a20c57813b0a26fa6798910"
+    },
+    {
+      "id": "spray_57",
+      "label": "Midnight Duo",
+      "texture": "adin:textures/sprays/spray_57.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "116cb7a98b9ceaf7850af3a414e898966a849476c25605b4b47e18f53d5354a5"
+    },
+    {
+      "id": "spray_58",
+      "label": "Forbidden Notebook",
+      "texture": "adin:textures/sprays/spray_58.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "d4b7ea0ef2539cf4113862b43af741f0a78c7c869c059f6334af1894adf39cee"
+    },
+    {
+      "id": "spray_59",
+      "label": "Skyline Mask",
+      "texture": "adin:textures/sprays/spray_59.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "2a3780a1d926bf9a4bfa802888c7f717e99df199b02b6b17918a392603ab6613"
+    },
+    {
+      "id": "spray_60",
+      "label": "Studio Mic",
+      "texture": "adin:textures/sprays/spray_60.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "bf059f2e1345d2e0d0691d5178392da7ae11effbd3d17e257190dce45a777cae"
+    },
+    {
+      "id": "spray_61",
+      "label": "Golden GG",
+      "texture": "adin:textures/sprays/spray_61.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "73a12febd804d4fa11cc7254a3b3b0442007dea7eb609fff371167fc059a9a1c"
+    },
+    {
+      "id": "spray_62",
+      "label": "Blue Balloon",
+      "texture": "adin:textures/sprays/spray_62.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "1e25eaaf40cc99c7aab05e5ea071461e1e868221922069a8701407fc6bd4af90"
+    },
+    {
+      "id": "spray_63",
+      "label": "Snowball",
+      "texture": "adin:textures/sprays/spray_63.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "1180e36444e3b76703e3c028f69d53704a513f8c8dd32aac64156d626107a223"
+    },
+    {
+      "id": "spray_64",
+      "label": "Blast Crate",
+      "texture": "adin:textures/sprays/spray_64.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "346c72cc77b37e9bb25788630af59f255ce6e99abd1a3577676547444b0f9778"
+    },
+    {
+      "id": "spray_65",
+      "label": "Wichtig",
+      "texture": "adin:textures/sprays/spray_65.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "1ce699daccb04140806e89e0a1f44d688fad15b90af7c902278b5bab1b86e97c"
+    },
+    {
+      "id": "spray_66",
+      "label": "Crimson Duo",
+      "texture": "adin:textures/sprays/spray_66.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "5b5d7469bb539b88782899ed6c1d957e4b6709b9648051490b337063bb3b0842"
+    },
+    {
+      "id": "spray_67",
+      "label": "Forest Archer",
+      "texture": "adin:textures/sprays/spray_67.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "90c20369737df62e23f290f7ebc5ccc7d4459be2c1bf4b963172bcfea6e06b47"
+    },
+    {
+      "id": "spray_68",
+      "label": "Summer Throne",
+      "texture": "adin:textures/sprays/spray_68.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "766f64c8cb3cf38c4d4eea7101c04bf712411819dc9249fae36ddcf1ea31fcab"
+    },
+    {
+      "id": "spray_69",
+      "label": "Golden Alliance",
+      "texture": "adin:textures/sprays/spray_69.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "fbfd192b83c3b7187f633289db981b5c2e465a606bf0ac28a9ae44482b35a3b7"
+    },
+    {
+      "id": "spray_70",
+      "label": "Happy Boar",
+      "texture": "adin:textures/sprays/spray_70.png",
+      "width": 512,
+      "height": 512,
+      "sourceSha256": "dd8e5f59919b68694dad5297f2c95d0cc284f2d866b9600f3fe23a892f80e269"
+    },
+    {
+      "id": "premium_royal",
+      "label": "Royal Sigil (Animated)",
+      "type": "premium",
+      "thumbnail": "textures/sets/aurora.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "premium_eclipse",
+      "label": "Eclipse Sigil (Animated)",
+      "type": "premium",
+      "thumbnail": "textures/sets/aurora.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "premium_verdant",
+      "label": "Verdant Sigil (Animated)",
+      "type": "premium",
+      "thumbnail": "textures/sets/aurora.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "premium_astral",
+      "label": "Astral Sigil (Animated)",
+      "type": "premium",
+      "thumbnail": "textures/sets/aurora.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "atelier_abyssal",
+      "label": "Abyssal Regent Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/abyssal.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_honeycourt",
+      "label": "Honey Court Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/honeycourt.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_paperdream",
+      "label": "Paper Dreams Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/paperdream.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_stormcaller",
+      "label": "Stormcaller Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/stormcaller.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_frostwarden",
+      "label": "Frost Warden Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/frostwarden.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_emberphoenix",
+      "label": "Ember Phoenix Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/emberphoenix.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_moonlotus",
+      "label": "Moon Lotus Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/moonlotus.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_clockwork",
+      "label": "Clockwork Reverie Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/clockwork.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_ghostlight",
+      "label": "Ghostlight Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/ghostlight.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "atelier_coralreef",
+      "label": "Coral Reef Mural",
+      "type": "spray",
+      "thumbnail": "adin:textures/sets/coralreef.png",
+      "width": 320,
+      "height": 512
+    },
+    {
+      "id": "festive_winter_snowglobe",
+      "label": "Snowglobe Express Snowfall",
+      "type": "seasonal",
+      "thumbnail": "adin:textures/sets/winter_snowglobe.png",
+      "width": 160,
+      "height": 256
+    },
+    {
+      "id": "festive_winter_nutcracker",
+      "label": "Yuletide Guard Snowfall",
+      "type": "seasonal",
+      "thumbnail": "adin:textures/sets/winter_nutcracker.png",
+      "width": 160,
+      "height": 256
+    },
+    {
+      "id": "festive_winter_gingerbread",
+      "label": "Gingerbread Dreams Snowfall",
+      "type": "seasonal",
+      "thumbnail": "adin:textures/sets/winter_gingerbread.png",
+      "width": 160,
+      "height": 256
+    },
+    {
+      "id": "festive_newyear_midnight",
+      "label": "Midnight Royale Fireworks",
+      "type": "seasonal",
+      "thumbnail": "adin:textures/sets/newyear_midnight.png",
+      "width": 160,
+      "height": 256
+    },
+    {
+      "id": "festive_newyear_prism",
+      "label": "Prismatic Countdown Fireworks",
+      "type": "seasonal",
+      "thumbnail": "adin:textures/sets/newyear_prism.png",
+      "width": 160,
+      "height": 256
+    },
+    {
+      "id": "festive_newyear_starlight",
+      "label": "Starlight Celebration Fireworks",
+      "type": "seasonal",
+      "thumbnail": "adin:textures/sets/newyear_starlight.png",
+      "width": 160,
+      "height": 256
+    }
+  ]
+}
